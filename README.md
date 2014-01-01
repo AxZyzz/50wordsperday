@@ -2,4 +2,4 @@
 
 **2014-01-01**
 
-MOBY-DICK; or, THE WHALE. By
+MOBY-DICK; or, THE WHALE. By Herman
