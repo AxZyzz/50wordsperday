@@ -2,4 +2,4 @@
 
 **2014-01-02**
 
-A Bosom Friend. CHAPTER
+A Bosom Friend. CHAPTER 11.
