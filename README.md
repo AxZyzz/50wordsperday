@@ -2,4 +2,4 @@
 
 **2014-01-03**
 
-Shore. CHAPTER 24. The Advocate. CHAPTER 25. Postscript. CHAPTER
+Shore. CHAPTER 24. The Advocate. CHAPTER 25. Postscript. CHAPTER 26.
