@@ -2,4 +2,4 @@
 
 **2014-01-03**
 
-Shore. CHAPTER 24. The Advocate.
+Shore. CHAPTER 24. The Advocate. CHAPTER
