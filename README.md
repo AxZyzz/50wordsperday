@@ -2,4 +2,4 @@
 
 **2014-01-05**
 
-The First Lowering. CHAPTER 49. The Hyena.
+The First Lowering. CHAPTER 49. The Hyena. CHAPTER
