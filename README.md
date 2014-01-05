@@ -2,4 +2,4 @@
 
 **2014-01-05**
 
-The First Lowering. CHAPTER 49. The Hyena. CHAPTER 50.
+The First Lowering. CHAPTER 49. The Hyena. CHAPTER 50. Ahab’s
