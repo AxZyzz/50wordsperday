@@ -2,4 +2,4 @@
 
 **2014-01-06**
 
-True Pictures of Whaling Scenes. CHAPTER 57.
+True Pictures of Whaling Scenes. CHAPTER 57. Of
