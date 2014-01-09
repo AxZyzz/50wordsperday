@@ -2,4 +2,4 @@
 
 **2014-01-09**
 
-The Honor and
+The Honor and Glory
