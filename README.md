@@ -2,4 +2,4 @@
 
 **2014-01-09**
 
-The Honor and Glory of Whaling. CHAPTER 83. Jonah Historically Regarded. CHAPTER
+The Honor and Glory of Whaling. CHAPTER 83. Jonah Historically Regarded. CHAPTER 84.
