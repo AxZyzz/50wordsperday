@@ -2,4 +2,4 @@
 
 **2014-01-09**
 
-The Honor and Glory of Whaling. CHAPTER 83.
+The Honor and Glory of Whaling. CHAPTER 83. Jonah
