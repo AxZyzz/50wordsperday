@@ -2,4 +2,4 @@
 
 **2014-01-14**
 
-The Hat. CHAPTER 131. The Pequod Meets The Delight.
+The Hat. CHAPTER 131. The Pequod Meets The Delight. CHAPTER
