@@ -2,4 +2,4 @@
 
 **2014-01-14**
 
-The Hat.
+The Hat. CHAPTER
