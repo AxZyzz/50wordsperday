@@ -2,4 +2,4 @@
 
 **2014-01-14**
 
-The Hat. CHAPTER 131. The
+The Hat. CHAPTER 131. The Pequod
