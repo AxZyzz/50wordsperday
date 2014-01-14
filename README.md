@@ -2,4 +2,4 @@
 
 **2014-01-14**
 
-The Hat. CHAPTER 131. The Pequod Meets The Delight. CHAPTER 132. The Symphony. CHAPTER 133. The Chase—First
+The Hat. CHAPTER 131. The Pequod Meets The Delight. CHAPTER 132. The Symphony. CHAPTER 133. The Chase—First Day.
