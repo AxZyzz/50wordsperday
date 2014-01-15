@@ -2,4 +2,4 @@
 
 **2014-01-15**
 
-from Project Gutenberg’s archives. The proofreaders of
+from Project Gutenberg’s archives. The proofreaders of this
