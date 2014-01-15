@@ -2,4 +2,4 @@
 
 **2014-01-15**
 
-from Project Gutenberg’s archives. The proofreaders of this version are indebted to The University of
+from Project Gutenberg’s archives. The proofreaders of this version are indebted to The University of Adelaide
