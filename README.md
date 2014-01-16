@@ -2,4 +2,4 @@
 
 **2014-01-16**
 
-pale Usher—threadbare in coat, heart, body, and brain; I see him
+pale Usher—threadbare in coat, heart, body, and brain; I see him now.
