@@ -2,4 +2,4 @@
 
 **2014-01-17**
 
-reminded him of his mortality. “While you take in hand
+reminded him of his mortality. “While you take in hand to
