@@ -2,4 +2,4 @@
 
 **2014-01-17**
 
-reminded
+reminded him
