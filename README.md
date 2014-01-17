@@ -2,4 +2,4 @@
 
 **2014-01-17**
 
-reminded him of his mortality. “While you take in hand to school others, and to teach them by what name a
+reminded him of his mortality. “While you take in hand to school others, and to teach them by what name a whale-fish
