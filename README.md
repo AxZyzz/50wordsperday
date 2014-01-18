@@ -2,4 +2,4 @@
 
 **2014-01-18**
 
-is not true.” —_Hackluyt._ “WHALE. * * * Sw. and
+is not true.” —_Hackluyt._ “WHALE. * * * Sw. and Dan.
