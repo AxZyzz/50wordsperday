@@ -2,4 +2,4 @@
 
 **2014-01-18**
 
-is not true.”
+is not true.” —_Hackluyt._
