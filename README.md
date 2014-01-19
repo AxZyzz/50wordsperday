@@ -2,4 +2,4 @@
 
 **2014-01-19**
 
-—_Richardson’s Dictionary._ ‏חו‎, _Hebrew_. ϰητος, _Greek_. CETUS, _Latin_. WHŒL, _Anglo-Saxon_. HVALT, _Danish_.
+—_Richardson’s Dictionary._ ‏חו‎, _Hebrew_. ϰητος, _Greek_. CETUS, _Latin_. WHŒL, _Anglo-Saxon_. HVALT, _Danish_. WAL,
