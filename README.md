@@ -2,4 +2,4 @@
 
 **2014-01-19**
 
-—_Richardson’s Dictionary._ ‏חו‎, _Hebrew_.
+—_Richardson’s Dictionary._ ‏חו‎, _Hebrew_. ϰητος,
