@@ -2,4 +2,4 @@
 
 **2014-01-19**
 
-—_Richardson’s
+—_Richardson’s Dictionary._
