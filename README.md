@@ -2,4 +2,4 @@
 
 **2014-01-20**
 
-Sub-Sub appears to have
+Sub-Sub appears to have gone
