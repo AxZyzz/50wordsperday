@@ -2,4 +2,4 @@
 
 **2014-01-20**
 
-Sub-Sub appears to have gone through the long Vaticans and
+Sub-Sub appears to have gone through the long Vaticans and street-stalls
