@@ -2,4 +2,4 @@
 
 **2014-01-21**
 
-extracts, for veritable gospel cetology.
+extracts, for veritable gospel cetology. Far
