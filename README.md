@@ -2,4 +2,4 @@
 
 **2014-01-21**
 
-extracts, for
+extracts, for veritable
