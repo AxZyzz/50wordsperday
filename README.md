@@ -2,4 +2,4 @@
 
 **2014-01-21**
 
-extracts, for veritable gospel cetology. Far from it. As touching the ancient authors generally, as well as the poets here
+extracts, for veritable gospel cetology. Far from it. As touching the ancient authors generally, as well as the poets here appearing,
