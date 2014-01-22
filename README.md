@@ -2,4 +2,4 @@
 
 **2014-01-22**
 
-and generations, including our own. So
+and generations, including our own. So fare
