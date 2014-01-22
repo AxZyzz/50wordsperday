@@ -2,4 +2,4 @@
 
 **2014-01-22**
 
-and generations, including our
+and generations, including our own.
