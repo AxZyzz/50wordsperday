@@ -2,4 +2,4 @@
 
 **2014-01-22**
 
-and generations, including our own. So fare thee well, poor devil of
+and generations, including our own. So fare thee well, poor devil of a
