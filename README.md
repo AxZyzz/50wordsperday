@@ -2,4 +2,4 @@
 
 **2014-01-23**
 
-to sit, and feel poor-devilish, too; and grow convivial upon tears; and say to
+to sit, and feel poor-devilish, too; and grow convivial upon tears; and say to them
