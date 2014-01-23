@@ -2,4 +2,4 @@
 
 **2014-01-23**
 
-to sit, and
+to sit, and feel
