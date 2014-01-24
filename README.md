@@ -2,4 +2,4 @@
 
 **2014-01-24**
 
-ye for ever go thankless! Would that I could clear out
+ye for ever go thankless! Would that I could clear out Hampton
