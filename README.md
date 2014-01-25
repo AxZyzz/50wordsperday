@@ -2,4 +2,4 @@
 
 **2014-01-25**
 
-Gabriel, Michael, and Raphael,
+Gabriel, Michael, and Raphael, against
