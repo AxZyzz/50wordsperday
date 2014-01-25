@@ -2,4 +2,4 @@
 
 **2014-01-25**
 
-Gabriel, Michael, and
+Gabriel, Michael, and Raphael,
