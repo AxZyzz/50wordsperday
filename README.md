@@ -2,4 +2,4 @@
 
 **2014-01-25**
 
-Gabriel, Michael, and Raphael, against your coming. Here ye strike but splintered hearts together—there,
+Gabriel, Michael, and Raphael, against your coming. Here ye strike but splintered hearts together—there, ye
