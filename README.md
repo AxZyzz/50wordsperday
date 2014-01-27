@@ -2,4 +2,4 @@
 
 **2014-01-27**
 
-the dragon that is in the sea.”
+the dragon that is in the sea.” —_Isaiah_.
