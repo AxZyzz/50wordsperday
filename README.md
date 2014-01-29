@@ -2,4 +2,4 @@
 
 **2014-01-29**
 
-Whales and other monsters of the sea,
+Whales and other monsters of the sea, appeared.
