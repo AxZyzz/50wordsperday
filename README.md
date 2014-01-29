@@ -2,4 +2,4 @@
 
 **2014-01-29**
 
-Whales and
+Whales and other
