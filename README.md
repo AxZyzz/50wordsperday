@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-01-28**
+**2014-01-29**
 
-“The Indian Sea breedeth the most and the biggest fishes that are: among which the Whales and Whirlpooles called Balaene, take up as much in length as four acres or arpens of land.” —_Holland’s Pliny_. “Scarcely had we proceeded two days on the sea, when about sunrise a great many
+Whales
