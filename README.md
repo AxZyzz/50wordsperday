@@ -2,4 +2,4 @@
 
 **2014-01-30**
 
-view of catching horse-whales, which
+view of catching horse-whales, which had
