@@ -2,4 +2,4 @@
 
 **2014-01-30**
 
-view of catching horse-whales, which had bones
+view of catching horse-whales, which had bones of
