@@ -2,4 +2,4 @@
 
 **2014-01-31**
 
-killed sixty in two days.” —_Other
+killed sixty in two days.” —_Other or
