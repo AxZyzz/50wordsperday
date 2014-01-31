@@ -2,4 +2,4 @@
 
 **2014-01-31**
 
-killed sixty in two days.” —_Other or Other’s verbal narrative taken down from his mouth by King Alfred, A.D._ 890. “And whereas all the
+killed sixty in two days.” —_Other or Other’s verbal narrative taken down from his mouth by King Alfred, A.D._ 890. “And whereas all the other
