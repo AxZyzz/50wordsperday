@@ -2,4 +2,4 @@
 
 **2014-01-31**
 
-killed sixty in
+killed sixty in two
