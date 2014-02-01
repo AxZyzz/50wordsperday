@@ -2,4 +2,4 @@
 
 **2014-02-01**
 
-into it in great security,
+into it in great security, and
