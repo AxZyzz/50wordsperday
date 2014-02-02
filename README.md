@@ -2,4 +2,4 @@
 
 **2014-02-02**
 
-great Leviathan that maketh the
+great Leviathan that maketh the seas
