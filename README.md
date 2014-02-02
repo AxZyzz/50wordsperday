@@ -2,4 +2,4 @@
 
 **2014-02-02**
 
-great Leviathan that maketh the seas to seethe like boiling pan.” —_Lord
+great Leviathan that maketh the seas to seethe like boiling pan.” —_Lord Bacon’s
