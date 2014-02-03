@@ -2,4 +2,4 @@
 
 **2014-02-03**
 
-“_History of Life and Death_.” “The sovereignest thing on earth is parmacetti for an
+“_History of Life and Death_.” “The sovereignest thing on earth is parmacetti for an inward
