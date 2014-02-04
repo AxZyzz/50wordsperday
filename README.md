@@ -2,4 +2,4 @@
 
 **2014-02-04**
 
-bred his restless paine, Like as the wounded whale to shore flies thro’
+bred his restless paine, Like as the wounded whale to shore flies thro’ the
