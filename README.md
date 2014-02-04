@@ -2,4 +2,4 @@
 
 **2014-02-04**
 
-bred his restless paine, Like as the wounded
+bred his restless paine, Like as the wounded whale
