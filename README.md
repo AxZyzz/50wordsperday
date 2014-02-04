@@ -2,4 +2,4 @@
 
 **2014-02-04**
 
-bred his restless paine, Like as the wounded whale to shore flies thro’ the maine.” —_The Fairie Queen_. “Immense as whales,
+bred his restless paine, Like as the wounded whale to shore flies thro’ the maine.” —_The Fairie Queen_. “Immense as whales, the
