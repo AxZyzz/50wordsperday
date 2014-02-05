@@ -2,4 +2,4 @@
 
 **2014-02-05**
 
-doubt, since the learned
+doubt, since the learned Hosmannus
