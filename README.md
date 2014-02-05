@@ -2,4 +2,4 @@
 
 **2014-02-05**
 
-doubt, since the learned Hosmannus in his work of thirty years, saith plainly, _Nescio quid sit_.” —_Sir T. Browne. Of Sperma Ceti
+doubt, since the learned Hosmannus in his work of thirty years, saith plainly, _Nescio quid sit_.” —_Sir T. Browne. Of Sperma Ceti and
