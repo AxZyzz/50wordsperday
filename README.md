@@ -2,4 +2,4 @@
 
 **2014-02-05**
 
-doubt, since the learned Hosmannus in his work of thirty years, saith
+doubt, since the learned Hosmannus in his work of thirty years, saith plainly,
