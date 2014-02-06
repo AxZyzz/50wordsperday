@@ -2,4 +2,4 @@
 
 **2014-02-06**
 
-his side he wears,
+his side he wears, And
