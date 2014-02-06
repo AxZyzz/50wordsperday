@@ -2,4 +2,4 @@
 
 **2014-02-06**
 
-his side he wears, And on his back a grove of pikes appears.” —_Waller’s Battle of the Summer Islands_. “By art
+his side he wears, And on his back a grove of pikes appears.” —_Waller’s Battle of the Summer Islands_. “By art is
