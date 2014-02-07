@@ -2,4 +2,4 @@
 
 **2014-02-07**
 
-as if it had been
+as if it had been a
