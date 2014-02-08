@@ -2,4 +2,4 @@
 
 **2014-02-08**
 
-And seems a moving land; and at his gills Draws in,
+And seems a moving land; and at his gills Draws in, and
