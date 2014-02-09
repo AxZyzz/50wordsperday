@@ -2,4 +2,4 @@
 
 **2014-02-09**
 
-The huge Leviathan to attend their prey, And give no chance, but swallow in the fry, Which through their
+The huge Leviathan to attend their prey, And give no chance, but swallow in the fry, Which through their gaping
