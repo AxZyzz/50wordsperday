@@ -2,4 +2,4 @@
 
 **2014-02-09**
 
-The huge Leviathan to attend
+The huge Leviathan to attend their
