@@ -2,4 +2,4 @@
 
 **2014-02-10**
 
-near the shore as
+near the shore as it
