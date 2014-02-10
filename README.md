@@ -2,4 +2,4 @@
 
 **2014-02-10**
 
-near the shore as it will
+near the shore as it will come;
