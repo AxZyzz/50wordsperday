@@ -2,4 +2,4 @@
 
 **2014-02-10**
 
-near the shore as it will come; but it will be aground in twelve or thirteen feet water.” —_Thomas Edge’s Ten Voyages to Spitzbergen, in Purchas_. “In their
+near the shore as it will come; but it will be aground in twelve or thirteen feet water.” —_Thomas Edge’s Ten Voyages to Spitzbergen, in Purchas_. “In their way
