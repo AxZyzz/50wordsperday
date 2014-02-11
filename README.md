@@ -2,4 +2,4 @@
 
 **2014-02-11**
 
-nature has placed on their shoulders.” —_Sir
+nature has placed on their shoulders.” —_Sir T.
