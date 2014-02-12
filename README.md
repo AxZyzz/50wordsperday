@@ -2,4 +2,4 @@
 
 **2014-02-12**
 
-sail from the Elbe, wind N.E. in the ship called
+sail from the Elbe, wind N.E. in the ship called The
