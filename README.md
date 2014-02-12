@@ -2,4 +2,4 @@
 
 **2014-02-12**
 
-sail from the Elbe, wind
+sail from the Elbe, wind N.E.
