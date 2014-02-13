@@ -2,4 +2,4 @@
 
 **2014-02-13**
 
-was told of a whale taken near Shetland, that had above a barrel of herrings in his belly.... One
+was told of a whale taken near Shetland, that had above a barrel of herrings in his belly.... One of
