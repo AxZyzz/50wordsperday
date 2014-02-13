@@ -2,4 +2,4 @@
 
 **2014-02-13**
 
-was told of a
+was told of a whale
