@@ -2,4 +2,4 @@
 
 **2014-02-15**
 
-Kinross_. “Myself have agreed to try whether I can master and
+Kinross_. “Myself have agreed to try whether I can master and kill
