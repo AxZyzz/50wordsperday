@@ -2,4 +2,4 @@
 
 **2014-02-15**
 
-Kinross_. “Myself have
+Kinross_. “Myself have agreed
