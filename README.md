@@ -2,4 +2,4 @@
 
 **2014-02-15**
 
-Kinross_. “Myself have agreed to try whether I can master and kill this Sperma-ceti whale, for I could never hear of any of that sort that was killed by any man,
+Kinross_. “Myself have agreed to try whether I can master and kill this Sperma-ceti whale, for I could never hear of any of that sort that was killed by any man, such
