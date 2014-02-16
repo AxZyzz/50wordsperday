@@ -2,4 +2,4 @@
 
 **2014-02-16**
 
-sea God’s voice
+sea God’s voice obey.”
