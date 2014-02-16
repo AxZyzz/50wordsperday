@@ -2,4 +2,4 @@
 
 **2014-02-16**
 
-sea God’s voice obey.” —_N. E.
+sea God’s voice obey.” —_N. E. Primer_.
