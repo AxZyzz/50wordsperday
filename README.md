@@ -2,4 +2,4 @@
 
 **2014-02-16**
 
-sea God’s voice obey.” —_N. E. Primer_. “We saw also abundance of large whales, there being more in those southern seas, as I may say, by a hundred to one; than
+sea God’s voice obey.” —_N. E. Primer_. “We saw also abundance of large whales, there being more in those southern seas, as I may say, by a hundred to one; than we
