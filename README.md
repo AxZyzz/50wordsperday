@@ -2,4 +2,4 @@
 
 **2014-02-17**
 
-of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the
+of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the brain.”
