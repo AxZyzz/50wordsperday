@@ -2,4 +2,4 @@
 
 **2014-02-17**
 
-of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the brain.” —_Ulloa’s South America_. “To fifty chosen sylphs of special note, We trust the
+of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the brain.” —_Ulloa’s South America_. “To fifty chosen sylphs of special note, We trust the important
