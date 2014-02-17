@@ -2,4 +2,4 @@
 
 **2014-02-17**
 
-of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the brain.” —_Ulloa’s South
+of the whale is frequently attended with such an insupportable smell, as to bring on a disorder of the brain.” —_Ulloa’s South America_.
