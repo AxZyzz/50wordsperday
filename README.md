@@ -2,4 +2,4 @@
 
 **2014-02-17**
 
-of the whale is frequently attended with such an insupportable
+of the whale is frequently attended with such an insupportable smell,
