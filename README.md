@@ -2,4 +2,4 @@
 
 **2014-02-18**
 
-and armed with ribs of
+and armed with ribs of whale.”
