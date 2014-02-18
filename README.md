@@ -2,4 +2,4 @@
 
 **2014-02-18**
 
-and armed with
+and armed with ribs
