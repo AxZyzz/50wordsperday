@@ -2,4 +2,4 @@
 
 **2014-02-18**
 
-and armed with ribs of whale.” —_Rape of the Lock_. “If we compare land animals in respect to
+and armed with ribs of whale.” —_Rape of the Lock_. “If we compare land animals in respect to magnitude,
