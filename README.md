@@ -2,4 +2,4 @@
 
 **2014-02-18**
 
-and armed with ribs of whale.”
+and armed with ribs of whale.” —_Rape
