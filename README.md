@@ -2,4 +2,4 @@
 
 **2014-02-19**
 
-Hist_. “If you should write a fable for little fishes, you would make them speak like great whales.” —_Goldsmith to Johnson_. “In the afternoon we saw what was supposed to be a rock, but
+Hist_. “If you should write a fable for little fishes, you would make them speak like great whales.” —_Goldsmith to Johnson_. “In the afternoon we saw what was supposed to be a rock, but it
