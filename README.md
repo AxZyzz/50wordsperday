@@ -2,4 +2,4 @@
 
 **2014-02-20**
 
-towing ashore. They seemed to endeavor to conceal themselves
+towing ashore. They seemed to endeavor to conceal themselves behind
