@@ -2,4 +2,4 @@
 
 **2014-02-20**
 
-towing ashore. They seemed to endeavor to conceal themselves behind the whale, in order to avoid being seen by us.” —_Cook’s Voyages_. “The larger whales, they seldom venture to attack. They stand
+towing ashore. They seemed to endeavor to conceal themselves behind the whale, in order to avoid being seen by us.” —_Cook’s Voyages_. “The larger whales, they seldom venture to attack. They stand in
