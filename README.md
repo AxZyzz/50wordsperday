@@ -2,4 +2,4 @@
 
 **2014-02-21**
 
-even their names, and carry dung, lime-stone, juniper-wood, and some other articles of the same nature in their boats, in order
+even their names, and carry dung, lime-stone, juniper-wood, and some other articles of the same nature in their boats, in order to
