@@ -2,4 +2,4 @@
 
 **2014-02-22**
 
-an active, fierce animal, and requires vast address and boldness in the fishermen.” —_Thomas Jefferson’s Whale Memorial to the French minister in_ 1778. “And pray, sir, what in the
+an active, fierce animal, and requires vast address and boldness in the fishermen.” —_Thomas Jefferson’s Whale Memorial to the French minister in_ 1778. “And pray, sir, what in the world
