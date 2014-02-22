@@ -2,4 +2,4 @@
 
 **2014-02-22**
 
-an active, fierce animal, and requires vast address
+an active, fierce animal, and requires vast address and
