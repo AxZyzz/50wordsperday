@@ -2,4 +2,4 @@
 
 **2014-02-22**
 
-an active, fierce
+an active, fierce animal,
