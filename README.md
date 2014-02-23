@@ -2,4 +2,4 @@
 
 **2014-02-23**
 
-of Europe.” —_Edmund Burke_. (_somewhere_.) “A tenth branch of the king’s ordinary revenue, said to be grounded on the consideration of his guarding and protecting the seas from pirates and robbers, is
+of Europe.” —_Edmund Burke_. (_somewhere_.) “A tenth branch of the king’s ordinary revenue, said to be grounded on the consideration of his guarding and protecting the seas from pirates and robbers, is the
