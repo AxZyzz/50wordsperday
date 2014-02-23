@@ -2,4 +2,4 @@
 
 **2014-02-23**
 
-of Europe.” —_Edmund
+of Europe.” —_Edmund Burke_.
