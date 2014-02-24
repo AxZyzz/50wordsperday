@@ -2,4 +2,4 @@
 
 **2014-02-24**
 
-near the coast, are the property of the king.”
+near the coast, are the property of the king.” —_Blackstone_.
