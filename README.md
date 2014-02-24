@@ -2,4 +2,4 @@
 
 **2014-02-24**
 
-near the coast,
+near the coast, are
