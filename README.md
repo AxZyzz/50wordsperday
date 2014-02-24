@@ -2,4 +2,4 @@
 
 **2014-02-24**
 
-near the coast, are the
+near the coast, are the property
