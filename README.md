@@ -2,4 +2,4 @@
 
 **2014-02-25**
 
-momentary fire Around the vault of heaven. “So fire with water to compare, The ocean serves on high, Up-spouted by a whale in air, To express unwieldy
+momentary fire Around the vault of heaven. “So fire with water to compare, The ocean serves on high, Up-spouted by a whale in air, To express unwieldy joy.”
