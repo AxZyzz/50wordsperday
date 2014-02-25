@@ -2,4 +2,4 @@
 
 **2014-02-25**
 
-momentary fire Around the vault of heaven. “So fire with water to compare, The ocean serves on
+momentary fire Around the vault of heaven. “So fire with water to compare, The ocean serves on high,
