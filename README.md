@@ -2,4 +2,4 @@
 
 **2014-02-26**
 
-with immense velocity.” —_John
+with immense velocity.” —_John Hunter’s
