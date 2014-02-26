@@ -2,4 +2,4 @@
 
 **2014-02-26**
 
-with immense
+with immense velocity.”
