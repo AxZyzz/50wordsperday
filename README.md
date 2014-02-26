@@ -2,4 +2,4 @@
 
 **2014-02-26**
 
-with immense velocity.” —_John Hunter’s account of the dissection of a whale_. (_A small sized one_.) “The aorta of a whale is
+with immense velocity.” —_John Hunter’s account of the dissection of a whale_. (_A small sized one_.) “The aorta of a whale is larger
