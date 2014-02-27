@@ -2,4 +2,4 @@
 
 **2014-02-27**
 
-and velocity to the blood gushing from the whale’s heart.” —_Paley’s Theology_. “The whale is a mammiferous animal without hind feet.” —_Baron Cuvier_.
+and velocity to the blood gushing from the whale’s heart.” —_Paley’s Theology_. “The whale is a mammiferous animal without hind feet.” —_Baron Cuvier_. “In
