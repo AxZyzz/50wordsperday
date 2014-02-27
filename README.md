@@ -2,4 +2,4 @@
 
 **2014-02-27**
 
-and velocity
+and velocity to
