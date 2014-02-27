@@ -2,4 +2,4 @@
 
 **2014-02-27**
 
-and velocity to the blood gushing from the whale’s heart.” —_Paley’s
+and velocity to the blood gushing from the whale’s heart.” —_Paley’s Theology_.
