@@ -2,4 +2,4 @@
 
 **2014-02-27**
 
-and velocity to the blood gushing
+and velocity to the blood gushing from
