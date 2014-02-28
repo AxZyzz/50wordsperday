@@ -2,4 +2,4 @@
 
 **2014-02-28**
 
-for the Purpose of Extending the Spermaceti Whale Fishery_. “In
+for the Purpose of Extending the Spermaceti Whale Fishery_. “In the
