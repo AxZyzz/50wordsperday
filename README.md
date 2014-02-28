@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-02-27**
+**2014-02-28**
 
-and velocity to the blood gushing from the whale’s heart.” —_Paley’s Theology_. “The whale is a mammiferous animal without hind feet.” —_Baron Cuvier_. “In 40 degrees south, we saw Spermacetti Whales, but did not take any till the first of May, the sea being then covered with them.” —_Colnett’s Voyage
+for
