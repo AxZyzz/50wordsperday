@@ -2,4 +2,4 @@
 
 **2014-03-01**
 
-Gather’d in shoals
+Gather’d in shoals immense,
