@@ -2,4 +2,4 @@
 
 **2014-03-01**
 
-Gather’d in shoals immense, like floating islands, Led by
+Gather’d in shoals immense, like floating islands, Led by mysterious
