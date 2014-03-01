@@ -2,4 +2,4 @@
 
 **2014-03-01**
 
-Gather’d in shoals immense, like floating islands, Led by mysterious instincts through that waste And trackless region, though on every side Assaulted by voracious enemies, Whales, sharks,
+Gather’d in shoals immense, like floating islands, Led by mysterious instincts through that waste And trackless region, though on every side Assaulted by voracious enemies, Whales, sharks, and
