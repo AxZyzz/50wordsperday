@@ -2,4 +2,4 @@
 
 **2014-03-02**
 
-sing. To the finny people’s
+sing. To the finny people’s king.
