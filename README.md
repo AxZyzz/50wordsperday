@@ -2,4 +2,4 @@
 
 **2014-03-03**
 
-sporting with each other,
+sporting with each other, when
