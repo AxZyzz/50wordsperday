@@ -2,4 +2,4 @@
 
 **2014-03-04**
 
-whale’s jaw bones.” —_Hawthorne’s Twice Told Tales_. “She came to bespeak a monument for her
+whale’s jaw bones.” —_Hawthorne’s Twice Told Tales_. “She came to bespeak a monument for her first
