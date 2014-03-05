@@ -2,4 +2,4 @@
 
 **2014-03-05**
 
-a pair of as pretty rainbows as a Christian would wish to look at.
+a pair of as pretty rainbows as a Christian would wish to look at. He’s
