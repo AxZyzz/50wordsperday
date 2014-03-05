@@ -2,4 +2,4 @@
 
 **2014-03-05**
 
-a pair of as pretty rainbows
+a pair of as pretty rainbows as
