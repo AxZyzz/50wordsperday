@@ -2,4 +2,4 @@
 
 **2014-03-06**
 
-Chace, what is the matter?” I answered, “we have been stove by a whale.” —“_Narrative of the Shipwreck
+Chace, what is the matter?” I answered, “we have been stove by a whale.” —“_Narrative of the Shipwreck of
