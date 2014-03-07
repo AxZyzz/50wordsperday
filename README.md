@@ -2,4 +2,4 @@
 
 **2014-03-07**
 
-New York_, 1821. “A mariner sat in the shrouds one night, The wind was piping free; Now bright, now dimmed, was the
+New York_, 1821. “A mariner sat in the shrouds one night, The wind was piping free; Now bright, now dimmed, was the moonlight
