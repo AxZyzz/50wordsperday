@@ -2,4 +2,4 @@
 
 **2014-03-07**
 
-New York_, 1821. “A mariner
+New York_, 1821. “A mariner sat
