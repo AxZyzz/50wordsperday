@@ -2,4 +2,4 @@
 
 **2014-03-08**
 
-boats engaged in the capture of this one whale, amounted altogether to
+boats engaged in the capture of this one whale, amounted altogether to 10,440
