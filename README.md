@@ -2,4 +2,4 @@
 
 **2014-03-09**
 
-from these fresh attacks, the infuriated Sperm Whale rolls over and over; he rears
+from these fresh attacks, the infuriated Sperm Whale rolls over and over; he rears his
