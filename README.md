@@ -2,4 +2,4 @@
 
 **2014-03-09**
 
-from these fresh attacks, the
+from these fresh attacks, the infuriated
