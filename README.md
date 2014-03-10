@@ -2,4 +2,4 @@
 
 **2014-03-10**
 
-matter of great astonishment that the consideration of the habits of so interesting, and, in a commercial point of view, so important an animal
+matter of great astonishment that the consideration of the habits of so interesting, and, in a commercial point of view, so important an animal (as
