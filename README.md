@@ -2,4 +2,4 @@
 
 **2014-03-10**
 
-matter of great astonishment that the consideration of the habits
+matter of great astonishment that the consideration of the habits of
