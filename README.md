@@ -2,4 +2,4 @@
 
 **2014-03-11**
 
-that of late years, must have possessed the most abundant and the most convenient opportunities of witnessing their habitudes.” —_Thomas Beale’s History of the Sperm Whale_, 1839. “The Cachalot” (Sperm Whale)
+that of late years, must have possessed the most abundant and the most convenient opportunities of witnessing their habitudes.” —_Thomas Beale’s History of the Sperm Whale_, 1839. “The Cachalot” (Sperm Whale) “is
