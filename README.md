@@ -2,4 +2,4 @@
 
 **2014-03-12**
 
-either extremity of its body, but also more frequently
+either extremity of its body, but also more frequently displays
