@@ -2,4 +2,4 @@
 
 **2014-03-13**
 
-Debell Bennett’s Whaling Voyage Round the Globe_, 1840. October 13. “There she blows,”
+Debell Bennett’s Whaling Voyage Round the Globe_, 1840. October 13. “There she blows,” was
