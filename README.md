@@ -2,4 +2,4 @@
 
 **2014-03-13**
 
-Debell Bennett’s Whaling Voyage Round
+Debell Bennett’s Whaling Voyage Round the
