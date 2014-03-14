@@ -2,4 +2,4 @@
 
 **2014-03-14**
 
-shoal of Sperm Whales! There she blows! There she breaches!” “Sing out!
+shoal of Sperm Whales! There she blows! There she breaches!” “Sing out! sing
