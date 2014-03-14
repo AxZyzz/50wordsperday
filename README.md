@@ -2,4 +2,4 @@
 
 **2014-03-14**
 
-shoal of Sperm
+shoal of Sperm Whales!
