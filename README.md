@@ -2,4 +2,4 @@
 
 **2014-03-15**
 
-“The Whale-ship Globe, on board of which vessel
+“The Whale-ship Globe, on board of which vessel occurred
