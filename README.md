@@ -2,4 +2,4 @@
 
 **2014-03-15**
 
-“The Whale-ship Globe, on board
+“The Whale-ship Globe, on board of
