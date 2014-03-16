@@ -2,4 +2,4 @@
 
 **2014-03-16**
 
-some time with a lance; but the furious
+some time with a lance; but the furious monster
