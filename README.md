@@ -2,4 +2,4 @@
 
 **2014-03-17**
 
-portion of
+portion of the
