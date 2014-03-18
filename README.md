@@ -2,4 +2,4 @@
 
 **2014-03-18**
 
-Erection of a Breakwater at Nantucket_. 1828. “The whale
+Erection of a Breakwater at Nantucket_. 1828. “The whale fell
