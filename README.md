@@ -2,4 +2,4 @@
 
 **2014-03-23**
 
-that these were the ribs of whales.” —_Tales of a Whale Voyager to the Arctic Ocean_. “It was
+that these were the ribs of whales.” —_Tales of a Whale Voyager to the Arctic Ocean_. “It was not
