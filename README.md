@@ -2,4 +2,4 @@
 
 **2014-03-23**
 
-that these were the ribs of
+that these were the ribs of whales.”
