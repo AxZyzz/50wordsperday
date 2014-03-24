@@ -2,4 +2,4 @@
 
 **2014-03-24**
 
-and Retaking of the Whale-Ship Hobomack_. “It is generally
+and Retaking of the Whale-Ship Hobomack_. “It is generally well
