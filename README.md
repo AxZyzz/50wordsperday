@@ -2,4 +2,4 @@
 
 **2014-03-24**
 
-and Retaking of the Whale-Ship Hobomack_. “It
+and Retaking of the Whale-Ship Hobomack_. “It is
