@@ -2,4 +2,4 @@
 
 **2014-03-24**
 
-and Retaking of
+and Retaking of the
