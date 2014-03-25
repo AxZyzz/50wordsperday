@@ -2,4 +2,4 @@
 
 **2014-03-25**
 
-the air. It was the whale.” —_Miriam
+the air. It was the whale.” —_Miriam Coffin
