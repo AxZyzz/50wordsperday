@@ -2,4 +2,4 @@
 
 **2014-03-26**
 
-and Trucks_.
+and Trucks_. “On
