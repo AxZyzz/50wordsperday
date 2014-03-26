@@ -2,4 +2,4 @@
 
 **2014-03-26**
 
-and Trucks_. “On one occasion I saw two of these monsters (whales) probably male and female, slowly swimming,
+and Trucks_. “On one occasion I saw two of these monsters (whales) probably male and female, slowly swimming, one
