@@ -2,4 +2,4 @@
 
 **2014-03-27**
 
-the mate, as upon turning his head, he saw the distended jaws of a large Sperm Whale close to the head of the boat, threatening it with instant destruction;—‘Stern all, for your
+the mate, as upon turning his head, he saw the distended jaws of a large Sperm Whale close to the head of the boat, threatening it with instant destruction;—‘Stern all, for your lives!’”
