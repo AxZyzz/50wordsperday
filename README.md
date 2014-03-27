@@ -2,4 +2,4 @@
 
 **2014-03-27**
 
-the mate, as upon turning his head, he
+the mate, as upon turning his head, he saw
