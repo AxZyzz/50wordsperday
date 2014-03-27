@@ -2,4 +2,4 @@
 
 **2014-03-27**
 
-the mate, as upon turning
+the mate, as upon turning his
