@@ -2,4 +2,4 @@
 
 **2014-03-28**
 
-harpooneer is striking the
+harpooneer is striking the whale!”
