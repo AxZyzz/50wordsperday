@@ -2,4 +2,4 @@
 
 **2014-03-28**
 
-harpooneer is striking the whale!” —_Nantucket Song_. “Oh, the rare old
+harpooneer is striking the whale!” —_Nantucket Song_. “Oh, the rare old Whale,
