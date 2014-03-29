@@ -2,4 +2,4 @@
 
 **2014-03-29**
 
-precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part
+precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of
