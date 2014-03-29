@@ -2,4 +2,4 @@
 
 **2014-03-29**
 
-precisely—having little or no money in my purse, and nothing particular
+precisely—having little or no money in my purse, and nothing particular to
