@@ -2,4 +2,4 @@
 
 **2014-03-30**
 
-myself growing
+myself growing grim
