@@ -2,4 +2,4 @@
 
 **2014-03-30**
 
-myself growing grim about the mouth; whenever it is a damp, drizzly November
+myself growing grim about the mouth; whenever it is a damp, drizzly November in
