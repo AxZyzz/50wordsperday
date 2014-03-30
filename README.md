@@ -2,4 +2,4 @@
 
 **2014-03-30**
 
-myself growing grim about the mouth;
+myself growing grim about the mouth; whenever
