@@ -2,4 +2,4 @@
 
 **2014-03-30**
 
-myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself
+myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself involuntarily
