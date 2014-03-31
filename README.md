@@ -2,4 +2,4 @@
 
 **2014-03-31**
 
-a strong moral principle to prevent me from
+a strong moral principle to prevent me from deliberately
