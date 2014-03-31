@@ -2,4 +2,4 @@
 
 **2014-03-31**
 
-a strong moral principle to prevent me from deliberately stepping into the street, and
+a strong moral principle to prevent me from deliberately stepping into the street, and methodically
