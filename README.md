@@ -2,4 +2,4 @@
 
 **2014-03-31**
 
-a strong moral principle to
+a strong moral principle to prevent
