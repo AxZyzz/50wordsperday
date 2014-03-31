@@ -2,4 +2,4 @@
 
 **2014-03-31**
 
-a strong
+a strong moral
