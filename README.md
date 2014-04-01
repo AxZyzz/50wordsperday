@@ -2,4 +2,4 @@
 
 **2014-04-01**
 
-sword; I quietly
+sword; I quietly take
