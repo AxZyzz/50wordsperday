@@ -2,4 +2,4 @@
 
 **2014-04-01**
 
-sword; I quietly take to the ship. There is
+sword; I quietly take to the ship. There is nothing
