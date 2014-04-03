@@ -2,4 +2,4 @@
 
 **2014-04-03**
 
-Look at the crowds of water-gazers there. Circumambulate the city
+Look at the crowds of water-gazers there. Circumambulate the city of
