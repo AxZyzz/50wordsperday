@@ -2,4 +2,4 @@
 
 **2014-04-03**
 
-Look at the crowds of water-gazers
+Look at the crowds of water-gazers there.
