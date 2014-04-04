@@ -2,4 +2,4 @@
 
 **2014-04-04**
 
-Some leaning against the spiles; some seated upon the pier-heads;
+Some leaning against the spiles; some seated upon the pier-heads; some
