@@ -2,4 +2,4 @@
 
 **2014-04-05**
 
-counters, nailed to
+counters, nailed to benches,
