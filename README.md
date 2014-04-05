@@ -2,4 +2,4 @@
 
 **2014-04-05**
 
-counters, nailed to benches, clinched to desks. How then
+counters, nailed to benches, clinched to desks. How then is
