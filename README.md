@@ -2,4 +2,4 @@
 
 **2014-04-06**
 
-under the shady lee
+under the shady lee of
