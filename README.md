@@ -2,4 +2,4 @@
 
 **2014-04-07**
 
-all unite. Tell me, does the magnetic
+all unite. Tell me, does the magnetic virtue
