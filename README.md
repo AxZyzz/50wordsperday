@@ -2,4 +2,4 @@
 
 **2014-04-07**
 
-all unite. Tell me, does the magnetic virtue of the needles of the compasses
+all unite. Tell me, does the magnetic virtue of the needles of the compasses of
