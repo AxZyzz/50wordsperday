@@ -2,4 +2,4 @@
 
 **2014-04-08**
 
-a dale, and leaves you there by a pool in the stream. There is magic in it. Let the most absent-minded of men be plunged in
+a dale, and leaves you there by a pool in the stream. There is magic in it. Let the most absent-minded of men be plunged in his
