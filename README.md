@@ -2,4 +2,4 @@
 
 **2014-04-08**
 
-a dale, and leaves you there by a pool in the stream. There
+a dale, and leaves you there by a pool in the stream. There is
