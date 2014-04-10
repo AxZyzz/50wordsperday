@@ -2,4 +2,4 @@
 
 **2014-04-10**
 
-the dreamiest, shadiest, quietest, most enchanting bit of romantic landscape in all the
+the dreamiest, shadiest, quietest, most enchanting bit of romantic landscape in all the valley
