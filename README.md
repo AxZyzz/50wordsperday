@@ -2,4 +2,4 @@
 
 **2014-04-10**
 
-the dreamiest, shadiest, quietest, most
+the dreamiest, shadiest, quietest, most enchanting
