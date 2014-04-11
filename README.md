@@ -2,4 +2,4 @@
 
 **2014-04-11**
 
-his cattle; and up from yonder cottage goes a sleepy smoke. Deep into distant woodlands
+his cattle; and up from yonder cottage goes a sleepy smoke. Deep into distant woodlands winds
