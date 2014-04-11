@@ -2,4 +2,4 @@
 
 **2014-04-11**
 
-his cattle; and up
+his cattle; and up from
