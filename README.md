@@ -2,4 +2,4 @@
 
 **2014-04-12**
 
-head, yet all
+head, yet all were
