@@ -2,4 +2,4 @@
 
 **2014-04-12**
 
-head, yet all were vain, unless the shepherd’s eye were
+head, yet all were vain, unless the shepherd’s eye were fixed
