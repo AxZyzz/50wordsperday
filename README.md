@@ -2,4 +2,4 @@
 
 **2014-04-12**
 
-head, yet all were vain, unless the
+head, yet all were vain, unless the shepherd’s
