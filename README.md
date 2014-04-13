@@ -2,4 +2,4 @@
 
 **2014-04-13**
 
-a cataract of sand, would you travel your thousand miles to see it?
+a cataract of sand, would you travel your thousand miles to see it? Why
