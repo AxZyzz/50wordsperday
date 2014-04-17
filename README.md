@@ -2,4 +2,4 @@
 
 **2014-04-17**
 
-I am in the habit of going to sea whenever I begin to grow hazy about the eyes, and begin to be over
+I am in the habit of going to sea whenever I begin to grow hazy about the eyes, and begin to be over conscious
