@@ -2,4 +2,4 @@
 
 **2014-04-18**
 
-you must needs have a purse, and a purse is but a rag unless you have something in it. Besides, passengers get sea-sick—grow
+you must needs have a purse, and a purse is but a rag unless you have something in it. Besides, passengers get sea-sick—grow quarrelsome—don’t
