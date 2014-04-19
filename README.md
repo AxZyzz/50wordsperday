@@ -2,4 +2,4 @@
 
 **2014-04-19**
 
-I ever go to sea as a Commodore, or a Captain, or a Cook. I abandon the glory and
+I ever go to sea as a Commodore, or a Captain, or a Cook. I abandon the glory and distinction
