@@ -2,4 +2,4 @@
 
 **2014-04-20**
 
-I can do to take
+I can do to take care
