@@ -2,4 +2,4 @@
 
 **2014-04-20**
 
-I can do to take care of myself, without taking care of ships, barques, brigs, schooners, and what not. And as for going as cook,—though
+I can do to take care of myself, without taking care of ships, barques, brigs, schooners, and what not. And as for going as cook,—though I
