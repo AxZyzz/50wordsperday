@@ -2,4 +2,4 @@
 
 **2014-04-20**
 
-I can do to take care of myself, without taking care of ships, barques,
+I can do to take care of myself, without taking care of ships, barques, brigs,
