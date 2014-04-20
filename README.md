@@ -2,4 +2,4 @@
 
 **2014-04-20**
 
-I can do to take care of myself, without taking
+I can do to take care of myself, without taking care
