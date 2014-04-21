@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-04-20**
+**2014-04-21**
 
-I can do to take care of myself, without taking care of ships, barques, brigs, schooners, and what not. And as for going as cook,—though I confess there is considerable glory in that, a cook being a sort of officer on ship-board—yet, somehow, I never fancied broiling fowls;—though once broiled,
+judiciously
