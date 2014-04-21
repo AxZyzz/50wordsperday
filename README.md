@@ -2,4 +2,4 @@
 
 **2014-04-21**
 
-judiciously buttered, and judgmatically salted
+judiciously buttered, and judgmatically salted and
