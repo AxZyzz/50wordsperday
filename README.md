@@ -2,4 +2,4 @@
 
 **2014-04-24**
 
-to putting your hand
+to putting your hand into
