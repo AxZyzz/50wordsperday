@@ -2,4 +2,4 @@
 
 **2014-04-25**
 
-to enable you to grin and bear it. But even this wears off
+to enable you to grin and bear it. But even this wears off in
