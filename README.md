@@ -2,4 +2,4 @@
 
 **2014-04-25**
 
-to enable you to grin and bear
+to enable you to grin and bear it.
