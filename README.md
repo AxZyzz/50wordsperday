@@ -2,4 +2,4 @@
 
 **2014-04-26**
 
-New Testament? Do you think the archangel Gabriel thinks anything the less of me, because
+New Testament? Do you think the archangel Gabriel thinks anything the less of me, because I
