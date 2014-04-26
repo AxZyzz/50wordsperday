@@ -2,4 +2,4 @@
 
 **2014-04-26**
 
-New Testament? Do you think the archangel Gabriel
+New Testament? Do you think the archangel Gabriel thinks
