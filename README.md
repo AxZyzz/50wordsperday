@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-04-25**
+**2014-04-26**
 
-to enable you to grin and bear it. But even this wears off in time. What of it, if some old hunks of a sea-captain orders me to get a broom and sweep down the decks? What does that indignity amount to, weighed, I mean, in the scales of the
+New
