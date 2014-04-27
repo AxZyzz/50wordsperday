@@ -2,4 +2,4 @@
 
 **2014-04-27**
 
-about, I have the satisfaction of knowing that it is all right; that everybody else is one way or other served in much the same way—either
+about, I have the satisfaction of knowing that it is all right; that everybody else is one way or other served in much the same way—either in
