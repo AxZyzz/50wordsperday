@@ -2,4 +2,4 @@
 
 **2014-04-27**
 
-about, I have the satisfaction of knowing that it is all right; that everybody else is
+about, I have the satisfaction of knowing that it is all right; that everybody else is one
