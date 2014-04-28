@@ -2,4 +2,4 @@
 
 **2014-04-28**
 
-other’s shoulder-blades, and be content.
+other’s shoulder-blades, and be content. Again,
