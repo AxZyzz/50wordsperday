@@ -2,4 +2,4 @@
 
 **2014-04-28**
 
-other’s shoulder-blades, and be content. Again, I always go to sea
+other’s shoulder-blades, and be content. Again, I always go to sea as
