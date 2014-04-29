@@ -2,4 +2,4 @@
 
 **2014-04-29**
 
-difference in the world between paying and being paid. The act
+difference in the world between paying and being paid. The act of
