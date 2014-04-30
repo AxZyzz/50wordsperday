@@ -2,4 +2,4 @@
 
 **2014-04-30**
 
-earnestly believe money
+earnestly believe money to
