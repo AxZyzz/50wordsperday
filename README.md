@@ -2,4 +2,4 @@
 
 **2014-04-30**
 
-earnestly believe money to be the root of all earthly ills, and that on no account can a monied man
+earnestly believe money to be the root of all earthly ills, and that on no account can a monied man enter
