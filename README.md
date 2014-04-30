@@ -2,4 +2,4 @@
 
 **2014-04-30**
 
-earnestly believe money to be the root of
+earnestly believe money to be the root of all
