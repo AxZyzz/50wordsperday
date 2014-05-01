@@ -2,4 +2,4 @@
 
 **2014-05-01**
 
-deck. For as in this world, head winds are far more
+deck. For as in this world, head winds are far more prevalent
