@@ -2,4 +2,4 @@
 
 **2014-05-02**
 
-breathes it first; but not so. In much the same way do the commonalty lead their
+breathes it first; but not so. In much the same way do the commonalty lead their leaders
