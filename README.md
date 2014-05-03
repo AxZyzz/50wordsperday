@@ -2,4 +2,4 @@
 
 **2014-05-03**
 
-it into my head to go on a whaling
+it into my head to go on a whaling voyage;
