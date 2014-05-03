@@ -2,4 +2,4 @@
 
 **2014-05-03**
 
-it into my head to go on a whaling voyage; this the invisible police officer of the Fates, who has the constant surveillance
+it into my head to go on a whaling voyage; this the invisible police officer of the Fates, who has the constant surveillance of
