@@ -2,4 +2,4 @@
 
 **2014-05-04**
 
-voyage, formed part of the grand programme of Providence that was drawn
+voyage, formed part of the grand programme of Providence that was drawn up
