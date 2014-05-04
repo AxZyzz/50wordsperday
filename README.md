@@ -2,4 +2,4 @@
 
 **2014-05-04**
 
-voyage, formed part of the grand programme of Providence that was drawn up a long time ago. It came in as a sort of brief
+voyage, formed part of the grand programme of Providence that was drawn up a long time ago. It came in as a sort of brief interlude
