@@ -2,4 +2,4 @@
 
 **2014-05-05**
 
-for the Presidency of the United States._ “WHALING VOYAGE BY ONE
+for the Presidency of the United States._ “WHALING VOYAGE BY ONE ISHMAEL.
