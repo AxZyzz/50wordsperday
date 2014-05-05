@@ -2,4 +2,4 @@
 
 **2014-05-05**
 
-for the Presidency of the United States._ “WHALING VOYAGE BY ONE ISHMAEL. “BLOODY BATTLE IN AFFGHANISTAN.” Though I cannot tell why it was exactly that those stage managers, the Fates, put me down for this
+for the Presidency of the United States._ “WHALING VOYAGE BY ONE ISHMAEL. “BLOODY BATTLE IN AFFGHANISTAN.” Though I cannot tell why it was exactly that those stage managers, the Fates, put me down for this shabby
