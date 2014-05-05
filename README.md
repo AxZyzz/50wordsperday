@@ -2,4 +2,4 @@
 
 **2014-05-05**
 
-for the Presidency of
+for the Presidency of the
