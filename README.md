@@ -2,4 +2,4 @@
 
 **2014-05-06**
 
-high tragedies,
+high tragedies, and
