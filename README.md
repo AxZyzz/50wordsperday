@@ -2,4 +2,4 @@
 
 **2014-05-07**
 
-disguises, induced me to set about performing the part I did, besides cajoling me into
+disguises, induced me to set about performing the part I did, besides cajoling me into the
