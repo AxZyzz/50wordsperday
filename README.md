@@ -2,4 +2,4 @@
 
 **2014-05-08**
 
-roused all my curiosity. Then the wild and distant
+roused all my curiosity. Then the wild and distant seas
