@@ -2,4 +2,4 @@
 
 **2014-05-08**
 
-roused all my curiosity. Then the wild
+roused all my curiosity. Then the wild and
