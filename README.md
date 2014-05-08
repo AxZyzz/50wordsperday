@@ -2,4 +2,4 @@
 
 **2014-05-08**
 
-roused all my curiosity. Then
+roused all my curiosity. Then the
