@@ -2,4 +2,4 @@
 
 **2014-05-09**
 
-not have been inducements; but as
+not have been inducements; but as for
