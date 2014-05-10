@@ -2,4 +2,4 @@
 
 **2014-05-10**
 
-me—since it is but well to be on friendly
+me—since it is but well to be on friendly terms
