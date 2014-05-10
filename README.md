@@ -2,4 +2,4 @@
 
 **2014-05-10**
 
-me—since it is
+me—since it is but
