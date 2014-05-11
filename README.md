@@ -2,4 +2,4 @@
 
 **2014-05-11**
 
-two and two there floated into my inmost soul, endless processions of the whale,
+two and two there floated into my inmost soul, endless processions of the whale, and,
