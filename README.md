@@ -2,4 +2,4 @@
 
 **2014-05-12**
 
-and started for Cape Horn and the Pacific. Quitting the good
+and started for Cape Horn and the Pacific. Quitting the good city
