@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-05-12**
+**2014-05-13**
 
-and started for Cape Horn and the Pacific. Quitting the good city of old Manhatto, I duly arrived in New Bedford. It was a Saturday night in December. Much was I disappointed upon learning that the little packet for Nantucket had already sailed, and that no way of reaching that
+place
