@@ -2,4 +2,4 @@
 
 **2014-05-13**
 
-place would
+place would offer,
