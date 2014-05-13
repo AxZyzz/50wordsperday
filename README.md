@@ -2,4 +2,4 @@
 
 **2014-05-13**
 
-place would offer, till the following
+place would offer, till the following Monday.
