@@ -2,4 +2,4 @@
 
 **2014-05-14**
 
-made up to sail in no other than a
+made up to sail in no other than a Nantucket
