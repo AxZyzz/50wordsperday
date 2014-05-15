@@ -2,4 +2,4 @@
 
 **2014-05-15**
 
-old Nantucket is
+old Nantucket is now
