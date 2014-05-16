@@ -2,4 +2,4 @@
 
 **2014-05-16**
 
-but from Nantucket,
+but from Nantucket, too,
