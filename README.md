@@ -2,4 +2,4 @@
 
 **2014-05-16**
 
-but from Nantucket, too, did that first adventurous little sloop
+but from Nantucket, too, did that first adventurous little sloop put
