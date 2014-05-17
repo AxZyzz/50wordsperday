@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-05-16**
+**2014-05-17**
 
-but from Nantucket, too, did that first adventurous little sloop put forth, partly laden with imported cobblestones—so goes the story—to throw at the whales, in order to discover when they were nigh enough to risk a harpoon from the bowsprit? Now having a night, a day, and still another night
+following
