@@ -2,4 +2,4 @@
 
 **2014-05-17**
 
-following before me in New Bedford, ere I
+following before me in New Bedford, ere I could
