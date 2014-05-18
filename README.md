@@ -2,4 +2,4 @@
 
 **2014-05-18**
 
-place. With anxious grapnels I had sounded my pocket, and
+place. With anxious grapnels I had sounded my pocket, and only
