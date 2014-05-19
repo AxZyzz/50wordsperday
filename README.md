@@ -2,4 +2,4 @@
 
 **2014-05-19**
 
-the south—wherever in your wisdom
+the south—wherever in your wisdom you
