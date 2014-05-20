@@ -2,4 +2,4 @@
 
 **2014-05-20**
 
-on, from the bright red windows of the “Sword-Fish Inn,”
+on, from the bright red windows of the “Sword-Fish Inn,” there
