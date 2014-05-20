@@ -2,4 +2,4 @@
 
 **2014-05-20**
 
-on, from
+on, from the
