@@ -2,4 +2,4 @@
 
 **2014-05-21**
 
-struck
+struck my
