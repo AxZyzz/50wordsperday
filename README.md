@@ -2,4 +2,4 @@
 
 **2014-05-21**
 
-struck my foot against the
+struck my foot against the flinty
