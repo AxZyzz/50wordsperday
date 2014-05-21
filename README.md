@@ -2,4 +2,4 @@
 
 **2014-05-21**
 
-struck my foot against
+struck my foot against the
