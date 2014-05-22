@@ -2,4 +2,4 @@
 
 **2014-05-22**
 
-But go on, Ishmael, said I at last; don’t you hear? get
+But go on, Ishmael, said I at last; don’t you hear? get away
