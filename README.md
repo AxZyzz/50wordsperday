@@ -2,4 +2,4 @@
 
 **2014-05-23**
 
-Such dreary streets! blocks of blackness, not
+Such dreary streets! blocks of blackness, not houses,
