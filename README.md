@@ -2,4 +2,4 @@
 
 **2014-05-24**
 
-came to a smoky
+came to a smoky light
