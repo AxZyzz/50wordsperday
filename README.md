@@ -2,4 +2,4 @@
 
 **2014-05-24**
 
-came to a smoky light proceeding from a low, wide building, the door of which stood invitingly open.
+came to a smoky light proceeding from a low, wide building, the door of which stood invitingly open. It
