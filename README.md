@@ -2,4 +2,4 @@
 
 **2014-05-25**
 
-Ha! thought I, ha, as the flying particles almost
+Ha! thought I, ha, as the flying particles almost choked
