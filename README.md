@@ -2,4 +2,4 @@
 
 **2014-05-25**
 
-Ha! thought I, ha,
+Ha! thought I, ha, as
