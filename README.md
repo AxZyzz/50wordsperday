@@ -2,4 +2,4 @@
 
 **2014-05-25**
 
-Ha! thought I, ha, as the flying particles almost choked me, are these ashes from that
+Ha! thought I, ha, as the flying particles almost choked me, are these ashes from that destroyed
