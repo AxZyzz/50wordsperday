@@ -2,4 +2,4 @@
 
 **2014-05-26**
 
-a second, interior door. It
+a second, interior door. It seemed
