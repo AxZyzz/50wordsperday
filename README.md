@@ -2,4 +2,4 @@
 
 **2014-05-27**
 
-blackness of darkness, and the weeping and wailing
+blackness of darkness, and the weeping and wailing and
