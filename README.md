@@ -2,4 +2,4 @@
 
 **2014-05-27**
 
-blackness of darkness,
+blackness of darkness, and
