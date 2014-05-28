@@ -2,4 +2,4 @@
 
 **2014-05-28**
 
-and looking up, saw
+and looking up, saw a
