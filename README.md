@@ -2,4 +2,4 @@
 
 **2014-05-28**
 
-and looking up, saw a swinging sign over
+and looking up, saw a swinging sign over the
