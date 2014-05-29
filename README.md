@@ -2,4 +2,4 @@
 
 **2014-05-29**
 
-and I suppose this Peter here is an emigrant from there. As the light looked so dim, and the
+and I suppose this Peter here is an emigrant from there. As the light looked so dim, and the place,
