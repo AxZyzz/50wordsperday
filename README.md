@@ -2,4 +2,4 @@
 
 **2014-05-30**
 
-as the swinging sign had a poverty-stricken sort of creak to it, I thought that
+as the swinging sign had a poverty-stricken sort of creak to it, I thought that here
