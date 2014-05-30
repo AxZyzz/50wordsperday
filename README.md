@@ -2,4 +2,4 @@
 
 **2014-05-30**
 
-as the swinging sign had a
+as the swinging sign had a poverty-stricken
