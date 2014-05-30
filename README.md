@@ -2,4 +2,4 @@
 
 **2014-05-30**
 
-as the swinging
+as the swinging sign
