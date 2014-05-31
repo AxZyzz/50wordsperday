@@ -2,4 +2,4 @@
 
 **2014-05-31**
 
-stood on a sharp bleak corner,
+stood on a sharp bleak corner, where
