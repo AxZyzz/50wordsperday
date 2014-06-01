@@ -2,4 +2,4 @@
 
 **2014-06-01**
 
-tempestuous wind called Euroclydon,” says an old writer—of
+tempestuous wind called Euroclydon,” says an old writer—of whose
