@@ -2,4 +2,4 @@
 
 **2014-06-01**
 
-tempestuous wind called
+tempestuous wind called Euroclydon,”
