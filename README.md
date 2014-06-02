@@ -2,4 +2,4 @@
 
 **2014-06-02**
 
-is on both sides, and of which the wight Death is the only glazier.” True enough,
+is on both sides, and of which the wight Death is the only glazier.” True enough, thought
