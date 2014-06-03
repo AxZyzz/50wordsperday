@@ -2,4 +2,4 @@
 
 **2014-06-03**
 
-chinks and the crannies though, and thrust in a little lint here and there. But
+chinks and the crannies though, and thrust in a little lint here and there. But it’s
