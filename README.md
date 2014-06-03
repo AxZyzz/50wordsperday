@@ -2,4 +2,4 @@
 
 **2014-06-03**
 
-chinks and the crannies though, and thrust
+chinks and the crannies though, and thrust in
