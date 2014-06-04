@@ -2,4 +2,4 @@
 
 **2014-06-04**
 
-for his pillow, and shaking off his tatters with his shiverings, he might plug up both ears with rags, and put
+for his pillow, and shaking off his tatters with his shiverings, he might plug up both ears with rags, and put a
