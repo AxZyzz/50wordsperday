@@ -2,4 +2,4 @@
 
 **2014-06-04**
 
-for his
+for his pillow,
