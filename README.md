@@ -2,4 +2,4 @@
 
 **2014-06-04**
 
-for his pillow, and shaking off
+for his pillow, and shaking off his
