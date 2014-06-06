@@ -2,4 +2,4 @@
 
 **2014-06-06**
 
-up to the grand northern lights? Would not Lazarus rather be in Sumatra
+up to the grand northern lights? Would not Lazarus rather be in Sumatra than
