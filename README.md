@@ -2,4 +2,4 @@
 
 **2014-06-07**
 
-should lie
+should lie stranded
