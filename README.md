@@ -2,4 +2,4 @@
 
 **2014-06-07**
 
-should lie stranded there on the curbstone
+should lie stranded there on the curbstone before
