@@ -2,4 +2,4 @@
 
 **2014-06-08**
 
-a temperance society, he only drinks the tepid tears
+a temperance society, he only drinks the tepid tears of
