@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-06-07**
+**2014-06-08**
 
-should lie stranded there on the curbstone before the door of Dives, this is more wonderful than that an iceberg should be moored to one of the Moluccas. Yet Dives himself, he too lives like a Czar in an ice palace made of frozen sighs, and being a president of
+a
