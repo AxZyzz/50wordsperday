@@ -2,4 +2,4 @@
 
 **2014-06-08**
 
-a temperance
+a temperance society,
