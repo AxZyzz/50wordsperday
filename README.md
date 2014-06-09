@@ -2,4 +2,4 @@
 
 **2014-06-09**
 
-be. CHAPTER 3. The Spouter-Inn. Entering that gable-ended
+be. CHAPTER 3. The Spouter-Inn. Entering that gable-ended Spouter-Inn,
