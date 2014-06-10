@@ -2,4 +2,4 @@
 
 **2014-06-10**
 
-crosslights by which you viewed it, it was only by diligent study and a series of systematic visits to it, and careful
+crosslights by which you viewed it, it was only by diligent study and a series of systematic visits to it, and careful inquiry
