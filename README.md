@@ -2,4 +2,4 @@
 
 **2014-06-10**
 
-crosslights by which you viewed it, it was only by diligent study and a
+crosslights by which you viewed it, it was only by diligent study and a series
