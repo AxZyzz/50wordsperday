@@ -2,4 +2,4 @@
 
 **2014-06-11**
 
-thought some ambitious young artist, in the time of the New England hags, had endeavored to delineate chaos bewitched. But by
+thought some ambitious young artist, in the time of the New England hags, had endeavored to delineate chaos bewitched. But by dint
