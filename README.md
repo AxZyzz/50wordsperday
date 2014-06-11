@@ -2,4 +2,4 @@
 
 **2014-06-11**
 
-thought some ambitious young artist, in the time of the
+thought some ambitious young artist, in the time of the New
