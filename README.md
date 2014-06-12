@@ -2,4 +2,4 @@
 
 **2014-06-12**
 
-the conclusion that such an idea, however wild, might not be
+the conclusion that such an idea, however wild, might not be altogether
