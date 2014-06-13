@@ -2,4 +2,4 @@
 
 **2014-06-13**
 
-squitchy picture truly, enough to drive a nervous man
+squitchy picture truly, enough to drive a nervous man distracted.
