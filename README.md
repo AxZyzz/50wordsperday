@@ -2,4 +2,4 @@
 
 **2014-06-14**
 
-alas, deceptive idea would
+alas, deceptive idea would dart
