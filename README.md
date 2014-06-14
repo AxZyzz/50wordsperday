@@ -2,4 +2,4 @@
 
 **2014-06-14**
 
-alas, deceptive idea would dart you
+alas, deceptive idea would dart you through.—It’s
