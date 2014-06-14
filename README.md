@@ -2,4 +2,4 @@
 
 **2014-06-14**
 
-alas, deceptive idea would dart you through.—It’s the Black Sea in a midnight
+alas, deceptive idea would dart you through.—It’s the Black Sea in a midnight gale.—It’s
