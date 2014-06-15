@@ -2,4 +2,4 @@
 
 **2014-06-15**
 
-the picture’s midst.
+the picture’s midst. _That_
