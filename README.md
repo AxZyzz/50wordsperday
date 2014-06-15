@@ -2,4 +2,4 @@
 
 **2014-06-15**
 
-the picture’s midst. _That_ once found out, and all the rest were plain. But stop; does it not
+the picture’s midst. _That_ once found out, and all the rest were plain. But stop; does it not bear
