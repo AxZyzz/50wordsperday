@@ -2,4 +2,4 @@
 
 **2014-06-16**
 
-of many aged persons with whom I conversed
+of many aged persons with whom I conversed upon
