@@ -2,4 +2,4 @@
 
 **2014-06-17**
 
-himself upon the three mast-heads. The opposite wall of this entry was
+himself upon the three mast-heads. The opposite wall of this entry was hung
