@@ -2,4 +2,4 @@
 
 **2014-06-17**
 
-himself upon the three mast-heads. The opposite wall of this entry was hung all over with a heathenish array of monstrous clubs and spears. Some were thickly set with glittering teeth resembling ivory saws; others were tufted
+himself upon the three mast-heads. The opposite wall of this entry was hung all over with a heathenish array of monstrous clubs and spears. Some were thickly set with glittering teeth resembling ivory saws; others were tufted with
