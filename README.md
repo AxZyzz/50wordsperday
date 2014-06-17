@@ -2,4 +2,4 @@
 
 **2014-06-17**
 
-himself upon the three
+himself upon the three mast-heads.
