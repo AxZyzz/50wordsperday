@@ -2,4 +2,4 @@
 
 **2014-06-18**
 
-sweeping round like the segment made in the new-mown
+sweeping round like the segment made in the new-mown grass
