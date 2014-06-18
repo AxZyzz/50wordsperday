@@ -2,4 +2,4 @@
 
 **2014-06-18**
 
-sweeping round like
+sweeping round like the
