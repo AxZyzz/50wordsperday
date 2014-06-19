@@ -2,4 +2,4 @@
 
 **2014-06-19**
 
-and deformed. Some were
+and deformed. Some were storied
