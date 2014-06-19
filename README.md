@@ -2,4 +2,4 @@
 
 **2014-06-19**
 
-and deformed. Some were storied weapons. With this once long
+and deformed. Some were storied weapons. With this once long lance,
