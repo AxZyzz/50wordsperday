@@ -2,4 +2,4 @@
 
 **2014-06-20**
 
-off the Cape of Blanco. The original iron entered nigh the tail, and, like a restless needle sojourning in the
+off the Cape of Blanco. The original iron entered nigh the tail, and, like a restless needle sojourning in the body
