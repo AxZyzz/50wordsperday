@@ -2,4 +2,4 @@
 
 **2014-06-20**
 
-off the Cape of Blanco. The original iron
+off the Cape of Blanco. The original iron entered
