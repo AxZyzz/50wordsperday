@@ -2,4 +2,4 @@
 
 **2014-06-20**
 
-off the Cape
+off the Cape of
