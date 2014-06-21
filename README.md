@@ -2,4 +2,4 @@
 
 **2014-06-21**
 
-old times must have been a great central chimney with fireplaces all round—you enter the public room. A still duskier place is
+old times must have been a great central chimney with fireplaces all round—you enter the public room. A still duskier place is this,
