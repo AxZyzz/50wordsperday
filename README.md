@@ -2,4 +2,4 @@
 
 **2014-06-21**
 
-old times must have been a great central chimney with
+old times must have been a great central chimney with fireplaces
