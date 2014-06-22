@@ -2,4 +2,4 @@
 
 **2014-06-22**
 
-howling night, when this
+howling night, when this corner-anchored
