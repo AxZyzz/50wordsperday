@@ -2,4 +2,4 @@
 
 **2014-06-22**
 
-howling night, when this corner-anchored old ark rocked so furiously. On one side stood a long, low, shelf-like
+howling night, when this corner-anchored old ark rocked so furiously. On one side stood a long, low, shelf-like table
