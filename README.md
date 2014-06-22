@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-06-21**
+**2014-06-22**
 
-old times must have been a great central chimney with fireplaces all round—you enter the public room. A still duskier place is this, with such low ponderous beams above, and such old wrinkled planks beneath, that you would almost fancy you trod some old craft’s cockpits, especially of such a
+howling
