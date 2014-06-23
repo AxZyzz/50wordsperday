@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-06-22**
+**2014-06-23**
 
-howling night, when this corner-anchored old ark rocked so furiously. On one side stood a long, low, shelf-like table covered with cracked glass cases, filled with dusty rarities gathered from this wide world’s remotest nooks. Projecting from the further angle of the room stands a dark-looking den—the bar—a rude attempt
+at
