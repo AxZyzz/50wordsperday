@@ -2,4 +2,4 @@
 
 **2014-06-23**
 
-at a right whale’s head. Be that how it may,
+at a right whale’s head. Be that how it may, there
