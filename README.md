@@ -2,4 +2,4 @@
 
 **2014-06-23**
 
-at a right whale’s
+at a right whale’s head.
