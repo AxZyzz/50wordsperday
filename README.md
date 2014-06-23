@@ -2,4 +2,4 @@
 
 **2014-06-23**
 
-at a right
+at a right whale’s
