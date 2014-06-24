@@ -2,4 +2,4 @@
 
 **2014-06-24**
 
-Jonah (by which name indeed they called
+Jonah (by which name indeed they called him),
