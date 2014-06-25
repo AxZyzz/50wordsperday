@@ -2,4 +2,4 @@
 
 **2014-06-25**
 
-bottom. Parallel meridians rudely pecked into the glass, surround these footpads’ goblets. Fill to _this_ mark, and your charge is but a penny; to _this_ a penny more; and so on to the full glass—the Cape Horn measure, which you
+bottom. Parallel meridians rudely pecked into the glass, surround these footpads’ goblets. Fill to _this_ mark, and your charge is but a penny; to _this_ a penny more; and so on to the full glass—the Cape Horn measure, which you may
