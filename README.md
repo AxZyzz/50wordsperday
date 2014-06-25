@@ -2,4 +2,4 @@
 
 **2014-06-25**
 
-bottom. Parallel
+bottom. Parallel meridians
