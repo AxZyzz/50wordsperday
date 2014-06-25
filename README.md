@@ -2,4 +2,4 @@
 
 **2014-06-25**
 
-bottom.
+bottom. Parallel
