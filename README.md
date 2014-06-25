@@ -2,4 +2,4 @@
 
 **2014-06-25**
 
-bottom. Parallel meridians rudely pecked into the glass, surround these footpads’ goblets.
+bottom. Parallel meridians rudely pecked into the glass, surround these footpads’ goblets. Fill
