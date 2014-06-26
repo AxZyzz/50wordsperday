@@ -2,4 +2,4 @@
 
 **2014-06-26**
 
-I found a number of young seamen gathered
+I found a number of young seamen gathered about
