@@ -2,4 +2,4 @@
 
 **2014-06-26**
 
-I found a number of young seamen gathered about a table, examining by a dim light divers specimens of _skrimshander_. I sought the
+I found a number of young seamen gathered about a table, examining by a dim light divers specimens of _skrimshander_. I sought the landlord,
