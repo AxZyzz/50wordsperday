@@ -2,4 +2,4 @@
 
 **2014-06-27**
 
-tapping his forehead, “you haint no objections
+tapping his forehead, “you haint no objections to
