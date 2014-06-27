@@ -2,4 +2,4 @@
 
 **2014-06-27**
 
-tapping his forehead, “you haint no objections to sharing a harpooneer’s blanket, have ye?
+tapping his forehead, “you haint no objections to sharing a harpooneer’s blanket, have ye? I
