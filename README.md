@@ -2,4 +2,4 @@
 
 **2014-06-27**
 
-tapping his forehead, “you
+tapping his forehead, “you haint
