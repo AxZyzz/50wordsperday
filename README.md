@@ -2,4 +2,4 @@
 
 **2014-06-28**
 
-it would depend upon who the harpooneer
+it would depend upon who the harpooneer might
