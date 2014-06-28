@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-06-27**
+**2014-06-28**
 
-tapping his forehead, “you haint no objections to sharing a harpooneer’s blanket, have ye? I s’pose you are goin’ a-whalin’, so you’d better get used to that sort of thing.” I told him that I never liked to sleep two in a bed; that if I should ever do so,
+it
