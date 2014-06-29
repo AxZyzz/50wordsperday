@@ -2,4 +2,4 @@
 
 **2014-06-29**
 
-of any decent man’s blanket. “I thought so. All right; take a
+of any decent man’s blanket. “I thought so. All right; take a seat.
