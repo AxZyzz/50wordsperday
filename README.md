@@ -2,4 +2,4 @@
 
 **2014-06-29**
 
-of any decent man’s blanket. “I thought so. All right; take a seat. Supper?—you want supper? Supper’ll be ready directly.”
+of any decent man’s blanket. “I thought so. All right; take a seat. Supper?—you want supper? Supper’ll be ready directly.” I
