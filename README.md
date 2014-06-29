@@ -2,4 +2,4 @@
 
 **2014-06-29**
 
-of any decent man’s blanket. “I
+of any decent man’s blanket. “I thought
