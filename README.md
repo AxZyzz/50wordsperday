@@ -2,4 +2,4 @@
 
 **2014-06-30**
 
-jack-knife, stooping over and
+jack-knife, stooping over and diligently
