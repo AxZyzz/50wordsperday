@@ -2,4 +2,4 @@
 
 **2014-06-30**
 
-jack-knife, stooping over and diligently working away at the space between his legs. He was trying
+jack-knife, stooping over and diligently working away at the space between his legs. He was trying his
