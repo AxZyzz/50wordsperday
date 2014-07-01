@@ -2,4 +2,4 @@
 
 **2014-07-01**
 
-was cold as
+was cold as Iceland—no
