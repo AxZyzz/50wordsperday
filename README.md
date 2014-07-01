@@ -2,4 +2,4 @@
 
 **2014-07-01**
 
-was cold as Iceland—no fire at all—the landlord
+was cold as Iceland—no fire at all—the landlord said
