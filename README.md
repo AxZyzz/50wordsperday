@@ -2,4 +2,4 @@
 
 **2014-07-01**
 
-was cold
+was cold as
