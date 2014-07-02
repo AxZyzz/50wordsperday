@@ -2,4 +2,4 @@
 
 **2014-07-02**
 
-was of the most substantial kind—not only meat and potatoes, but dumplings; good heavens! dumplings
+was of the most substantial kind—not only meat and potatoes, but dumplings; good heavens! dumplings for
