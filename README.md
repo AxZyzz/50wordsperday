@@ -2,4 +2,4 @@
 
 **2014-07-02**
 
-was of the most
+was of the most substantial
