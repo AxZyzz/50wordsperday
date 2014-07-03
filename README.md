@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-07-02**
+**2014-07-03**
 
-was of the most substantial kind—not only meat and potatoes, but dumplings; good heavens! dumplings for supper! One young fellow in a green box coat, addressed himself to these dumplings in a most direful manner. “My boy,” said the landlord, “you’ll have the nightmare to a dead sartainty.” “Landlord,” I
+whispered,
