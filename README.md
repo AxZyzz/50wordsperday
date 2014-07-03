@@ -2,4 +2,4 @@
 
 **2014-07-03**
 
-whispered, “that aint the harpooneer is it?” “Oh, no,” said he, looking a sort of diabolically
+whispered, “that aint the harpooneer is it?” “Oh, no,” said he, looking a sort of diabolically funny,
