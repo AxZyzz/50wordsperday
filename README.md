@@ -2,4 +2,4 @@
 
 **2014-07-03**
 
-whispered, “that aint the harpooneer is it?” “Oh, no,” said he, looking a sort of diabolically funny, “the harpooneer is a dark complexioned chap. He
+whispered, “that aint the harpooneer is it?” “Oh, no,” said he, looking a sort of diabolically funny, “the harpooneer is a dark complexioned chap. He never
