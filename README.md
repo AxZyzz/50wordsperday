@@ -2,4 +2,4 @@
 
 **2014-07-04**
 
-he here?” “He’ll be here afore long,” was the answer. I could not help it, but I began to feel suspicious of this “dark complexioned” harpooneer. At any rate, I made up my mind that
+he here?” “He’ll be here afore long,” was the answer. I could not help it, but I began to feel suspicious of this “dark complexioned” harpooneer. At any rate, I made up my mind that if
