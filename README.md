@@ -2,4 +2,4 @@
 
 **2014-07-04**
 
-he here?” “He’ll be here afore long,” was the
+he here?” “He’ll be here afore long,” was the answer.
