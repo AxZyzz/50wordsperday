@@ -2,4 +2,4 @@
 
 **2014-07-05**
 
-into bed before I did. Supper over, the company went back to the
+into bed before I did. Supper over, the company went back to the bar-room,
