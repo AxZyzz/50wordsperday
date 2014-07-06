@@ -2,4 +2,4 @@
 
 **2014-07-06**
 
-Grampus’s crew. I seed her reported in the
+Grampus’s crew. I seed her reported in the offing
