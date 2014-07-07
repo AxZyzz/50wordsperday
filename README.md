@@ -2,4 +2,4 @@
 
 **2014-07-07**
 
-set of mariners enough. Enveloped in their shaggy watch coats, and with
+set of mariners enough. Enveloped in their shaggy watch coats, and with their
