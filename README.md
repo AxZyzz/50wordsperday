@@ -2,4 +2,4 @@
 
 **2014-07-08**
 
-entered. No wonder,
+entered. No wonder, then,
