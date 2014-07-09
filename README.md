@@ -2,4 +2,4 @@
 
 **2014-07-09**
 
-which he swore
+which he swore was
