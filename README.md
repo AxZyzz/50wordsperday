@@ -2,4 +2,4 @@
 
 **2014-07-09**
 
-which he swore was a sovereign
+which he swore was a sovereign cure
