@@ -2,4 +2,4 @@
 
 **2014-07-09**
 
-which he swore was a sovereign cure for all colds
+which he swore was a sovereign cure for all colds and
