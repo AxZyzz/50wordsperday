@@ -2,4 +2,4 @@
 
 **2014-07-10**
 
-topers newly landed from sea, and they began capering about most obstreperously. I observed, however, that one of them held somewhat aloof, and though
+topers newly landed from sea, and they began capering about most obstreperously. I observed, however, that one of them held somewhat aloof, and though he
