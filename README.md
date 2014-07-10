@@ -2,4 +2,4 @@
 
 **2014-07-10**
 
-topers newly landed
+topers newly landed from
