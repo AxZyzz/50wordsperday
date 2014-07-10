@@ -2,4 +2,4 @@
 
 **2014-07-10**
 
-topers newly landed from sea, and they began capering about most
+topers newly landed from sea, and they began capering about most obstreperously.
