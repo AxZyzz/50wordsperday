@@ -2,4 +2,4 @@
 
 **2014-07-11**
 
-noise as the rest. This man interested me at once; and since the sea-gods had ordained that he
+noise as the rest. This man interested me at once; and since the sea-gods had ordained that he should
