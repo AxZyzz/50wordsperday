@@ -2,4 +2,4 @@
 
 **2014-07-13**
 
-to give him much joy. His voice at once announced
+to give him much joy. His voice at once announced that
