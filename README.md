@@ -2,4 +2,4 @@
 
 **2014-07-13**
 
-to give him much joy. His
+to give him much joy. His voice
