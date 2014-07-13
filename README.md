@@ -2,4 +2,4 @@
 
 **2014-07-13**
 
-to give him much joy. His voice at
+to give him much joy. His voice at once
