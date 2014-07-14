@@ -2,4 +2,4 @@
 
 **2014-07-14**
 
-away unobserved, and I saw no more
+away unobserved, and I saw no more of
