@@ -2,4 +2,4 @@
 
 **2014-07-14**
 
-away unobserved, and I saw no more of him till he became
+away unobserved, and I saw no more of him till he became my
