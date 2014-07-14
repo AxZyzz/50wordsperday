@@ -2,4 +2,4 @@
 
 **2014-07-14**
 
-away unobserved,
+away unobserved, and
