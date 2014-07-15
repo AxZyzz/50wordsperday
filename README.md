@@ -2,4 +2,4 @@
 
 **2014-07-15**
 
-darted out of the
+darted out of the house
