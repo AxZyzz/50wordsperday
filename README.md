@@ -2,4 +2,4 @@
 
 **2014-07-15**
 
-darted out
+darted out of
