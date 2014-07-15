@@ -2,4 +2,4 @@
 
 **2014-07-15**
 
-darted out of the house in pursuit of him. It was now about nine o’clock,
+darted out of the house in pursuit of him. It was now about nine o’clock, and
