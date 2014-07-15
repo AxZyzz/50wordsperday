@@ -2,4 +2,4 @@
 
 **2014-07-15**
 
-darted out of the house in pursuit
+darted out of the house in pursuit of
