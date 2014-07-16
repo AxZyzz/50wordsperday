@@ -2,4 +2,4 @@
 
 **2014-07-16**
 
-to sleep two in a bed. In fact, you would a good deal
+to sleep two in a bed. In fact, you would a good deal rather
