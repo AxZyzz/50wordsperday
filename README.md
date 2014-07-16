@@ -2,4 +2,4 @@
 
 **2014-07-16**
 
-to sleep two in a
+to sleep two in a bed.
