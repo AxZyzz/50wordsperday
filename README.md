@@ -2,4 +2,4 @@
 
 **2014-07-17**
 
-in a strange town, and
+in a strange town, and that
