@@ -2,4 +2,4 @@
 
 **2014-07-19**
 
-to presume
+to presume that
