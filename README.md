@@ -2,4 +2,4 @@
 
 **2014-07-19**
 
-to presume that being
+to presume that being a
