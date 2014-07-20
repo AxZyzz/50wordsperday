@@ -2,4 +2,4 @@
 
 **2014-07-20**
 
-he should tumble in upon me at midnight—how could I tell from
+he should tumble in upon me at midnight—how could I tell from what
