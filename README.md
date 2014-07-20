@@ -2,4 +2,4 @@
 
 **2014-07-20**
 
-he should tumble in upon me at midnight—how could I tell from what vile hole he had been coming? “Landlord! I’ve changed my mind about that harpooneer.—I shan’t sleep with him. I’ll try the bench here.”
+he should tumble in upon me at midnight—how could I tell from what vile hole he had been coming? “Landlord! I’ve changed my mind about that harpooneer.—I shan’t sleep with him. I’ll try the bench here.” “Just
