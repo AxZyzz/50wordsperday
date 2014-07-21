@@ -2,4 +2,4 @@
 
 **2014-07-21**
 
-mattress, and it’s a plaguy rough board here”—feeling of the knots and
+mattress, and it’s a plaguy rough board here”—feeling of the knots and notches.
