@@ -2,4 +2,4 @@
 
 **2014-07-22**
 
-bench, vigorously set to planing away at my
+bench, vigorously set to planing away at my bed,
