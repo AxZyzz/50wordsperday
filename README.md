@@ -2,4 +2,4 @@
 
 **2014-07-22**
 
-bench, vigorously set
+bench, vigorously set to
