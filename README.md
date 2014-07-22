@@ -2,4 +2,4 @@
 
 **2014-07-22**
 
-bench, vigorously set to planing away at my bed, the while grinning like an ape. The shavings flew
+bench, vigorously set to planing away at my bed, the while grinning like an ape. The shavings flew right
