@@ -2,4 +2,4 @@
 
 **2014-07-23**
 
-soft enough
+soft enough to
