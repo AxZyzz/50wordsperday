@@ -2,4 +2,4 @@
 
 **2014-07-23**
 
-soft enough to suit me, and I did not know how all the planing in the world could make eider down of a
+soft enough to suit me, and I did not know how all the planing in the world could make eider down of a pine
