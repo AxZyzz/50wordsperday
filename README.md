@@ -2,4 +2,4 @@
 
 **2014-07-23**
 
-soft enough to suit me, and I did not know how all the planing
+soft enough to suit me, and I did not know how all the planing in
