@@ -2,4 +2,4 @@
 
 **2014-07-24**
 
-business, and left me in
+business, and left me in a
