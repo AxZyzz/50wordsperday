@@ -2,4 +2,4 @@
 
 **2014-07-24**
 
-business, and left me in a brown study. I now took the measure of the bench, and found that it was a foot too short; but that could be mended
+business, and left me in a brown study. I now took the measure of the bench, and found that it was a foot too short; but that could be mended with
