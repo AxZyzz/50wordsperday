@@ -2,4 +2,4 @@
 
 **2014-07-25**
 
-inches higher than the planed
+inches higher than the planed one—so
