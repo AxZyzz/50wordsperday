@@ -2,4 +2,4 @@
 
 **2014-07-25**
 
-inches higher than the planed one—so there was no yoking them. I then placed the first
+inches higher than the planed one—so there was no yoking them. I then placed the first bench
