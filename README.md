@@ -2,4 +2,4 @@
 
 **2014-07-25**
 
-inches higher than
+inches higher than the
