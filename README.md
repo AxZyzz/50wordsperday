@@ -2,4 +2,4 @@
 
 **2014-07-26**
 
-air over me from under the sill of the window, that this plan would never do at all, especially as another current from the rickety door
+air over me from under the sill of the window, that this plan would never do at all, especially as another current from the rickety door met
