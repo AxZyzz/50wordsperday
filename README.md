@@ -2,4 +2,4 @@
 
 **2014-07-27**
 
-had thought
+had thought to
