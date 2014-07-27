@@ -2,4 +2,4 @@
 
 **2014-07-27**
 
-had thought to spend the night. The devil fetch that harpooneer, thought I, but stop, couldn’t
+had thought to spend the night. The devil fetch that harpooneer, thought I, but stop, couldn’t I
