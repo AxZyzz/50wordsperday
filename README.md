@@ -2,4 +2,4 @@
 
 **2014-07-28**
 
-it. For who could tell but what the next morning, so soon
+it. For who could tell but what the next morning, so soon as
