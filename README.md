@@ -2,4 +2,4 @@
 
 **2014-07-28**
 
-it. For who could tell but what the next morning, so soon as I popped out of the room, the
+it. For who could tell but what the next morning, so soon as I popped out of the room, the harpooneer
