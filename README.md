@@ -2,4 +2,4 @@
 
 **2014-07-28**
 
-it. For who could tell but what
+it. For who could tell but what the
