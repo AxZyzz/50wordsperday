@@ -2,4 +2,4 @@
 
 **2014-07-29**
 
-some other person’s bed, I began to think that after all I
+some other person’s bed, I began to think that after all I might
