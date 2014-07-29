@@ -2,4 +2,4 @@
 
 **2014-07-29**
 
-some other person’s bed, I began to
+some other person’s bed, I began to think
