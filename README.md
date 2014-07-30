@@ -2,4 +2,4 @@
 
 **2014-07-30**
 
-all—there’s no telling. But though the other boarders kept coming in by
+all—there’s no telling. But though the other boarders kept coming in by ones,
