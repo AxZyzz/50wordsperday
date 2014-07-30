@@ -2,4 +2,4 @@
 
 **2014-07-30**
 
-all—there’s no telling. But
+all—there’s no telling. But though
