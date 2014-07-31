@@ -2,4 +2,4 @@
 
 **2014-07-31**
 
-landlord chuckled again with his lean chuckle, and
+landlord chuckled again with his lean chuckle, and seemed
