@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-07-31**
+**2014-08-01**
 
-landlord chuckled again with his lean chuckle, and seemed to be mightily tickled at something beyond my comprehension. “No,” he answered, “generally he’s an early bird—airley to bed and airley to rise—yes, he’s the bird what catches the worm. But to-night he went out a peddling, you see, and I
+don’t
