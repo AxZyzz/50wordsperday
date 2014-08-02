@@ -2,4 +2,4 @@
 
 **2014-08-02**
 
-blessed Saturday night, or rather Sunday morning, in peddling his head around this town?” “That’s precisely it,” said the landlord, “and I told him he couldn’t sell
+blessed Saturday night, or rather Sunday morning, in peddling his head around this town?” “That’s precisely it,” said the landlord, “and I told him he couldn’t sell it
