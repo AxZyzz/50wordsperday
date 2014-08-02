@@ -2,4 +2,4 @@
 
 **2014-08-02**
 
-blessed
+blessed Saturday
