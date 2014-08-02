@@ -2,4 +2,4 @@
 
 **2014-08-02**
 
-blessed Saturday night, or rather Sunday morning, in peddling his head around
+blessed Saturday night, or rather Sunday morning, in peddling his head around this
