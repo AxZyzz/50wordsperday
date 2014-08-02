@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-08-01**
+**2014-08-02**
 
-don’t see what on airth keeps him so late, unless, may be, he can’t sell his head.” “Can’t sell his head?—What sort of a bamboozingly story is this you are telling me?” getting into a towering rage. “Do you pretend to say, landlord, that this harpooneer is actually engaged this
+blessed
