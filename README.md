@@ -2,4 +2,4 @@
 
 **2014-08-02**
 
-blessed Saturday night,
+blessed Saturday night, or
