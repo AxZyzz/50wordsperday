@@ -2,4 +2,4 @@
 
 **2014-08-03**
 
-tell you what
+tell you what it
