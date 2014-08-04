@@ -2,4 +2,4 @@
 
 **2014-08-04**
 
-break it for him,” said I, now flying into a passion again at this unaccountable farrago of the landlord’s. “It’s broke a’ready,” said
+break it for him,” said I, now flying into a passion again at this unaccountable farrago of the landlord’s. “It’s broke a’ready,” said he.
