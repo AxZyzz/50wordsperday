@@ -2,4 +2,4 @@
 
 **2014-08-05**
 
-cool as
+cool as Mt.
