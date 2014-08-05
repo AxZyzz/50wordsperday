@@ -2,4 +2,4 @@
 
 **2014-08-05**
 
-cool as Mt. Hecla in a snow-storm—“landlord, stop whittling. You
+cool as Mt. Hecla in a snow-storm—“landlord, stop whittling. You and
