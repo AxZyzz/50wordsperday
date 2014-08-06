@@ -2,4 +2,4 @@
 
 **2014-08-06**
 
-And about this harpooneer, whom I have not
+And about this harpooneer, whom I have not yet
