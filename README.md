@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-08-06**
+**2014-08-07**
 
-And about this harpooneer, whom I have not yet seen, you persist in telling me the most mystifying and exasperating stories tending to beget in me an uncomfortable feeling towards the man whom you design for my bedfellow—a sort of connexion, landlord, which is an intimate and confidential one in
+the
