@@ -2,4 +2,4 @@
 
 **2014-08-07**
 
-the highest degree. I now demand of you to
+the highest degree. I now demand of you to speak
