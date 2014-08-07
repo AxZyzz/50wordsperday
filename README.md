@@ -2,4 +2,4 @@
 
 **2014-08-07**
 
-the highest degree. I
+the highest degree. I now
