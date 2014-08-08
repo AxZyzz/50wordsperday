@@ -2,4 +2,4 @@
 
 **2014-08-08**
 
-about selling his head, which if true I take to be good evidence
+about selling his head, which if true I take to be good evidence that
