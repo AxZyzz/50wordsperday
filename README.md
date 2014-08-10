@@ -2,4 +2,4 @@
 
 **2014-08-10**
 
-he bought up a lot of ’balmed New Zealand heads (great
+he bought up a lot of ’balmed New Zealand heads (great curios,
