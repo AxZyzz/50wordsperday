@@ -2,4 +2,4 @@
 
 **2014-08-10**
 
-he bought up a lot of ’balmed New Zealand heads (great curios, you know), and he’s sold all on ’em but
+he bought up a lot of ’balmed New Zealand heads (great curios, you know), and he’s sold all on ’em but one,
