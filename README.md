@@ -2,4 +2,4 @@
 
 **2014-08-10**
 
-he bought up
+he bought up a
