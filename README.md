@@ -2,4 +2,4 @@
 
 **2014-08-11**
 
-to churches. He wanted to, last Sunday, but I stopped him just as
+to churches. He wanted to, last Sunday, but I stopped him just as he
