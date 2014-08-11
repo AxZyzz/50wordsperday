@@ -2,4 +2,4 @@
 
 **2014-08-11**
 
-to churches. He
+to churches. He wanted
