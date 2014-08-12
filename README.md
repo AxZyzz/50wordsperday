@@ -2,4 +2,4 @@
 
 **2014-08-12**
 
-all, had had no
+all, had had no idea
