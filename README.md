@@ -2,4 +2,4 @@
 
 **2014-08-12**
 
-all, had had no idea of fooling me—but at the same time what could I think
+all, had had no idea of fooling me—but at the same time what could I think of
