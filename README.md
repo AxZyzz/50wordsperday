@@ -2,4 +2,4 @@
 
 **2014-08-13**
 
-is a dangerous man.” “He pays reg’lar,” was the
+is a dangerous man.” “He pays reg’lar,” was the rejoinder.
