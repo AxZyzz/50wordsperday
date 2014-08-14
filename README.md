@@ -2,4 +2,4 @@
 
 **2014-08-14**
 
-it’s an almighty big bed that. Why, afore we give it up, Sal used to
+it’s an almighty big bed that. Why, afore we give it up, Sal used to put
