@@ -2,4 +2,4 @@
 
 **2014-08-15**
 
-Arter that, Sal said it wouldn’t do. Come along here, I’ll give
+Arter that, Sal said it wouldn’t do. Come along here, I’ll give ye
