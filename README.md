@@ -2,4 +2,4 @@
 
 **2014-08-15**
 
-Arter that, Sal
+Arter that, Sal said
