@@ -2,4 +2,4 @@
 
 **2014-08-16**
 
-vum it’s
+vum it’s Sunday—you
