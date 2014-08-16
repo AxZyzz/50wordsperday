@@ -2,4 +2,4 @@
 
 **2014-08-16**
 
-vum it’s Sunday—you won’t see that harpooneer to-night; he’s come to anchor somewhere—come along then; _do_ come; _won’t_ ye come?” I considered the matter a moment, and
+vum it’s Sunday—you won’t see that harpooneer to-night; he’s come to anchor somewhere—come along then; _do_ come; _won’t_ ye come?” I considered the matter a moment, and then
