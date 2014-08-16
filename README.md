@@ -2,4 +2,4 @@
 
 **2014-08-16**
 
-vum it’s Sunday—you won’t see that harpooneer to-night; he’s
+vum it’s Sunday—you won’t see that harpooneer to-night; he’s come
