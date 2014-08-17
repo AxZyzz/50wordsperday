@@ -2,4 +2,4 @@
 
 **2014-08-17**
 
-prodigious bed, almost big enough indeed for any four harpooneers to sleep abreast. “There,” said the landlord, placing the candle on a crazy old sea chest that
+prodigious bed, almost big enough indeed for any four harpooneers to sleep abreast. “There,” said the landlord, placing the candle on a crazy old sea chest that did
