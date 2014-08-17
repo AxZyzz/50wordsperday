@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-08-16**
+**2014-08-17**
 
-vum it’s Sunday—you won’t see that harpooneer to-night; he’s come to anchor somewhere—come along then; _do_ come; _won’t_ ye come?” I considered the matter a moment, and then up stairs we went, and I was ushered into a small room, cold as a clam, and furnished, sure enough, with a
+prodigious
