@@ -2,4 +2,4 @@
 
 **2014-08-17**
 
-prodigious bed, almost big enough indeed for any
+prodigious bed, almost big enough indeed for any four
