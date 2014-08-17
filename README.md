@@ -2,4 +2,4 @@
 
 **2014-08-17**
 
-prodigious bed, almost big enough indeed for any four harpooneers to sleep abreast. “There,” said the landlord, placing
+prodigious bed, almost big enough indeed for any four harpooneers to sleep abreast. “There,” said the landlord, placing the
