@@ -2,4 +2,4 @@
 
 **2014-08-17**
 
-prodigious bed, almost big enough indeed
+prodigious bed, almost big enough indeed for
