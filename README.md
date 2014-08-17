@@ -2,4 +2,4 @@
 
 **2014-08-17**
 
-prodigious bed, almost big enough indeed for any four harpooneers
+prodigious bed, almost big enough indeed for any four harpooneers to
