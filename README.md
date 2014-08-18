@@ -2,4 +2,4 @@
 
 **2014-08-18**
 
-eyeing the bed, but he had
+eyeing the bed, but he had disappeared.
