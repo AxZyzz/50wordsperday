@@ -2,4 +2,4 @@
 
 **2014-08-18**
 
-eyeing the bed,
+eyeing the bed, but
