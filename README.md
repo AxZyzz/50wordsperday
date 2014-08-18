@@ -2,4 +2,4 @@
 
 **2014-08-18**
 
-eyeing the bed, but he had disappeared. Folding back the counterpane, I stooped over the bed. Though
+eyeing the bed, but he had disappeared. Folding back the counterpane, I stooped over the bed. Though none
