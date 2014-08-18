@@ -2,4 +2,4 @@
 
 **2014-08-18**
 
-eyeing the bed, but he
+eyeing the bed, but he had
