@@ -2,4 +2,4 @@
 
 **2014-08-19**
 
-place, but a rude shelf, the four walls, and
+place, but a rude shelf, the four walls, and a
