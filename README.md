@@ -2,4 +2,4 @@
 
 **2014-08-19**
 
-place, but a rude shelf,
+place, but a rude shelf, the
