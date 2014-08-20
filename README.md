@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-08-19**
+**2014-08-20**
 
-place, but a rude shelf, the four walls, and a papered fireboard representing a man striking a whale. Of things not properly belonging to the room, there was a hammock lashed up, and thrown upon the floor in one corner; also a large seaman’s bag, containing the harpooneer’s wardrobe, no
+doubt
