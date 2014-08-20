@@ -2,4 +2,4 @@
 
 **2014-08-20**
 
-doubt in lieu of
+doubt in lieu of a
