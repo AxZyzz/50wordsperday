@@ -2,4 +2,4 @@
 
 **2014-08-21**
 
-the light, and felt it, and
+the light, and felt it, and smelt
