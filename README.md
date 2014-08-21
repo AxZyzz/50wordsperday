@@ -2,4 +2,4 @@
 
 **2014-08-21**
 
-the light, and felt it, and smelt it, and tried every way possible to arrive at
+the light, and felt it, and smelt it, and tried every way possible to arrive at some
