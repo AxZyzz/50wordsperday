@@ -2,4 +2,4 @@
 
 **2014-08-21**
 
-the light,
+the light, and
