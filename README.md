@@ -2,4 +2,4 @@
 
 **2014-08-22**
 
-There was a hole or slit in the middle of
+There was a hole or slit in the middle of this
