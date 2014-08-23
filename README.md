@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-08-22**
+**2014-08-23**
 
-There was a hole or slit in the middle of this mat, as you see the same in South American ponchos. But could it be possible that any sober harpooneer would get into a door mat, and parade the streets of any Christian town in that sort of guise? I
+put
