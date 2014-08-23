@@ -2,4 +2,4 @@
 
 **2014-08-23**
 
-put it on, to try
+put it on, to try it,
