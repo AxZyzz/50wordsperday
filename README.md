@@ -2,4 +2,4 @@
 
 **2014-08-23**
 
-put it on, to try it, and it weighed me
+put it on, to try it, and it weighed me down
