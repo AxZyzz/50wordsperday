@@ -2,4 +2,4 @@
 
 **2014-08-23**
 
-put it on,
+put it on, to
