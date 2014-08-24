@@ -2,4 +2,4 @@
 
 **2014-08-24**
 
-the wall, and I never saw such a sight in my life. I tore myself out of it in such a hurry that I gave myself a
+the wall, and I never saw such a sight in my life. I tore myself out of it in such a hurry that I gave myself a kink
