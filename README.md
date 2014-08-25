@@ -2,4 +2,4 @@
 
 **2014-08-25**
 
-mat. After thinking some time on the bed-side, I got up and took off my monkey
+mat. After thinking some time on the bed-side, I got up and took off my monkey jacket,
