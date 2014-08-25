@@ -2,4 +2,4 @@
 
 **2014-08-25**
 
-mat. After thinking some time on the bed-side, I
+mat. After thinking some time on the bed-side, I got
