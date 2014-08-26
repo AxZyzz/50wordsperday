@@ -2,4 +2,4 @@
 
 **2014-08-26**
 
-undressed as I was, and remembering what the landlord said about the harpooneer’s not
+undressed as I was, and remembering what the landlord said about the harpooneer’s not coming
