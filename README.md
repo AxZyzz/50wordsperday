@@ -2,4 +2,4 @@
 
 **2014-08-26**
 
-undressed as I
+undressed as I was,
