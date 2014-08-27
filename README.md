@@ -2,4 +2,4 @@
 
 **2014-08-27**
 
-to the care
+to the care of
