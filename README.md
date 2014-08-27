@@ -2,4 +2,4 @@
 
 **2014-08-27**
 
-to the care of
+to the care of heaven.
