@@ -2,4 +2,4 @@
 
 **2014-08-27**
 
-to the care of heaven. Whether that mattress was stuffed
+to the care of heaven. Whether that mattress was stuffed with
