@@ -2,4 +2,4 @@
 
 **2014-08-28**
 
-offing towards the land
+offing towards the land of
