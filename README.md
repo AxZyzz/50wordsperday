@@ -2,4 +2,4 @@
 
 **2014-08-28**
 
-offing towards
+offing towards the
