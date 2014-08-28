@@ -2,4 +2,4 @@
 
 **2014-08-28**
 
-offing towards the land of Nod, when I heard a heavy footfall
+offing towards the land of Nod, when I heard a heavy footfall in
