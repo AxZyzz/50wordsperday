@@ -2,4 +2,4 @@
 
 **2014-08-30**
 
-began working away at
+began working away at the
