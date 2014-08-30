@@ -2,4 +2,4 @@
 
 **2014-08-30**
 
-began working away at the knotted cords of the
+began working away at the knotted cords of the large
