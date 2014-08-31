@@ -2,4 +2,4 @@
 
 **2014-08-31**
 
-heavens! what a sight! Such a face! It was of a
+heavens! what a sight! Such a face! It was of a dark,
