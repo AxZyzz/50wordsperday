@@ -2,4 +2,4 @@
 
 **2014-08-31**
 
-heavens! what a sight! Such a face! It was of a dark, purplish, yellow colour, here and there stuck
+heavens! what a sight! Such a face! It was of a dark, purplish, yellow colour, here and there stuck over
