@@ -2,4 +2,4 @@
 
 **2014-09-01**
 
-surgeon. But at that moment he chanced to turn his
+surgeon. But at that moment he chanced to turn his face
