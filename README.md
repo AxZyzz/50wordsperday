@@ -2,4 +2,4 @@
 
 **2014-09-02**
 
-but soon an inkling of the truth occurred to me. I remembered a story of a
+but soon an inkling of the truth occurred to me. I remembered a story of a white
