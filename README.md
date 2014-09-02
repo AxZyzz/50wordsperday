@@ -2,4 +2,4 @@
 
 **2014-09-02**
 
-but soon an inkling of the truth occurred
+but soon an inkling of the truth occurred to
