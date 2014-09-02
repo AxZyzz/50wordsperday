@@ -2,4 +2,4 @@
 
 **2014-09-02**
 
-but soon an inkling of the truth occurred to me. I
+but soon an inkling of the truth occurred to me. I remembered
