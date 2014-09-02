@@ -2,4 +2,4 @@
 
 **2014-09-02**
 
-but soon an
+but soon an inkling
