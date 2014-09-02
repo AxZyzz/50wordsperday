@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-09-01**
+**2014-09-02**
 
-surgeon. But at that moment he chanced to turn his face so towards the light, that I plainly saw they could not be sticking-plasters at all, those black squares on his cheeks. They were stains of some sort or other. At first I knew not what to make of this;
+but
