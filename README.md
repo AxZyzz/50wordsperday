@@ -2,4 +2,4 @@
 
 **2014-09-03**
 
-is it,
+is it, thought
