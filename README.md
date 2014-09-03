@@ -2,4 +2,4 @@
 
 **2014-09-03**
 
-is it, thought I, after all!
+is it, thought I, after all! It’s
