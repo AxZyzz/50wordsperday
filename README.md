@@ -2,4 +2,4 @@
 
 **2014-09-05**
 
-all these ideas were passing through me like lightning,
+all these ideas were passing through me like lightning, this
