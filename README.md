@@ -2,4 +2,4 @@
 
 **2014-09-05**
 
-all these ideas were passing through me like lightning, this harpooneer never noticed me at all.
+all these ideas were passing through me like lightning, this harpooneer never noticed me at all. But,
