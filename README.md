@@ -2,4 +2,4 @@
 
 **2014-09-05**
 
-all these ideas
+all these ideas were
