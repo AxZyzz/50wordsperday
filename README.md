@@ -2,4 +2,4 @@
 
 **2014-09-06**
 
-chest in the middle of the room, he then took the New Zealand head—a ghastly thing enough—and crammed it down into
+chest in the middle of the room, he then took the New Zealand head—a ghastly thing enough—and crammed it down into the
