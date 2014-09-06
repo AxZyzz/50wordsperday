@@ -2,4 +2,4 @@
 
 **2014-09-06**
 
-chest in the middle
+chest in the middle of
