@@ -2,4 +2,4 @@
 
 **2014-09-07**
 
-at least—nothing but a small
+at least—nothing but a small scalp-knot
