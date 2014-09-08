@@ -2,4 +2,4 @@
 
 **2014-09-08**
 
-as it was, I thought something of slipping out of the window, but it
+as it was, I thought something of slipping out of the window, but it was
