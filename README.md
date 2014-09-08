@@ -2,4 +2,4 @@
 
 **2014-09-08**
 
-as it was, I thought something of slipping
+as it was, I thought something of slipping out
