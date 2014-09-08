@@ -2,4 +2,4 @@
 
 **2014-09-08**
 
-as it was, I thought something of slipping out of the window, but it was the second floor back. I
+as it was, I thought something of slipping out of the window, but it was the second floor back. I am
