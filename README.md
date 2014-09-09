@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-09-08**
+**2014-09-09**
 
-as it was, I thought something of slipping out of the window, but it was the second floor back. I am no coward, but what to make of this head-peddling purple rascal altogether passed my comprehension. Ignorance is the parent of fear, and being completely nonplussed and confounded about the
+stranger,
