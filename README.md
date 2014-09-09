@@ -2,4 +2,4 @@
 
 **2014-09-09**
 
-stranger, I confess I was now
+stranger, I confess I was now as
