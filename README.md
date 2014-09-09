@@ -2,4 +2,4 @@
 
 **2014-09-09**
 
-stranger, I confess I was now as much afraid
+stranger, I confess I was now as much afraid of
