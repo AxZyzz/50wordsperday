@@ -2,4 +2,4 @@
 
 **2014-09-10**
 
-demand a satisfactory answer concerning what seemed inexplicable in him. Meanwhile, he continued the business of undressing, and at last showed his chest and
+demand a satisfactory answer concerning what seemed inexplicable in him. Meanwhile, he continued the business of undressing, and at last showed his chest and arms.
