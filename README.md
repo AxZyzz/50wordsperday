@@ -2,4 +2,4 @@
 
 **2014-09-10**
 
-demand a satisfactory answer concerning what seemed
+demand a satisfactory answer concerning what seemed inexplicable
