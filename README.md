@@ -2,4 +2,4 @@
 
 **2014-09-11**
 
-dark squares; he seemed to have been in a Thirty Years’ War, and just escaped from
+dark squares; he seemed to have been in a Thirty Years’ War, and just escaped from it
