@@ -2,4 +2,4 @@
 
 **2014-09-11**
 
-dark squares; he seemed to
+dark squares; he seemed to have
