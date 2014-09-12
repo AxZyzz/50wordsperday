@@ -2,4 +2,4 @@
 
 **2014-09-12**
 
-he must be some abominable savage or
+he must be some abominable savage or other
