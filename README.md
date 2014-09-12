@@ -2,4 +2,4 @@
 
 **2014-09-12**
 
-he must be some abominable savage or other shipped aboard of a whaleman in the South Seas, and so landed in this Christian country. I
+he must be some abominable savage or other shipped aboard of a whaleman in the South Seas, and so landed in this Christian country. I quaked
