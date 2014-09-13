@@ -2,4 +2,4 @@
 
 **2014-09-13**
 
-that tomahawk! But there was no time for
+that tomahawk! But there was no time for shuddering,
