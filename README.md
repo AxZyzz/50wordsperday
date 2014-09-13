@@ -2,4 +2,4 @@
 
 **2014-09-13**
 
-that tomahawk! But there was no time for shuddering, for now the savage went
+that tomahawk! But there was no time for shuddering, for now the savage went about
