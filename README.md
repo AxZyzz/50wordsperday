@@ -2,4 +2,4 @@
 
 **2014-09-14**
 
-in the pockets, and produced at length a curious little
+in the pockets, and produced at length a curious little deformed
