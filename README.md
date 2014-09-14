@@ -2,4 +2,4 @@
 
 **2014-09-14**
 
-in the pockets,
+in the pockets, and
