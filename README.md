@@ -2,4 +2,4 @@
 
 **2014-09-15**
 
-manner.
+manner. But
