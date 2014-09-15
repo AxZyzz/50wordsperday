@@ -2,4 +2,4 @@
 
 **2014-09-15**
 
-manner. But seeing that it was
+manner. But seeing that it was not
