@@ -2,4 +2,4 @@
 
 **2014-09-15**
 
-manner. But seeing that it was not at all limber,
+manner. But seeing that it was not at all limber, and
