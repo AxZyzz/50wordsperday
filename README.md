@@ -2,4 +2,4 @@
 
 **2014-09-15**
 
-manner. But seeing that it was not at all limber, and that it glistened a good deal like polished ebony, I concluded that it
+manner. But seeing that it was not at all limber, and that it glistened a good deal like polished ebony, I concluded that it must
