@@ -2,4 +2,4 @@
 
 **2014-09-16**
 
-papered fire-board, sets up this little hunch-backed image, like a
+papered fire-board, sets up this little hunch-backed image, like a tenpin,
