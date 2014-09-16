@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-09-15**
+**2014-09-16**
 
-manner. But seeing that it was not at all limber, and that it glistened a good deal like polished ebony, I concluded that it must be nothing but a wooden idol, which indeed it proved to be. For now the savage goes up to the empty fire-place, and removing the
+papered
