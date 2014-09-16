@@ -2,4 +2,4 @@
 
 **2014-09-16**
 
-papered fire-board, sets
+papered fire-board, sets up
