@@ -2,4 +2,4 @@
 
 **2014-09-17**
 
-the half hidden image, feeling but ill at ease meantime—to see what was next to follow. First he takes about a double handful of
+the half hidden image, feeling but ill at ease meantime—to see what was next to follow. First he takes about a double handful of shavings
