@@ -2,4 +2,4 @@
 
 **2014-09-17**
 
-the half hidden image,
+the half hidden image, feeling
