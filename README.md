@@ -2,4 +2,4 @@
 
 **2014-09-17**
 
-the half hidden
+the half hidden image,
