@@ -2,4 +2,4 @@
 
 **2014-09-17**
 
-the half hidden image, feeling but ill
+the half hidden image, feeling but ill at
