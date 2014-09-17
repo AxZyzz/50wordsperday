@@ -2,4 +2,4 @@
 
 **2014-09-17**
 
-the half hidden image, feeling but ill at ease meantime—to see
+the half hidden image, feeling but ill at ease meantime—to see what
