@@ -2,4 +2,4 @@
 
 **2014-09-18**
 
-from the
+from the lamp,
