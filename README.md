@@ -2,4 +2,4 @@
 
 **2014-09-18**
 
-from the lamp,
+from the lamp, he
