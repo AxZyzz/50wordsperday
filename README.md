@@ -2,4 +2,4 @@
 
 **2014-09-18**
 
-from the lamp, he kindled the shavings into a sacrificial blaze. Presently, after many hasty snatches into the fire,
+from the lamp, he kindled the shavings into a sacrificial blaze. Presently, after many hasty snatches into the fire, and
