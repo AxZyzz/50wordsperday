@@ -2,4 +2,4 @@
 
 **2014-09-18**
 
-from the lamp, he kindled
+from the lamp, he kindled the
