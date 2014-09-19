@@ -2,4 +2,4 @@
 
 **2014-09-19**
 
-a little, he made a polite offer of it to the
+a little, he made a polite offer of it to the little
