@@ -2,4 +2,4 @@
 
 **2014-09-20**
 
-to be praying in a sing-song or else singing some pagan psalmody or other, during which his face twitched about in the most
+to be praying in a sing-song or else singing some pagan psalmody or other, during which his face twitched about in the most unnatural
