@@ -2,4 +2,4 @@
 
 **2014-09-20**
 
-to be praying in a sing-song or else singing some pagan
+to be praying in a sing-song or else singing some pagan psalmody
