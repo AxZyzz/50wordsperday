@@ -2,4 +2,4 @@
 
 **2014-09-20**
 
-to be praying in a sing-song
+to be praying in a sing-song or
