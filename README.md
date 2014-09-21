@@ -2,4 +2,4 @@
 
 **2014-09-21**
 
-were a sportsman bagging a dead woodcock.
+were a sportsman bagging a dead woodcock. All
