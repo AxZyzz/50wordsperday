@@ -2,4 +2,4 @@
 
 **2014-09-21**
 
-were a
+were a sportsman
