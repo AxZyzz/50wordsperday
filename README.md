@@ -2,4 +2,4 @@
 
 **2014-09-22**
 
-spell in which I had
+spell in which I had so
