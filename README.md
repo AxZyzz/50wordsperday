@@ -2,4 +2,4 @@
 
 **2014-09-22**
 
-spell in which I had so long been bound. But the interval I spent in
+spell in which I had so long been bound. But the interval I spent in deliberating
