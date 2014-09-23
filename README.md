@@ -2,4 +2,4 @@
 
 **2014-09-23**
 
-the handle, he puffed
+the handle, he puffed out
