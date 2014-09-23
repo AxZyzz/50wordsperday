@@ -2,4 +2,4 @@
 
 **2014-09-23**
 
-the handle, he puffed out great clouds of
+the handle, he puffed out great clouds of tobacco
