@@ -2,4 +2,4 @@
 
 **2014-09-24**
 
-Stammering out something, I knew not what, I rolled away from him against the wall,
+Stammering out something, I knew not what, I rolled away from him against the wall, and
