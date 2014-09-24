@@ -2,4 +2,4 @@
 
 **2014-09-24**
 
-Stammering out something, I knew not what,
+Stammering out something, I knew not what, I
