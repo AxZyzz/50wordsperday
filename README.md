@@ -2,4 +2,4 @@
 
 **2014-09-25**
 
-comprehended my
+comprehended my meaning.
