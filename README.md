@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-09-24**
+**2014-09-25**
 
-Stammering out something, I knew not what, I rolled away from him against the wall, and then conjured him, whoever or whatever he might be, to keep quiet, and let me get up and light the lamp again. But his guttural responses satisfied me at once that he but ill
+comprehended
