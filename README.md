@@ -2,4 +2,4 @@
 
 **2014-09-25**
 
-comprehended my meaning.
+comprehended my meaning. “Who-e
