@@ -2,4 +2,4 @@
 
 **2014-09-25**
 
-comprehended my meaning. “Who-e debel you?”—he at last said—“you no speak-e, dam-me, I kill-e.” And so saying
+comprehended my meaning. “Who-e debel you?”—he at last said—“you no speak-e, dam-me, I kill-e.” And so saying the
