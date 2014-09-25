@@ -2,4 +2,4 @@
 
 **2014-09-25**
 
-comprehended my meaning. “Who-e debel
+comprehended my meaning. “Who-e debel you?”—he
