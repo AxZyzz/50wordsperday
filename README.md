@@ -2,4 +2,4 @@
 
 **2014-09-26**
 
-again growled the cannibal, while his horrid flourishings of the tomahawk scattered the hot
+again growled the cannibal, while his horrid flourishings of the tomahawk scattered the hot tobacco
