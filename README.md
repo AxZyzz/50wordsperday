@@ -2,4 +2,4 @@
 
 **2014-09-26**
 
-again growled the
+again growled the cannibal,
