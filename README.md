@@ -2,4 +2,4 @@
 
 **2014-09-27**
 
-to him. “Don’t be afraid now,” said he, grinning again, “Queequeg here wouldn’t harm a
+to him. “Don’t be afraid now,” said he, grinning again, “Queequeg here wouldn’t harm a hair
