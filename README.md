@@ -2,4 +2,4 @@
 
 **2014-09-27**
 
-to him. “Don’t be afraid
+to him. “Don’t be afraid now,”
