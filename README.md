@@ -2,4 +2,4 @@
 
 **2014-09-27**
 
-to him. “Don’t be afraid now,” said he, grinning again, “Queequeg here wouldn’t harm a hair of your head.” “Stop your grinning,” shouted I, “and why didn’t you tell me that that infernal harpooneer was a
+to him. “Don’t be afraid now,” said he, grinning again, “Queequeg here wouldn’t harm a hair of your head.” “Stop your grinning,” shouted I, “and why didn’t you tell me that that infernal harpooneer was a cannibal?”
