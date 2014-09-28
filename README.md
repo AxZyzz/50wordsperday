@@ -2,4 +2,4 @@
 
 **2014-09-28**
 
-around town?—but turn
+around town?—but turn flukes
