@@ -2,4 +2,4 @@
 
 **2014-09-28**
 
-around town?—but turn flukes again and go to sleep. Queequeg, look
+around town?—but turn flukes again and go to sleep. Queequeg, look here—you
