@@ -2,4 +2,4 @@
 
 **2014-09-28**
 
-around town?—but turn flukes again and go to sleep. Queequeg, look here—you sabbee me, I sabbee—you this man sleepe you—you sabbee?” “Me sabbee plenty”—grunted Queequeg, puffing away at his pipe and sitting up in bed. “You
+around town?—but turn flukes again and go to sleep. Queequeg, look here—you sabbee me, I sabbee—you this man sleepe you—you sabbee?” “Me sabbee plenty”—grunted Queequeg, puffing away at his pipe and sitting up in bed. “You gettee
