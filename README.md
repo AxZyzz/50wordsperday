@@ -2,4 +2,4 @@
 
 **2014-09-30**
 
-I to myself—the man’s a human
+I to myself—the man’s a human being
