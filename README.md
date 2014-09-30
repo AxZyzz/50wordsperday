@@ -2,4 +2,4 @@
 
 **2014-09-30**
 
-I to myself—the man’s a human being just as I am: he has just as much reason to fear
+I to myself—the man’s a human being just as I am: he has just as much reason to fear me,
