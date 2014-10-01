@@ -2,4 +2,4 @@
 
 **2014-10-01**
 
-or whatever you call it; tell him to stop smoking, in short, and I will turn in with him. But I don’t fancy having a
+or whatever you call it; tell him to stop smoking, in short, and I will turn in with him. But I don’t fancy having a man
