@@ -2,4 +2,4 @@
 
 **2014-10-01**
 
-or whatever you call it; tell him to stop smoking, in short, and I will turn in with
+or whatever you call it; tell him to stop smoking, in short, and I will turn in with him.
