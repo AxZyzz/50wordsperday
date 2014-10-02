@@ -2,4 +2,4 @@
 
 **2014-10-02**
 
-me to get into bed—rolling
+me to get into bed—rolling over
