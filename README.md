@@ -2,4 +2,4 @@
 
 **2014-10-03**
 
-Queequeg’s
+Queequeg’s arm
