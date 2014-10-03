@@ -2,4 +2,4 @@
 
 **2014-10-03**
 
-Queequeg’s arm thrown over me in the most loving and affectionate manner. You had almost thought I had
+Queequeg’s arm thrown over me in the most loving and affectionate manner. You had almost thought I had been
