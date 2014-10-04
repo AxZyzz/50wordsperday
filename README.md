@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-10-03**
+**2014-10-04**
 
-Queequeg’s arm thrown over me in the most loving and affectionate manner. You had almost thought I had been his wife. The counterpane was of patchwork, full of odd little parti-coloured squares and triangles; and this arm of his tattooed all over with an interminable Cretan labyrinth of a figure,
+no
