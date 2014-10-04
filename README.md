@@ -2,4 +2,4 @@
 
 **2014-10-04**
 
-no two parts of which were of one precise shade—owing I suppose to his
+no two parts of which were of one precise shade—owing I suppose to his keeping
