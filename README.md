@@ -2,4 +2,4 @@
 
 **2014-10-05**
 
-patchwork quilt. Indeed,
+patchwork quilt. Indeed, partly
