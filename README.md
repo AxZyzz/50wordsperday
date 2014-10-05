@@ -2,4 +2,4 @@
 
 **2014-10-05**
 
-patchwork quilt. Indeed, partly lying on it
+patchwork quilt. Indeed, partly lying on it as
