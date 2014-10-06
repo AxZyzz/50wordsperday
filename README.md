@@ -2,4 +2,4 @@
 
 **2014-10-06**
 
-sensations were strange. Let me
+sensations were strange. Let me try
