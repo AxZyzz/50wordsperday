@@ -2,4 +2,4 @@
 
 **2014-10-07**
 
-think it was trying to crawl
+think it was trying to crawl up
