@@ -2,4 +2,4 @@
 
 **2014-10-07**
 
-think it was
+think it was trying
