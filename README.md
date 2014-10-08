@@ -2,4 +2,4 @@
 
 **2014-10-08**
 
-and packed me off to bed, though it was only
+and packed me off to bed, though it was only two
