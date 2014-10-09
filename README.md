@@ -2,4 +2,4 @@
 
 **2014-10-09**
 
-floor, undressed myself as slowly as possible so
+floor, undressed myself as slowly as possible so as
