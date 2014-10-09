@@ -2,4 +2,4 @@
 
 **2014-10-09**
 
-floor, undressed myself
+floor, undressed myself as
