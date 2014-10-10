@@ -2,4 +2,4 @@
 
 **2014-10-10**
 
-think of it. And it was so light too; the sun
+think of it. And it was so light too; the sun shining
