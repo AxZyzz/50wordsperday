@@ -2,4 +2,4 @@
 
 **2014-10-10**
 
-think of it. And it was
+think of it. And it was so
