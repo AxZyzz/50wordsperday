@@ -2,4 +2,4 @@
 
 **2014-10-11**
 
-my stockinged feet, sought out my stepmother, and suddenly threw myself at her feet, beseeching her
+my stockinged feet, sought out my stepmother, and suddenly threw myself at her feet, beseeching her as
