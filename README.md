@@ -2,4 +2,4 @@
 
 **2014-10-11**
 
-my stockinged feet, sought out my stepmother,
+my stockinged feet, sought out my stepmother, and
