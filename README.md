@@ -2,4 +2,4 @@
 
 **2014-10-12**
 
-conscientious
+conscientious of
