@@ -2,4 +2,4 @@
 
 **2014-10-12**
 
-conscientious of stepmothers, and back I had to go to my room. For several
+conscientious of stepmothers, and back I had to go to my room. For several hours
