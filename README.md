@@ -2,4 +2,4 @@
 
 **2014-10-13**
 
-and slowly waking from it—half steeped in
+and slowly waking from it—half steeped in dreams—I
