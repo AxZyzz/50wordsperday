@@ -2,4 +2,4 @@
 
 **2014-10-13**
 
-and slowly waking
+and slowly waking from
