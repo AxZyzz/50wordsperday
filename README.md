@@ -2,4 +2,4 @@
 
 **2014-10-13**
 
-and slowly waking from it—half
+and slowly waking from it—half steeped
