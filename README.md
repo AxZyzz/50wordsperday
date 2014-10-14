@@ -2,4 +2,4 @@
 
 **2014-10-14**
 
-mine. My arm hung over the counterpane, and the nameless, unimaginable, silent form or phantom, to which the
+mine. My arm hung over the counterpane, and the nameless, unimaginable, silent form or phantom, to which the hand
