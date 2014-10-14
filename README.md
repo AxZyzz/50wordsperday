@@ -2,4 +2,4 @@
 
 **2014-10-14**
 
-mine. My arm hung over the counterpane,
+mine. My arm hung over the counterpane, and
