@@ -2,4 +2,4 @@
 
 **2014-10-16**
 
-myself in confounding attempts to explain the mystery. Nay, to this very hour, I
+myself in confounding attempts to explain the mystery. Nay, to this very hour, I often
