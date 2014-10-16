@@ -2,4 +2,4 @@
 
 **2014-10-16**
 
-myself in confounding
+myself in confounding attempts
