@@ -2,4 +2,4 @@
 
 **2014-10-16**
 
-myself in confounding attempts to explain the mystery.
+myself in confounding attempts to explain the mystery. Nay,
