@@ -2,4 +2,4 @@
 
 **2014-10-17**
 
-seeing Queequeg’s pagan
+seeing Queequeg’s pagan arm
