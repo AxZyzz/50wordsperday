@@ -2,4 +2,4 @@
 
 **2014-10-17**
 
-seeing Queequeg’s pagan arm thrown
+seeing Queequeg’s pagan arm thrown round
