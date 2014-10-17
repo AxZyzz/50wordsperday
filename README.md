@@ -2,4 +2,4 @@
 
 **2014-10-17**
 
-seeing Queequeg’s pagan arm thrown round me. But at length all the past night’s events
+seeing Queequeg’s pagan arm thrown round me. But at length all the past night’s events soberly
