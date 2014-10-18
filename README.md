@@ -2,4 +2,4 @@
 
 **2014-10-18**
 
-hugged me tightly,
+hugged me tightly, as
