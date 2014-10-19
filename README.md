@@ -2,4 +2,4 @@
 
 **2014-10-19**
 
-the tomahawk sleeping by the savage’s side, as if it were a hatchet-faced
+the tomahawk sleeping by the savage’s side, as if it were a hatchet-faced baby.
