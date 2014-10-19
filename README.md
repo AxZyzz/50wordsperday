@@ -2,4 +2,4 @@
 
 **2014-10-19**
 
-the tomahawk sleeping by the savage’s side, as
+the tomahawk sleeping by the savage’s side, as if
