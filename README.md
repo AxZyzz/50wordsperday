@@ -2,4 +2,4 @@
 
 **2014-10-20**
 
-and loud and incessant expostulations upon the unbecomingness of his hugging a
+and loud and incessant expostulations upon the unbecomingness of his hugging a fellow
