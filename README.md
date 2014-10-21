@@ -2,4 +2,4 @@
 
 **2014-10-21**
 
-stiff as a
+stiff as a pike-staff,
