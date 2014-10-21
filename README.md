@@ -2,4 +2,4 @@
 
 **2014-10-21**
 
-stiff as a pike-staff, looking at me, and rubbing his eyes as if he did
+stiff as a pike-staff, looking at me, and rubbing his eyes as if he did not
