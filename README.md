@@ -2,4 +2,4 @@
 
 **2014-10-22**
 
-bent upon narrowly observing so
+bent upon narrowly observing so curious
