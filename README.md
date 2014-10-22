@@ -2,4 +2,4 @@
 
 **2014-10-22**
 
-bent upon
+bent upon narrowly
