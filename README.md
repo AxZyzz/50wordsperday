@@ -2,4 +2,4 @@
 
 **2014-10-22**
 
-bent upon narrowly observing so curious a creature. When, at last,
+bent upon narrowly observing so curious a creature. When, at last, his
