@@ -2,4 +2,4 @@
 
 **2014-10-22**
 
-bent upon narrowly observing so curious a creature. When, at last, his mind seemed made up touching the character of his bedfellow,
+bent upon narrowly observing so curious a creature. When, at last, his mind seemed made up touching the character of his bedfellow, and
