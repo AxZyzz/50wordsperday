@@ -2,4 +2,4 @@
 
 **2014-10-23**
 
-it pleased
+it pleased me,
