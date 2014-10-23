@@ -2,4 +2,4 @@
 
 **2014-10-23**
 
-it pleased me, he would dress first and then leave me to dress
+it pleased me, he would dress first and then leave me to dress afterwards,
