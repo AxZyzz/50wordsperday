@@ -2,4 +2,4 @@
 
 **2014-10-25**
 
-of my breeding. Nevertheless, a man like Queequeg you don’t see every day, he and his ways were well worth unusual regarding. He commenced dressing at top by donning his beaver
+of my breeding. Nevertheless, a man like Queequeg you don’t see every day, he and his ways were well worth unusual regarding. He commenced dressing at top by donning his beaver hat,
