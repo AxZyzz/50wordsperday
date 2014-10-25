@@ -2,4 +2,4 @@
 
 **2014-10-25**
 
-of my breeding. Nevertheless, a man like Queequeg you don’t see every day,
+of my breeding. Nevertheless, a man like Queequeg you don’t see every day, he
