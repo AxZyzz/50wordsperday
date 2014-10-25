@@ -2,4 +2,4 @@
 
 **2014-10-25**
 
-of my breeding. Nevertheless, a man
+of my breeding. Nevertheless, a man like
