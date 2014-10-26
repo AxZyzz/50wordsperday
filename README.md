@@ -2,4 +2,4 @@
 
 **2014-10-26**
 
-the heavens he did it for, I cannot tell, but his next movement was to crush
+the heavens he did it for, I cannot tell, but his next movement was to crush himself—boots
