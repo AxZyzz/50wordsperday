@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-10-25**
+**2014-10-26**
 
-of my breeding. Nevertheless, a man like Queequeg you don’t see every day, he and his ways were well worth unusual regarding. He commenced dressing at top by donning his beaver hat, a very tall one, by the by, and then—still minus his trowsers—he hunted up his boots. What under
+the
