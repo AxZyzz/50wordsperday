@@ -2,4 +2,4 @@
 
 **2014-10-27**
 
-of, is any man required to be private when putting on his boots. But Queequeg, do you see, was a creature in the
+of, is any man required to be private when putting on his boots. But Queequeg, do you see, was a creature in the transition
