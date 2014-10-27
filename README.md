@@ -2,4 +2,4 @@
 
 **2014-10-27**
 
-of, is any man required to be private when putting on
+of, is any man required to be private when putting on his
