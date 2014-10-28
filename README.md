@@ -2,4 +2,4 @@
 
 **2014-10-28**
 
-was an undergraduate. If he had not been a small degree civilized, he
+was an undergraduate. If he had not been a small degree civilized, he very
