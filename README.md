@@ -2,4 +2,4 @@
 
 **2014-10-28**
 
-was an undergraduate. If he
+was an undergraduate. If he had
