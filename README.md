@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-10-28**
+**2014-10-29**
 
-was an undergraduate. If he had not been a small degree civilized, he very probably would not have troubled himself with boots at all; but then, if he had not been still a savage, he never would have dreamt of getting under the bed to put them on. At last,
+he
