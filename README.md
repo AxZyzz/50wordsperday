@@ -2,4 +2,4 @@
 
 **2014-10-29**
 
-he emerged with his hat very
+he emerged with his hat very much
