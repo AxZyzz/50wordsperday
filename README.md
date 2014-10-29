@@ -2,4 +2,4 @@
 
 **2014-10-29**
 
-he emerged
+he emerged with
