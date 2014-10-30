@@ -2,4 +2,4 @@
 
 **2014-10-30**
 
-off of a bitter cold morning. Seeing, now, that there
+off of a bitter cold morning. Seeing, now, that there were
