@@ -2,4 +2,4 @@
 
 **2014-10-30**
 
-off of a bitter cold morning. Seeing, now, that there were no curtains to the window, and that the street
+off of a bitter cold morning. Seeing, now, that there were no curtains to the window, and that the street being
