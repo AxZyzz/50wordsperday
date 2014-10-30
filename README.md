@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-10-29**
+**2014-10-30**
 
-he emerged with his hat very much dented and crushed down over his eyes, and began creaking and limping about the room, as if, not being much accustomed to boots, his pair of damp, wrinkled cowhide ones—probably not made to order either—rather pinched and tormented him at the first go
+off
