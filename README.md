@@ -2,4 +2,4 @@
 
 **2014-10-31**
 
-his hat and boots on; I begged him
+his hat and boots on; I begged him as
