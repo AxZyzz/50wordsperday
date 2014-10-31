@@ -2,4 +2,4 @@
 
 **2014-10-31**
 
-his hat
+his hat and
