@@ -2,4 +2,4 @@
 
 **2014-10-31**
 
-his hat and boots on; I begged him as well as I could, to
+his hat and boots on; I begged him as well as I could, to accelerate
