@@ -2,4 +2,4 @@
 
 **2014-11-01**
 
-but Queequeg, to my amazement, contented
+but Queequeg, to my amazement, contented himself
