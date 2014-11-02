@@ -2,4 +2,4 @@
 
 **2014-11-02**
 
-he kept his
+he kept his razor,
