@@ -2,4 +2,4 @@
 
 **2014-11-02**
 
-he kept his razor, when lo and
+he kept his razor, when lo and behold,
