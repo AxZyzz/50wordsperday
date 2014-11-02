@@ -2,4 +2,4 @@
 
 **2014-11-02**
 
-he kept his razor, when lo and behold, he takes the harpoon from the bed corner, slips out the long wooden stock,
+he kept his razor, when lo and behold, he takes the harpoon from the bed corner, slips out the long wooden stock, unsheathes
