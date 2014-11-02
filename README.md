@@ -2,4 +2,4 @@
 
 **2014-11-02**
 
-he kept his razor, when lo and behold, he takes the harpoon from
+he kept his razor, when lo and behold, he takes the harpoon from the
