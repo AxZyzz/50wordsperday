@@ -2,4 +2,4 @@
 
 **2014-11-02**
 
-he kept
+he kept his
