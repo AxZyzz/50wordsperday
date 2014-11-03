@@ -2,4 +2,4 @@
 
 **2014-11-03**
 
-of his cheeks. Thinks I, Queequeg, this
+of his cheeks. Thinks I, Queequeg, this is
