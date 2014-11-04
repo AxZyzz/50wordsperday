@@ -2,4 +2,4 @@
 
 **2014-11-04**
 
-The rest of his toilet
+The rest of his toilet was
