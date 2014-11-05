@@ -2,4 +2,4 @@
 
 **2014-11-05**
 
-I cherished no malice towards
+I cherished no malice towards him,
