@@ -2,4 +2,4 @@
 
 **2014-11-05**
 
-I cherished no malice towards him, though he had been
+I cherished no malice towards him, though he had been skylarking
