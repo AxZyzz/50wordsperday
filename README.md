@@ -2,4 +2,4 @@
 
 **2014-11-06**
 
-proper person, afford stuff for a good joke to anybody, let him not
+proper person, afford stuff for a good joke to anybody, let him not be
