@@ -2,4 +2,4 @@
 
 **2014-11-06**
 
-proper person, afford stuff for
+proper person, afford stuff for a
