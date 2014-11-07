@@ -2,4 +2,4 @@
 
 **2014-11-07**
 
-think for. The bar-room was now full of the boarders
+think for. The bar-room was now full of the boarders who
