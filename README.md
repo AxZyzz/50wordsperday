@@ -2,4 +2,4 @@
 
 **2014-11-07**
 
-think for. The bar-room was now full
+think for. The bar-room was now full of
