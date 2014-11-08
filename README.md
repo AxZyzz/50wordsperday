@@ -2,4 +2,4 @@
 
 **2014-11-08**
 
-sea blacksmiths, and harpooneers, and ship keepers; a brown and
+sea blacksmiths, and harpooneers, and ship keepers; a brown and brawny
