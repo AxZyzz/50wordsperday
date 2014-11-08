@@ -2,4 +2,4 @@
 
 **2014-11-08**
 
-sea blacksmiths,
+sea blacksmiths, and
