@@ -2,4 +2,4 @@
 
 **2014-11-08**
 
-sea blacksmiths, and
+sea blacksmiths, and harpooneers,
