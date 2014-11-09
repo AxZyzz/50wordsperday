@@ -2,4 +2,4 @@
 
 **2014-11-09**
 
-and would seem to smell almost as musky; he cannot have been three days landed from his Indian
+and would seem to smell almost as musky; he cannot have been three days landed from his Indian voyage.
