@@ -2,4 +2,4 @@
 
 **2014-11-10**
 
-but slightly
+but slightly bleached
