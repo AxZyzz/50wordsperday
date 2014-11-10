@@ -2,4 +2,4 @@
 
 **2014-11-10**
 
-but slightly bleached
+but slightly bleached withal;
