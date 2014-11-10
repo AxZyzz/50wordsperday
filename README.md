@@ -2,4 +2,4 @@
 
 **2014-11-10**
 
-but slightly bleached withal; _he_ doubtless has tarried whole weeks
+but slightly bleached withal; _he_ doubtless has tarried whole weeks ashore.
