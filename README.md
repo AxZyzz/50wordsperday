@@ -2,4 +2,4 @@
 
 **2014-11-10**
 
-but slightly bleached withal; _he_ doubtless has tarried whole weeks ashore. But who could show a cheek like
+but slightly bleached withal; _he_ doubtless has tarried whole weeks ashore. But who could show a cheek like Queequeg?
