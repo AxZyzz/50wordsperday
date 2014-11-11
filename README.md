@@ -2,4 +2,4 @@
 
 **2014-11-11**
 
-door, and in we went to
+door, and in we went to breakfast.
