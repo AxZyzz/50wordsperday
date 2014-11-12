@@ -2,4 +2,4 @@
 
 **2014-11-12**
 
-in the parlor. But perhaps the mere crossing of Siberia in a sledge drawn by
+in the parlor. But perhaps the mere crossing of Siberia in a sledge drawn by dogs
