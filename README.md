@@ -2,4 +2,4 @@
 
 **2014-11-12**
 
-in the parlor. But perhaps the
+in the parlor. But perhaps the mere
