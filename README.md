@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-11-12**
+**2014-11-13**
 
-in the parlor. But perhaps the mere crossing of Siberia in a sledge drawn by dogs as Ledyard did, or the taking a long solitary walk on an empty stomach, in the negro heart of Africa, which was the sum of poor Mungo’s performances—this kind of travel, I say, may
+not
