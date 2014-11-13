@@ -2,4 +2,4 @@
 
 **2014-11-13**
 
-not be the very best mode of
+not be the very best mode of attaining
