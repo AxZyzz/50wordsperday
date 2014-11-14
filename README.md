@@ -2,4 +2,4 @@
 
 **2014-11-14**
 
-some good stories about
+some good stories about whaling;
