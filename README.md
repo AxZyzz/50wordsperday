@@ -2,4 +2,4 @@
 
 **2014-11-14**
 
-some good stories about whaling; to my no small surprise, nearly every man
+some good stories about whaling; to my no small surprise, nearly every man maintained
