@@ -2,4 +2,4 @@
 
 **2014-11-15**
 
-duelled them dead without winking; and yet, here they sat at a social breakfast table—all of the same calling,
+duelled them dead without winking; and yet, here they sat at a social breakfast table—all of the same calling, all
