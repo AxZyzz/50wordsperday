@@ -2,4 +2,4 @@
 
 **2014-11-15**
 
-duelled them dead
+duelled them dead without
