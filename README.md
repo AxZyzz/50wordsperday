@@ -2,4 +2,4 @@
 
 **2014-11-15**
 
-duelled them dead without
+duelled them dead without winking;
