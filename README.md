@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-11-14**
+**2014-11-15**
 
-some good stories about whaling; to my no small surprise, nearly every man maintained a profound silence. And not only that, but they looked embarrassed. Yes, here were a set of sea-dogs, many of whom without the slightest bashfulness had boarded great whales on the high seas—entire strangers to them—and
+duelled
