@@ -2,4 +2,4 @@
 
 **2014-11-15**
 
-duelled
+duelled them
