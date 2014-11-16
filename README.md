@@ -2,4 +2,4 @@
 
 **2014-11-16**
 
-bears, these timid warrior
+bears, these timid warrior whalemen!
