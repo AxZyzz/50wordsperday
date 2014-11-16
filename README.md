@@ -2,4 +2,4 @@
 
 **2014-11-16**
 
-bears, these timid warrior whalemen! But as for Queequeg—why, Queequeg sat there among them—at the head of
+bears, these timid warrior whalemen! But as for Queequeg—why, Queequeg sat there among them—at the head of the
