@@ -2,4 +2,4 @@
 
 **2014-11-17**
 
-into breakfast with him, and using it there without ceremony;
+into breakfast with him, and using it there without ceremony; reaching
