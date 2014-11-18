@@ -2,4 +2,4 @@
 
 **2014-11-18**
 
-coolly is to do it genteelly. We will not speak of all Queequeg’s peculiarities here; how he eschewed coffee and hot
+coolly is to do it genteelly. We will not speak of all Queequeg’s peculiarities here; how he eschewed coffee and hot rolls,
