@@ -2,4 +2,4 @@
 
 **2014-11-18**
 
-coolly is to do it genteelly. We will not
+coolly is to do it genteelly. We will not speak
