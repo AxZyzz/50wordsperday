@@ -2,4 +2,4 @@
 
 **2014-11-19**
 
-was sitting there quietly digesting and smoking with his inseparable hat on, when I sallied out
+was sitting there quietly digesting and smoking with his inseparable hat on, when I sallied out for
