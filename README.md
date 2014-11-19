@@ -2,4 +2,4 @@
 
 **2014-11-19**
 
-was sitting
+was sitting there
