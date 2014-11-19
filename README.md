@@ -2,4 +2,4 @@
 
 **2014-11-19**
 
-was sitting there quietly digesting
+was sitting there quietly digesting and
