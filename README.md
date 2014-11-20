@@ -2,4 +2,4 @@
 
 **2014-11-20**
 
-astonishment soon departed upon taking my first daylight stroll
+astonishment soon departed upon taking my first daylight stroll through
