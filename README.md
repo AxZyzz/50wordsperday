@@ -2,4 +2,4 @@
 
 **2014-11-20**
 
-astonishment soon
+astonishment soon departed
