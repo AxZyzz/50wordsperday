@@ -2,4 +2,4 @@
 
 **2014-11-20**
 
-astonishment soon departed upon taking my first
+astonishment soon departed upon taking my first daylight
