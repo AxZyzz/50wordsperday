@@ -2,4 +2,4 @@
 
 **2014-11-20**
 
-astonishment soon departed upon
+astonishment soon departed upon taking
