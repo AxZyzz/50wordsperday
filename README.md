@@ -2,4 +2,4 @@
 
 **2014-11-22**
 
-savages outright; many of
+savages outright; many of whom
