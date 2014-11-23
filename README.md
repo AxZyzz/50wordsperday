@@ -2,4 +2,4 @@
 
 **2014-11-23**
 
-comical. There weekly arrive in this town scores of green Vermonters and New Hampshire men, all athirst for gain and glory in
+comical. There weekly arrive in this town scores of green Vermonters and New Hampshire men, all athirst for gain and glory in the
