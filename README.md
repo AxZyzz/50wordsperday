@@ -2,4 +2,4 @@
 
 **2014-11-23**
 
-comical. There
+comical. There weekly
