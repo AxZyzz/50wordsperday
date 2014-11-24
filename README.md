@@ -2,4 +2,4 @@
 
 **2014-11-24**
 
-green as
+green as the
