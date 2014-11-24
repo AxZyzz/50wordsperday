@@ -2,4 +2,4 @@
 
 **2014-11-24**
 
-green as the Green Mountains whence they
+green as the Green Mountains whence they came.
