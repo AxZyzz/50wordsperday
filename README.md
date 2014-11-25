@@ -2,4 +2,4 @@
 
 **2014-11-25**
 
-bombazine cloak. No town-bred dandy will
+bombazine cloak. No town-bred dandy will compare
