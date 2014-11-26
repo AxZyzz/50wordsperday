@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-11-25**
+**2014-11-26**
 
-bombazine cloak. No town-bred dandy will compare with a country-bred one—I mean a downright bumpkin dandy—a fellow that, in the dog-days, will mow his two acres in buckskin gloves for fear of tanning his hands. Now when a country dandy like this takes it into his head to make a
+distinguished
