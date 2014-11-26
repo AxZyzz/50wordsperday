@@ -2,4 +2,4 @@
 
 **2014-11-26**
 
-distinguished reputation, and joins the great whale-fishery, you should see the comical things he does upon reaching the
+distinguished reputation, and joins the great whale-fishery, you should see the comical things he does upon reaching the seaport.
