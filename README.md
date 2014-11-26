@@ -2,4 +2,4 @@
 
 **2014-11-26**
 
-distinguished reputation, and joins the great
+distinguished reputation, and joins the great whale-fishery,
