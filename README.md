@@ -2,4 +2,4 @@
 
 **2014-11-27**
 
-art driven, straps, buttons, and all, down
+art driven, straps, buttons, and all, down the
