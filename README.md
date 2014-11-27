@@ -2,4 +2,4 @@
 
 **2014-11-27**
 
-art driven,
+art driven, straps,
