@@ -2,4 +2,4 @@
 
 **2014-11-27**
 
-art driven, straps, buttons, and all, down the
+art driven, straps, buttons, and all, down the throat
