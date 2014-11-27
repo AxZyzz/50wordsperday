@@ -2,4 +2,4 @@
 
 **2014-11-27**
 
-art driven, straps, buttons, and all, down the throat of the tempest. But
+art driven, straps, buttons, and all, down the throat of the tempest. But think
