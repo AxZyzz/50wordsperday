@@ -2,4 +2,4 @@
 
 **2014-11-28**
 
-would this day perhaps have been in as howling condition as the coast of Labrador. As it is, parts of
+would this day perhaps have been in as howling condition as the coast of Labrador. As it is, parts of her
