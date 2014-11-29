@@ -2,4 +2,4 @@
 
 **2014-11-29**
 
-land of oil, true enough: but
+land of oil, true enough: but not
