@@ -2,4 +2,4 @@
 
 **2014-11-29**
 
-land of oil, true enough: but not like Canaan; a land, also, of corn and wine. The streets
+land of oil, true enough: but not like Canaan; a land, also, of corn and wine. The streets do
