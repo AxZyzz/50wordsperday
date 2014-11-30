@@ -2,4 +2,4 @@
 
 **2014-11-30**
 
-and gardens more opulent, than in New Bedford. Whence came they? how planted upon this once scraggy scoria of a country? Go
+and gardens more opulent, than in New Bedford. Whence came they? how planted upon this once scraggy scoria of a country? Go and
