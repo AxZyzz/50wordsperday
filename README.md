@@ -2,4 +2,4 @@
 
 **2014-11-30**
 
-and gardens more opulent,
+and gardens more opulent, than
