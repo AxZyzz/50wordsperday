@@ -2,4 +2,4 @@
 
 **2014-12-01**
 
-Atlantic, Pacific,
+Atlantic, Pacific, and
