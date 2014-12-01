@@ -2,4 +2,4 @@
 
 **2014-12-01**
 
-Atlantic, Pacific, and Indian oceans. One and all, they were harpooned and dragged
+Atlantic, Pacific, and Indian oceans. One and all, they were harpooned and dragged up
