@@ -2,4 +2,4 @@
 
 **2014-12-02**
 
-porpoises a-piece. You must go to New Bedford to see a brilliant wedding; for, they say, they
+porpoises a-piece. You must go to New Bedford to see a brilliant wedding; for, they say, they have
