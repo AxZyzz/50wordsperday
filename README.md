@@ -2,4 +2,4 @@
 
 **2014-12-03**
 
-and gold.
+and gold. And
