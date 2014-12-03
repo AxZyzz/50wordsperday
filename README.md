@@ -2,4 +2,4 @@
 
 **2014-12-03**
 
-and gold. And in
+and gold. And in August,
