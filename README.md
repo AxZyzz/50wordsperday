@@ -2,4 +2,4 @@
 
 **2014-12-03**
 
-and gold. And in August, high
+and gold. And in August, high in
