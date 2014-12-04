@@ -2,4 +2,4 @@
 
 **2014-12-04**
 
-creation’s final
+creation’s final day.
