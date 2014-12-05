@@ -2,4 +2,4 @@
 
 **2014-12-05**
 
-tell me the young girls breathe such musk, their sailor sweethearts smell
+tell me the young girls breathe such musk, their sailor sweethearts smell them
