@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-12-04**
+**2014-12-05**
 
-creation’s final day. And the women of New Bedford, they bloom like their own red roses. But roses only bloom in summer; whereas the fine carnation of their cheeks is perennial as sunlight in the seventh heavens. Elsewhere match that bloom of theirs, ye cannot, save in Salem, where they
+tell
