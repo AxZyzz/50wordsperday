@@ -2,4 +2,4 @@
 
 **2014-12-06**
 
-shortly bound for the Indian Ocean
+shortly bound for the Indian Ocean or
