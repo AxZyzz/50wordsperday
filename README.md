@@ -2,4 +2,4 @@
 
 **2014-12-06**
 
-shortly bound for the Indian Ocean or Pacific, who fail to make a Sunday visit to the
+shortly bound for the Indian Ocean or Pacific, who fail to make a Sunday visit to the spot.
