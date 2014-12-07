@@ -2,4 +2,4 @@
 
 **2014-12-07**
 
-and mist. Wrapping myself in my shaggy jacket of the cloth called bearskin,
+and mist. Wrapping myself in my shaggy jacket of the cloth called bearskin, I
