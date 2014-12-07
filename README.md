@@ -2,4 +2,4 @@
 
 **2014-12-07**
 
-and mist. Wrapping myself in my shaggy jacket of the cloth called bearskin, I fought my way against the stubborn
+and mist. Wrapping myself in my shaggy jacket of the cloth called bearskin, I fought my way against the stubborn storm.
