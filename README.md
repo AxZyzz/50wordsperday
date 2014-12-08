@@ -2,4 +2,4 @@
 
 **2014-12-08**
 
-silent worshipper seemed
+silent worshipper seemed purposely
