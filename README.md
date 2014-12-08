@@ -2,4 +2,4 @@
 
 **2014-12-08**
 
-silent worshipper seemed purposely sitting apart from the
+silent worshipper seemed purposely sitting apart from the other,
