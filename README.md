@@ -2,4 +2,4 @@
 
 **2014-12-08**
 
-silent worshipper seemed purposely sitting apart from the other, as if each silent grief
+silent worshipper seemed purposely sitting apart from the other, as if each silent grief were
