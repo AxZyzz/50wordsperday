@@ -2,4 +2,4 @@
 
 **2014-12-09**
 
-pulpit. Three of
+pulpit. Three of them
