@@ -2,4 +2,4 @@
 
 **2014-12-09**
 
-pulpit. Three of them ran something like the following, but I
+pulpit. Three of them ran something like the following, but I do
