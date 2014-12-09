@@ -2,4 +2,4 @@
 
 **2014-12-09**
 
-pulpit. Three of them ran something like the following, but I do not pretend to quote:— SACRED TO THE MEMORY OF JOHN
+pulpit. Three of them ran something like the following, but I do not pretend to quote:— SACRED TO THE MEMORY OF JOHN TALBOT,
