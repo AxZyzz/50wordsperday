@@ -2,4 +2,4 @@
 
 **2014-12-11**
 
-MARBLE Is here placed by their surviving SHIPMATES. SACRED TO THE MEMORY OF The late CAPTAIN
+MARBLE Is here placed by their surviving SHIPMATES. SACRED TO THE MEMORY OF The late CAPTAIN EZEKIEL
