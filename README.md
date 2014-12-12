@@ -2,4 +2,4 @@
 
 **2014-12-12**
 
-off the sleet from my ice-glazed hat
+off the sleet from my ice-glazed hat and
