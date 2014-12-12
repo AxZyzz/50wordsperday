@@ -2,4 +2,4 @@
 
 **2014-12-12**
 
-off the sleet from my ice-glazed hat and jacket, I seated myself near the door, and
+off the sleet from my ice-glazed hat and jacket, I seated myself near the door, and turning
