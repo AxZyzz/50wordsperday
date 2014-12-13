@@ -2,4 +2,4 @@
 
 **2014-12-13**
 
-who seemed to notice my entrance; because he was the only one who
+who seemed to notice my entrance; because he was the only one who could
