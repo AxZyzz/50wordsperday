@@ -2,4 +2,4 @@
 
 **2014-12-13**
 
-who seemed to notice my entrance;
+who seemed to notice my entrance; because
