@@ -2,4 +2,4 @@
 
 **2014-12-13**
 
-who seemed to
+who seemed to notice
