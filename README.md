@@ -2,4 +2,4 @@
 
 **2014-12-14**
 
-are the unrecorded accidents in the fishery, and so plainly did several women present wear the countenance if not the trappings of
+are the unrecorded accidents in the fishery, and so plainly did several women present wear the countenance if not the trappings of some
