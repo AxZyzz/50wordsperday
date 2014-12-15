@@ -2,4 +2,4 @@
 
 **2014-12-15**
 
-wounds to bleed afresh. Oh! ye whose dead lie buried beneath the
+wounds to bleed afresh. Oh! ye whose dead lie buried beneath the green
