@@ -2,4 +2,4 @@
 
 **2014-12-15**
 
-wounds to bleed afresh. Oh! ye whose dead lie buried beneath the green grass; who standing among flowers can
+wounds to bleed afresh. Oh! ye whose dead lie buried beneath the green grass; who standing among flowers can say—here,
