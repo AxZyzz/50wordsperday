@@ -2,4 +2,4 @@
 
 **2014-12-15**
 
-wounds to bleed afresh. Oh! ye whose dead
+wounds to bleed afresh. Oh! ye whose dead lie
