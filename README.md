@@ -2,4 +2,4 @@
 
 **2014-12-16**
 
-immovable inscriptions! What deadly voids and unbidden infidelities in the lines that
+immovable inscriptions! What deadly voids and unbidden infidelities in the lines that seem
