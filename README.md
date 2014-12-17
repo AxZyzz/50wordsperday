@@ -2,4 +2,4 @@
 
 **2014-12-17**
 
-the dead of mankind are included; why it is that a universal proverb says of them, that
+the dead of mankind are included; why it is that a universal proverb says of them, that they
