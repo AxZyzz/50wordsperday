@@ -2,4 +2,4 @@
 
 **2014-12-17**
 
-the dead
+the dead of
