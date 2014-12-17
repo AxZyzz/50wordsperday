@@ -2,4 +2,4 @@
 
 **2014-12-17**
 
-the dead of mankind are included;
+the dead of mankind are included; why
