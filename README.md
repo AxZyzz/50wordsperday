@@ -2,4 +2,4 @@
 
 **2014-12-18**
 
-word, and yet do not thus entitle him, if he but embarks for the remotest Indies of this living earth; why
+word, and yet do not thus entitle him, if he but embarks for the remotest Indies of this living earth; why the
