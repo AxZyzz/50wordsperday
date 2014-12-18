@@ -2,4 +2,4 @@
 
 **2014-12-18**
 
-word, and yet
+word, and yet do
