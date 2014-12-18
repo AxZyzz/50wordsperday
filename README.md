@@ -2,4 +2,4 @@
 
 **2014-12-18**
 
-word, and yet do not thus entitle him, if
+word, and yet do not thus entitle him, if he
