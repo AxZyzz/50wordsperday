@@ -2,4 +2,4 @@
 
 **2014-12-19**
 
-is that we still refuse to be comforted
+is that we still refuse to be comforted for
