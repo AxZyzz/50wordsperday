@@ -2,4 +2,4 @@
 
 **2014-12-19**
 
-is that we still refuse to be comforted for those who we nevertheless maintain are dwelling in unspeakable bliss; why
+is that we still refuse to be comforted for those who we nevertheless maintain are dwelling in unspeakable bliss; why all
