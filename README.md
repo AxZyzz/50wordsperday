@@ -2,4 +2,4 @@
 
 **2014-12-20**
 
-without their meanings. But Faith, like a jackal, feeds among the tombs, and even
+without their meanings. But Faith, like a jackal, feeds among the tombs, and even from
