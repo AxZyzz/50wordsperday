@@ -2,4 +2,4 @@
 
 **2014-12-21**
 
-of that darkened, doleful day read the fate
+of that darkened, doleful day read the fate of
