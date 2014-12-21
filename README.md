@@ -2,4 +2,4 @@
 
 **2014-12-21**
 
-of that darkened, doleful
+of that darkened, doleful day
