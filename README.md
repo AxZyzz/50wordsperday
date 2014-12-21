@@ -2,4 +2,4 @@
 
 **2014-12-21**
 
-of that darkened, doleful day read the fate of the whalemen who had gone before me.
+of that darkened, doleful day read the fate of the whalemen who had gone before me. Yes,
