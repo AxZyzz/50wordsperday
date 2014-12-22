@@ -2,4 +2,4 @@
 
 **2014-12-22**
 
-Yes, there is death in this business of whaling—a speechlessly quick chaotic bundling of a man into
+Yes, there is death in this business of whaling—a speechlessly quick chaotic bundling of a man into Eternity.
