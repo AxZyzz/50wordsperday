@@ -2,4 +2,4 @@
 
 **2014-12-22**
 
-Yes, there is death in this business of
+Yes, there is death in this business of whaling—a
