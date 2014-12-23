@@ -2,4 +2,4 @@
 
 **2014-12-23**
 
-at things spiritual,
+at things spiritual, we
