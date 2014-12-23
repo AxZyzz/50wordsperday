@@ -2,4 +2,4 @@
 
 **2014-12-23**
 
-at things spiritual, we are too much like oysters observing the sun through
+at things spiritual, we are too much like oysters observing the sun through the
