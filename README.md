@@ -2,4 +2,4 @@
 
 **2014-12-23**
 
-at things spiritual, we are too much
+at things spiritual, we are too much like
