@@ -2,4 +2,4 @@
 
 **2014-12-24**
 
-And therefore three cheers for Nantucket; and
+And therefore three cheers for Nantucket; and come
