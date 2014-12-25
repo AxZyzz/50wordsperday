@@ -2,4 +2,4 @@
 
 **2014-12-25**
 
-back upon admitting him, a quick
+back upon admitting him, a quick regardful
