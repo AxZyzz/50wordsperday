@@ -2,4 +2,4 @@
 
 **2014-12-25**
 
-back upon admitting
+back upon admitting him,
