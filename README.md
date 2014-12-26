@@ -2,4 +2,4 @@
 
 **2014-12-26**
 
-a harpooneer in his youth, but for many years past had dedicated his life to the
+a harpooneer in his youth, but for many years past had dedicated his life to the ministry.
