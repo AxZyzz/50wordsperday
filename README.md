@@ -2,4 +2,4 @@
 
 **2014-12-26**
 
-a harpooneer in his youth,
+a harpooneer in his youth, but
