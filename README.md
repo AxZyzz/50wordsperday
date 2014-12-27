@@ -2,4 +2,4 @@
 
 **2014-12-27**
 
-among all
+among all the
