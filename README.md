@@ -2,4 +2,4 @@
 
 **2014-12-27**
 
-among all the fissures of his wrinkles, there shone certain mild
+among all the fissures of his wrinkles, there shone certain mild gleams
