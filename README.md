@@ -2,4 +2,4 @@
 
 **2014-12-28**
 
-peculiarities
+peculiarities about
