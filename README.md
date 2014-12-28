@@ -2,4 +2,4 @@
 
 **2014-12-28**
 
-peculiarities about him, imputable to that adventurous maritime life he had led. When
+peculiarities about him, imputable to that adventurous maritime life he had led. When he
