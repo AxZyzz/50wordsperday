@@ -2,4 +2,4 @@
 
 **2014-12-29**
 
-to the floor with the weight of the water it had absorbed. However, hat
+to the floor with the weight of the water it had absorbed. However, hat and
