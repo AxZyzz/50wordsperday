@@ -2,4 +2,4 @@
 
 **2014-12-30**
 
-it was a very lofty one, and since a regular stairs to such a height would, by its long angle with the floor, seriously contract the already small area
+it was a very lofty one, and since a regular stairs to such a height would, by its long angle with the floor, seriously contract the already small area of
