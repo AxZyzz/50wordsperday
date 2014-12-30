@@ -2,4 +2,4 @@
 
 **2014-12-30**
 
-it was a very lofty one, and since a regular stairs to such a height would, by its long
+it was a very lofty one, and since a regular stairs to such a height would, by its long angle
