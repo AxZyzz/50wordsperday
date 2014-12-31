@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2014-12-30**
+**2014-12-31**
 
-it was a very lofty one, and since a regular stairs to such a height would, by its long angle with the floor, seriously contract the already small area of the chapel, the architect, it seemed, had acted upon the hint of Father Mapple, and finished the pulpit without a
+stairs,
