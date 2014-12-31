@@ -2,4 +2,4 @@
 
 **2014-12-31**
 
-stairs, substituting a perpendicular side ladder,
+stairs, substituting a perpendicular side ladder, like
