@@ -2,4 +2,4 @@
 
 **2015-01-01**
 
-the whole contrivance,
+the whole contrivance, considering
