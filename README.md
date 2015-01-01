@@ -2,4 +2,4 @@
 
 **2015-01-01**
 
-the whole contrivance, considering what manner of chapel it was, seemed by
+the whole contrivance, considering what manner of chapel it was, seemed by no
