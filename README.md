@@ -2,4 +2,4 @@
 
 **2015-01-02**
 
-but still reverential
+but still reverential dexterity,
