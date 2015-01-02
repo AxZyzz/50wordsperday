@@ -2,4 +2,4 @@
 
 **2015-01-02**
 
-but still reverential dexterity, hand over hand, mounted the steps as if ascending the
+but still reverential dexterity, hand over hand, mounted the steps as if ascending the main-top
