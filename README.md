@@ -2,4 +2,4 @@
 
 **2015-01-03**
 
-a joint. At my first glimpse of the
+a joint. At my first glimpse of the pulpit,
