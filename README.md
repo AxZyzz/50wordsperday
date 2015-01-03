@@ -2,4 +2,4 @@
 
 **2015-01-03**
 
-a joint. At my first glimpse of the pulpit, it had
+a joint. At my first glimpse of the pulpit, it had not
