@@ -2,4 +2,4 @@
 
 **2015-01-03**
 
-a joint. At my first glimpse of the pulpit, it had not escaped me that however convenient for a ship,
+a joint. At my first glimpse of the pulpit, it had not escaped me that however convenient for a ship, these
