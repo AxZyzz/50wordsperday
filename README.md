@@ -2,4 +2,4 @@
 
 **2015-01-04**
 
-drag up the ladder step by step, till the whole was deposited within, leaving him impregnable in his
+drag up the ladder step by step, till the whole was deposited within, leaving him impregnable in his little
