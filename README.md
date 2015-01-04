@@ -2,4 +2,4 @@
 
 **2015-01-04**
 
-drag up the ladder step by step, till the whole was deposited
+drag up the ladder step by step, till the whole was deposited within,
