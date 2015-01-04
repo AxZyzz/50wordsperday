@@ -2,4 +2,4 @@
 
 **2015-01-04**
 
-drag up the ladder step by
+drag up the ladder step by step,
