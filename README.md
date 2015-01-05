@@ -2,4 +2,4 @@
 
 **2015-01-05**
 
-notoriety by any mere tricks of the stage. No, thought I, there must be some sober reason for this thing; furthermore, it
+notoriety by any mere tricks of the stage. No, thought I, there must be some sober reason for this thing; furthermore, it must
