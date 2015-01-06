@@ -2,4 +2,4 @@
 
 **2015-01-06**
 
-and connexions? Yes, for replenished with the meat and wine of the word, to the faithful man
+and connexions? Yes, for replenished with the meat and wine of the word, to the faithful man of
