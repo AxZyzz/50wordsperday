@@ -2,4 +2,4 @@
 
 **2015-01-06**
 
-and connexions? Yes, for replenished with
+and connexions? Yes, for replenished with the
