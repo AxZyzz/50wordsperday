@@ -2,4 +2,4 @@
 
 **2015-01-07**
 
-place, borrowed from
+place, borrowed from the
