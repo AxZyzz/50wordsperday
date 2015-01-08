@@ -2,4 +2,4 @@
 
 **2015-01-08**
 
-above the flying scud and dark-rolling clouds, there floated a little isle of sunlight, from which
+above the flying scud and dark-rolling clouds, there floated a little isle of sunlight, from which beamed
