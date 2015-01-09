@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-01-08**
+**2015-01-09**
 
-above the flying scud and dark-rolling clouds, there floated a little isle of sunlight, from which beamed forth an angel’s face; and this bright face shed a distinct spot of radiance upon the ship’s tossed deck, something like that silver plate now inserted into the Victory’s plank where Nelson fell.
+“Ah,
