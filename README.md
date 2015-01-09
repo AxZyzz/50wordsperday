@@ -2,4 +2,4 @@
 
 **2015-01-09**
 
-“Ah, noble ship,” the angel
+“Ah, noble ship,” the angel seemed
