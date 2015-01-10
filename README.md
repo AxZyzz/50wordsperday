@@ -2,4 +2,4 @@
 
 **2015-01-10**
 
-achieved the ladder and the picture. Its panelled front
+achieved the ladder and the picture. Its panelled front was
