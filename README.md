@@ -2,4 +2,4 @@
 
 **2015-01-10**
 
-achieved the ladder and the picture. Its panelled front was in the likeness of a ship’s
+achieved the ladder and the picture. Its panelled front was in the likeness of a ship’s bluff
