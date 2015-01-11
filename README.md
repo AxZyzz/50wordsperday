@@ -2,4 +2,4 @@
 
 **2015-01-11**
 
-part; all the rest comes
+part; all the rest comes in
