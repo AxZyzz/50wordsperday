@@ -2,4 +2,4 @@
 
 **2015-01-12**
 
-winds. Yes, the world’s a ship on its passage out, and not a
+winds. Yes, the world’s a ship on its passage out, and not a voyage
