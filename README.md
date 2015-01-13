@@ -2,4 +2,4 @@
 
 **2015-01-13**
 
-to starboard! Midships! midships!” There was a low rumbling of heavy sea-boots among
+to starboard! Midships! midships!” There was a low rumbling of heavy sea-boots among the
