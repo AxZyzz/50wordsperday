@@ -2,4 +2,4 @@
 
 **2015-01-13**
 
-to starboard!
+to starboard! Midships!
