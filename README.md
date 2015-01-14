@@ -2,4 +2,4 @@
 
 **2015-01-14**
 
-his chest, uplifted his closed eyes, and offered a prayer so deeply devout that he seemed kneeling and praying at the bottom of the sea. This ended, in
+his chest, uplifted his closed eyes, and offered a prayer so deeply devout that he seemed kneeling and praying at the bottom of the sea. This ended, in prolonged
