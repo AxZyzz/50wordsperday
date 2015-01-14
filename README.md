@@ -2,4 +2,4 @@
 
 **2015-01-14**
 
-his chest,
+his chest, uplifted
