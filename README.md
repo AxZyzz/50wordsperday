@@ -2,4 +2,4 @@
 
 **2015-01-14**
 
-his chest, uplifted his closed eyes, and offered a prayer so deeply devout that he
+his chest, uplifted his closed eyes, and offered a prayer so deeply devout that he seemed
