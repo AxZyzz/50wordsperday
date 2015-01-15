@@ -2,4 +2,4 @@
 
 **2015-01-15**
 
-tones he commenced reading the following hymn; but changing his manner towards the concluding stanzas, burst forth with
+tones he commenced reading the following hymn; but changing his manner towards the concluding stanzas, burst forth with a
