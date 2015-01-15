@@ -2,4 +2,4 @@
 
 **2015-01-15**
 
-tones he commenced reading the following
+tones he commenced reading the following hymn;
