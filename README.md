@@ -2,4 +2,4 @@
 
 **2015-01-17**
 
-the whale did me confine. “With speed
+the whale did me confine. “With speed he
