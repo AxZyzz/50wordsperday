@@ -2,4 +2,4 @@
 
 **2015-01-17**
 
-the whale did me confine. “With speed he flew to my relief, As on a radiant dolphin borne;
+the whale did me confine. “With speed he flew to my relief, As on a radiant dolphin borne; Awful,
