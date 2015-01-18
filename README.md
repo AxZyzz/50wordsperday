@@ -2,4 +2,4 @@
 
 **2015-01-18**
 
-the mercy and the
+the mercy and the power.”
