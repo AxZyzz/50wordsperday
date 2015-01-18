@@ -2,4 +2,4 @@
 
 **2015-01-18**
 
-the mercy and the power.” Nearly all joined in singing this hymn,
+the mercy and the power.” Nearly all joined in singing this hymn, which
