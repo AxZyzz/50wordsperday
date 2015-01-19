@@ -2,4 +2,4 @@
 
 **2015-01-19**
 
-the last verse of the first chapter of Jonah—‘And
+the last verse of the first chapter of Jonah—‘And God
