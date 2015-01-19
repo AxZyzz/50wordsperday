@@ -2,4 +2,4 @@
 
 **2015-01-19**
 
-the last verse of the first chapter of Jonah—‘And God had prepared a great fish to swallow up Jonah.’” “Shipmates, this
+the last verse of the first chapter of Jonah—‘And God had prepared a great fish to swallow up Jonah.’” “Shipmates, this book,
