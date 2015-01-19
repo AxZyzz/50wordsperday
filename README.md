@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-01-18**
+**2015-01-19**
 
-the mercy and the power.” Nearly all joined in singing this hymn, which swelled high above the howling of the storm. A brief pause ensued; the preacher slowly turned over the leaves of the Bible, and at last, folding his hand down upon the proper page, said: “Beloved shipmates, clinch
+the
