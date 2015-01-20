@@ -2,4 +2,4 @@
 
 **2015-01-20**
 
-what a pregnant lesson to us is this prophet! What a noble
+what a pregnant lesson to us is this prophet! What a noble thing
