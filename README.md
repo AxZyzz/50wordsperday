@@ -2,4 +2,4 @@
 
 **2015-01-20**
 
-what a pregnant lesson to us
+what a pregnant lesson to us is
