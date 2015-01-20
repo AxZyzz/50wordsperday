@@ -2,4 +2,4 @@
 
 **2015-01-20**
 
-what a pregnant lesson to us is this prophet! What a noble thing is that canticle in the
+what a pregnant lesson to us is this prophet! What a noble thing is that canticle in the fish’s
