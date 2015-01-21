@@ -2,4 +2,4 @@
 
 **2015-01-21**
 
-sea is about us! But _what_ is this lesson that the book of Jonah teaches? Shipmates,
+sea is about us! But _what_ is this lesson that the book of Jonah teaches? Shipmates, it
