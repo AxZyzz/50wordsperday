@@ -2,4 +2,4 @@
 
 **2015-01-22**
 
-all, because it is a story of the sin, hard-heartedness,
+all, because it is a story of the sin, hard-heartedness, suddenly
