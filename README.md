@@ -2,4 +2,4 @@
 
 **2015-01-22**
 
-all, because it is a story
+all, because it is a story of
