@@ -2,4 +2,4 @@
 
 **2015-01-22**
 
-all, because it
+all, because it is
