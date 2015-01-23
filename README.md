@@ -2,4 +2,4 @@
 
 **2015-01-23**
 
-now what that command was, or how
+now what that command was, or how conveyed—which
