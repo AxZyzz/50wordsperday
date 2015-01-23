@@ -2,4 +2,4 @@
 
 **2015-01-23**
 
-now what that command was, or how conveyed—which he found a hard command. But all
+now what that command was, or how conveyed—which he found a hard command. But all the
