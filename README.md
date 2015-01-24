@@ -2,4 +2,4 @@
 
 **2015-01-24**
 
-is in this disobeying ourselves,
+is in this disobeying ourselves, wherein
