@@ -2,4 +2,4 @@
 
 **2015-01-24**
 
-is in this disobeying ourselves, wherein the hardness of obeying
+is in this disobeying ourselves, wherein the hardness of obeying God
