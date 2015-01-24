@@ -2,4 +2,4 @@
 
 **2015-01-24**
 
-is in this disobeying ourselves, wherein the hardness of obeying God consists. “With this sin of disobedience in him, Jonah still
+is in this disobeying ourselves, wherein the hardness of obeying God consists. “With this sin of disobedience in him, Jonah still further
