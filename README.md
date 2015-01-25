@@ -2,4 +2,4 @@
 
 **2015-01-25**
 
-only the Captains of this earth. He skulks about the wharves
+only the Captains of this earth. He skulks about the wharves of
