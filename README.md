@@ -2,4 +2,4 @@
 
 **2015-01-26**
 
-where is Cadiz, shipmates? Cadiz is in Spain; as far by water, from
+where is Cadiz, shipmates? Cadiz is in Spain; as far by water, from Joppa,
