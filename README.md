@@ -2,4 +2,4 @@
 
 **2015-01-27**
 
-Tarshish or Cadiz more than two thousand miles to the westward from
+Tarshish or Cadiz more than two thousand miles to the westward from that,
