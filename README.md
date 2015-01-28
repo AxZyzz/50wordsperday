@@ -2,4 +2,4 @@
 
 **2015-01-28**
 
-his God; prowling among the shipping like a vile
+his God; prowling among the shipping like a vile burglar
