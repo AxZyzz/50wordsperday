@@ -2,4 +2,4 @@
 
 **2015-01-28**
 
-his God; prowling
+his God; prowling among
