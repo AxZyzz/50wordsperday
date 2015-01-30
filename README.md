@@ -2,4 +2,4 @@
 
 **2015-01-30**
 
-sailors for the moment desist from
+sailors for the moment desist from hoisting
