@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-01-29**
+**2015-01-30**
 
-no baggage, not a hat-box, valise, or carpet-bag,—no friends accompany him to the wharf with their adieux. At last, after much dodging search, he finds the Tarshish ship receiving the last items of her cargo; and as he steps on board to see its Captain in the cabin, all the
+sailors
