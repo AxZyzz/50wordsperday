@@ -2,4 +2,4 @@
 
 **2015-01-30**
 
-sailors for the moment desist from hoisting in the goods, to mark the stranger’s evil eye. Jonah sees
+sailors for the moment desist from hoisting in the goods, to mark the stranger’s evil eye. Jonah sees this;
