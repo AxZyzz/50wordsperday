@@ -2,4 +2,4 @@
 
 **2015-01-31**
 
-their gamesome but still serious way, one whispers to the other—“Jack, he’s robbed a widow;” or, “Joe, do you mark him; he’s a
+their gamesome but still serious way, one whispers to the other—“Jack, he’s robbed a widow;” or, “Joe, do you mark him; he’s a bigamist;”
