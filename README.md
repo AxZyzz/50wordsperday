@@ -2,4 +2,4 @@
 
 **2015-01-31**
 
-their gamesome but still serious way, one whispers
+their gamesome but still serious way, one whispers to
