@@ -2,4 +2,4 @@
 
 **2015-01-31**
 
-their gamesome but still
+their gamesome but still serious
