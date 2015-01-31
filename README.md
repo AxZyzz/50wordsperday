@@ -2,4 +2,4 @@
 
 **2015-01-31**
 
-their gamesome but still serious way, one whispers to the other—“Jack, he’s robbed a widow;” or, “Joe, do you mark him; he’s a bigamist;” or, “Harry lad, I guess he’s the adulterer
+their gamesome but still serious way, one whispers to the other—“Jack, he’s robbed a widow;” or, “Joe, do you mark him; he’s a bigamist;” or, “Harry lad, I guess he’s the adulterer that
