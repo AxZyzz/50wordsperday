@@ -2,4 +2,4 @@
 
 **2015-02-01**
 
-read the bill that’s stuck against the spile upon the wharf to which the ship is moored, offering five hundred gold coins for
+read the bill that’s stuck against the spile upon the wharf to which the ship is moored, offering five hundred gold coins for the
