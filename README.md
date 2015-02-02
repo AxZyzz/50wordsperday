@@ -2,4 +2,4 @@
 
 **2015-02-02**
 
-crowd round Jonah, prepared to lay their hands upon him. Frighted Jonah trembles,
+crowd round Jonah, prepared to lay their hands upon him. Frighted Jonah trembles, and
