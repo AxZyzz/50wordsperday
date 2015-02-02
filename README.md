@@ -2,4 +2,4 @@
 
 **2015-02-02**
 
-crowd round Jonah, prepared
+crowd round Jonah, prepared to
