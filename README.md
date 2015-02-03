@@ -2,4 +2,4 @@
 
 **2015-02-03**
 
-the sailors find him not to be the
+the sailors find him not to be the man
