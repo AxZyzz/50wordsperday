@@ -2,4 +2,4 @@
 
 **2015-02-03**
 
-the sailors find him not to be the man that is advertised, they let him pass, and he descends into
+the sailors find him not to be the man that is advertised, they let him pass, and he descends into the
