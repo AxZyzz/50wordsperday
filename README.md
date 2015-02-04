@@ -2,4 +2,4 @@
 
 **2015-02-04**
 
-he almost turns to
+he almost turns to flee
