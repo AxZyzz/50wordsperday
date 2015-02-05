@@ -2,4 +2,4 @@
 
 **2015-02-05**
 
-than he darts a
+than he darts a scrutinizing
