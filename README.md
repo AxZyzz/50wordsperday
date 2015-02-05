@@ -2,4 +2,4 @@
 
 **2015-02-05**
 
-than he darts a scrutinizing glance. ‘We sail with the next coming tide,’ at last he slowly answered, still
+than he darts a scrutinizing glance. ‘We sail with the next coming tide,’ at last he slowly answered, still intently
