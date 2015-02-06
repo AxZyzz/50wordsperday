@@ -2,4 +2,4 @@
 
 **2015-02-06**
 
-sail with ye,’—he says,—‘the passage money how much is that?—I’ll pay now.’ For it is particularly written,
+sail with ye,’—he says,—‘the passage money how much is that?—I’ll pay now.’ For it is particularly written, shipmates,
