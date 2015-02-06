@@ -2,4 +2,4 @@
 
 **2015-02-06**
 
-sail with ye,’—he says,—‘the passage money
+sail with ye,’—he says,—‘the passage money how
