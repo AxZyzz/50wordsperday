@@ -2,4 +2,4 @@
 
 **2015-02-07**
 
-of meaning. “Now Jonah’s Captain, shipmates, was one whose discernment detects
+of meaning. “Now Jonah’s Captain, shipmates, was one whose discernment detects crime
