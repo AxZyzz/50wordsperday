@@ -2,4 +2,4 @@
 
 **2015-02-07**
 
-of meaning.
+of meaning. “Now
