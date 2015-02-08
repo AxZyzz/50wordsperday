@@ -2,4 +2,4 @@
 
 **2015-02-08**
 
-Jonah’s Captain prepares
+Jonah’s Captain prepares to
