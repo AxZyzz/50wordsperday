@@ -2,4 +2,4 @@
 
 **2015-02-08**
 
-Jonah’s Captain prepares to test the length of Jonah’s purse, ere he judge him openly. He charges him
+Jonah’s Captain prepares to test the length of Jonah’s purse, ere he judge him openly. He charges him thrice
