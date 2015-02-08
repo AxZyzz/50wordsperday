@@ -2,4 +2,4 @@
 
 **2015-02-08**
 
-Jonah’s Captain prepares to test the length of Jonah’s purse,
+Jonah’s Captain prepares to test the length of Jonah’s purse, ere
