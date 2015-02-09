@@ -2,4 +2,4 @@
 
 **2015-02-09**
 
-gold. Yet when Jonah fairly takes out his purse, prudent suspicions
+gold. Yet when Jonah fairly takes out his purse, prudent suspicions still
