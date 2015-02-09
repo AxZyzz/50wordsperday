@@ -2,4 +2,4 @@
 
 **2015-02-09**
 
-gold. Yet
+gold. Yet when
