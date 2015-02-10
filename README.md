@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-02-09**
+**2015-02-10**
 
-gold. Yet when Jonah fairly takes out his purse, prudent suspicions still molest the Captain. He rings every coin to find a counterfeit. Not a forger, any way, he mutters; and Jonah is put down for his passage. ‘Point out my state-room, Sir,’ says Jonah now, ‘I’m travel-weary; I need
+sleep.’
