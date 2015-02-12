@@ -2,4 +2,4 @@
 
 **2015-02-12**
 
-stifling hour, when
+stifling hour, when the
