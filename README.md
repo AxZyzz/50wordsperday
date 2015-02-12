@@ -2,4 +2,4 @@
 
 **2015-02-12**
 
-stifling hour, when the whale shall hold him in the smallest of his bowels’ wards. “Screwed at its axis against the side, a swinging lamp slightly oscillates in
+stifling hour, when the whale shall hold him in the smallest of his bowels’ wards. “Screwed at its axis against the side, a swinging lamp slightly oscillates in Jonah’s
