@@ -2,4 +2,4 @@
 
 **2015-02-12**
 
-stifling hour, when the whale shall hold him in
+stifling hour, when the whale shall hold him in the
