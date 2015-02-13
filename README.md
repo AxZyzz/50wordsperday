@@ -2,4 +2,4 @@
 
 **2015-02-13**
 
-all, though in slight motion, still maintains a permanent obliquity with
+all, though in slight motion, still maintains a permanent obliquity with reference
