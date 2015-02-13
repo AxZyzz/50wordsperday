@@ -2,4 +2,4 @@
 
 **2015-02-13**
 
-all, though in
+all, though in slight
