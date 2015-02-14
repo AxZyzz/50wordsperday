@@ -2,4 +2,4 @@
 
 **2015-02-14**
 
-place, and this thus
+place, and this thus far
