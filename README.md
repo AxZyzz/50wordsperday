@@ -2,4 +2,4 @@
 
 **2015-02-15**
 
-the chambers of my soul are all in crookedness!’ “Like one who after a night of drunken revelry hies to his bed, still reeling, but with conscience
+the chambers of my soul are all in crookedness!’ “Like one who after a night of drunken revelry hies to his bed, still reeling, but with conscience yet
