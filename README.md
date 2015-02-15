@@ -2,4 +2,4 @@
 
 **2015-02-15**
 
-the chambers of my soul are all in crookedness!’
+the chambers of my soul are all in crookedness!’ “Like
