@@ -2,4 +2,4 @@
 
 **2015-02-16**
 
-who in that miserable plight still turns and turns in giddy
+who in that miserable plight still turns and turns in giddy anguish,
