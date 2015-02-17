@@ -2,4 +2,4 @@
 
 **2015-02-17**
 
-and there’s naught to staunch it; so, after
+and there’s naught to staunch it; so, after sore
