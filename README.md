@@ -2,4 +2,4 @@
 
 **2015-02-18**
 
-glides to sea. That ship, my friends, was the first of recorded smugglers! the contraband
+glides to sea. That ship, my friends, was the first of recorded smugglers! the contraband was
