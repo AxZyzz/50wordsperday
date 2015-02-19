@@ -2,4 +2,4 @@
 
 **2015-02-19**
 
-when boxes, bales, and jars
+when boxes, bales, and jars are
