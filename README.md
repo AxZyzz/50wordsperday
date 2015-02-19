@@ -2,4 +2,4 @@
 
 **2015-02-19**
 
-when boxes, bales, and jars are clattering overboard; when the wind is
+when boxes, bales, and jars are clattering overboard; when the wind is shrieking,
