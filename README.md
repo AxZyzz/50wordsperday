@@ -2,4 +2,4 @@
 
 **2015-02-20**
 
-reeling timbers,
+reeling timbers, and
