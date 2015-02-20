@@ -2,4 +2,4 @@
 
 **2015-02-20**
 
-reeling timbers, and little hears he or heeds he the far rush of the mighty whale, which even now with open mouth is cleaving the
+reeling timbers, and little hears he or heeds he the far rush of the mighty whale, which even now with open mouth is cleaving the seas
