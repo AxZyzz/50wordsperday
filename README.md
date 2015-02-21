@@ -2,4 +2,4 @@
 
 **2015-02-21**
 
-was fast asleep. But the frightened master comes to him, and
+was fast asleep. But the frightened master comes to him, and shrieks
