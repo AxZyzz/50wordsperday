@@ -2,4 +2,4 @@
 
 **2015-02-22**
 
-at that moment he is sprung upon by a panther billow leaping
+at that moment he is sprung upon by a panther billow leaping over
