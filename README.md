@@ -2,4 +2,4 @@
 
 **2015-02-23**
 
-her affrighted face from the steep gullies in the blackness overhead, aghast Jonah sees the
+her affrighted face from the steep gullies in the blackness overhead, aghast Jonah sees the rearing
