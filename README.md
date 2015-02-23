@@ -2,4 +2,4 @@
 
 **2015-02-23**
 
-her affrighted face
+her affrighted face from
