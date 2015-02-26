@@ -2,4 +2,4 @@
 
 **2015-02-26**
 
-those questions, but likewise another answer to a question not put by them, but the unsolicited answer is forced from Jonah by the hard hand of God that is upon him. “‘I
+those questions, but likewise another answer to a question not put by them, but the unsolicited answer is forced from Jonah by the hard hand of God that is upon him. “‘I am
