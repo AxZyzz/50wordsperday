@@ -2,4 +2,4 @@
 
 **2015-02-27**
 
-and the dry land!’ Fear him, O Jonah? Aye, well mightest thou fear the Lord God _then!_ Straightway, he now goes on to make a full confession; whereupon the mariners became more
+and the dry land!’ Fear him, O Jonah? Aye, well mightest thou fear the Lord God _then!_ Straightway, he now goes on to make a full confession; whereupon the mariners became more and
