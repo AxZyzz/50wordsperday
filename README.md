@@ -2,4 +2,4 @@
 
 **2015-02-27**
 
-and the dry land!’ Fear him, O Jonah? Aye, well mightest
+and the dry land!’ Fear him, O Jonah? Aye, well mightest thou
