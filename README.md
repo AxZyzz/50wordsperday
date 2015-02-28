@@ -2,4 +2,4 @@
 
 **2015-02-28**
 
-but too well knew the darkness of his
+but too well knew the darkness of his deserts,—when
