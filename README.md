@@ -2,4 +2,4 @@
 
 **2015-03-02**
 
-from the east, and the sea is still, as Jonah carries down the gale with him,
+from the east, and the sea is still, as Jonah carries down the gale with him, leaving
