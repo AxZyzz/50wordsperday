@@ -2,4 +2,4 @@
 
 **2015-03-02**
 
-from the east, and
+from the east, and the
