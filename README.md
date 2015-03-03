@@ -2,4 +2,4 @@
 
 **2015-03-03**
 
-whale shoots-to all his ivory teeth,
+whale shoots-to all his ivory teeth, like
