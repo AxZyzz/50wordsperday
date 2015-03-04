@@ -2,4 +2,4 @@
 
 **2015-03-04**
 
-that his dreadful punishment is just. He leaves all
+that his dreadful punishment is just. He leaves all his
