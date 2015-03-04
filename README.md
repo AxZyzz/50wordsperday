@@ -2,4 +2,4 @@
 
 **2015-03-04**
 
-that his dreadful punishment is just.
+that his dreadful punishment is just. He
