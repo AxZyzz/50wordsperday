@@ -2,4 +2,4 @@
 
 **2015-03-04**
 
-that his dreadful punishment is just. He leaves all his deliverance to God, contenting himself with this,
+that his dreadful punishment is just. He leaves all his deliverance to God, contenting himself with this, that
