@@ -2,4 +2,4 @@
 
 **2015-03-05**
 
-how pleasing to God was this conduct in Jonah, is
+how pleasing to God was this conduct in Jonah, is shown
