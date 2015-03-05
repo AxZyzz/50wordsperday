@@ -2,4 +2,4 @@
 
 **2015-03-05**
 
-how pleasing to God
+how pleasing to God was
