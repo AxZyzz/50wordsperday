@@ -2,4 +2,4 @@
 
 **2015-03-06**
 
-not; but if you do, take heed to repent of
+not; but if you do, take heed to repent of it
