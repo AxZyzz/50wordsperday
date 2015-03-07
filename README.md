@@ -2,4 +2,4 @@
 
 **2015-03-07**
 
-as with a ground-swell; his tossed arms seemed the warring elements at work; and the thunders that
+as with a ground-swell; his tossed arms seemed the warring elements at work; and the thunders that rolled
