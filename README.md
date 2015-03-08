@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-03-07**
+**2015-03-08**
 
-as with a ground-swell; his tossed arms seemed the warring elements at work; and the thunders that rolled away from off his swarthy brow, and the light leaping from his eye, made all his simple hearers look on him with a quick fear that was strange to them. There now
+came
