@@ -2,4 +2,4 @@
 
 **2015-03-08**
 
-came a lull in his look, as he
+came a lull in his look, as he silently
