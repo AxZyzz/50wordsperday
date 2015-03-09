@@ -2,4 +2,4 @@
 
 **2015-03-09**
 
-aspect of the deepest yet manliest humility, he spake these words: “Shipmates, God has laid but one
+aspect of the deepest yet manliest humility, he spake these words: “Shipmates, God has laid but one hand
