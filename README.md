@@ -2,4 +2,4 @@
 
 **2015-03-09**
 
-aspect of the deepest yet manliest
+aspect of the deepest yet manliest humility,
