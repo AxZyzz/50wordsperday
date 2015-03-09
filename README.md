@@ -2,4 +2,4 @@
 
 **2015-03-09**
 
-aspect of the deepest yet manliest humility, he spake
+aspect of the deepest yet manliest humility, he spake these
