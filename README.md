@@ -2,4 +2,4 @@
 
 **2015-03-09**
 
-aspect
+aspect of
