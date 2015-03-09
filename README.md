@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-03-08**
+**2015-03-09**
 
-came a lull in his look, as he silently turned over the leaves of the Book once more; and, at last, standing motionless, with closed eyes, for the moment, seemed communing with God and himself. But again he leaned over towards the people, and bowing his head lowly, with an
+aspect
