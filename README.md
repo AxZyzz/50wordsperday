@@ -2,4 +2,4 @@
 
 **2015-03-11**
 
-which Jonah teaches to
+which Jonah teaches to _me_,
