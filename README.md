@@ -2,4 +2,4 @@
 
 **2015-03-11**
 
-which Jonah teaches to _me_, as a pilot of the living God. How being an anointed pilot-prophet, or speaker of true things, and bidden by the Lord to sound those unwelcome
+which Jonah teaches to _me_, as a pilot of the living God. How being an anointed pilot-prophet, or speaker of true things, and bidden by the Lord to sound those unwelcome truths
