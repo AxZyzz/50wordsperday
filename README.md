@@ -2,4 +2,4 @@
 
 **2015-03-12**
 
-mission, and sought
+mission, and sought to
