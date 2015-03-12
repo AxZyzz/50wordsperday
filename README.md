@@ -2,4 +2,4 @@
 
 **2015-03-12**
 
-mission, and sought to escape his duty and his God by taking ship at Joppa.
+mission, and sought to escape his duty and his God by taking ship at Joppa. But
