@@ -2,4 +2,4 @@
 
 **2015-03-12**
 
-mission, and sought to escape his
+mission, and sought to escape his duty
