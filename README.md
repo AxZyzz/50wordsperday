@@ -2,4 +2,4 @@
 
 **2015-03-13**
 
-‘into the midst of the seas,’ where the
+‘into the midst of the seas,’ where the eddying
