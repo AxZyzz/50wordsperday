@@ -2,4 +2,4 @@
 
 **2015-03-13**
 
-‘into the midst
+‘into the midst of
