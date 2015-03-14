@@ -2,4 +2,4 @@
 
 **2015-03-14**
 
-grounded upon the ocean’s utmost bones, even then, God heard
+grounded upon the ocean’s utmost bones, even then, God heard the
