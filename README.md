@@ -2,4 +2,4 @@
 
 **2015-03-15**
 
-and earth;
+and earth; and
