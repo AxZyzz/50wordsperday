@@ -2,4 +2,4 @@
 
 **2015-03-15**
 
-and earth; and ‘vomited out Jonah upon the dry land;’ when the word of the Lord came a second time;
+and earth; and ‘vomited out Jonah upon the dry land;’ when the word of the Lord came a second time; and
