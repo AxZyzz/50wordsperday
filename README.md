@@ -2,4 +2,4 @@
 
 **2015-03-16**
 
-face of Falsehood! That was it! “This, shipmates, this is that other lesson; and
+face of Falsehood! That was it! “This, shipmates, this is that other lesson; and woe
