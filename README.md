@@ -2,4 +2,4 @@
 
 **2015-03-16**
 
-face of Falsehood! That was
+face of Falsehood! That was it!
