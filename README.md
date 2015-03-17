@@ -2,4 +2,4 @@
 
 **2015-03-17**
 
-them into a gale! Woe to him who seeks to please rather than to appal! Woe to him
+them into a gale! Woe to him who seeks to please rather than to appal! Woe to him whose
