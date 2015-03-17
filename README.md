@@ -2,4 +2,4 @@
 
 **2015-03-17**
 
-them into a gale! Woe to him who
+them into a gale! Woe to him who seeks
