@@ -2,4 +2,4 @@
 
 **2015-03-18**
 
-were salvation! Yea, woe to him
+were salvation! Yea, woe to him who,
