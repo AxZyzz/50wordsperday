@@ -2,4 +2,4 @@
 
 **2015-03-18**
 
-were salvation! Yea, woe to him who, as the great Pilot Paul has it, while preaching to
+were salvation! Yea, woe to him who, as the great Pilot Paul has it, while preaching to others
