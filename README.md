@@ -2,4 +2,4 @@
 
 **2015-03-19**
 
-with a heavenly enthusiasm,—“But oh!
+with a heavenly enthusiasm,—“But oh! shipmates!
