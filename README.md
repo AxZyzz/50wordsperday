@@ -2,4 +2,4 @@
 
 **2015-03-20**
 
-and inward
+and inward delight—who
