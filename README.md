@@ -2,4 +2,4 @@
 
 **2015-03-20**
 
-and inward delight—who against the proud gods and commodores of this earth, ever stands
+and inward delight—who against the proud gods and commodores of this earth, ever stands forth
