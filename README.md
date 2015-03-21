@@ -2,4 +2,4 @@
 
 **2015-03-21**
 
-in the truth,
+in the truth, and
