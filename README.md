@@ -2,4 +2,4 @@
 
 **2015-03-21**
 
-in the truth, and kills, burns, and destroys all sin though he
+in the truth, and kills, burns, and destroys all sin though he pluck
