@@ -2,4 +2,4 @@
 
 **2015-03-21**
 
-in the truth, and
+in the truth, and kills,
