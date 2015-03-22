@@ -2,4 +2,4 @@
 
 **2015-03-22**
 
-whom all the waves of the billows of the seas of the boisterous mob can never shake
+whom all the waves of the billows of the seas of the boisterous mob can never shake from
