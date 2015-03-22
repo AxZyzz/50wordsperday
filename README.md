@@ -2,4 +2,4 @@
 
 **2015-03-22**
 
-whom all the waves of the billows of the
+whom all the waves of the billows of the seas
