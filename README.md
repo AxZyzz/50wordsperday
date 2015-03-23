@@ -2,4 +2,4 @@
 
 **2015-03-23**
 
-rod—mortal or immortal, here I die. I have striven to be Thine, more than to be this
+rod—mortal or immortal, here I die. I have striven to be Thine, more than to be this world’s,
