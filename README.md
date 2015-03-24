@@ -2,4 +2,4 @@
 
 **2015-03-24**
 
-waving a benediction, covered his face with his hands, and so
+waving a benediction, covered his face with his hands, and so remained
