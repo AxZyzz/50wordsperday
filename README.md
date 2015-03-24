@@ -2,4 +2,4 @@
 
 **2015-03-24**
 
-waving a benediction, covered his face with his hands, and so remained kneeling, till all the people had departed, and he was left alone in the place. CHAPTER 10. A Bosom Friend.
+waving a benediction, covered his face with his hands, and so remained kneeling, till all the people had departed, and he was left alone in the place. CHAPTER 10. A Bosom Friend. Returning
