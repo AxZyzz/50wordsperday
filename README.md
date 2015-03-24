@@ -2,4 +2,4 @@
 
 **2015-03-24**
 
-waving a benediction, covered
+waving a benediction, covered his
