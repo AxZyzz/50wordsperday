@@ -2,4 +2,4 @@
 
 **2015-03-25**
 
-before the benediction some time. He was sitting on a bench before the fire, with his feet on the stove hearth, and
+before the benediction some time. He was sitting on a bench before the fire, with his feet on the stove hearth, and in
