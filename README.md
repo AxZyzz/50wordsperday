@@ -2,4 +2,4 @@
 
 **2015-03-25**
 
-before the benediction some time. He was sitting on a bench before the fire,
+before the benediction some time. He was sitting on a bench before the fire, with
