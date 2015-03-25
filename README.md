@@ -2,4 +2,4 @@
 
 **2015-03-25**
 
-before the benediction some
+before the benediction some time.
