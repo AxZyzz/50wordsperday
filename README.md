@@ -2,4 +2,4 @@
 
 **2015-03-26**
 
-at its nose, meanwhile humming to
+at its nose, meanwhile humming to himself
