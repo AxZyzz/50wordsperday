@@ -2,4 +2,4 @@
 
 **2015-03-26**
 
-at its nose, meanwhile humming to himself in his heathenish way. But being now interrupted, he put up the image; and pretty soon, going
+at its nose, meanwhile humming to himself in his heathenish way. But being now interrupted, he put up the image; and pretty soon, going to
