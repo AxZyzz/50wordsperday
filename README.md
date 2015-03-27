@@ -2,4 +2,4 @@
 
 **2015-03-27**
 
-I fancied—stopping a moment, looking vacantly around him, and
+I fancied—stopping a moment, looking vacantly around him, and giving
