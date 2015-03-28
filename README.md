@@ -2,4 +2,4 @@
 
 **2015-03-28**
 
-a large number of fifties being found together, that his astonishment at the multitude of pages was excited. With much interest I sat watching him. Savage though he was, and hideously marred about the
+a large number of fifties being found together, that his astonishment at the multitude of pages was excited. With much interest I sat watching him. Savage though he was, and hideously marred about the face—at
