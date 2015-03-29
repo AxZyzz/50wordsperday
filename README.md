@@ -2,4 +2,4 @@
 
 **2015-03-29**
 
-means disagreeable. You cannot hide the soul. Through all his unearthly tattooings, I
+means disagreeable. You cannot hide the soul. Through all his unearthly tattooings, I thought
