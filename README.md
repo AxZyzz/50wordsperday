@@ -2,4 +2,4 @@
 
 **2015-03-30**
 
-was a certain lofty bearing
+was a certain lofty bearing about
