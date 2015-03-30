@@ -2,4 +2,4 @@
 
 **2015-03-30**
 
-was a certain lofty bearing about the Pagan, which even his uncouthness
+was a certain lofty bearing about the Pagan, which even his uncouthness could
