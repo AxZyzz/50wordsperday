@@ -2,4 +2,4 @@
 
 **2015-03-31**
 
-and looked more expansive than it
+and looked more expansive than it otherwise
