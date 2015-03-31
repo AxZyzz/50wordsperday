@@ -2,4 +2,4 @@
 
 **2015-03-31**
 
-and looked more expansive than it otherwise would, this I will not venture
+and looked more expansive than it otherwise would, this I will not venture to
