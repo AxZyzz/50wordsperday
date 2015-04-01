@@ -2,4 +2,4 @@
 
 **2015-04-01**
 
-long regularly graded retreating slope from above the
+long regularly graded retreating slope from above the brows,
