@@ -2,4 +2,4 @@
 
 **2015-04-02**
 
-my presence, never troubled himself with so much as a single
+my presence, never troubled himself with so much as a single glance;
