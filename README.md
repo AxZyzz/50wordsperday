@@ -2,4 +2,4 @@
 
 **2015-04-02**
 
-my presence, never troubled
+my presence, never troubled himself
