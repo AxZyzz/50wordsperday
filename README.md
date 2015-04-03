@@ -2,4 +2,4 @@
 
 **2015-04-03**
 
-the morning, I thought this indifference of his very strange. But savages are strange beings; at times
+the morning, I thought this indifference of his very strange. But savages are strange beings; at times you
