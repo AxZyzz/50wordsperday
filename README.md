@@ -2,4 +2,4 @@
 
 **2015-04-04**
 
-or but very little, with the other seamen in the inn. He
+or but very little, with the other seamen in the inn. He made
