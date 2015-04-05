@@ -2,4 +2,4 @@
 
 **2015-04-05**
 
-some twenty thousand miles from home, by the way of Cape Horn, that is—which was
+some twenty thousand miles from home, by the way of Cape Horn, that is—which was the
