@@ -2,4 +2,4 @@
 
 **2015-04-05**
 
-some twenty thousand miles from home,
+some twenty thousand miles from home, by
