@@ -2,4 +2,4 @@
 
 **2015-04-05**
 
-some twenty thousand miles
+some twenty thousand miles from
