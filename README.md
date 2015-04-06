@@ -2,4 +2,4 @@
 
 **2015-04-06**
 
-his own companionship; always equal to himself. Surely this was a touch of
+his own companionship; always equal to himself. Surely this was a touch of fine
