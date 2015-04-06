@@ -2,4 +2,4 @@
 
 **2015-04-06**
 
-his own companionship; always equal to himself.
+his own companionship; always equal to himself. Surely
