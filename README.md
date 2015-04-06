@@ -2,4 +2,4 @@
 
 **2015-04-06**
 
-his own companionship;
+his own companionship; always
