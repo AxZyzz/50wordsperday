@@ -2,4 +2,4 @@
 
 **2015-04-06**
 
-his own
+his own companionship;
