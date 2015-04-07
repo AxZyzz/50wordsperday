@@ -2,4 +2,4 @@
 
 **2015-04-07**
 
-I hear that such or such a man gives himself out for a philosopher, I conclude that, like the dyspeptic old woman, he must have “broken his digester.” As I sat there in that now lonely room;
+I hear that such or such a man gives himself out for a philosopher, I conclude that, like the dyspeptic old woman, he must have “broken his digester.” As I sat there in that now lonely room; the
