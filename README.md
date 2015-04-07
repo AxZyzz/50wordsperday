@@ -2,4 +2,4 @@
 
 **2015-04-07**
 
-I hear that such or such a man gives himself out for a
+I hear that such or such a man gives himself out for a philosopher,
