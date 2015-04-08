@@ -2,4 +2,4 @@
 
 **2015-04-08**
 
-has warmed the air, it then only glows to be looked
+has warmed the air, it then only glows to be looked at;
