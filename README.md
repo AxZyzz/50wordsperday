@@ -2,4 +2,4 @@
 
 **2015-04-09**
 
-No more my splintered heart and maddened hand were turned against the wolfish world. This soothing savage had redeemed it. There he sat,
+No more my splintered heart and maddened hand were turned against the wolfish world. This soothing savage had redeemed it. There he sat, his
