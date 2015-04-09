@@ -2,4 +2,4 @@
 
 **2015-04-09**
 
-No more my splintered heart and maddened hand were turned against the wolfish world.
+No more my splintered heart and maddened hand were turned against the wolfish world. This
