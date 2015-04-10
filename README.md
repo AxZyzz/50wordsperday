@@ -2,4 +2,4 @@
 
 **2015-04-10**
 
-I began to feel myself mysteriously drawn towards him. And those same things that would have repelled most
+I began to feel myself mysteriously drawn towards him. And those same things that would have repelled most others,
