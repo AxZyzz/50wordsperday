@@ -2,4 +2,4 @@
 
 **2015-04-10**
 
-I began to feel
+I began to feel myself
