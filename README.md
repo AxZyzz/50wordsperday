@@ -2,4 +2,4 @@
 
 **2015-04-10**
 
-I began to feel myself mysteriously drawn
+I began to feel myself mysteriously drawn towards
