@@ -2,4 +2,4 @@
 
 **2015-04-11**
 
-made some friendly signs and hints,
+made some friendly signs and hints, doing
