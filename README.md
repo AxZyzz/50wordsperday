@@ -2,4 +2,4 @@
 
 **2015-04-11**
 
-made some friendly signs and hints, doing my best to talk with him meanwhile.
+made some friendly signs and hints, doing my best to talk with him meanwhile. At
