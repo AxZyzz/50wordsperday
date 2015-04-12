@@ -2,4 +2,4 @@
 
 **2015-04-12**
 
-thought he looked pleased,
+thought he looked pleased, perhaps
