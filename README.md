@@ -2,4 +2,4 @@
 
 **2015-04-12**
 
-thought
+thought he
