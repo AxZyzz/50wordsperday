@@ -2,4 +2,4 @@
 
 **2015-04-13**
 
-jabbering the best we could about the
+jabbering the best we could about the various
