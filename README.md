@@ -2,4 +2,4 @@
 
 **2015-04-14**
 
-regularly passing between us. If there yet lurked
+regularly passing between us. If there yet lurked any
