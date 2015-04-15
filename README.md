@@ -2,4 +2,4 @@
 
 **2015-04-15**
 
-smoke was over, he pressed his forehead against
+smoke was over, he pressed his forehead against mine,
