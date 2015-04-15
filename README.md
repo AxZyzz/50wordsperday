@@ -2,4 +2,4 @@
 
 **2015-04-15**
 
-smoke was over,
+smoke was over, he
