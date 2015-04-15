@@ -2,4 +2,4 @@
 
 **2015-04-15**
 
-smoke was over, he pressed his forehead against mine, clasped me round the waist, and said that henceforth
+smoke was over, he pressed his forehead against mine, clasped me round the waist, and said that henceforth we
