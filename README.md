@@ -2,4 +2,4 @@
 
 **2015-04-15**
 
-smoke was over, he pressed his forehead against mine, clasped
+smoke was over, he pressed his forehead against mine, clasped me
