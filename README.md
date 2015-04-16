@@ -2,4 +2,4 @@
 
 **2015-04-16**
 
-have seemed far too premature, a thing to be much distrusted; but in this simple savage
+have seemed far too premature, a thing to be much distrusted; but in this simple savage those
