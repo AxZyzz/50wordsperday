@@ -2,4 +2,4 @@
 
 **2015-04-17**
 
-wallet, and groping under the tobacco, drew out some thirty dollars
+wallet, and groping under the tobacco, drew out some thirty dollars in
