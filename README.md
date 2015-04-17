@@ -2,4 +2,4 @@
 
 **2015-04-17**
 
-wallet, and groping under the tobacco, drew out some thirty dollars in silver; then spreading them
+wallet, and groping under the tobacco, drew out some thirty dollars in silver; then spreading them on
