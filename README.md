@@ -2,4 +2,4 @@
 
 **2015-04-18**
 
-into my trowsers’ pockets. I let them
+into my trowsers’ pockets. I let them stay.
