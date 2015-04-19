@@ -2,4 +2,4 @@
 
 **2015-04-19**
 
-whether, in case he
+whether, in case he invited
