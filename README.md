@@ -2,4 +2,4 @@
 
 **2015-04-19**
 
-whether, in case he invited me, I would comply or otherwise. I was a good Christian; born and bred in the bosom of the infallible Presbyterian Church. How then could I unite with this wild idolator in worshipping his piece of wood? But what
+whether, in case he invited me, I would comply or otherwise. I was a good Christian; born and bred in the bosom of the infallible Presbyterian Church. How then could I unite with this wild idolator in worshipping his piece of wood? But what is
