@@ -2,4 +2,4 @@
 
 **2015-04-19**
 
-whether, in case
+whether, in case he
