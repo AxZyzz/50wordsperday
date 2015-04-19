@@ -2,4 +2,4 @@
 
 **2015-04-19**
 
-whether, in case he invited me, I would comply or
+whether, in case he invited me, I would comply or otherwise.
