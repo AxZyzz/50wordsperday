@@ -2,4 +2,4 @@
 
 **2015-04-20**
 
-suppose now, Ishmael, that the magnanimous God of heaven and earth—pagans
+suppose now, Ishmael, that the magnanimous God of heaven and earth—pagans and
