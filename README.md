@@ -2,4 +2,4 @@
 
 **2015-04-20**
 
-suppose now, Ishmael, that the
+suppose now, Ishmael, that the magnanimous
