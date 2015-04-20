@@ -2,4 +2,4 @@
 
 **2015-04-20**
 
-suppose now, Ishmael,
+suppose now, Ishmael, that
