@@ -2,4 +2,4 @@
 
 **2015-04-20**
 
-suppose now, Ishmael, that the magnanimous God
+suppose now, Ishmael, that the magnanimous God of
