@@ -2,4 +2,4 @@
 
 **2015-04-21**
 
-would have my fellow man to
+would have my fellow man to do
