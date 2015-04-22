@@ -2,4 +2,4 @@
 
 **2015-04-22**
 
-in his; ergo, I must turn idolator. So I kindled the
+in his; ergo, I must turn idolator. So I kindled the shavings;
