@@ -2,4 +2,4 @@
 
 **2015-04-22**
 
-in his; ergo,
+in his; ergo, I
