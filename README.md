@@ -2,4 +2,4 @@
 
 **2015-04-23**
 
-all the world. But we did not go to sleep without some little chat. How it is I know not;
+all the world. But we did not go to sleep without some little chat. How it is I know not; but
