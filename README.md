@@ -2,4 +2,4 @@
 
 **2015-04-23**
 
-all the world. But we did not go to sleep without some little chat. How it is I know not; but there is no place like a bed for confidential disclosures between friends. Man and wife, they say, there open the very bottom of their souls
+all the world. But we did not go to sleep without some little chat. How it is I know not; but there is no place like a bed for confidential disclosures between friends. Man and wife, they say, there open the very bottom of their souls to
