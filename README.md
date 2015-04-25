@@ -2,4 +2,4 @@
 
 **2015-04-25**
 
-tattooed legs over mine, and then drawing them back;
+tattooed legs over mine, and then drawing them back; so
