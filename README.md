@@ -2,4 +2,4 @@
 
 **2015-04-25**
 
-tattooed legs over mine, and then drawing them back; so entirely sociable and free
+tattooed legs over mine, and then drawing them back; so entirely sociable and free and
