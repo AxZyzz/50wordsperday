@@ -2,4 +2,4 @@
 
 **2015-04-25**
 
-tattooed legs over mine, and then
+tattooed legs over mine, and then drawing
