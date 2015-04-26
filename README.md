@@ -2,4 +2,4 @@
 
 **2015-04-26**
 
-Yes, we became very wakeful; so much so that our recumbent position
+Yes, we became very wakeful; so much so that our recumbent position began
