@@ -2,4 +2,4 @@
 
 **2015-04-26**
 
-Yes, we became very wakeful; so much so that our recumbent position began to grow wearisome, and by little and little we
+Yes, we became very wakeful; so much so that our recumbent position began to grow wearisome, and by little and little we found
