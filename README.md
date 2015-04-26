@@ -2,4 +2,4 @@
 
 **2015-04-26**
 
-Yes, we became very wakeful;
+Yes, we became very wakeful; so
