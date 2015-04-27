@@ -2,4 +2,4 @@
 
 **2015-04-27**
 
-them, as if our kneepans were warming-pans. We felt very nice and snug, the more so since it was so chilly out of doors; indeed
+them, as if our kneepans were warming-pans. We felt very nice and snug, the more so since it was so chilly out of doors; indeed out
