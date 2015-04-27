@@ -2,4 +2,4 @@
 
 **2015-04-27**
 
-them, as if our kneepans were warming-pans.
+them, as if our kneepans were warming-pans. We
