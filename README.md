@@ -2,4 +2,4 @@
 
 **2015-04-28**
 
-small part of you must be cold,
+small part of you must be cold, for
