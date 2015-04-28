@@ -2,4 +2,4 @@
 
 **2015-04-28**
 
-small part of you must be cold, for there is no quality in this world that is not what it
+small part of you must be cold, for there is no quality in this world that is not what it is
