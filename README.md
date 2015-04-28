@@ -2,4 +2,4 @@
 
 **2015-04-28**
 
-small part of you must be cold, for there is no quality
+small part of you must be cold, for there is no quality in
