@@ -2,4 +2,4 @@
 
 **2015-04-29**
 
-to be comfortable any more. But if, like Queequeg and me in the
+to be comfortable any more. But if, like Queequeg and me in the bed,
