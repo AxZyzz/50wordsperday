@@ -2,4 +2,4 @@
 
 **2015-04-30**
 
-be furnished with a fire, which is one of the luxurious discomforts of the rich. For the
+be furnished with a fire, which is one of the luxurious discomforts of the rich. For the height
