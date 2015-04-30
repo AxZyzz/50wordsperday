@@ -2,4 +2,4 @@
 
 **2015-04-30**
 
-be furnished
+be furnished with
