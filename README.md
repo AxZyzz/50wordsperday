@@ -2,4 +2,4 @@
 
 **2015-04-30**
 
-be furnished with a fire, which
+be furnished with a fire, which is
