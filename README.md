@@ -2,4 +2,4 @@
 
 **2015-05-01**
 
-spark in the heart of an arctic crystal. We had been sitting in this crouching
+spark in the heart of an arctic crystal. We had been sitting in this crouching manner
