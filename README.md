@@ -2,4 +2,4 @@
 
 **2015-05-02**
 
-always keeping my eyes shut, in order the more to concentrate the snugness
+always keeping my eyes shut, in order the more to concentrate the snugness of
