@@ -2,4 +2,4 @@
 
 **2015-05-03**
 
-clayey part. Upon
+clayey part. Upon opening
