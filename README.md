@@ -2,4 +2,4 @@
 
 **2015-05-03**
 
-clayey part. Upon opening my eyes then, and coming out of my own pleasant and
+clayey part. Upon opening my eyes then, and coming out of my own pleasant and self-created
