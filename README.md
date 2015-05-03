@@ -2,4 +2,4 @@
 
 **2015-05-03**
 
-clayey part. Upon opening my eyes
+clayey part. Upon opening my eyes then,
