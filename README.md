@@ -2,4 +2,4 @@
 
 **2015-05-04**
 
-strike a light,
+strike a light, seeing
