@@ -2,4 +2,4 @@
 
 **2015-05-04**
 
-strike a light, seeing that we were so wide awake; and besides he felt a strong desire to have a few quiet puffs from
+strike a light, seeing that we were so wide awake; and besides he felt a strong desire to have a few quiet puffs from his
