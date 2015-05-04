@@ -2,4 +2,4 @@
 
 **2015-05-04**
 
-strike a
+strike a light,
