@@ -2,4 +2,4 @@
 
 **2015-05-04**
 
-strike a light, seeing that we were
+strike a light, seeing that we were so
