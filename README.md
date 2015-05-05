@@ -2,4 +2,4 @@
 
 **2015-05-05**
 
-elastic our stiff prejudices grow when love once comes to bend them. For now I liked nothing better than to have
+elastic our stiff prejudices grow when love once comes to bend them. For now I liked nothing better than to have Queequeg
