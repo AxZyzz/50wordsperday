@@ -2,4 +2,4 @@
 
 **2015-05-05**
 
-elastic our stiff prejudices grow when love once
+elastic our stiff prejudices grow when love once comes
