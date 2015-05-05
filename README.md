@@ -2,4 +2,4 @@
 
 **2015-05-05**
 
-elastic our
+elastic our stiff
