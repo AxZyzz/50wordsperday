@@ -2,4 +2,4 @@
 
 **2015-05-05**
 
-elastic our stiff prejudices
+elastic our stiff prejudices grow
