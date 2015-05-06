@@ -2,4 +2,4 @@
 
 **2015-05-06**
 
-of insurance. I was only alive to the condensed confidential comfortableness of
+of insurance. I was only alive to the condensed confidential comfortableness of sharing
