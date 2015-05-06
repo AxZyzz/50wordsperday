@@ -2,4 +2,4 @@
 
 **2015-05-06**
 
-of insurance. I was
+of insurance. I was only
