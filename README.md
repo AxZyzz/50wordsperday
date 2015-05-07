@@ -2,4 +2,4 @@
 
 **2015-05-07**
 
-of smoke, illuminated by the flame of the new-lit lamp. Whether it was that this undulating tester rolled the savage away to far distant scenes, I
+of smoke, illuminated by the flame of the new-lit lamp. Whether it was that this undulating tester rolled the savage away to far distant scenes, I know
