@@ -2,4 +2,4 @@
 
 **2015-05-07**
 
-of smoke, illuminated
+of smoke, illuminated by
