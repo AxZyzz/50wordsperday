@@ -2,4 +2,4 @@
 
 **2015-05-07**
 
-of smoke, illuminated by the flame of the new-lit lamp.
+of smoke, illuminated by the flame of the new-lit lamp. Whether
