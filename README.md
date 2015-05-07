@@ -2,4 +2,4 @@
 
 **2015-05-07**
 
-of smoke, illuminated by the flame
+of smoke, illuminated by the flame of
