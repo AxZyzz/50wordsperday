@@ -2,4 +2,4 @@
 
 **2015-05-08**
 
-it. He gladly complied. Though at the time I but ill comprehended not a few of his words, yet subsequent
+it. He gladly complied. Though at the time I but ill comprehended not a few of his words, yet subsequent disclosures,
