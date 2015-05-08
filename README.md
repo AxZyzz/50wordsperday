@@ -2,4 +2,4 @@
 
 **2015-05-08**
 
-it. He gladly complied.
+it. He gladly complied. Though
