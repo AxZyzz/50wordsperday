@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-05-07**
+**2015-05-08**
 
-of smoke, illuminated by the flame of the new-lit lamp. Whether it was that this undulating tester rolled the savage away to far distant scenes, I know not, but he now spoke of his native island; and, eager to hear his history, I begged him to go on and tell
+it.
