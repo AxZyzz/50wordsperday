@@ -2,4 +2,4 @@
 
 **2015-05-08**
 
-it. He gladly complied. Though at the time I but ill comprehended
+it. He gladly complied. Though at the time I but ill comprehended not
