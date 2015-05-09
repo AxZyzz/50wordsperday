@@ -2,4 +2,4 @@
 
 **2015-05-09**
 
-CHAPTER 12. Biographical. Queequeg was
+CHAPTER 12. Biographical. Queequeg was a
