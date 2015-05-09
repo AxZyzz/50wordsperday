@@ -2,4 +2,4 @@
 
 **2015-05-09**
 
-CHAPTER 12. Biographical. Queequeg was a native of Rokovoko, an island far away to the West and South. It
+CHAPTER 12. Biographical. Queequeg was a native of Rokovoko, an island far away to the West and South. It is
