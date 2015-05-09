@@ -2,4 +2,4 @@
 
 **2015-05-09**
 
-CHAPTER 12.
+CHAPTER 12. Biographical.
