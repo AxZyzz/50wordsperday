@@ -2,4 +2,4 @@
 
 **2015-05-10**
 
-he were a green sapling; even then, in Queequeg’s
+he were a green sapling; even then, in Queequeg’s ambitious
