@@ -2,4 +2,4 @@
 
 **2015-05-11**
 
-the wives of unconquerable warriors. There was excellent blood in his veins—royal
+the wives of unconquerable warriors. There was excellent blood in his veins—royal stuff;
