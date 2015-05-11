@@ -2,4 +2,4 @@
 
 **2015-05-11**
 
-the wives of unconquerable warriors. There was excellent blood
+the wives of unconquerable warriors. There was excellent blood in
