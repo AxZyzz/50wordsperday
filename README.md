@@ -2,4 +2,4 @@
 
 **2015-05-12**
 
-complement of seamen, spurned his
+complement of seamen, spurned his suit;
