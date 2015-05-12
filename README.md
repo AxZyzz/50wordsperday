@@ -2,4 +2,4 @@
 
 **2015-05-12**
 
-complement of seamen,
+complement of seamen, spurned
