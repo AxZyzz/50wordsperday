@@ -2,4 +2,4 @@
 
 **2015-05-12**
 
-complement of seamen, spurned his suit; and not all the King
+complement of seamen, spurned his suit; and not all the King his
