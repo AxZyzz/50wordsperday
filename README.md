@@ -2,4 +2,4 @@
 
 **2015-05-13**
 
-coral reef; on the other a low tongue of land, covered with mangrove thickets that grew out into the water. Hiding his canoe,
+coral reef; on the other a low tongue of land, covered with mangrove thickets that grew out into the water. Hiding his canoe, still
