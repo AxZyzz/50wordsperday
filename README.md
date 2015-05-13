@@ -2,4 +2,4 @@
 
 **2015-05-13**
 
-coral reef; on the other a low tongue of land, covered with mangrove
+coral reef; on the other a low tongue of land, covered with mangrove thickets
