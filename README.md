@@ -2,4 +2,4 @@
 
 **2015-05-14**
 
-a flash he darted out; gained her side; with
+a flash he darted out; gained her side; with one
