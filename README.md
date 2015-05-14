@@ -2,4 +2,4 @@
 
 **2015-05-14**
 
-a flash he darted out; gained
+a flash he darted out; gained her
