@@ -2,4 +2,4 @@
 
 **2015-05-15**
 
-the captain threatened to throw him overboard; suspended a cutlass over his naked wrists; Queequeg was
+the captain threatened to throw him overboard; suspended a cutlass over his naked wrists; Queequeg was the
