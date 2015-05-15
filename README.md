@@ -2,4 +2,4 @@
 
 **2015-05-15**
 
-the captain threatened to throw him
+the captain threatened to throw him overboard;
