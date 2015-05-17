@@ -2,4 +2,4 @@
 
 **2015-05-17**
 
-happily gain the power of
+happily gain the power of enlightening
