@@ -2,4 +2,4 @@
 
 **2015-05-17**
 
-happily gain the power of enlightening his untutored countrymen. For at bottom—so he told me—he was actuated
+happily gain the power of enlightening his untutored countrymen. For at bottom—so he told me—he was actuated by
