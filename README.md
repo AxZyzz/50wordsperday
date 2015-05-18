@@ -2,4 +2,4 @@
 
 **2015-05-18**
 
-practices of whalemen soon convinced him that even Christians
+practices of whalemen soon convinced him that even Christians could
