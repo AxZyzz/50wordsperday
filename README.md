@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-05-17**
+**2015-05-18**
 
-happily gain the power of enlightening his untutored countrymen. For at bottom—so he told me—he was actuated by a profound desire to learn among the Christians, the arts whereby to make his people still happier than they were; and more than that, still better than they were. But, alas! the
+practices
