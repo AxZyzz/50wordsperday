@@ -2,4 +2,4 @@
 
 **2015-05-18**
 
-practices of whalemen soon convinced him that even Christians could be both miserable and wicked; infinitely
+practices of whalemen soon convinced him that even Christians could be both miserable and wicked; infinitely more
