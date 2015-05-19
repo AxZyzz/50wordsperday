@@ -2,4 +2,4 @@
 
 **2015-05-19**
 
-in _that_ place also, poor
+in _that_ place also, poor Queequeg
