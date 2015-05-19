@@ -2,4 +2,4 @@
 
 **2015-05-19**
 
-in _that_ place also, poor Queequeg gave it up for lost. Thought he, it’s a wicked world in all meridians; I’ll die a pagan. And thus an old idolator
+in _that_ place also, poor Queequeg gave it up for lost. Thought he, it’s a wicked world in all meridians; I’ll die a pagan. And thus an old idolator at
