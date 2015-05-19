@@ -2,4 +2,4 @@
 
 **2015-05-19**
 
-in _that_ place also, poor Queequeg gave
+in _that_ place also, poor Queequeg gave it
