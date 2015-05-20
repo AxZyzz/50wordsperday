@@ -2,4 +2,4 @@
 
 **2015-05-20**
 
-about him, though now some time from home.
+about him, though now some time from home. By
