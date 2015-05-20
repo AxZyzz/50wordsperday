@@ -2,4 +2,4 @@
 
 **2015-05-20**
 
-about him, though now some time from home. By hints, I asked him whether he did not propose going back,
+about him, though now some time from home. By hints, I asked him whether he did not propose going back, and
