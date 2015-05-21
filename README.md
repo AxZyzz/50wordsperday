@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-05-20**
+**2015-05-21**
 
-about him, though now some time from home. By hints, I asked him whether he did not propose going back, and having a coronation; since he might now consider his father dead and gone, he being very old and feeble at the last accounts. He answered no, not yet; and
+added
