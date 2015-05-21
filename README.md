@@ -2,4 +2,4 @@
 
 **2015-05-21**
 
-added that he was fearful Christianity,
+added that he was fearful Christianity, or
