@@ -2,4 +2,4 @@
 
 **2015-05-21**
 
-added that he
+added that he was
