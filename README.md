@@ -2,4 +2,4 @@
 
 **2015-05-22**
 
-and sow his wild oats in all four oceans. They had made a
+and sow his wild oats in all four oceans. They had made a harpooneer
