@@ -2,4 +2,4 @@
 
 **2015-05-23**
 
-vocation. Upon this, I told him
+vocation. Upon this, I told him that
