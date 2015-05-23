@@ -2,4 +2,4 @@
 
 **2015-05-23**
 
-vocation. Upon this,
+vocation. Upon this, I
