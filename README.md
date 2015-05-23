@@ -2,4 +2,4 @@
 
 **2015-05-23**
 
-vocation. Upon this, I told him that whaling was my own design,
+vocation. Upon this, I told him that whaling was my own design, and
