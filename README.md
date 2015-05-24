@@ -2,4 +2,4 @@
 
 **2015-05-24**
 
-vessel, get into the same watch, the same boat, the same mess with me, in
+vessel, get into the same watch, the same boat, the same mess with me, in short
