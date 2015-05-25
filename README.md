@@ -2,4 +2,4 @@
 
 **2015-05-25**
 
-he was an experienced
+he was an experienced harpooneer,
