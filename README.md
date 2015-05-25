@@ -2,4 +2,4 @@
 
 **2015-05-25**
 
-he was an experienced harpooneer, and as such, could not fail to
+he was an experienced harpooneer, and as such, could not fail to be
