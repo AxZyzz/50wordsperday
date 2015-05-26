@@ -2,4 +2,4 @@
 
 **2015-05-26**
 
-Queequeg embraced me, pressed his
+Queequeg embraced me, pressed his forehead
