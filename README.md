@@ -2,4 +2,4 @@
 
 **2015-05-26**
 
-Queequeg embraced me, pressed his forehead against mine, and blowing out the light, we rolled over from each other, this
+Queequeg embraced me, pressed his forehead against mine, and blowing out the light, we rolled over from each other, this way
