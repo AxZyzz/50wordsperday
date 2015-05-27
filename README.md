@@ -2,4 +2,4 @@
 
 **2015-05-27**
 
-and comrade’s bill; using,
+and comrade’s bill; using, however,
