@@ -2,4 +2,4 @@
 
 **2015-05-27**
 
-and comrade’s bill; using, however, my comrade’s money. The grinning landlord, as
+and comrade’s bill; using, however, my comrade’s money. The grinning landlord, as well
