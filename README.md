@@ -2,4 +2,4 @@
 
 **2015-05-28**
 
-whom I now companied with. We borrowed
+whom I now companied with. We borrowed a
