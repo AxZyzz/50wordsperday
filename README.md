@@ -2,4 +2,4 @@
 
 **2015-05-28**
 
-whom I now
+whom I now companied
