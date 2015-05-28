@@ -2,4 +2,4 @@
 
 **2015-05-28**
 
-whom I now companied with. We borrowed a wheelbarrow, and embarking our things, including my
+whom I now companied with. We borrowed a wheelbarrow, and embarking our things, including my own
