@@ -2,4 +2,4 @@
 
 **2015-05-28**
 
-whom I now companied with. We borrowed a
+whom I now companied with. We borrowed a wheelbarrow,
