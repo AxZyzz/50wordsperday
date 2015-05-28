@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-05-27**
+**2015-05-28**
 
-and comrade’s bill; using, however, my comrade’s money. The grinning landlord, as well as the boarders, seemed amazingly tickled at the sudden friendship which had sprung up between me and Queequeg—especially as Peter Coffin’s cock and bull stories about him had previously so much alarmed me concerning the very person
+whom
