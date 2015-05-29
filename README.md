@@ -2,4 +2,4 @@
 
 **2015-05-29**
 
-Queequeg so much—for they were used to
+Queequeg so much—for they were used to seeing
