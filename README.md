@@ -2,4 +2,4 @@
 
 **2015-05-29**
 
-Queequeg so much—for they
+Queequeg so much—for they were
