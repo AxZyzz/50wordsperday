@@ -2,4 +2,4 @@
 
 **2015-05-29**
 
-Queequeg so much—for they were used to seeing cannibals like him in
+Queequeg so much—for they were used to seeing cannibals like him in their
