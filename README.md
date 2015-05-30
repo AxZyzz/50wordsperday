@@ -2,4 +2,4 @@
 
 **2015-05-30**
 
-asked him why he carried such a troublesome thing with him ashore, and whether all whaling ships did not find their
+asked him why he carried such a troublesome thing with him ashore, and whether all whaling ships did not find their own
