@@ -2,4 +2,4 @@
 
 **2015-05-30**
 
-asked him why he carried such
+asked him why he carried such a
