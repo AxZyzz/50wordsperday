@@ -2,4 +2,4 @@
 
 **2015-05-31**
 
-of assured stuff, well tried in many a
+of assured stuff, well tried in many a mortal
