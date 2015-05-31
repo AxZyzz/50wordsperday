@@ -2,4 +2,4 @@
 
 **2015-05-31**
 
-of assured stuff, well tried in many a mortal combat, and deeply intimate with the hearts of whales.
+of assured stuff, well tried in many a mortal combat, and deeply intimate with the hearts of whales. In
