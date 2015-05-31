@@ -2,4 +2,4 @@
 
 **2015-05-31**
 
-of assured
+of assured stuff,
