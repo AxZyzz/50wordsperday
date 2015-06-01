@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-05-31**
+**2015-06-01**
 
-of assured stuff, well tried in many a mortal combat, and deeply intimate with the hearts of whales. In short, like many inland reapers and mowers, who go into the farmers’ meadows armed with their own scythes—though in no wise obliged to furnish them—even so, Queequeg, for his own private
+reasons,
