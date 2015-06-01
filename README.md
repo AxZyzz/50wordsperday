@@ -2,4 +2,4 @@
 
 **2015-06-01**
 
-reasons, preferred his own
+reasons, preferred his own harpoon.
