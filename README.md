@@ -2,4 +2,4 @@
 
 **2015-06-01**
 
-reasons, preferred his
+reasons, preferred his own
