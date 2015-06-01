@@ -2,4 +2,4 @@
 
 **2015-06-01**
 
-reasons, preferred his own harpoon. Shifting the barrow from my hand to his, he told me a funny story about the first wheelbarrow
+reasons, preferred his own harpoon. Shifting the barrow from my hand to his, he told me a funny story about the first wheelbarrow he
