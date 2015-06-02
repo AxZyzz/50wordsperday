@@ -2,4 +2,4 @@
 
 **2015-06-02**
 
-to his
+to his boarding
