@@ -2,4 +2,4 @@
 
 **2015-06-02**
 
-to his boarding house. Not to seem ignorant about the
+to his boarding house. Not to seem ignorant about the thing—though
