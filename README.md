@@ -2,4 +2,4 @@
 
 **2015-06-03**
 
-might have known better than that, one would
+might have known better than that, one would think.
