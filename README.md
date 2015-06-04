@@ -2,4 +2,4 @@
 
 **2015-06-04**
 
-punchbowl always forms the great central
+punchbowl always forms the great central ornament
