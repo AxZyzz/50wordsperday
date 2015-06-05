@@ -2,4 +2,4 @@
 
 **2015-06-05**
 
-Queequeg’s sister, a pretty young princess just
+Queequeg’s sister, a pretty young princess just turned
