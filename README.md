@@ -2,4 +2,4 @@
 
 **2015-06-05**
 
-Queequeg’s sister, a pretty young princess just turned of ten. Well; when
+Queequeg’s sister, a pretty young princess just turned of ten. Well; when all
