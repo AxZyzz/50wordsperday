@@ -2,4 +2,4 @@
 
 **2015-06-06**
 
-Queequeg’s father. Grace being
+Queequeg’s father. Grace being said,—for
