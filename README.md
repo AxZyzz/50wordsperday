@@ -2,4 +2,4 @@
 
 **2015-06-06**
 
-Queequeg’s father. Grace
+Queequeg’s father. Grace being
