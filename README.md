@@ -2,4 +2,4 @@
 
 **2015-06-07**
 
-High Priest opens the banquet by the immemorial ceremony of
+High Priest opens the banquet by the immemorial ceremony of the
