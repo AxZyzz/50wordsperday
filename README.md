@@ -2,4 +2,4 @@
 
 **2015-06-07**
 
-High Priest opens the banquet by
+High Priest opens the banquet by the
