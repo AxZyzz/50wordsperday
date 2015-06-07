@@ -2,4 +2,4 @@
 
 **2015-06-07**
 
-High Priest
+High Priest opens
