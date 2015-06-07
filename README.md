@@ -2,4 +2,4 @@
 
 **2015-06-07**
 
-High Priest opens
+High Priest opens the
