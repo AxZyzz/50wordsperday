@@ -2,4 +2,4 @@
 
 **2015-06-08**
 
-mere island King, especially in the King’s own
+mere island King, especially in the King’s own house—the
