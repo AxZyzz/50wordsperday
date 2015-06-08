@@ -2,4 +2,4 @@
 
 **2015-06-08**
 
-mere island King, especially in
+mere island King, especially in the
