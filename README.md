@@ -2,4 +2,4 @@
 
 **2015-06-08**
 
-mere island King, especially in the King’s own house—the Captain coolly proceeds to wash his hands in the punchbowl;—taking
+mere island King, especially in the King’s own house—the Captain coolly proceeds to wash his hands in the punchbowl;—taking it
