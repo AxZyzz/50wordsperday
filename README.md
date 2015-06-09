@@ -2,4 +2,4 @@
 
 **2015-06-09**
 
-sail, it glided down the Acushnet river. On one side, New Bedford rose in terraces of streets, their ice-covered trees all
+sail, it glided down the Acushnet river. On one side, New Bedford rose in terraces of streets, their ice-covered trees all glittering
