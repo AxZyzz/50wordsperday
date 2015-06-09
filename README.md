@@ -2,4 +2,4 @@
 
 **2015-06-09**
 
-sail, it
+sail, it glided
