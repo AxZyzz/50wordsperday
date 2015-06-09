@@ -2,4 +2,4 @@
 
 **2015-06-09**
 
-sail, it glided down the
+sail, it glided down the Acushnet
