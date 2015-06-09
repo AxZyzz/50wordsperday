@@ -2,4 +2,4 @@
 
 **2015-06-09**
 
-sail, it glided down the Acushnet river. On one side, New
+sail, it glided down the Acushnet river. On one side, New Bedford
