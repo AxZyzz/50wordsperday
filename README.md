@@ -2,4 +2,4 @@
 
 **2015-06-10**
 
-and safely moored at last; while from others came a sound of carpenters and coopers, with blended
+and safely moored at last; while from others came a sound of carpenters and coopers, with blended noises
