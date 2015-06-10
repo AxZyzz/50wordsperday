@@ -2,4 +2,4 @@
 
 **2015-06-10**
 
-and safely
+and safely moored
