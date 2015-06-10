@@ -2,4 +2,4 @@
 
 **2015-06-10**
 
-and safely moored at last; while
+and safely moored at last; while from
