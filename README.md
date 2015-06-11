@@ -2,4 +2,4 @@
 
 **2015-06-11**
 
-ended, only begins a third, and so on, for ever and for aye. Such
+ended, only begins a third, and so on, for ever and for aye. Such is
