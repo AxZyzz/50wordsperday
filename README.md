@@ -2,4 +2,4 @@
 
 **2015-06-11**
 
-ended, only
+ended, only begins
