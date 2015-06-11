@@ -2,4 +2,4 @@
 
 **2015-06-11**
 
-ended, only begins a third,
+ended, only begins a third, and
