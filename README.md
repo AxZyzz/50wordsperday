@@ -2,4 +2,4 @@
 
 **2015-06-12**
 
-How I snuffed that Tartar air!—how I spurned
+How I snuffed that Tartar air!—how I spurned that
