@@ -2,4 +2,4 @@
 
 **2015-06-13**
 
-me. His dusky nostrils
+me. His dusky nostrils swelled
