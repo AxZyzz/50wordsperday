@@ -2,4 +2,4 @@
 
 **2015-06-13**
 
-me. His dusky
+me. His dusky nostrils
