@@ -2,4 +2,4 @@
 
 **2015-06-14**
 
-the two tall masts buckling like Indian
+the two tall masts buckling like Indian canes
