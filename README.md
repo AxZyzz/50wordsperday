@@ -2,4 +2,4 @@
 
 **2015-06-14**
 
-the two tall masts buckling like Indian canes in land tornadoes. So full of this reeling scene were we,
+the two tall masts buckling like Indian canes in land tornadoes. So full of this reeling scene were we, as
