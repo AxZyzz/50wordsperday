@@ -2,4 +2,4 @@
 
 **2015-06-14**
 
-the two tall masts buckling
+the two tall masts buckling like
