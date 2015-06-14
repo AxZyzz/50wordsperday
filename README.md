@@ -2,4 +2,4 @@
 
 **2015-06-14**
 
-the two tall masts buckling like Indian canes in land tornadoes. So full of
+the two tall masts buckling like Indian canes in land tornadoes. So full of this
