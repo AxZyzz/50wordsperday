@@ -2,4 +2,4 @@
 
 **2015-06-15**
 
-be so companionable; as though a white man were anything more dignified than a whitewashed negro. But there were some boobies and bumpkins
+be so companionable; as though a white man were anything more dignified than a whitewashed negro. But there were some boobies and bumpkins there,
