@@ -2,4 +2,4 @@
 
 **2015-06-15**
 
-be so companionable;
+be so companionable; as
