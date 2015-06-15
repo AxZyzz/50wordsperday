@@ -2,4 +2,4 @@
 
 **2015-06-15**
 
-be so companionable; as though a white man were anything more
+be so companionable; as though a white man were anything more dignified
