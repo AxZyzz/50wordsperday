@@ -2,4 +2,4 @@
 
 **2015-06-16**
 
-his back. I thought the bumpkin’s hour of doom was come.
+his back. I thought the bumpkin’s hour of doom was come. Dropping
