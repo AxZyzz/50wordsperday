@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-06-15**
+**2015-06-16**
 
-be so companionable; as though a white man were anything more dignified than a whitewashed negro. But there were some boobies and bumpkins there, who, by their intense greenness, must have come from the heart and centre of all verdure. Queequeg caught one of these young saplings mimicking him behind
+his
