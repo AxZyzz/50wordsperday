@@ -2,4 +2,4 @@
 
 **2015-06-17**
 
-lungs upon his feet, while Queequeg, turning his
+lungs upon his feet, while Queequeg, turning his back
