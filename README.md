@@ -2,4 +2,4 @@
 
 **2015-06-18**
 
-up to Queequeg, “what in thunder do you mean by that? Don’t you know you might have killed that chap?” “What him say?” said
+up to Queequeg, “what in thunder do you mean by that? Don’t you know you might have killed that chap?” “What him say?” said Queequeg,
