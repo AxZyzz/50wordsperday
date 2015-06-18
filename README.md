@@ -2,4 +2,4 @@
 
 **2015-06-18**
 
-up to Queequeg, “what in thunder do you
+up to Queequeg, “what in thunder do you mean
