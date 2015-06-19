@@ -2,4 +2,4 @@
 
 **2015-06-19**
 
-cried Queequeg, twisting his
+cried Queequeg, twisting his tattooed
