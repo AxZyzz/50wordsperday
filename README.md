@@ -2,4 +2,4 @@
 
 **2015-06-19**
 
-cried Queequeg,
+cried Queequeg, twisting
