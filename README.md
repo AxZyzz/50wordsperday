@@ -2,4 +2,4 @@
 
 **2015-06-19**
 
-cried Queequeg, twisting his tattooed face into an unearthly expression of disdain,
+cried Queequeg, twisting his tattooed face into an unearthly expression of disdain, “ah!
