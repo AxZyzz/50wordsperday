@@ -2,4 +2,4 @@
 
 **2015-06-20**
 
-eye.” But it so happened just then,
+eye.” But it so happened just then, that
