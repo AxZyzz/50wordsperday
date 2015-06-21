@@ -2,4 +2,4 @@
 
 **2015-06-21**
 
-The poor fellow whom Queequeg had
+The poor fellow whom Queequeg had handled
