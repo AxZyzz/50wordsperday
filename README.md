@@ -2,4 +2,4 @@
 
 **2015-06-21**
 
-The poor fellow whom Queequeg had handled so roughly, was swept overboard; all
+The poor fellow whom Queequeg had handled so roughly, was swept overboard; all hands
