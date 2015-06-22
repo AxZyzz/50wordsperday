@@ -2,4 +2,4 @@
 
 **2015-06-22**
 
-on the
+on the point
