@@ -2,4 +2,4 @@
 
 **2015-06-22**
 
-on the point of snapping into splinters. Nothing was done, and nothing
+on the point of snapping into splinters. Nothing was done, and nothing seemed
