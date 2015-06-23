@@ -2,4 +2,4 @@
 
 **2015-06-23**
 
-his knees,
+his knees, and
