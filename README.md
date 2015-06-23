@@ -2,4 +2,4 @@
 
 **2015-06-23**
 
-his knees, and crawling under the path
+his knees, and crawling under the path of
