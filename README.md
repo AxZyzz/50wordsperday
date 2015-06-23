@@ -2,4 +2,4 @@
 
 **2015-06-23**
 
-his knees, and crawling
+his knees, and crawling under
