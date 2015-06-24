@@ -2,4 +2,4 @@
 
 **2015-06-24**
 
-trapped,
+trapped, and
