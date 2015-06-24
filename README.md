@@ -2,4 +2,4 @@
 
 **2015-06-24**
 
-trapped, and all was safe. The schooner
+trapped, and all was safe. The schooner was
