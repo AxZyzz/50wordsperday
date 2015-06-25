@@ -2,4 +2,4 @@
 
 **2015-06-25**
 
-dog, throwing his long
+dog, throwing his long arms
