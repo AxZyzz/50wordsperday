@@ -2,4 +2,4 @@
 
 **2015-06-25**
 
-dog, throwing his long arms straight out before him, and by turns revealing his brawny shoulders through the
+dog, throwing his long arms straight out before him, and by turns revealing his brawny shoulders through the freezing
