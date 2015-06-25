@@ -2,4 +2,4 @@
 
 **2015-06-25**
 
-dog, throwing his long arms straight out
+dog, throwing his long arms straight out before
