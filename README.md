@@ -2,4 +2,4 @@
 
 **2015-06-26**
 
-instant’s glance around him, and seeming to see just how matters were,
+instant’s glance around him, and seeming to see just how matters were, dived
