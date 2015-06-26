@@ -2,4 +2,4 @@
 
 **2015-06-26**
 
-instant’s glance around
+instant’s glance around him,
