@@ -2,4 +2,4 @@
 
 **2015-06-26**
 
-instant’s glance around him, and seeming to
+instant’s glance around him, and seeming to see
