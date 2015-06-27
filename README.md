@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-06-26**
+**2015-06-27**
 
-instant’s glance around him, and seeming to see just how matters were, dived down and disappeared. A few minutes more, and he rose again, one arm still striking out, and with the other dragging a lifeless form. The boat soon picked them up. The poor bumpkin was restored. All hands
+voted
