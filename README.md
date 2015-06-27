@@ -2,4 +2,4 @@
 
 **2015-06-27**
 
-voted Queequeg a noble trump;
+voted Queequeg a noble trump; the
