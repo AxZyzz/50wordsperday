@@ -2,4 +2,4 @@
 
 **2015-06-27**
 
-voted Queequeg a noble trump; the captain begged
+voted Queequeg a noble trump; the captain begged his
