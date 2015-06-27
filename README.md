@@ -2,4 +2,4 @@
 
 **2015-06-27**
 
-voted Queequeg a noble trump; the captain begged his pardon. From that hour I
+voted Queequeg a noble trump; the captain begged his pardon. From that hour I clove
