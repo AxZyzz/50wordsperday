@@ -2,4 +2,4 @@
 
 **2015-06-28**
 
-and Magnanimous Societies. He only
+and Magnanimous Societies. He only asked
