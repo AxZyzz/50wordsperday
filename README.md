@@ -2,4 +2,4 @@
 
 **2015-06-29**
 
-must help these Christians.” CHAPTER 14. Nantucket. Nothing more happened on the passage worthy
+must help these Christians.” CHAPTER 14. Nantucket. Nothing more happened on the passage worthy the
