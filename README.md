@@ -2,4 +2,4 @@
 
 **2015-06-29**
 
-must help these
+must help these Christians.”
