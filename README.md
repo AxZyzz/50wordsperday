@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-06-28**
+**2015-06-29**
 
-and Magnanimous Societies. He only asked for water—fresh water—something to wipe the brine off; that done, he put on dry clothes, lighted his pipe, and leaning against the bulwarks, and mildly eyeing those around him, seemed to be saying to himself—“It’s a mutual, joint-stock world, in all meridians. We cannibals
+must
