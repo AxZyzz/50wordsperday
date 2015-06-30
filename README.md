@@ -2,4 +2,4 @@
 
 **2015-06-30**
 
-off shore, more lonely than the Eddystone lighthouse. Look at it—a
+off shore, more lonely than the Eddystone lighthouse. Look at it—a mere
