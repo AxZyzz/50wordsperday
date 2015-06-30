@@ -2,4 +2,4 @@
 
 **2015-06-30**
 
-off shore, more lonely than
+off shore, more lonely than the
