@@ -2,4 +2,4 @@
 
 **2015-07-01**
 
-plant weeds there,
+plant weeds there, they
