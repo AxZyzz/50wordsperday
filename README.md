@@ -2,4 +2,4 @@
 
 **2015-07-02**
 
-plant toadstools before their houses, to get under the
+plant toadstools before their houses, to get under the shade
