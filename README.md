@@ -2,4 +2,4 @@
 
 **2015-07-02**
 
-plant toadstools before their
+plant toadstools before their houses,
