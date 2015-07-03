@@ -2,4 +2,4 @@
 
 **2015-07-03**
 
-and made an utter island of by the ocean, that to their very chairs and tables small clams will sometimes be found adhering, as to the backs
+and made an utter island of by the ocean, that to their very chairs and tables small clams will sometimes be found adhering, as to the backs of
