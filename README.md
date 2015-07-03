@@ -2,4 +2,4 @@
 
 **2015-07-03**
 
-and made an utter island of
+and made an utter island of by
