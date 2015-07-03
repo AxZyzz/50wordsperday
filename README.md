@@ -2,4 +2,4 @@
 
 **2015-07-03**
 
-and made an utter island of by the ocean, that to
+and made an utter island of by the ocean, that to their
