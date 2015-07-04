@@ -2,4 +2,4 @@
 
 **2015-07-04**
 
-island was settled
+island was settled by
