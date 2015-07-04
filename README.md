@@ -2,4 +2,4 @@
 
 **2015-07-04**
 
-island was settled by the red-men. Thus goes
+island was settled by the red-men. Thus goes the
