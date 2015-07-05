@@ -2,4 +2,4 @@
 
 **2015-07-05**
 
-follow in the same direction. Setting out in
+follow in the same direction. Setting out in their
