@@ -2,4 +2,4 @@
 
 **2015-07-06**
 
-caught crabs and quohogs in the sand; grown bolder, they waded
+caught crabs and quohogs in the sand; grown bolder, they waded out
