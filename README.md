@@ -2,4 +2,4 @@
 
 **2015-07-07**
 
-peeped in at Behring’s Straits; and in all seasons and all oceans declared everlasting war
+peeped in at Behring’s Straits; and in all seasons and all oceans declared everlasting war with
