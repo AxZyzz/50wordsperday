@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-07-06**
+**2015-07-07**
 
-caught crabs and quohogs in the sand; grown bolder, they waded out with nets for mackerel; more experienced, they pushed off in boats and captured cod; and at last, launching a navy of great ships on the sea, explored this watery world; put an incessant belt of circumnavigations round it;
+peeped
