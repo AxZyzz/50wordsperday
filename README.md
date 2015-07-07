@@ -2,4 +2,4 @@
 
 **2015-07-07**
 
-peeped in at Behring’s Straits; and in
+peeped in at Behring’s Straits; and in all
