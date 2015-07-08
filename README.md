@@ -2,4 +2,4 @@
 
 **2015-07-08**
 
-than his most fearless and
+than his most fearless and malicious
