@@ -2,4 +2,4 @@
 
 **2015-07-08**
 
-than his most fearless and malicious assaults! And thus
+than his most fearless and malicious assaults! And thus have
