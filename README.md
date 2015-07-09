@@ -2,4 +2,4 @@
 
 **2015-07-09**
 
-Let America add Mexico to Texas,
+Let America add Mexico to Texas, and
