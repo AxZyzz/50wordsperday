@@ -2,4 +2,4 @@
 
 **2015-07-09**
 
-Let America add Mexico to Texas, and pile Cuba upon Canada; let the English overswarm
+Let America add Mexico to Texas, and pile Cuba upon Canada; let the English overswarm all
