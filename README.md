@@ -2,4 +2,4 @@
 
 **2015-07-10**
 
-but a right of way through it. Merchant ships are but extension bridges;
+but a right of way through it. Merchant ships are but extension bridges; armed
