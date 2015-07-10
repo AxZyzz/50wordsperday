@@ -2,4 +2,4 @@
 
 **2015-07-10**
 
-but a right of
+but a right of way
