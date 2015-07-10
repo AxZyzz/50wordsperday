@@ -2,4 +2,4 @@
 
 **2015-07-10**
 
-but a right of way
+but a right of way through
