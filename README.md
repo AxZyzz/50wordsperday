@@ -2,4 +2,4 @@
 
 **2015-07-11**
 
-bottomless deep itself. The Nantucketer,
+bottomless deep itself. The Nantucketer, he
