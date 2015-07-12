@@ -2,4 +2,4 @@
 
 **2015-07-12**
 
-it overwhelmed all
+it overwhelmed all the
