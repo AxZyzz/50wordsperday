@@ -2,4 +2,4 @@
 
 **2015-07-13**
 
-like another world, more strangely than the moon would
+like another world, more strangely than the moon would to
