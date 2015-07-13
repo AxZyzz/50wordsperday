@@ -2,4 +2,4 @@
 
 **2015-07-13**
 
-like another world, more strangely than the moon would to an Earthsman. With the landless gull, that at sunset folds her wings
+like another world, more strangely than the moon would to an Earthsman. With the landless gull, that at sunset folds her wings and
