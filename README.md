@@ -2,4 +2,4 @@
 
 **2015-07-13**
 
-like another world, more
+like another world, more strangely
