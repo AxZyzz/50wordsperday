@@ -2,4 +2,4 @@
 
 **2015-07-14**
 
-his very pillow rush herds of walruses and whales. CHAPTER 15. Chowder. It was quite late
+his very pillow rush herds of walruses and whales. CHAPTER 15. Chowder. It was quite late in
