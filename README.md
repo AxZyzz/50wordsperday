@@ -2,4 +2,4 @@
 
 **2015-07-14**
 
-his very pillow rush herds of walruses and
+his very pillow rush herds of walruses and whales.
