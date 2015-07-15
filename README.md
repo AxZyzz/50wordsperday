@@ -2,4 +2,4 @@
 
 **2015-07-15**
 
-bed. The landlord
+bed. The landlord of
