@@ -2,4 +2,4 @@
 
 **2015-07-15**
 
-bed. The landlord of the Spouter-Inn had recommended us to his
+bed. The landlord of the Spouter-Inn had recommended us to his cousin
