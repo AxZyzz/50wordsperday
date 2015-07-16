@@ -2,4 +2,4 @@
 
 **2015-07-16**
 
-for his chowders. In short, he plainly hinted that we could
+for his chowders. In short, he plainly hinted that we could not
