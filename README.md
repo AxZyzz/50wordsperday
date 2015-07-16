@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-07-15**
+**2015-07-16**
 
-bed. The landlord of the Spouter-Inn had recommended us to his cousin Hosea Hussey of the Try Pots, whom he asserted to be the proprietor of one of the best kept hotels in all Nantucket, and moreover he had assured us that Cousin Hosea, as he called him, was famous
+for
