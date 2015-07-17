@@ -2,4 +2,4 @@
 
 **2015-07-17**
 
-that on the larboard hand till we made a corner three points to the starboard, and
+that on the larboard hand till we made a corner three points to the starboard, and that
