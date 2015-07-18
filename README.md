@@ -2,4 +2,4 @@
 
 **2015-07-18**
 
-warehouse—our first point of departure—must be left on the larboard hand,
+warehouse—our first point of departure—must be left on the larboard hand, whereas
