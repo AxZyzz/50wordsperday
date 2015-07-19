@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-07-18**
+**2015-07-19**
 
-warehouse—our first point of departure—must be left on the larboard hand, whereas I had understood Peter Coffin to say it was on the starboard. However, by dint of beating about a little in the dark, and now and then knocking up a peaceable inhabitant to inquire the way, we at
+last
