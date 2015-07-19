@@ -2,4 +2,4 @@
 
 **2015-07-19**
 
-last came to something which there was no mistaking. Two
+last came to something which there was no mistaking. Two enormous
