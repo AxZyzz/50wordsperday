@@ -2,4 +2,4 @@
 
 **2015-07-20**
 
-old top-mast looked not a little like a
+old top-mast looked not a little like a gallows.
