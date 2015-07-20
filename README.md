@@ -2,4 +2,4 @@
 
 **2015-07-20**
 
-old top-mast looked not a little like a gallows. Perhaps I was over sensitive to such impressions at the
+old top-mast looked not a little like a gallows. Perhaps I was over sensitive to such impressions at the time,
