@@ -2,4 +2,4 @@
 
 **2015-07-21**
 
-yes, _two_ of them, one for Queequeg, and one for
+yes, _two_ of them, one for Queequeg, and one for me.
