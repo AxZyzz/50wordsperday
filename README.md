@@ -2,4 +2,4 @@
 
 **2015-07-21**
 
-yes, _two_ of them,
+yes, _two_ of them, one
