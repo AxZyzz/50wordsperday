@@ -2,4 +2,4 @@
 
 **2015-07-22**
 
-out oblique hints
+out oblique hints touching
