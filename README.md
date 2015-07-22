@@ -2,4 +2,4 @@
 
 **2015-07-22**
 
-out oblique hints touching Tophet? I was called from these reflections by the sight of a freckled woman with yellow hair and a yellow gown, standing in the
+out oblique hints touching Tophet? I was called from these reflections by the sight of a freckled woman with yellow hair and a yellow gown, standing in the porch
