@@ -2,4 +2,4 @@
 
 **2015-07-22**
 
-out oblique hints touching Tophet? I was called from
+out oblique hints touching Tophet? I was called from these
