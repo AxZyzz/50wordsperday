@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-07-22**
+**2015-07-23**
 
-out oblique hints touching Tophet? I was called from these reflections by the sight of a freckled woman with yellow hair and a yellow gown, standing in the porch of the inn, under a dull red lamp swinging there, that looked much like an injured eye, and carrying on a
+brisk
