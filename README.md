@@ -2,4 +2,4 @@
 
 **2015-07-23**
 
-brisk scolding with a man in a purple woollen shirt.
+brisk scolding with a man in a purple woollen shirt. “Get
