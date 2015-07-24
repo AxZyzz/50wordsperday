@@ -2,4 +2,4 @@
 
 **2015-07-24**
 
-competent to attend to all
+competent to attend to all his
