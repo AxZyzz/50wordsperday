@@ -2,4 +2,4 @@
 
 **2015-07-24**
 
-competent to
+competent to attend
