@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-07-24**
+**2015-07-25**
 
-competent to attend to all his affairs. Upon making known our desires for a supper and a bed, Mrs. Hussey, postponing further scolding for the present, ushered us into a little room, and seating us at a table spread with the relics of a recently concluded repast, turned round to
+us
