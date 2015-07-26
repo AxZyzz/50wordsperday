@@ -2,4 +2,4 @@
 
 **2015-07-26**
 
-Mrs. Hussey?” But being in a great hurry to resume scolding the
+Mrs. Hussey?” But being in a great hurry to resume scolding the man
