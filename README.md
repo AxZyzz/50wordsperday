@@ -2,4 +2,4 @@
 
 **2015-07-27**
 
-two,” disappeared. “Queequeg,” said I, “do you think that we can make
+two,” disappeared. “Queequeg,” said I, “do you think that we can make out
