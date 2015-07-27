@@ -2,4 +2,4 @@
 
 **2015-07-27**
 
-two,” disappeared. “Queequeg,”
+two,” disappeared. “Queequeg,” said
