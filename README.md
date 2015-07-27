@@ -2,4 +2,4 @@
 
 **2015-07-27**
 
-two,” disappeared. “Queequeg,” said I, “do you think that we can make out a supper for us both on one clam?” However, a warm savory
+two,” disappeared. “Queequeg,” said I, “do you think that we can make out a supper for us both on one clam?” However, a warm savory steam
