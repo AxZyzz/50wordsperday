@@ -2,4 +2,4 @@
 
 **2015-07-28**
 
-Oh, sweet
+Oh, sweet friends!
