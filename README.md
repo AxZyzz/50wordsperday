@@ -2,4 +2,4 @@
 
 **2015-07-28**
 
-Oh, sweet friends! hearken to me. It was made of small juicy
+Oh, sweet friends! hearken to me. It was made of small juicy clams,
