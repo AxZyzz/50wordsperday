@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-07-28**
+**2015-07-29**
 
-Oh, sweet friends! hearken to me. It was made of small juicy clams, scarcely bigger than hazel nuts, mixed with pounded ship biscuit, and salted pork cut up into little flakes; the whole enriched with butter, and plentifully seasoned with pepper and salt. Our appetites being sharpened by the frosty
+voyage,
