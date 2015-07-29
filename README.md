@@ -2,4 +2,4 @@
 
 **2015-07-29**
 
-voyage, and in
+voyage, and in particular,
