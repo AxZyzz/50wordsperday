@@ -2,4 +2,4 @@
 
 **2015-07-29**
 
-voyage, and in particular, Queequeg seeing his favourite fishing food before him, and the chowder being surpassingly
+voyage, and in particular, Queequeg seeing his favourite fishing food before him, and the chowder being surpassingly excellent,
