@@ -2,4 +2,4 @@
 
 **2015-07-29**
 
-voyage,
+voyage, and
