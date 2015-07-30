@@ -2,4 +2,4 @@
 
 **2015-07-30**
 
-kitchen door, I uttered the word “cod” with great emphasis, and resumed my seat. In a
+kitchen door, I uttered the word “cod” with great emphasis, and resumed my seat. In a few
