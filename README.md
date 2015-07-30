@@ -2,4 +2,4 @@
 
 **2015-07-30**
 
-kitchen door, I
+kitchen door, I uttered
