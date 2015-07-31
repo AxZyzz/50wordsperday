@@ -2,4 +2,4 @@
 
 **2015-07-31**
 
-bowl, thinks I to
+bowl, thinks I to myself,
