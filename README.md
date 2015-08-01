@@ -2,4 +2,4 @@
 
 **2015-08-01**
 
-its name; for the pots
+its name; for the pots there
