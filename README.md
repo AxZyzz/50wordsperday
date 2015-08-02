@@ -2,4 +2,4 @@
 
 **2015-08-02**
 
-and Hosea
+and Hosea Hussey
