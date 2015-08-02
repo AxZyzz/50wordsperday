@@ -2,4 +2,4 @@
 
 **2015-08-02**
 
-and Hosea Hussey had his account books bound in superior old shark-skin. There
+and Hosea Hussey had his account books bound in superior old shark-skin. There was
