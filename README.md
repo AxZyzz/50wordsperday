@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-08-01**
+**2015-08-02**
 
-its name; for the pots there were always boiling chowders. Chowder for breakfast, and chowder for dinner, and chowder for supper, till you began to look for fish-bones coming through your clothes. The area before the house was paved with clam-shells. Mrs. Hussey wore a polished necklace of codfish vertebra;
+and
