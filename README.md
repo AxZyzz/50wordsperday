@@ -2,4 +2,4 @@
 
 **2015-08-03**
 
-on fish remnants, and marching along the sand with each foot in
+on fish remnants, and marching along the sand with each foot in a
