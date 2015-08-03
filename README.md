@@ -2,4 +2,4 @@
 
 **2015-08-03**
 
-on fish remnants, and marching along the sand with each foot in a cod’s decapitated head, looking very
+on fish remnants, and marching along the sand with each foot in a cod’s decapitated head, looking very slip-shod,
