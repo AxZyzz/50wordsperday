@@ -2,4 +2,4 @@
 
 **2015-08-04**
 
-the lady reached forth her arm, and demanded his
+the lady reached forth her arm, and demanded his harpoon;
