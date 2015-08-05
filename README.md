@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-08-04**
+**2015-08-05**
 
-the lady reached forth her arm, and demanded his harpoon; she allowed no harpoon in her chambers. “Why not?” said I; “every true whaleman sleeps with his harpoon—but why not?” “Because it’s dangerous,” says she. “Ever since young Stiggs coming from that unfort’nt v’y’ge of his, when he was gone
+four
