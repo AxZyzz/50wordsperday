@@ -2,4 +2,4 @@
 
 **2015-08-05**
 
-four years and a half, with only three barrels of _ile_, was found dead in my first floor back, with his harpoon in his side; ever
+four years and a half, with only three barrels of _ile_, was found dead in my first floor back, with his harpoon in his side; ever since
