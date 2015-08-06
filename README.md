@@ -2,4 +2,4 @@
 
 **2015-08-06**
 
-name), “I will
+name), “I will just
