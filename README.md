@@ -2,4 +2,4 @@
 
 **2015-08-07**
 
-for the morrow. But to my surprise and no small concern, Queequeg now gave me to understand,
+for the morrow. But to my surprise and no small concern, Queequeg now gave me to understand, that
