@@ -2,4 +2,4 @@
 
 **2015-08-08**
 
-together among
+together among the
