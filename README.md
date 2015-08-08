@@ -2,4 +2,4 @@
 
 **2015-08-08**
 
-together among the whaling-fleet in harbor, and in concert selecting our craft;
+together among the whaling-fleet in harbor, and in concert selecting our craft; instead
