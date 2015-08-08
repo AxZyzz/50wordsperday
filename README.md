@@ -2,4 +2,4 @@
 
 **2015-08-08**
 
-together among the whaling-fleet in
+together among the whaling-fleet in harbor,
