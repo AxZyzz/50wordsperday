@@ -2,4 +2,4 @@
 
 **2015-08-09**
 
-if left
+if left to
