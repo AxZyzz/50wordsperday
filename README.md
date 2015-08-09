@@ -2,4 +2,4 @@
 
 **2015-08-09**
 
-if left to myself, I, Ishmael, should infallibly light upon,
+if left to myself, I, Ishmael, should infallibly light upon, for
