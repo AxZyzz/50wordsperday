@@ -2,4 +2,4 @@
 
 **2015-08-09**
 
-if left to myself, I,
+if left to myself, I, Ishmael,
