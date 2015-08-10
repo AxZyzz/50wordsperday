@@ -2,4 +2,4 @@
 
 **2015-08-10**
 
-in the excellence of Yojo’s judgment and
+in the excellence of Yojo’s judgment and surprising
