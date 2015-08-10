@@ -2,4 +2,4 @@
 
 **2015-08-10**
 
-in the excellence
+in the excellence of
