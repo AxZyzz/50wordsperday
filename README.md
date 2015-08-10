@@ -2,4 +2,4 @@
 
 **2015-08-10**
 
-in the excellence of Yojo’s judgment and surprising forecast of things; and cherished Yojo with considerable esteem, as
+in the excellence of Yojo’s judgment and surprising forecast of things; and cherished Yojo with considerable esteem, as a
