@@ -2,4 +2,4 @@
 
 **2015-08-11**
 
-Yojo’s, touching the
+Yojo’s, touching the selection
