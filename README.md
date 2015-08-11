@@ -2,4 +2,4 @@
 
 **2015-08-11**
 
-Yojo’s, touching
+Yojo’s, touching the
