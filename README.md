@@ -2,4 +2,4 @@
 
 **2015-08-11**
 
-Yojo’s, touching the selection of our craft; I did not like that plan at all. I had not
+Yojo’s, touching the selection of our craft; I did not like that plan at all. I had not a
