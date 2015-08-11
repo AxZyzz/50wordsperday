@@ -2,4 +2,4 @@
 
 **2015-08-11**
 
-Yojo’s, touching the selection of
+Yojo’s, touching the selection of our
