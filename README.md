@@ -2,4 +2,4 @@
 
 **2015-08-12**
 
-obliged to acquiesce; and accordingly prepared to set about this business with a
+obliged to acquiesce; and accordingly prepared to set about this business with a determined
