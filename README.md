@@ -2,4 +2,4 @@
 
 **2015-08-12**
 
-obliged to acquiesce;
+obliged to acquiesce; and
