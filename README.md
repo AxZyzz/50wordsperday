@@ -2,4 +2,4 @@
 
 **2015-08-13**
 
-or Ramadan,
+or Ramadan, or
