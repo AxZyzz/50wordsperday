@@ -2,4 +2,4 @@
 
 **2015-08-13**
 
-or Ramadan, or day of fasting, humiliation, and prayer with Queequeg and Yojo that day; _how_ it was I never could
+or Ramadan, or day of fasting, humiliation, and prayer with Queequeg and Yojo that day; _how_ it was I never could find
