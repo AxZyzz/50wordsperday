@@ -2,4 +2,4 @@
 
 **2015-08-13**
 
-or Ramadan, or day of fasting, humiliation, and prayer with Queequeg and Yojo
+or Ramadan, or day of fasting, humiliation, and prayer with Queequeg and Yojo that
