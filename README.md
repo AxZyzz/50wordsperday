@@ -2,4 +2,4 @@
 
 **2015-08-14**
 
-warming himself at his sacrificial fire of shavings, I sallied out among the shipping. After much
+warming himself at his sacrificial fire of shavings, I sallied out among the shipping. After much prolonged
