@@ -2,4 +2,4 @@
 
 **2015-08-14**
 
-warming himself at
+warming himself at his
