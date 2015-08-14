@@ -2,4 +2,4 @@
 
 **2015-08-14**
 
-warming himself at his sacrificial
+warming himself at his sacrificial fire
