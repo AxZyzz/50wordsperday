@@ -2,4 +2,4 @@
 
 **2015-08-15**
 
-_Pequod_, you will no doubt remember, was the name of
+_Pequod_, you will no doubt remember, was the name of a
