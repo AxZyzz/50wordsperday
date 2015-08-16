@@ -2,4 +2,4 @@
 
 **2015-08-16**
 
-then
+then decided
