@@ -2,4 +2,4 @@
 
 **2015-08-16**
 
-then decided that this was the very ship for us. You may have seen many a quaint craft in your day, for aught I know;—square-toed luggers; mountainous Japanese junks; butter-box galliots, and
+then decided that this was the very ship for us. You may have seen many a quaint craft in your day, for aught I know;—square-toed luggers; mountainous Japanese junks; butter-box galliots, and what
