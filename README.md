@@ -2,4 +2,4 @@
 
 **2015-08-16**
 
-then decided that this was the very ship
+then decided that this was the very ship for
