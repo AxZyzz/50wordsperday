@@ -2,4 +2,4 @@
 
 **2015-08-17**
 
-same rare old Pequod. She was a ship
+same rare old Pequod. She was a ship of
