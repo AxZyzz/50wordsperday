@@ -2,4 +2,4 @@
 
 **2015-08-17**
 
-same rare old Pequod. She was a ship of the old school,
+same rare old Pequod. She was a ship of the old school, rather
