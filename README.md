@@ -2,4 +2,4 @@
 
 **2015-08-17**
 
-same rare old Pequod. She was a ship of the old school, rather small if anything; with an old-fashioned
+same rare old Pequod. She was a ship of the old school, rather small if anything; with an old-fashioned claw-footed
