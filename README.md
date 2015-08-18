@@ -2,4 +2,4 @@
 
 **2015-08-18**
 
-in Egypt and Siberia. Her venerable bows looked bearded. Her masts—cut
+in Egypt and Siberia. Her venerable bows looked bearded. Her masts—cut somewhere
