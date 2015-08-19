@@ -2,4 +2,4 @@
 
 **2015-08-19**
 
-pilgrim-worshipped
+pilgrim-worshipped flag-stone
