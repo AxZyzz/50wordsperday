@@ -2,4 +2,4 @@
 
 **2015-08-19**
 
-pilgrim-worshipped flag-stone in
+pilgrim-worshipped flag-stone in Canterbury
