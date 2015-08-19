@@ -2,4 +2,4 @@
 
 **2015-08-19**
 
-pilgrim-worshipped flag-stone in Canterbury Cathedral where Becket bled. But to all these her
+pilgrim-worshipped flag-stone in Canterbury Cathedral where Becket bled. But to all these her old
