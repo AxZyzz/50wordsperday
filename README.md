@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-08-19**
+**2015-08-20**
 
-pilgrim-worshipped flag-stone in Canterbury Cathedral where Becket bled. But to all these her old antiquities, were added new and marvellous features, pertaining to the wild business that for more than half a century she had followed. Old Captain Peleg, many years her chief-mate, before he commanded another vessel of his
+own,
