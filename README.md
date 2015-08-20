@@ -2,4 +2,4 @@
 
 **2015-08-20**
 
-own, and now a retired seaman, and
+own, and now a retired seaman, and one
