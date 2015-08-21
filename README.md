@@ -2,4 +2,4 @@
 
 **2015-08-21**
 
-buckler or bedstead. She was
+buckler or bedstead. She was apparelled
