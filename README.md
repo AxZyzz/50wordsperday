@@ -2,4 +2,4 @@
 
 **2015-08-21**
 
-buckler or bedstead. She was apparelled like any barbaric Ethiopian emperor, his neck heavy with
+buckler or bedstead. She was apparelled like any barbaric Ethiopian emperor, his neck heavy with pendants
