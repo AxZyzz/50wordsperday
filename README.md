@@ -2,4 +2,4 @@
 
 **2015-08-21**
 
-buckler or
+buckler or bedstead.
