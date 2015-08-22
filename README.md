@@ -2,4 +2,4 @@
 
 **2015-08-22**
 
-continuous jaw, with the long sharp teeth of the sperm whale, inserted there for
+continuous jaw, with the long sharp teeth of the sperm whale, inserted there for pins,
