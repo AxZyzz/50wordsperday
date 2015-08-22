@@ -2,4 +2,4 @@
 
 **2015-08-22**
 
-continuous jaw, with the long sharp teeth of the
+continuous jaw, with the long sharp teeth of the sperm
