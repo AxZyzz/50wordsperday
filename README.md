@@ -2,4 +2,4 @@
 
 **2015-08-23**
 
-sported there a tiller; and that tiller was in one mass, curiously carved from the long narrow
+sported there a tiller; and that tiller was in one mass, curiously carved from the long narrow lower
