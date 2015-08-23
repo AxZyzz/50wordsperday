@@ -2,4 +2,4 @@
 
 **2015-08-23**
 
-sported there a tiller;
+sported there a tiller; and
