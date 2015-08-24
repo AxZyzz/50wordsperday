@@ -2,4 +2,4 @@
 
 **2015-08-24**
 
-craft, but somehow a most melancholy! All noble things are touched with that. Now
+craft, but somehow a most melancholy! All noble things are touched with that. Now when
