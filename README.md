@@ -2,4 +2,4 @@
 
 **2015-08-24**
 
-craft, but somehow a most
+craft, but somehow a most melancholy!
