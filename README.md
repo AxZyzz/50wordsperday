@@ -2,4 +2,4 @@
 
 **2015-08-25**
 
-of tent, or rather wigwam,
+of tent, or rather wigwam, pitched
