@@ -2,4 +2,4 @@
 
 **2015-08-25**
 
-of tent, or
+of tent, or rather
