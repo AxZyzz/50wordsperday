@@ -2,4 +2,4 @@
 
 **2015-08-25**
 
-of tent, or rather wigwam, pitched a little behind the
+of tent, or rather wigwam, pitched a little behind the main-mast.
