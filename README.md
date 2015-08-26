@@ -2,4 +2,4 @@
 
 **2015-08-26**
 
-of the right-whale. Planted with their broad ends on the deck, a circle of these slabs laced together,
+of the right-whale. Planted with their broad ends on the deck, a circle of these slabs laced together, mutually
