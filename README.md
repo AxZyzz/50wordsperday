@@ -2,4 +2,4 @@
 
 **2015-08-26**
 
-of the right-whale. Planted
+of the right-whale. Planted with
