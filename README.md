@@ -2,4 +2,4 @@
 
 **2015-08-26**
 
-of the
+of the right-whale.
