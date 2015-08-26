@@ -2,4 +2,4 @@
 
 **2015-08-26**
 
-of the right-whale. Planted with their broad ends on the
+of the right-whale. Planted with their broad ends on the deck,
