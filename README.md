@@ -2,4 +2,4 @@
 
 **2015-08-27**
 
-A triangular
+A triangular opening
