@@ -2,4 +2,4 @@
 
 **2015-08-27**
 
-A triangular opening faced towards the bows of the ship, so that the insider commanded a complete
+A triangular opening faced towards the bows of the ship, so that the insider commanded a complete view
