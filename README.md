@@ -2,4 +2,4 @@
 
 **2015-08-27**
 
-A triangular opening faced towards the bows of the ship, so that the insider commanded a complete view forward. And half concealed in this queer tenement, I at length found one who by his aspect
+A triangular opening faced towards the bows of the ship, so that the insider commanded a complete view forward. And half concealed in this queer tenement, I at length found one who by his aspect seemed
