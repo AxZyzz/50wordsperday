@@ -2,4 +2,4 @@
 
 **2015-08-28**
 
-now enjoying respite from the burden of command.
+now enjoying respite from the burden of command. He
