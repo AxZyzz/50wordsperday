@@ -2,4 +2,4 @@
 
 **2015-08-29**
 
-perhaps, about the appearance of the elderly man I saw; he was brown
+perhaps, about the appearance of the elderly man I saw; he was brown and
