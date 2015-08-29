@@ -2,4 +2,4 @@
 
 **2015-08-29**
 
-perhaps, about the appearance
+perhaps, about the appearance of
