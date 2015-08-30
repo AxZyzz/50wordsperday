@@ -2,4 +2,4 @@
 
 **2015-08-30**
 
-have arisen from his continual sailings in many hard gales, and always
+have arisen from his continual sailings in many hard gales, and always looking
