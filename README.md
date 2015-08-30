@@ -2,4 +2,4 @@
 
 **2015-08-30**
 
-have arisen from his continual
+have arisen from his continual sailings
