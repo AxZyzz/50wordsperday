@@ -2,4 +2,4 @@
 
 **2015-08-31**
 
-“Supposing it be the captain of
+“Supposing it be the captain of the
