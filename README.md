@@ -2,4 +2,4 @@
 
 **2015-08-31**
 
-“Supposing it
+“Supposing it be
