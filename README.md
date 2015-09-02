@@ -2,4 +2,4 @@
 
 **2015-09-02**
 
-the marchant service to me again. Marchant service indeed! I suppose now ye feel considerable proud
+the marchant service to me again. Marchant service indeed! I suppose now ye feel considerable proud of
