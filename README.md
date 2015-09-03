@@ -2,4 +2,4 @@
 
 **2015-09-03**
 
-thy last Captain, didst thou?—Dost not think of murdering
+thy last Captain, didst thou?—Dost not think of murdering the
