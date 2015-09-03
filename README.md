@@ -2,4 +2,4 @@
 
 **2015-09-03**
 
-thy last Captain, didst thou?—Dost not think of murdering the officers when thou gettest to sea?” I protested my innocence of these things. I saw that under the
+thy last Captain, didst thou?—Dost not think of murdering the officers when thou gettest to sea?” I protested my innocence of these things. I saw that under the mask
