@@ -2,4 +2,4 @@
 
 **2015-09-03**
 
-thy last Captain, didst
+thy last Captain, didst thou?—Dost
