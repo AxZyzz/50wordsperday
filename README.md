@@ -2,4 +2,4 @@
 
 **2015-09-04**
 
-distrustful
+distrustful of
