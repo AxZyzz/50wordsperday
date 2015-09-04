@@ -2,4 +2,4 @@
 
 **2015-09-04**
 
-distrustful of all aliens, unless
+distrustful of all aliens, unless they
