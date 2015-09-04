@@ -2,4 +2,4 @@
 
 **2015-09-04**
 
-distrustful of all aliens, unless they hailed from Cape
+distrustful of all aliens, unless they hailed from Cape Cod
