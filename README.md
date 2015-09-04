@@ -2,4 +2,4 @@
 
 **2015-09-04**
 
-distrustful of all aliens, unless they hailed from Cape Cod or the Vineyard. “But what takes thee a-whaling? I want to know that
+distrustful of all aliens, unless they hailed from Cape Cod or the Vineyard. “But what takes thee a-whaling? I want to know that before
