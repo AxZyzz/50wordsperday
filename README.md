@@ -2,4 +2,4 @@
 
 **2015-09-05**
 
-eh? Have ye clapped eye on Captain Ahab?” “Who is Captain Ahab, sir?” “Aye, aye, I thought
+eh? Have ye clapped eye on Captain Ahab?” “Who is Captain Ahab, sir?” “Aye, aye, I thought so.
