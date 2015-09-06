@@ -2,4 +2,4 @@
 
 **2015-09-06**
 
-young man. It belongs to me and Captain Bildad to see the Pequod
+young man. It belongs to me and Captain Bildad to see the Pequod fitted
