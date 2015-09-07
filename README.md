@@ -2,4 +2,4 @@
 
 **2015-09-07**
 
-ye do, I can put ye in a way of
+ye do, I can put ye in a way of finding
