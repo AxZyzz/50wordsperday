@@ -2,4 +2,4 @@
 
 **2015-09-08**
 
-a whale?” “Lost by a
+a whale?” “Lost by a whale!
