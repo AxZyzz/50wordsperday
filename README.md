@@ -2,4 +2,4 @@
 
 **2015-09-08**
 
-a whale?” “Lost by a whale! Young man, come nearer to me: it was devoured,
+a whale?” “Lost by a whale! Young man, come nearer to me: it was devoured, chewed
