@@ -2,4 +2,4 @@
 
 **2015-09-10**
 
-lungs are a sort of soft, d’ye see;
+lungs are a sort of soft, d’ye see; thou
