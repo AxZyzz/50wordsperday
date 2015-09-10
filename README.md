@@ -2,4 +2,4 @@
 
 **2015-09-10**
 
-lungs are a sort
+lungs are a sort of
