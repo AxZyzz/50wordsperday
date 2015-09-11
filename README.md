@@ -2,4 +2,4 @@
 
 **2015-09-11**
 
-said about the marchant service—don’t aggravate me—I won’t have it. But let us understand each other. I have given thee a hint about
+said about the marchant service—don’t aggravate me—I won’t have it. But let us understand each other. I have given thee a hint about what
