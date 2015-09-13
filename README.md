@@ -2,4 +2,4 @@
 
 **2015-09-13**
 
-out by experience what whaling is, but ye also want to go in order to see the world? Was not that what
+out by experience what whaling is, but ye also want to go in order to see the world? Was not that what ye
