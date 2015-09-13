@@ -2,4 +2,4 @@
 
 **2015-09-13**
 
-out by experience what whaling is, but ye also want to
+out by experience what whaling is, but ye also want to go
