@@ -2,4 +2,4 @@
 
 **2015-09-14**
 
-see there.” For a moment I stood a little puzzled by this curious request, not knowing
+see there.” For a moment I stood a little puzzled by this curious request, not knowing exactly
