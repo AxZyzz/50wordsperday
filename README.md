@@ -2,4 +2,4 @@
 
 **2015-09-15**
 
-I perceived that the ship swinging to her anchor with the flood-tide, was now obliquely pointing towards
+I perceived that the ship swinging to her anchor with the flood-tide, was now obliquely pointing towards the
