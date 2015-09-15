@@ -2,4 +2,4 @@
 
 **2015-09-15**
 
-I perceived that
+I perceived that the
