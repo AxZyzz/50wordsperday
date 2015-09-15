@@ -2,4 +2,4 @@
 
 **2015-09-15**
 
-I perceived that the ship
+I perceived that the ship swinging
