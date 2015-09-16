@@ -2,4 +2,4 @@
 
 **2015-09-16**
 
-see?” “Not much,” I replied—“nothing but water; considerable horizon though, and there’s a squall coming up, I think.” “Well, what does thou think then of seeing the world? Do ye wish to go round Cape Horn to see any
+see?” “Not much,” I replied—“nothing but water; considerable horizon though, and there’s a squall coming up, I think.” “Well, what does thou think then of seeing the world? Do ye wish to go round Cape Horn to see any more
