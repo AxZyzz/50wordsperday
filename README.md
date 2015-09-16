@@ -2,4 +2,4 @@
 
 **2015-09-16**
 
-see?” “Not much,” I replied—“nothing but water; considerable horizon though,
+see?” “Not much,” I replied—“nothing but water; considerable horizon though, and
