@@ -2,4 +2,4 @@
 
 **2015-09-17**
 
-stand?” I
+stand?” I was
