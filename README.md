@@ -2,4 +2,4 @@
 
 **2015-09-17**
 
-stand?” I was a little staggered, but go a-whaling I must, and I would; and
+stand?” I was a little staggered, but go a-whaling I must, and I would; and the
