@@ -2,4 +2,4 @@
 
 **2015-09-17**
 
-stand?” I was a little
+stand?” I was a little staggered,
