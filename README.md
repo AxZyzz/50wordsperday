@@ -2,4 +2,4 @@
 
 **2015-09-18**
 
-sign the papers right off,”
+sign the papers right off,” he
