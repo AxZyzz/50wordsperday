@@ -2,4 +2,4 @@
 
 **2015-09-19**
 
-one of the largest owners of the vessel; the other shares, as is
+one of the largest owners of the vessel; the other shares, as is sometimes
