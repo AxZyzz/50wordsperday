@@ -2,4 +2,4 @@
 
 **2015-09-20**
 
-or two in the ship. People in Nantucket
+or two in the ship. People in Nantucket invest
