@@ -2,4 +2,4 @@
 
 **2015-09-20**
 
-or two in the ship. People in Nantucket invest their
+or two in the ship. People in Nantucket invest their money
