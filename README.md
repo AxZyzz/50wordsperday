@@ -2,4 +2,4 @@
 
 **2015-09-21**
 
-and to this day its inhabitants in general retain in an uncommon measure the peculiarities of the Quaker, only
+and to this day its inhabitants in general retain in an uncommon measure the peculiarities of the Quaker, only variously
