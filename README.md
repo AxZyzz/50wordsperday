@@ -2,4 +2,4 @@
 
 **2015-09-21**
 
-and to this day its inhabitants in general
+and to this day its inhabitants in general retain
