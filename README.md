@@ -2,4 +2,4 @@
 
 **2015-09-22**
 
-Quakers with a vengeance. So that there are instances among
+Quakers with a vengeance. So that there are instances among them
