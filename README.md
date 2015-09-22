@@ -2,4 +2,4 @@
 
 **2015-09-22**
 
-Quakers with a vengeance. So that there are instances among them of men, who, named with Scripture names—a singularly common fashion on the island—and in childhood naturally
+Quakers with a vengeance. So that there are instances among them of men, who, named with Scripture names—a singularly common fashion on the island—and in childhood naturally imbibing
