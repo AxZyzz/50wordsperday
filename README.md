@@ -2,4 +2,4 @@
 
 **2015-09-23**
 
-strangely
+strangely blend
