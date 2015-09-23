@@ -2,4 +2,4 @@
 
 **2015-09-23**
 
-strangely blend with these unoutgrown peculiarities, a thousand bold
+strangely blend with these unoutgrown peculiarities, a thousand bold dashes
