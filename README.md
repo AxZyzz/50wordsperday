@@ -2,4 +2,4 @@
 
 **2015-09-24**
 
-seclusion
+seclusion of
