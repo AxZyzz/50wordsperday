@@ -2,4 +2,4 @@
 
 **2015-09-24**
 
-seclusion of many long night-watches in the remotest waters, and beneath
+seclusion of many long night-watches in the remotest waters, and beneath constellations
