@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-09-23**
+**2015-09-24**
 
-strangely blend with these unoutgrown peculiarities, a thousand bold dashes of character, not unworthy a Scandinavian sea-king, or a poetical Pagan Roman. And when these things unite in a man of greatly superior natural force, with a globular brain and a ponderous heart; who has also by the stillness and
+seclusion
