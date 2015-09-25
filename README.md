@@ -2,4 +2,4 @@
 
 **2015-09-25**
 
-advantages,
+advantages, to
