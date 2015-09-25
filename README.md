@@ -2,4 +2,4 @@
 
 **2015-09-25**
 
-advantages, to learn a bold and nervous lofty language—that man makes one in a
+advantages, to learn a bold and nervous lofty language—that man makes one in a whole
