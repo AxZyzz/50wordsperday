@@ -2,4 +2,4 @@
 
 **2015-09-26**
 
-at the bottom of his nature. For all men tragically great are made so through a certain morbidness. Be sure of this,
+at the bottom of his nature. For all men tragically great are made so through a certain morbidness. Be sure of this, O
