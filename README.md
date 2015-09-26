@@ -2,4 +2,4 @@
 
 **2015-09-26**
 
-at the bottom of his nature. For all men tragically great are made so through
+at the bottom of his nature. For all men tragically great are made so through a
