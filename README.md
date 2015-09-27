@@ -2,4 +2,4 @@
 
 **2015-09-27**
 
-man, who, if indeed peculiar, it
+man, who, if indeed peculiar, it only
