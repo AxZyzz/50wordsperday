@@ -2,4 +2,4 @@
 
 **2015-09-27**
 
-man, who, if indeed peculiar, it only results again from another phase of the Quaker, modified by individual circumstances. Like Captain Peleg, Captain
+man, who, if indeed peculiar, it only results again from another phase of the Quaker, modified by individual circumstances. Like Captain Peleg, Captain Bildad
