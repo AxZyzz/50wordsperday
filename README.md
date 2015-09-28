@@ -2,4 +2,4 @@
 
 **2015-09-28**
 
-the veriest of all
+the veriest of all trifles—Captain
