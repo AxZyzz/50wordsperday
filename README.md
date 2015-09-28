@@ -2,4 +2,4 @@
 
 **2015-09-28**
 
-the veriest of all trifles—Captain Bildad had not only been originally educated
+the veriest of all trifles—Captain Bildad had not only been originally educated according
