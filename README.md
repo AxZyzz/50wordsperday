@@ -2,4 +2,4 @@
 
 **2015-09-28**
 
-the veriest of
+the veriest of all
