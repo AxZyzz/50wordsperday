@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-09-28**
+**2015-09-29**
 
-the veriest of all trifles—Captain Bildad had not only been originally educated according to the strictest sect of Nantucket Quakerism, but all his subsequent ocean life, and the sight of many unclad, lovely island creatures, round the Horn—all that had not moved this native born Quaker one single jot, had
+not
