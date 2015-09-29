@@ -2,4 +2,4 @@
 
 **2015-09-29**
 
-not so much as altered one angle of his vest. Still,
+not so much as altered one angle of his vest. Still, for
