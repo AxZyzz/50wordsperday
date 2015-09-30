@@ -2,4 +2,4 @@
 
 **2015-09-30**
 
-foe to human bloodshed, yet had he in his straight-bodied coat, spilled tuns upon tuns
+foe to human bloodshed, yet had he in his straight-bodied coat, spilled tuns upon tuns of
