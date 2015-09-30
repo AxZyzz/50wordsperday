@@ -2,4 +2,4 @@
 
 **2015-09-30**
 
-foe to human bloodshed, yet
+foe to human bloodshed, yet had
