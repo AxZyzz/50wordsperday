@@ -2,4 +2,4 @@
 
 **2015-09-30**
 
-foe to
+foe to human
