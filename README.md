@@ -2,4 +2,4 @@
 
 **2015-10-01**
 
-very probably he had long since come to the sage and sensible conclusion that a man’s religion is one thing, and this
+very probably he had long since come to the sage and sensible conclusion that a man’s religion is one thing, and this practical
