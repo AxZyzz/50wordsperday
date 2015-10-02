@@ -2,4 +2,4 @@
 
 **2015-10-02**
 
-from that becoming boat-header, chief-mate, and captain, and finally a ship owner; Bildad, as I hinted before,
+from that becoming boat-header, chief-mate, and captain, and finally a ship owner; Bildad, as I hinted before, had
