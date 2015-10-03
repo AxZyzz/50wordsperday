@@ -2,4 +2,4 @@
 
 **2015-10-03**
 
-am sorry to
+am sorry to say,
