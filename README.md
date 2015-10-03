@@ -2,4 +2,4 @@
 
 **2015-10-03**
 
-am sorry to say, had the reputation of being an incorrigible old hunks, and in
+am sorry to say, had the reputation of being an incorrigible old hunks, and in his
