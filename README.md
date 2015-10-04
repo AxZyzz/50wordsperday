@@ -2,4 +2,4 @@
 
 **2015-10-04**
 
-carried ashore to the hospital, sore exhausted and
+carried ashore to the hospital, sore exhausted and worn
