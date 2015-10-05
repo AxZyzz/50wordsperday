@@ -2,4 +2,4 @@
 
 **2015-10-05**
 
-out of them. When Bildad was a chief-mate, to have his drab-coloured eye intently looking at you, made you feel
+out of them. When Bildad was a chief-mate, to have his drab-coloured eye intently looking at you, made you feel completely
