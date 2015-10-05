@@ -2,4 +2,4 @@
 
 **2015-10-05**
 
-out of them. When Bildad was
+out of them. When Bildad was a
