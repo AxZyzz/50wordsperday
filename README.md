@@ -2,4 +2,4 @@
 
 **2015-10-06**
 
-His own person was the exact embodiment of
+His own person was the exact embodiment of his
