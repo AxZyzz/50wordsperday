@@ -2,4 +2,4 @@
 
 **2015-10-06**
 
-His own
+His own person
