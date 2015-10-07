@@ -2,4 +2,4 @@
 
 **2015-10-07**
 
-on the transom when I followed Captain Peleg down into the cabin. The space between the decks
+on the transom when I followed Captain Peleg down into the cabin. The space between the decks was
