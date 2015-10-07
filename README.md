@@ -2,4 +2,4 @@
 
 **2015-10-07**
 
-on the transom when I followed Captain Peleg down into the cabin.
+on the transom when I followed Captain Peleg down into the cabin. The
