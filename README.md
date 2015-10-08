@@ -2,4 +2,4 @@
 
 **2015-10-08**
 
-his drab vesture was buttoned up to his chin; and spectacles on nose,
+his drab vesture was buttoned up to his chin; and spectacles on nose, he
