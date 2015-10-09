@@ -2,4 +2,4 @@
 
 **2015-10-09**
 
-got, Bildad?” As if long habituated to such profane talk from his
+got, Bildad?” As if long habituated to such profane talk from his old
