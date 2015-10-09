@@ -2,4 +2,4 @@
 
 **2015-10-09**
 
-got, Bildad?”
+got, Bildad?” As
