@@ -2,4 +2,4 @@
 
 **2015-10-10**
 
-tone, and turning round to me. “I _dost_,” said I unconsciously, he was so intense a Quaker. “What do ye think of him, Bildad?” said Peleg. “He’ll do,” said Bildad, eyeing me, and then went
+tone, and turning round to me. “I _dost_,” said I unconsciously, he was so intense a Quaker. “What do ye think of him, Bildad?” said Peleg. “He’ll do,” said Bildad, eyeing me, and then went on
