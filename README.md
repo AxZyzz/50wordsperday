@@ -2,4 +2,4 @@
 
 **2015-10-10**
 
-tone, and turning round to me. “I _dost_,” said I unconsciously, he was so intense
+tone, and turning round to me. “I _dost_,” said I unconsciously, he was so intense a
