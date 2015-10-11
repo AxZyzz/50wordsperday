@@ -2,4 +2,4 @@
 
 **2015-10-11**
 
-the queerest old Quaker I ever saw, especially as
+the queerest old Quaker I ever saw, especially as Peleg,
