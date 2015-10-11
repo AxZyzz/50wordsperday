@@ -2,4 +2,4 @@
 
 **2015-10-11**
 
-the queerest old Quaker I ever saw,
+the queerest old Quaker I ever saw, especially
