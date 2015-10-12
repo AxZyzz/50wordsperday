@@ -2,4 +2,4 @@
 
 **2015-10-12**
 
-a little table. I began to think it was high time to settle with myself at what terms I would be willing to engage for the voyage. I was already aware that
+a little table. I began to think it was high time to settle with myself at what terms I would be willing to engage for the voyage. I was already aware that in
