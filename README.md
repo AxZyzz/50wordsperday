@@ -2,4 +2,4 @@
 
 **2015-10-12**
 
-a little table. I began to think it was high time to settle with myself at what terms I would be
+a little table. I began to think it was high time to settle with myself at what terms I would be willing
