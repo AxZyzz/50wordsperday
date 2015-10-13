@@ -2,4 +2,4 @@
 
 **2015-10-13**
 
-the profits called _lays_, and that these lays were proportioned to the
+the profits called _lays_, and that these lays were proportioned to the degree
