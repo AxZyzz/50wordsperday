@@ -2,4 +2,4 @@
 
 **2015-10-13**
 
-the profits called _lays_,
+the profits called _lays_, and
