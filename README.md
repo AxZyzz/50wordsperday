@@ -2,4 +2,4 @@
 
 **2015-10-13**
 
-the profits called _lays_, and that these lays were proportioned to the degree of importance pertaining to the respective duties of the ship’s company. I was also aware that being
+the profits called _lays_, and that these lays were proportioned to the degree of importance pertaining to the respective duties of the ship’s company. I was also aware that being a
