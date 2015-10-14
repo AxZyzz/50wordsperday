@@ -2,4 +2,4 @@
 
 **2015-10-14**
 
-the sea, could steer a ship, splice a rope, and all that, I made no
+the sea, could steer a ship, splice a rope, and all that, I made no doubt
