@@ -2,4 +2,4 @@
 
 **2015-10-15**
 
-though the 275th lay was what
+though the 275th lay was what they
