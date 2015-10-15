@@ -2,4 +2,4 @@
 
 **2015-10-15**
 
-though the 275th lay was what they call a rather _long lay_, yet it was better than
+though the 275th lay was what they call a rather _long lay_, yet it was better than nothing;
