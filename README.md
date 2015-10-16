@@ -2,4 +2,4 @@
 
 **2015-10-16**
 
-I would not have to pay one stiver. It might be thought
+I would not have to pay one stiver. It might be thought that
