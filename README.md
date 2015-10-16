@@ -2,4 +2,4 @@
 
 **2015-10-16**
 
-I would not have to
+I would not have to pay
