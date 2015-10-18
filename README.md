@@ -2,4 +2,4 @@
 
 **2015-10-18**
 
-was of a
+was of a broad-shouldered
