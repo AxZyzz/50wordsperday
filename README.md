@@ -2,4 +2,4 @@
 
 **2015-10-18**
 
-was of a broad-shouldered make. But one thing, nevertheless, that
+was of a broad-shouldered make. But one thing, nevertheless, that made
