@@ -2,4 +2,4 @@
 
 **2015-10-18**
 
-was of a broad-shouldered make. But one thing, nevertheless, that made me a little distrustful about receiving
+was of a broad-shouldered make. But one thing, nevertheless, that made me a little distrustful about receiving a
