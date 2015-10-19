@@ -2,4 +2,4 @@
 
 **2015-10-19**
 
-therefore the other and more inconsiderable
+therefore the other and more inconsiderable and
