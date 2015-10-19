@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-10-18**
+**2015-10-19**
 
-was of a broad-shouldered make. But one thing, nevertheless, that made me a little distrustful about receiving a generous share of the profits was this: Ashore, I had heard something of both Captain Peleg and his unaccountable old crony Bildad; how that they being the principal proprietors of the Pequod,
+therefore
