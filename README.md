@@ -2,4 +2,4 @@
 
 **2015-10-19**
 
-therefore the other and more inconsiderable and scattered owners, left nearly the whole management of the ship’s affairs to these two.
+therefore the other and more inconsiderable and scattered owners, left nearly the whole management of the ship’s affairs to these two. And
