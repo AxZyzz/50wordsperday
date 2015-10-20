@@ -2,4 +2,4 @@
 
 **2015-10-20**
 
-the Pequod, quite at home there in the cabin, and reading his Bible as
+the Pequod, quite at home there in the cabin, and reading his Bible as if
