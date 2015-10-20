@@ -2,4 +2,4 @@
 
 **2015-10-20**
 
-the Pequod, quite at home
+the Pequod, quite at home there
