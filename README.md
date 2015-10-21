@@ -2,4 +2,4 @@
 
 **2015-10-21**
 
-Bildad never heeded us, but went on mumbling to himself out of his book, “_Lay_ not up for yourselves treasures upon earth, where moth—” “Well, Captain Bildad,” interrupted Peleg, “what d’ye say,
+Bildad never heeded us, but went on mumbling to himself out of his book, “_Lay_ not up for yourselves treasures upon earth, where moth—” “Well, Captain Bildad,” interrupted Peleg, “what d’ye say, what
