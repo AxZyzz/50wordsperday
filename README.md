@@ -2,4 +2,4 @@
 
 **2015-10-21**
 
-Bildad never
+Bildad never heeded
