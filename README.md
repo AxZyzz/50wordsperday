@@ -2,4 +2,4 @@
 
 **2015-10-21**
 
-Bildad never heeded us, but went on
+Bildad never heeded us, but went on mumbling
