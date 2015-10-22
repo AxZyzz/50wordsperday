@@ -2,4 +2,4 @@
 
 **2015-10-22**
 
-and seventy-seventh wouldn’t be too much, would it?—‘where moth and rust do corrupt, but _lay_—’” _Lay_,
+and seventy-seventh wouldn’t be too much, would it?—‘where moth and rust do corrupt, but _lay_—’” _Lay_, indeed,
