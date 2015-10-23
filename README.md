@@ -2,4 +2,4 @@
 
 **2015-10-23**
 
-do corrupt. It was an exceedingly _long lay_ that,
+do corrupt. It was an exceedingly _long lay_ that, indeed;
