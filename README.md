@@ -2,4 +2,4 @@
 
 **2015-10-23**
 
-do corrupt. It was an
+do corrupt. It was an exceedingly
