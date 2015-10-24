@@ -2,4 +2,4 @@
 
 **2015-10-24**
 
-of it, you will
+of it, you will then
