@@ -2,4 +2,4 @@
 
 **2015-10-24**
 
-of it, you will then see, I say, that the seven hundred
+of it, you will then see, I say, that the seven hundred and
