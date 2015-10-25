@@ -2,4 +2,4 @@
 
 **2015-10-25**
 
-this young man! he must have more than that.” “Seven hundred
+this young man! he must have more than that.” “Seven hundred and
