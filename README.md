@@ -2,4 +2,4 @@
 
 **2015-10-26**
 
-hear that, Bildad! The three hundredth lay, I say.” Bildad laid down his book, and turning solemnly towards
+hear that, Bildad! The three hundredth lay, I say.” Bildad laid down his book, and turning solemnly towards him
