@@ -2,4 +2,4 @@
 
 **2015-10-26**
 
-hear that, Bildad! The three hundredth lay, I
+hear that, Bildad! The three hundredth lay, I say.”
