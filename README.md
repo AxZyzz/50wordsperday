@@ -2,4 +2,4 @@
 
 **2015-10-27**
 
-too abundantly reward the labors of this young man, we may be taking the bread from those widows and those orphans. The seven hundred and seventy-seventh lay, Captain Peleg.” “Thou Bildad!” roared Peleg,
+too abundantly reward the labors of this young man, we may be taking the bread from those widows and those orphans. The seven hundred and seventy-seventh lay, Captain Peleg.” “Thou Bildad!” roared Peleg, starting
