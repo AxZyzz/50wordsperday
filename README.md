@@ -2,4 +2,4 @@
 
 **2015-10-27**
 
-too abundantly reward the labors of this young man, we may be taking the bread
+too abundantly reward the labors of this young man, we may be taking the bread from
