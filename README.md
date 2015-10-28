@@ -2,4 +2,4 @@
 
 **2015-10-28**
 
-in these matters, I would afore now had a conscience to lug about that would be heavy enough to founder the largest ship that
+in these matters, I would afore now had a conscience to lug about that would be heavy enough to founder the largest ship that ever
