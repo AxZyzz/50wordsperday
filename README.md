@@ -2,4 +2,4 @@
 
 **2015-10-28**
 
-in these matters, I would afore
+in these matters, I would afore now
