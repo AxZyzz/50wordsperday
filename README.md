@@ -2,4 +2,4 @@
 
 **2015-10-29**
 
-as thou
+as thou art
