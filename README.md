@@ -2,4 +2,4 @@
 
 **2015-10-30**
 
-It’s an all-fired outrage to tell any human creature that he’s bound to
+It’s an all-fired outrage to tell any human creature that he’s bound to hell.
