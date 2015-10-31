@@ -2,4 +2,4 @@
 
 **2015-10-31**
 
-a wooden gun—a
+a wooden gun—a straight
