@@ -2,4 +2,4 @@
 
 **2015-10-31**
 
-a wooden gun—a straight
+a wooden gun—a straight wake
