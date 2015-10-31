@@ -2,4 +2,4 @@
 
 **2015-10-31**
 
-a wooden gun—a straight wake with ye!” As he thundered out this he made a rush at Bildad, but with a
+a wooden gun—a straight wake with ye!” As he thundered out this he made a rush at Bildad, but with a marvellous
