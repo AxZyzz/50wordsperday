@@ -2,4 +2,4 @@
 
 **2015-11-01**
 
-mind to give up all idea of
+mind to give up all idea of sailing
