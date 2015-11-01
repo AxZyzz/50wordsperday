@@ -2,4 +2,4 @@
 
 **2015-11-01**
 
-mind to give up all idea of sailing in a vessel so questionably owned and temporarily commanded, I stepped aside
+mind to give up all idea of sailing in a vessel so questionably owned and temporarily commanded, I stepped aside from
