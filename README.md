@@ -2,4 +2,4 @@
 
 **2015-11-01**
 
-mind to give up all
+mind to give up all idea
