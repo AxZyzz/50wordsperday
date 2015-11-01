@@ -2,4 +2,4 @@
 
 **2015-11-01**
 
-mind to
+mind to give
