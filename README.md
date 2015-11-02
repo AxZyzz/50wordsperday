@@ -2,4 +2,4 @@
 
 **2015-11-02**
 
-sat down again on the transom very quietly, and seemed to have
+sat down again on the transom very quietly, and seemed to have not
