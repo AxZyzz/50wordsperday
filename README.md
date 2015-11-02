@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-11-01**
+**2015-11-02**
 
-mind to give up all idea of sailing in a vessel so questionably owned and temporarily commanded, I stepped aside from the door to give egress to Bildad, who, I made no doubt, was all eagerness to vanish from before the awakened wrath of Peleg. But to my astonishment, he
+sat
