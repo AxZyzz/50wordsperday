@@ -2,4 +2,4 @@
 
 **2015-11-03**
 
-down like a lamb, though he
+down like a lamb, though he twitched
