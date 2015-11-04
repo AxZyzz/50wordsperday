@@ -2,4 +2,4 @@
 
 **2015-11-04**
 
-ye, Bildad.
+ye, Bildad. Now
