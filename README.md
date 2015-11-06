@@ -2,4 +2,4 @@
 
 **2015-11-06**
 
-I can count, Captain Peleg.” “Well, bring him along then.” And, after signing the papers, off I went; nothing
+I can count, Captain Peleg.” “Well, bring him along then.” And, after signing the papers, off I went; nothing doubting
