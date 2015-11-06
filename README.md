@@ -2,4 +2,4 @@
 
 **2015-11-06**
 
-I can count, Captain Peleg.” “Well, bring him
+I can count, Captain Peleg.” “Well, bring him along
