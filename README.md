@@ -2,4 +2,4 @@
 
 **2015-11-07**
 
-I had not proceeded far,
+I had not proceeded far, when
