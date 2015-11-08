@@ -2,4 +2,4 @@
 
 **2015-11-08**
 
-by arriving to take command; for sometimes these voyages are
+by arriving to take command; for sometimes these voyages are so
