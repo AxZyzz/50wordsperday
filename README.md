@@ -2,4 +2,4 @@
 
 **2015-11-08**
 
-by arriving
+by arriving to
