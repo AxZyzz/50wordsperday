@@ -2,4 +2,4 @@
 
 **2015-11-09**
 
-the owners till all is
+the owners till all is ready
