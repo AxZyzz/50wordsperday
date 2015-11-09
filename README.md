@@ -2,4 +2,4 @@
 
 **2015-11-09**
 
-the owners till all
+the owners till all is
