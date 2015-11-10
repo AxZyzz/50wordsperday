@@ -2,4 +2,4 @@
 
 **2015-11-10**
 
-all right enough; thou art shipped.” “Yes, but I should like to see
+all right enough; thou art shipped.” “Yes, but I should like to see him.”
