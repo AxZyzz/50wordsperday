@@ -2,4 +2,4 @@
 
 **2015-11-10**
 
-all right enough; thou
+all right enough; thou art
