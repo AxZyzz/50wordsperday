@@ -2,4 +2,4 @@
 
 **2015-11-12**
 
-a grand, ungodly, god-like man, Captain Ahab;
+a grand, ungodly, god-like man, Captain Ahab; doesn’t
