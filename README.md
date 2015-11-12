@@ -2,4 +2,4 @@
 
 **2015-11-12**
 
-a grand, ungodly,
+a grand, ungodly, god-like
