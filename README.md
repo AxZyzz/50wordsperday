@@ -2,4 +2,4 @@
 
 **2015-11-12**
 
-a grand, ungodly, god-like man, Captain Ahab; doesn’t speak much; but, when he does speak, then you
+a grand, ungodly, god-like man, Captain Ahab; doesn’t speak much; but, when he does speak, then you may
