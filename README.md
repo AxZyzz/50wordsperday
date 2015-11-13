@@ -2,4 +2,4 @@
 
 **2015-11-13**
 
-in mightier, stranger foes than whales.
+in mightier, stranger foes than whales. His
