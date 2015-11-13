@@ -2,4 +2,4 @@
 
 **2015-11-13**
 
-in mightier, stranger foes
+in mightier, stranger foes than
