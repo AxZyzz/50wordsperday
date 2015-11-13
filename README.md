@@ -2,4 +2,4 @@
 
 **2015-11-13**
 
-in mightier, stranger foes than whales. His lance! aye, the keenest and the surest that out
+in mightier, stranger foes than whales. His lance! aye, the keenest and the surest that out of
