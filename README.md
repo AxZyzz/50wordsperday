@@ -2,4 +2,4 @@
 
 **2015-11-13**
 
-in mightier, stranger foes than whales. His
+in mightier, stranger foes than whales. His lance!
