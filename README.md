@@ -2,4 +2,4 @@
 
 **2015-11-14**
 
-that wicked king was slain, the dogs, did they not lick his blood?” “Come hither to me—hither, hither,”
+that wicked king was slain, the dogs, did they not lick his blood?” “Come hither to me—hither, hither,” said
