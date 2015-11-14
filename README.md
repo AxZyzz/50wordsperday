@@ -2,4 +2,4 @@
 
 **2015-11-14**
 
-that wicked king was slain, the dogs, did they not lick his
+that wicked king was slain, the dogs, did they not lick his blood?”
