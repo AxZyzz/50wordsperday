@@ -2,4 +2,4 @@
 
 **2015-11-14**
 
-that wicked
+that wicked king
