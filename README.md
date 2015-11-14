@@ -2,4 +2,4 @@
 
 **2015-11-14**
 
-that wicked king
+that wicked king was
