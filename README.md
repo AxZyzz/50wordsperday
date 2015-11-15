@@ -2,4 +2,4 @@
 
 **2015-11-15**
 
-’Twas a foolish, ignorant whim of
+’Twas a foolish, ignorant whim of his
