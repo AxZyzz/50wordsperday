@@ -2,4 +2,4 @@
 
 **2015-11-15**
 
-’Twas a foolish, ignorant whim of his crazy, widowed
+’Twas a foolish, ignorant whim of his crazy, widowed mother,
