@@ -2,4 +2,4 @@
 
 **2015-11-15**
 
-’Twas a foolish, ignorant whim of his crazy, widowed mother, who died when he was
+’Twas a foolish, ignorant whim of his crazy, widowed mother, who died when he was only
