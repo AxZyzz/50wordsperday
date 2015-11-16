@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-11-15**
+**2015-11-16**
 
-’Twas a foolish, ignorant whim of his crazy, widowed mother, who died when he was only a twelvemonth old. And yet the old squaw Tistig, at Gayhead, said that the name would somehow prove prophetic. And, perhaps, other fools like her may tell thee the same. I wish to warn
+thee.
