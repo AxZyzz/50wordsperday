@@ -2,4 +2,4 @@
 
 **2015-11-17**
 
-was never very jolly; and I know that on the passage home, he was
+was never very jolly; and I know that on the passage home, he was a
