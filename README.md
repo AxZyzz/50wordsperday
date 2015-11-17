@@ -2,4 +2,4 @@
 
 **2015-11-17**
 
-was never very jolly;
+was never very jolly; and
