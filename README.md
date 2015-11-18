@@ -2,4 +2,4 @@
 
 **2015-11-18**
 
-lost his leg last
+lost his leg last voyage
