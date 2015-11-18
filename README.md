@@ -2,4 +2,4 @@
 
 **2015-11-18**
 
-lost his leg
+lost his leg last
