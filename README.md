@@ -2,4 +2,4 @@
 
 **2015-11-19**
 
-bad one. So good-bye to thee—and wrong not Captain Ahab, because
+bad one. So good-bye to thee—and wrong not Captain Ahab, because he
