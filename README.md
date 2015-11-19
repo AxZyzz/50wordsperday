@@ -2,4 +2,4 @@
 
 **2015-11-19**
 
-bad one. So
+bad one. So good-bye
