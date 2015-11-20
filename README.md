@@ -2,4 +2,4 @@
 
 **2015-11-20**
 
-any utter, hopeless harm in Ahab? No, no, my lad; stricken, blasted, if he be, Ahab has his humanities!” As I walked away, I was full
+any utter, hopeless harm in Ahab? No, no, my lad; stricken, blasted, if he be, Ahab has his humanities!” As I walked away, I was full of
