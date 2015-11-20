@@ -2,4 +2,4 @@
 
 **2015-11-20**
 
-any utter, hopeless harm in Ahab? No, no, my
+any utter, hopeless harm in Ahab? No, no, my lad;
