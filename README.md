@@ -2,4 +2,4 @@
 
 **2015-11-20**
 
-any utter, hopeless harm in Ahab? No, no, my lad; stricken, blasted, if he be, Ahab has
+any utter, hopeless harm in Ahab? No, no, my lad; stricken, blasted, if he be, Ahab has his
