@@ -2,4 +2,4 @@
 
 **2015-11-21**
 
-somehow, at the time, I felt a sympathy and a sorrow for him, but for I don’t know what, unless it was
+somehow, at the time, I felt a sympathy and a sorrow for him, but for I don’t know what, unless it was the
