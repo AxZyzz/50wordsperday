@@ -2,4 +2,4 @@
 
 **2015-11-21**
 
-somehow, at the time, I
+somehow, at the time, I felt
