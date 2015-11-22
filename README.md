@@ -2,4 +2,4 @@
 
 **2015-11-22**
 
-not exactly awe; I do not know what it was. But I felt it; and it did not disincline me towards him; though I felt impatience
+not exactly awe; I do not know what it was. But I felt it; and it did not disincline me towards him; though I felt impatience at
