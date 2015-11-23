@@ -2,4 +2,4 @@
 
 **2015-11-23**
 
-other directions, so that for
+other directions, so that for the
