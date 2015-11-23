@@ -2,4 +2,4 @@
 
 **2015-11-23**
 
-other directions, so that for the present dark Ahab
+other directions, so that for the present dark Ahab slipped
