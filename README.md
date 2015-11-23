@@ -2,4 +2,4 @@
 
 **2015-11-23**
 
-other directions, so that for the present dark Ahab slipped my mind. CHAPTER 17. The Ramadan. As Queequeg’s Ramadan, or Fasting and Humiliation, was to continue all day, I did not choose to disturb him till
+other directions, so that for the present dark Ahab slipped my mind. CHAPTER 17. The Ramadan. As Queequeg’s Ramadan, or Fasting and Humiliation, was to continue all day, I did not choose to disturb him till towards
