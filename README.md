@@ -2,4 +2,4 @@
 
 **2015-11-24**
 
-how comical,
+how comical, and
