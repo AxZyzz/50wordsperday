@@ -2,4 +2,4 @@
 
 **2015-11-24**
 
-how comical, and could not find it in my
+how comical, and could not find it in my heart
