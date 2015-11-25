@@ -2,4 +2,4 @@
 
 **2015-11-25**
 
-proprietor merely on account of the
+proprietor merely on account of the inordinate
