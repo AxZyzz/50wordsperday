@@ -2,4 +2,4 @@
 
 **2015-11-25**
 
-proprietor
+proprietor merely
