@@ -2,4 +2,4 @@
 
 **2015-11-25**
 
-proprietor merely on account of the inordinate possessions
+proprietor merely on account of the inordinate possessions yet
