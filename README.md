@@ -2,4 +2,4 @@
 
 **2015-11-25**
 
-proprietor merely on account
+proprietor merely on account of
