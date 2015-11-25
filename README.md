@@ -2,4 +2,4 @@
 
 **2015-11-25**
 
-proprietor merely on account of the inordinate possessions yet owned and rented in his name. I say, we good
+proprietor merely on account of the inordinate possessions yet owned and rented in his name. I say, we good Presbyterian
