@@ -2,4 +2,4 @@
 
 **2015-11-26**
 
-was
+was Queequeg,
