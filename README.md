@@ -2,4 +2,4 @@
 
 **2015-11-26**
 
-was Queequeg, now, certainly
+was Queequeg, now, certainly entertaining
