@@ -2,4 +2,4 @@
 
 **2015-11-26**
 
-was Queequeg, now, certainly entertaining the most absurd notions about Yojo
+was Queequeg, now, certainly entertaining the most absurd notions about Yojo and
