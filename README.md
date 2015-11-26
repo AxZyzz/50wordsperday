@@ -2,4 +2,4 @@
 
 **2015-11-26**
 
-was Queequeg, now, certainly entertaining the most
+was Queequeg, now, certainly entertaining the most absurd
