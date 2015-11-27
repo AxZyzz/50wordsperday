@@ -2,4 +2,4 @@
 
 **2015-11-27**
 
-and Heaven have mercy on
+and Heaven have mercy on us
