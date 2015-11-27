@@ -2,4 +2,4 @@
 
 **2015-11-27**
 
-and Heaven have mercy on us all—Presbyterians and Pagans alike—for we are all somehow dreadfully cracked
+and Heaven have mercy on us all—Presbyterians and Pagans alike—for we are all somehow dreadfully cracked about
