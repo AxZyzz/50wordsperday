@@ -2,4 +2,4 @@
 
 **2015-11-28**
 
-no answer. I tried to open it, but it was fastened inside. “Queequeg,” said I softly through
+no answer. I tried to open it, but it was fastened inside. “Queequeg,” said I softly through the
