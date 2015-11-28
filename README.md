@@ -2,4 +2,4 @@
 
 **2015-11-28**
 
-no answer. I tried to open it, but it was fastened
+no answer. I tried to open it, but it was fastened inside.
