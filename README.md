@@ -2,4 +2,4 @@
 
 **2015-11-29**
 
-might have had an apoplectic fit. I looked through the key-hole; but the door opening into an
+might have had an apoplectic fit. I looked through the key-hole; but the door opening into an odd
