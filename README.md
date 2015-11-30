@@ -2,4 +2,4 @@
 
 **2015-11-30**
 
-nothing more. I was surprised to behold resting against the wall the wooden shaft
+nothing more. I was surprised to behold resting against the wall the wooden shaft of
