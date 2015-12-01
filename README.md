@@ -2,4 +2,4 @@
 
 **2015-12-01**
 
-never goes abroad without it, therefore he must be inside here, and no possible mistake. “Queequeg!—Queequeg!”—all still. Something must have happened. Apoplexy! I
+never goes abroad without it, therefore he must be inside here, and no possible mistake. “Queequeg!—Queequeg!”—all still. Something must have happened. Apoplexy! I tried
