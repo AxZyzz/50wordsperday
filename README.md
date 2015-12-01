@@ -2,4 +2,4 @@
 
 **2015-12-01**
 
-never goes abroad without it, therefore he must be inside here, and no possible
+never goes abroad without it, therefore he must be inside here, and no possible mistake.
