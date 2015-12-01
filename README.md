@@ -2,4 +2,4 @@
 
 **2015-12-01**
 
-never goes
+never goes abroad
