@@ -2,4 +2,4 @@
 
 **2015-12-02**
 
-she cried, “I
+she cried, “I thought
