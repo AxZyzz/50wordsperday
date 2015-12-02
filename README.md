@@ -2,4 +2,4 @@
 
 **2015-12-02**
 
-she cried, “I thought something must be the matter. I went to make the bed after breakfast, and the door was
+she cried, “I thought something must be the matter. I went to make the bed after breakfast, and the door was locked;
