@@ -2,4 +2,4 @@
 
 **2015-12-04**
 
-and scolding her little black boy meantime. “Wood-house!” cried I, “which way to it? Run for God’s sake, and
+and scolding her little black boy meantime. “Wood-house!” cried I, “which way to it? Run for God’s sake, and fetch
