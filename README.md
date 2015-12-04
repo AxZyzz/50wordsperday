@@ -2,4 +2,4 @@
 
 **2015-12-04**
 
-and scolding her little black boy meantime. “Wood-house!” cried I,
+and scolding her little black boy meantime. “Wood-house!” cried I, “which
