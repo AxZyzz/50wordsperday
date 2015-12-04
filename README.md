@@ -2,4 +2,4 @@
 
 **2015-12-04**
 
-and scolding her little black
+and scolding her little black boy
