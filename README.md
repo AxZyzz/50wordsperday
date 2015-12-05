@@ -2,4 +2,4 @@
 
 **2015-12-05**
 
-mustard-pot and vinegar-cruet, and the entire castor
+mustard-pot and vinegar-cruet, and the entire castor of
