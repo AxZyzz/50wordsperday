@@ -2,4 +2,4 @@
 
 **2015-12-07**
 
-vinegar-cruet to one side of her nose, she ruminated for
+vinegar-cruet to one side of her nose, she ruminated for an
