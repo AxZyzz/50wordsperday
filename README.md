@@ -2,4 +2,4 @@
 
 **2015-12-07**
 
-vinegar-cruet to
+vinegar-cruet to one
