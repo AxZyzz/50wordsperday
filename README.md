@@ -2,4 +2,4 @@
 
 **2015-12-07**
 
-vinegar-cruet to one side of
+vinegar-cruet to one side of her
