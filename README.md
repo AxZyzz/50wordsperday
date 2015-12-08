@@ -2,4 +2,4 @@
 
 **2015-12-08**
 
-cried. “It’s unfort’nate Stiggs done over again—there goes another counterpane—God pity his poor mother!—it will be the ruin of
+cried. “It’s unfort’nate Stiggs done over again—there goes another counterpane—God pity his poor mother!—it will be the ruin of my
