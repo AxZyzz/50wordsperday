@@ -2,4 +2,4 @@
 
 **2015-12-08**
 
-cried. “It’s unfort’nate Stiggs done over again—there goes
+cried. “It’s unfort’nate Stiggs done over again—there goes another
