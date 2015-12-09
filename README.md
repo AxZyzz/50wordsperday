@@ -2,4 +2,4 @@
 
 **2015-12-09**
 
-smoking in the parlor;”—might as well kill both birds at once. Kill?
+smoking in the parlor;”—might as well kill both birds at once. Kill? The
