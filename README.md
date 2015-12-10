@@ -2,4 +2,4 @@
 
 **2015-12-10**
 
-I won’t have my premises spoiled.
+I won’t have my premises spoiled. Go
