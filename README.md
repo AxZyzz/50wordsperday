@@ -2,4 +2,4 @@
 
 **2015-12-10**
 
-I won’t have my premises spoiled. Go for the locksmith, there’s one about
+I won’t have my premises spoiled. Go for the locksmith, there’s one about a
