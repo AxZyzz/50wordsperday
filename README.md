@@ -2,4 +2,4 @@
 
 **2015-12-10**
 
-I won’t have my premises spoiled. Go for the locksmith, there’s one about a mile
+I won’t have my premises spoiled. Go for the locksmith, there’s one about a mile from
