@@ -2,4 +2,4 @@
 
 **2015-12-11**
 
-within. “Have to burst it open,” said I, and was running down the entry a
+within. “Have to burst it open,” said I, and was running down the entry a little,
