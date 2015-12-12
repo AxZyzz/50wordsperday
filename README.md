@@ -2,4 +2,4 @@
 
 **2015-12-12**
 
-the mark. With a prodigious noise the door flew open,
+the mark. With a prodigious noise the door flew open, and
