@@ -2,4 +2,4 @@
 
 **2015-12-13**
 
-of his head. He looked neither one way nor the other way, but sat like a carved image with scarce a sign of active life. “Queequeg,” said I, going up to him, “Queequeg, what’s the matter with you?” “He hain’t been a sittin’ so all day,
+of his head. He looked neither one way nor the other way, but sat like a carved image with scarce a sign of active life. “Queequeg,” said I, going up to him, “Queequeg, what’s the matter with you?” “He hain’t been a sittin’ so all day, has
