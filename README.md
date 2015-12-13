@@ -2,4 +2,4 @@
 
 **2015-12-13**
 
-of his head. He
+of his head. He looked
