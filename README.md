@@ -2,4 +2,4 @@
 
 **2015-12-13**
 
-of his head. He looked neither one way nor the other way, but
+of his head. He looked neither one way nor the other way, but sat
