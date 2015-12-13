@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2015-12-12**
+**2015-12-13**
 
-the mark. With a prodigious noise the door flew open, and the knob slamming against the wall, sent the plaster to the ceiling; and there, good heavens! there sat Queequeg, altogether cool and self-collected; right in the middle of the room; squatting on his hams, and holding Yojo on top
+of
