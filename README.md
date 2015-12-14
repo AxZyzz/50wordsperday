@@ -2,4 +2,4 @@
 
 **2015-12-14**
 
-landlady. But all we said, not a word could
+landlady. But all we said, not a word could we
