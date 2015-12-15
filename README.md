@@ -2,4 +2,4 @@
 
 **2015-12-15**
 
-upwards of eight or ten hours, going too without his regular
+upwards of eight or ten hours, going too without his regular meals.
