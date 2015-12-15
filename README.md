@@ -2,4 +2,4 @@
 
 **2015-12-15**
 
-upwards of eight or ten hours, going too without his regular meals. “Mrs. Hussey,” said I, “he’s _alive_ at all events; so
+upwards of eight or ten hours, going too without his regular meals. “Mrs. Hussey,” said I, “he’s _alive_ at all events; so leave
