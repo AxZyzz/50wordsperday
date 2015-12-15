@@ -2,4 +2,4 @@
 
 **2015-12-15**
 
-upwards of eight or ten hours, going
+upwards of eight or ten hours, going too
