@@ -2,4 +2,4 @@
 
 **2015-12-16**
 
-a chair; but in vain. There he sat; and all he could do—for all my polite arts and blandishments—he
+a chair; but in vain. There he sat; and all he could do—for all my polite arts and blandishments—he would
