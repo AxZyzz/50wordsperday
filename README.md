@@ -2,4 +2,4 @@
 
 **2015-12-16**
 
-a chair;
+a chair; but
