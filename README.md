@@ -2,4 +2,4 @@
 
 **2015-12-17**
 
-be a part of his Ramadan; do they fast on their hams that way in his
+be a part of his Ramadan; do they fast on their hams that way in his native
