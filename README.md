@@ -2,4 +2,4 @@
 
 **2015-12-17**
 
-be a part
+be a part of
