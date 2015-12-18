@@ -2,4 +2,4 @@
 
 **2015-12-18**
 
-and his Ramadan only comes once a year; and I don’t believe
+and his Ramadan only comes once a year; and I don’t believe it’s
