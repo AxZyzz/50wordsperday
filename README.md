@@ -2,4 +2,4 @@
 
 **2015-12-18**
 
-and his Ramadan only comes once
+and his Ramadan only comes once a
