@@ -2,4 +2,4 @@
 
 **2015-12-18**
 
-and his Ramadan
+and his Ramadan only
