@@ -2,4 +2,4 @@
 
 **2015-12-19**
 
-whaling-voyage in a schooner or
+whaling-voyage in a schooner or brig,
