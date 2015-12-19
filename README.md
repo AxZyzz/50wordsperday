@@ -2,4 +2,4 @@
 
 **2015-12-19**
 
-whaling-voyage in a schooner or brig, confined to the north of the
+whaling-voyage in a schooner or brig, confined to the north of the line,
