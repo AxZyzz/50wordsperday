@@ -2,4 +2,4 @@
 
 **2015-12-20**
 
-termination. But no; there he was just where I had left him; he
+termination. But no; there he was just where I had left him; he had
