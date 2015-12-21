@@ -2,4 +2,4 @@
 
 **2015-12-21**
 
-a piece of
+a piece of wood
