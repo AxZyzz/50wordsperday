@@ -2,4 +2,4 @@
 
 **2015-12-21**
 
-a piece of wood on his head. “For heaven’s sake, Queequeg, get
+a piece of wood on his head. “For heaven’s sake, Queequeg, get up
