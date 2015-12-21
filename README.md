@@ -2,4 +2,4 @@
 
 **2015-12-21**
 
-a piece of wood on his head. “For heaven’s sake, Queequeg, get up and shake yourself; get up and have some supper. You’ll starve; you’ll
+a piece of wood on his head. “For heaven’s sake, Queequeg, get up and shake yourself; get up and have some supper. You’ll starve; you’ll kill
