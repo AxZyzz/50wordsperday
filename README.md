@@ -2,4 +2,4 @@
 
 **2015-12-22**
 
-doubt, before a great while, he would follow me. But previous to turning in, I took my
+doubt, before a great while, he would follow me. But previous to turning in, I took my heavy
