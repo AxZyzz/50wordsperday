@@ -2,4 +2,4 @@
 
 **2015-12-22**
 
-doubt, before a great while, he would follow me. But
+doubt, before a great while, he would follow me. But previous
