@@ -2,4 +2,4 @@
 
 **2015-12-22**
 
-doubt, before
+doubt, before a
