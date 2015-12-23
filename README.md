@@ -2,4 +2,4 @@
 
 **2015-12-23**
 
-would, I could not get into the faintest doze. I had blown
+would, I could not get into the faintest doze. I had blown out
