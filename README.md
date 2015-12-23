@@ -2,4 +2,4 @@
 
 **2015-12-23**
 
-would, I could not get into the faintest doze.
+would, I could not get into the faintest doze. I
