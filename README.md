@@ -2,4 +2,4 @@
 
 **2015-12-23**
 
-would, I could not get into the faintest doze. I had blown out the candle; and the mere thought
+would, I could not get into the faintest doze. I had blown out the candle; and the mere thought of
