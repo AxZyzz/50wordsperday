@@ -2,4 +2,4 @@
 
 **2015-12-24**
 
-room with a wide awake pagan on his hams in this dreary, unaccountable Ramadan! But somehow I dropped off
+room with a wide awake pagan on his hams in this dreary, unaccountable Ramadan! But somehow I dropped off at
