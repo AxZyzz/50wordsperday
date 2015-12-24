@@ -2,4 +2,4 @@
 
 **2015-12-24**
 
-room with a
+room with a wide
