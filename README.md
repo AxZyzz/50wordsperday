@@ -2,4 +2,4 @@
 
 **2015-12-25**
 
-as the first glimpse of sun entered the window, up he got, with stiff and grating joints, but with a
+as the first glimpse of sun entered the window, up he got, with stiff and grating joints, but with a cheerful
