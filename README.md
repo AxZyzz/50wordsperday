@@ -2,4 +2,4 @@
 
 **2015-12-25**
 
-as the first
+as the first glimpse
