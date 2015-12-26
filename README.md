@@ -2,4 +2,4 @@
 
 **2015-12-26**
 
-any person’s religion, be it what it may, so long as that
+any person’s religion, be it what it may, so long as that person
