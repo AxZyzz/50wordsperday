@@ -2,4 +2,4 @@
 
 **2015-12-26**
 
-any person’s religion, be it what
+any person’s religion, be it what it
