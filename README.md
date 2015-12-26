@@ -2,4 +2,4 @@
 
 **2015-12-26**
 
-any person’s religion, be it what it may, so long as that person does not kill
+any person’s religion, be it what it may, so long as that person does not kill or
