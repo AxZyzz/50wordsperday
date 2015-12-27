@@ -2,4 +2,4 @@
 
 **2015-12-27**
 
-earth of ours an uncomfortable inn to lodge in; then I think it high time to take that individual aside
+earth of ours an uncomfortable inn to lodge in; then I think it high time to take that individual aside and
