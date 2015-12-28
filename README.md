@@ -2,4 +2,4 @@
 
 **2015-12-28**
 
-on, beginning with the rise and progress of the primitive religions, and coming down to the various religions of the present time, during
+on, beginning with the rise and progress of the primitive religions, and coming down to the various religions of the present time, during which
