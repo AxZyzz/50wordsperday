@@ -2,4 +2,4 @@
 
 **2015-12-28**
 
-on, beginning with
+on, beginning with the
