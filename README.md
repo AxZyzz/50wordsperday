@@ -2,4 +2,4 @@
 
 **2015-12-28**
 
-on, beginning with the rise and progress of the
+on, beginning with the rise and progress of the primitive
