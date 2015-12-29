@@ -2,4 +2,4 @@
 
 **2015-12-29**
 
-for the soul; opposed, in short, to the obvious
+for the soul; opposed, in short, to the obvious laws
