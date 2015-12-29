@@ -2,4 +2,4 @@
 
 **2015-12-29**
 
-for the soul; opposed,
+for the soul; opposed, in
