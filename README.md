@@ -2,4 +2,4 @@
 
 **2015-12-29**
 
-for the soul; opposed, in short, to the obvious laws of Hygiene and
+for the soul; opposed, in short, to the obvious laws of Hygiene and common
