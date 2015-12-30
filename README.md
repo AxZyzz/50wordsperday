@@ -2,4 +2,4 @@
 
 **2015-12-30**
 
-of his. Besides, argued I, fasting makes the body cave in;
+of his. Besides, argued I, fasting makes the body cave in; hence
