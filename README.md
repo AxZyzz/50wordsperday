@@ -2,4 +2,4 @@
 
 **2016-01-01**
 
-one memorable occasion. It was
+one memorable occasion. It was after
