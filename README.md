@@ -2,4 +2,4 @@
 
 **2016-01-02**
 
-shuddering; “that will do;” for I knew the inferences without
+shuddering; “that will do;” for I knew the inferences without his
