@@ -2,4 +2,4 @@
 
 **2016-01-02**
 
-shuddering; “that will do;” for I knew the inferences without his further hinting them. I had seen
+shuddering; “that will do;” for I knew the inferences without his further hinting them. I had seen a
