@@ -2,4 +2,4 @@
 
 **2016-01-02**
 
-shuddering; “that will
+shuddering; “that will do;”
