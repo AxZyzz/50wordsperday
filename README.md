@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-01-02**
+**2016-01-03**
 
-shuddering; “that will do;” for I knew the inferences without his further hinting them. I had seen a sailor who had visited that very island, and he told me that it was the custom, when a great battle had been gained there, to barbecue all the slain in the yard
+or
