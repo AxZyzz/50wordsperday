@@ -2,4 +2,4 @@
 
 **2016-01-03**
 
-or garden of the victor;
+or garden of the victor; and
