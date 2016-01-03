@@ -2,4 +2,4 @@
 
 **2016-01-03**
 
-or garden of the victor; and then, one by one, they were
+or garden of the victor; and then, one by one, they were placed
