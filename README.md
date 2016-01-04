@@ -2,4 +2,4 @@
 
 **2016-01-04**
 
-were so many Christmas turkeys. After all, I do not think that my remarks about religion made much impression upon Queequeg.
+were so many Christmas turkeys. After all, I do not think that my remarks about religion made much impression upon Queequeg. Because,
