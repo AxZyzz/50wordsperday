@@ -2,4 +2,4 @@
 
 **2016-01-04**
 
-were so many Christmas turkeys. After
+were so many Christmas turkeys. After all,
