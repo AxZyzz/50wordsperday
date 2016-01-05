@@ -2,4 +2,4 @@
 
 **2016-01-05**
 
-did not more than one third understand me, couch my ideas simply as
+did not more than one third understand me, couch my ideas simply as I
