@@ -2,4 +2,4 @@
 
 **2016-01-05**
 
-did not more than one third
+did not more than one third understand
