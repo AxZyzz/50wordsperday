@@ -2,4 +2,4 @@
 
 **2016-01-06**
 
-it a great pity that such
+it a great pity that such a
