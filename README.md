@@ -2,4 +2,4 @@
 
 **2016-01-06**
 
-it a great pity that such a sensible young man should be so hopelessly lost to evangelical pagan piety. At last we rose and dressed; and Queequeg, taking a prodigiously hearty breakfast of chowders of all sorts, so that the landlady should not make much profit
+it a great pity that such a sensible young man should be so hopelessly lost to evangelical pagan piety. At last we rose and dressed; and Queequeg, taking a prodigiously hearty breakfast of chowders of all sorts, so that the landlady should not make much profit by
