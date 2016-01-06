@@ -2,4 +2,4 @@
 
 **2016-01-06**
 
-it a great pity that such a sensible young man should be so hopelessly
+it a great pity that such a sensible young man should be so hopelessly lost
