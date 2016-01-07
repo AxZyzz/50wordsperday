@@ -2,4 +2,4 @@
 
 **2016-01-07**
 
-Ramadan, we sallied out to board the Pequod, sauntering along,
+Ramadan, we sallied out to board the Pequod, sauntering along, and
