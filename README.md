@@ -2,4 +2,4 @@
 
 **2016-01-07**
 
-Ramadan, we sallied out to board the Pequod, sauntering along, and picking our teeth with halibut bones. CHAPTER 18. His Mark. As
+Ramadan, we sallied out to board the Pequod, sauntering along, and picking our teeth with halibut bones. CHAPTER 18. His Mark. As we
