@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-01-06**
+**2016-01-07**
 
-it a great pity that such a sensible young man should be so hopelessly lost to evangelical pagan piety. At last we rose and dressed; and Queequeg, taking a prodigiously hearty breakfast of chowders of all sorts, so that the landlady should not make much profit by reason of his
+Ramadan,
