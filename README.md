@@ -2,4 +2,4 @@
 
 **2016-01-08**
 
-saying he
+saying he had
