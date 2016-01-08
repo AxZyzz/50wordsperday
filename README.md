@@ -2,4 +2,4 @@
 
 **2016-01-08**
 
-saying he had not suspected my friend was a cannibal, and furthermore announcing
+saying he had not suspected my friend was a cannibal, and furthermore announcing that
