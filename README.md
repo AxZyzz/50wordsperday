@@ -2,4 +2,4 @@
 
 **2016-01-08**
 
-saying he had not
+saying he had not suspected
