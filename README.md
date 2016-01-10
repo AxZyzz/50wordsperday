@@ -2,4 +2,4 @@
 
 **2016-01-10**
 
-Christian church?” “Why,” said I, “he’s a member of the first Congregational Church.” Here be it said, that many tattooed savages sailing in
+Christian church?” “Why,” said I, “he’s a member of the first Congregational Church.” Here be it said, that many tattooed savages sailing in Nantucket
