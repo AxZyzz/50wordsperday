@@ -2,4 +2,4 @@
 
 **2016-01-10**
 
-Christian church?” “Why,” said I, “he’s a
+Christian church?” “Why,” said I, “he’s a member
