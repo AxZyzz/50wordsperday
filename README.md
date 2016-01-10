@@ -2,4 +2,4 @@
 
 **2016-01-10**
 
-Christian church?”
+Christian church?” “Why,”
