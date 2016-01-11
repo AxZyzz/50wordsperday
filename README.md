@@ -2,4 +2,4 @@
 
 **2016-01-11**
 
-taking out his spectacles, he
+taking out his spectacles, he rubbed
