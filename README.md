@@ -2,4 +2,4 @@
 
 **2016-01-11**
 
-taking out his spectacles, he rubbed them with his great yellow bandana handkerchief, and putting them on very
+taking out his spectacles, he rubbed them with his great yellow bandana handkerchief, and putting them on very carefully,
