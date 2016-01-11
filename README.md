@@ -2,4 +2,4 @@
 
 **2016-01-11**
 
-taking out his
+taking out his spectacles,
