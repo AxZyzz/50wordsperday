@@ -2,4 +2,4 @@
 
 **2016-01-11**
 
-taking
+taking out
