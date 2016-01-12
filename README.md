@@ -2,4 +2,4 @@
 
 **2016-01-12**
 
-“not very long, I rather guess, young man.” “No,” said Peleg, “and he hasn’t been baptized right either, or it would
+“not very long, I rather guess, young man.” “No,” said Peleg, “and he hasn’t been baptized right either, or it would have
