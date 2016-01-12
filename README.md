@@ -2,4 +2,4 @@
 
 **2016-01-12**
 
-“not very long, I rather
+“not very long, I rather guess,
