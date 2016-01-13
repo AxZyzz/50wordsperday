@@ -2,4 +2,4 @@
 
 **2016-01-13**
 
-going there, and I pass it every Lord’s day.”
+going there, and I pass it every Lord’s day.” “I
