@@ -2,4 +2,4 @@
 
 **2016-01-13**
 
-going there, and I pass it every Lord’s day.” “I don’t know anything about Deacon Deuteronomy or his meeting,” said I; “all I know is, that Queequeg here
+going there, and I pass it every Lord’s day.” “I don’t know anything about Deacon Deuteronomy or his meeting,” said I; “all I know is, that Queequeg here is
