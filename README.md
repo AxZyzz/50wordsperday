@@ -2,4 +2,4 @@
 
 **2016-01-13**
 
-going there, and I pass it every Lord’s day.” “I don’t know anything about Deacon
+going there, and I pass it every Lord’s day.” “I don’t know anything about Deacon Deuteronomy
