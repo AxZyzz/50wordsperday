@@ -2,4 +2,4 @@
 
 **2016-01-14**
 
-art skylarking with me—explain thyself, thou young Hittite. What church
+art skylarking with me—explain thyself, thou young Hittite. What church dost
