@@ -2,4 +2,4 @@
 
 **2016-01-14**
 
-art skylarking with me—explain
+art skylarking with me—explain thyself,
