@@ -2,4 +2,4 @@
 
 **2016-01-14**
 
-art skylarking with me—explain thyself, thou young Hittite. What church dost thee mean? answer me.” Finding myself thus
+art skylarking with me—explain thyself, thou young Hittite. What church dost thee mean? answer me.” Finding myself thus hard
