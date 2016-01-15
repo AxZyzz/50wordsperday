@@ -2,4 +2,4 @@
 
 **2016-01-15**
 
-and soul of us belong; the great and everlasting First Congregation of
+and soul of us belong; the great and everlasting First Congregation of this
