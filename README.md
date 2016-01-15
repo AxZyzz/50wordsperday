@@ -2,4 +2,4 @@
 
 **2016-01-15**
 
-and soul
+and soul of
