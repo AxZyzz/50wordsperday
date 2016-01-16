@@ -2,4 +2,4 @@
 
 **2016-01-16**
 
-“Young man, you’d better ship for a missionary, instead of a fore-mast hand; I never
+“Young man, you’d better ship for a missionary, instead of a fore-mast hand; I never heard
