@@ -2,4 +2,4 @@
 
 **2016-01-17**
 
-Quohog to step along. By the great anchor, what
+Quohog to step along. By the great anchor, what a
