@@ -2,4 +2,4 @@
 
 **2016-01-17**
 
-Quohog to step
+Quohog to step along.
