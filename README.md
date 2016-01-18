@@ -2,4 +2,4 @@
 
 **2016-01-18**
 
-saying a word, Queequeg,
+saying a word, Queequeg, in
