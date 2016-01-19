@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-01-18**
+**2016-01-19**
 
-saying a word, Queequeg, in his wild sort of way, jumped upon the bulwarks, from thence into the bows of one of the whale-boats hanging to the side; and then bracing his left knee, and poising his harpoon, cried out in some such way as this:— “Cap’ain, you see him
+small
