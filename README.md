@@ -2,4 +2,4 @@
 
 **2016-01-19**
 
-small drop tar on water dere? You
+small drop tar on water dere? You see
