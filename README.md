@@ -2,4 +2,4 @@
 
 **2016-01-20**
 
-quietly hauling in the line, “spos-ee him whale-e eye; why, dad whale dead.” “Quick,
+quietly hauling in the line, “spos-ee him whale-e eye; why, dad whale dead.” “Quick, Bildad,”
