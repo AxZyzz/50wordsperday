@@ -2,4 +2,4 @@
 
 **2016-01-20**
 
-quietly hauling in the line, “spos-ee him whale-e eye; why, dad whale dead.” “Quick, Bildad,” said Peleg, his partner, who, aghast at the close vicinity of the flying harpoon, had retreated towards the cabin gangway. “Quick,
+quietly hauling in the line, “spos-ee him whale-e eye; why, dad whale dead.” “Quick, Bildad,” said Peleg, his partner, who, aghast at the close vicinity of the flying harpoon, had retreated towards the cabin gangway. “Quick, I
