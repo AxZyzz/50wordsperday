@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-01-20**
+**2016-01-21**
 
-quietly hauling in the line, “spos-ee him whale-e eye; why, dad whale dead.” “Quick, Bildad,” said Peleg, his partner, who, aghast at the close vicinity of the flying harpoon, had retreated towards the cabin gangway. “Quick, I say, you Bildad, and get the ship’s papers. We must have Hedgehog there,
+I
