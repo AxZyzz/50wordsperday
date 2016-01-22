@@ -2,4 +2,4 @@
 
 **2016-01-22**
 
-company to which I myself belonged. When all preliminaries were over and Peleg had got everything ready for signing, he turned to me and said, “I guess, Quohog there don’t know how
+company to which I myself belonged. When all preliminaries were over and Peleg had got everything ready for signing, he turned to me and said, “I guess, Quohog there don’t know how to
