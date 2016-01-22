@@ -2,4 +2,4 @@
 
 **2016-01-22**
 
-company to which I myself belonged. When all
+company to which I myself belonged. When all preliminaries
