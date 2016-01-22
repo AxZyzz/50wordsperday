@@ -2,4 +2,4 @@
 
 **2016-01-22**
 
-company to
+company to which
