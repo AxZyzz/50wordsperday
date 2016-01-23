@@ -2,4 +2,4 @@
 
 **2016-01-23**
 
-But at this question, Queequeg, who had twice or thrice before taken part in similar
+But at this question, Queequeg, who had twice or thrice before taken part in similar ceremonies,
