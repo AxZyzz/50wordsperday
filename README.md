@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-01-22**
+**2016-01-23**
 
-company to which I myself belonged. When all preliminaries were over and Peleg had got everything ready for signing, he turned to me and said, “I guess, Quohog there don’t know how to write, does he? I say, Quohog, blast ye! dost thou sign thy name or make thy mark?”
+But
