@@ -2,4 +2,4 @@
 
 **2016-01-24**
 
-Captain Peleg’s obstinate mistake touching his appellative, it stood something like this:— Quohog. his X mark. Meanwhile Captain
+Captain Peleg’s obstinate mistake touching his appellative, it stood something like this:— Quohog. his X mark. Meanwhile Captain Bildad
