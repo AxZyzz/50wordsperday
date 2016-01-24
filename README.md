@@ -2,4 +2,4 @@
 
 **2016-01-24**
 
-Captain Peleg’s obstinate mistake touching his
+Captain Peleg’s obstinate mistake touching his appellative,
