@@ -2,4 +2,4 @@
 
 **2016-01-25**
 
-entitled “The Latter Day Coming; or No Time to Lose,” placed it in Queequeg’s hands, and then grasping them
+entitled “The Latter Day Coming; or No Time to Lose,” placed it in Queequeg’s hands, and then grasping them and
