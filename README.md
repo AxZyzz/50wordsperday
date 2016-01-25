@@ -2,4 +2,4 @@
 
 **2016-01-25**
 
-entitled “The Latter Day Coming; or No
+entitled “The Latter Day Coming; or No Time
