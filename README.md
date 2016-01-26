@@ -2,4 +2,4 @@
 
 **2016-01-26**
 
-feel concerned
+feel concerned for
