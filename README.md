@@ -2,4 +2,4 @@
 
 **2016-01-26**
 
-feel concerned for the souls of all its crew; if thou
+feel concerned for the souls of all its crew; if thou still
