@@ -2,4 +2,4 @@
 
 **2016-01-26**
 
-feel concerned for the souls of all its crew; if thou still clingest to thy Pagan ways, which I sadly
+feel concerned for the souls of all its crew; if thou still clingest to thy Pagan ways, which I sadly fear,
