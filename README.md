@@ -2,4 +2,4 @@
 
 **2016-01-27**
 
-oh! goodness gracious! steer clear of the fiery pit!” Something of the salt sea yet lingered
+oh! goodness gracious! steer clear of the fiery pit!” Something of the salt sea yet lingered in
