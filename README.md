@@ -2,4 +2,4 @@
 
 **2016-01-28**
 
-’em; no harpooneer is worth a
+’em; no harpooneer is worth a straw
