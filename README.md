@@ -2,4 +2,4 @@
 
 **2016-01-28**
 
-’em; no harpooneer is worth a straw who aint pretty sharkish. There
+’em; no harpooneer is worth a straw who aint pretty sharkish. There was
