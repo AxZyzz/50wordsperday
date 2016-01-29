@@ -2,4 +2,4 @@
 
 **2016-01-29**
 
-from whales, for fear of after-claps, in
+from whales, for fear of after-claps, in case
