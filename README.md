@@ -2,4 +2,4 @@
 
 **2016-01-29**
 
-from whales, for fear of after-claps, in case he got stove and went
+from whales, for fear of after-claps, in case he got stove and went to
