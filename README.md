@@ -2,4 +2,4 @@
 
 **2016-01-31**
 
-“Hear him, hear him
+“Hear him, hear him now,”
