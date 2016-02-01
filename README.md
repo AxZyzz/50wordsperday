@@ -2,4 +2,4 @@
 
 **2016-02-01**
 
-thundering against
+thundering against the
