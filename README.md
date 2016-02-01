@@ -2,4 +2,4 @@
 
 **2016-02-01**
 
-thundering against the side; and
+thundering against the side; and every
