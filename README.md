@@ -2,4 +2,4 @@
 
 **2016-02-01**
 
-thundering against the side; and every sea breaking over us, fore and aft. Think of Death
+thundering against the side; and every sea breaking over us, fore and aft. Think of Death and
