@@ -2,4 +2,4 @@
 
 **2016-02-02**
 
-the nearest port; that was what I was thinking of.” Bildad said no more, but buttoning up his coat, stalked on
+the nearest port; that was what I was thinking of.” Bildad said no more, but buttoning up his coat, stalked on deck,
