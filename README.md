@@ -2,4 +2,4 @@
 
 **2016-02-03**
 
-a patch, or save an end of tarred twine, which otherwise might have been wasted. CHAPTER 19. The Prophet.
+a patch, or save an end of tarred twine, which otherwise might have been wasted. CHAPTER 19. The Prophet. “Shipmates,
