@@ -2,4 +2,4 @@
 
 **2016-02-03**
 
-a patch, or save an end
+a patch, or save an end of
