@@ -2,4 +2,4 @@
 
 **2016-02-03**
 
-a patch,
+a patch, or
