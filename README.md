@@ -2,4 +2,4 @@
 
 **2016-02-04**
 
-when the above words were put to us by a stranger, who, pausing before us, levelled
+when the above words were put to us by a stranger, who, pausing before us, levelled his
