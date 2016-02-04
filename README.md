@@ -2,4 +2,4 @@
 
 **2016-02-04**
 
-when the above words
+when the above words were
