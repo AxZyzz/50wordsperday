@@ -2,4 +2,4 @@
 
 **2016-02-05**
 
-directions flowed over
+directions flowed over his
