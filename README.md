@@ -2,4 +2,4 @@
 
 **2016-02-05**
 
-directions flowed over his face, and left it
+directions flowed over his face, and left it like
