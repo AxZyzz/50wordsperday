@@ -2,4 +2,4 @@
 
 **2016-02-05**
 
-directions flowed over his face, and left it like the complicated ribbed bed of a torrent, when the rushing waters have been
+directions flowed over his face, and left it like the complicated ribbed bed of a torrent, when the rushing waters have been dried
