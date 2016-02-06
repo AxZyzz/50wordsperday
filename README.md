@@ -2,4 +2,4 @@
 
 **2016-02-06**
 
-look at him. “Aye, the Pequod—that ship there,” he said, drawing back his
+look at him. “Aye, the Pequod—that ship there,” he said, drawing back his whole
