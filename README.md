@@ -2,4 +2,4 @@
 
 **2016-02-08**
 
-jabbering about, shipmate?” said I.
+jabbering about, shipmate?” said I. “_He’s_
