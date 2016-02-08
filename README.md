@@ -2,4 +2,4 @@
 
 **2016-02-08**
 
-jabbering about,
+jabbering about, shipmate?”
