@@ -2,4 +2,4 @@
 
 **2016-02-09**
 
-somebody we don’t know.” “Stop!” cried the stranger. “Ye said true—ye hav’n’t seen
+somebody we don’t know.” “Stop!” cried the stranger. “Ye said true—ye hav’n’t seen Old
