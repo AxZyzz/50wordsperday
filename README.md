@@ -2,4 +2,4 @@
 
 **2016-02-10**
 
-he goes
+he goes by
