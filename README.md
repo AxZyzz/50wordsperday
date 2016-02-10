@@ -2,4 +2,4 @@
 
 **2016-02-10**
 
-he goes by that name. Ye hav’n’t seen him yet, have ye?” “No, we hav’n’t. He’s sick they say, but is getting better,
+he goes by that name. Ye hav’n’t seen him yet, have ye?” “No, we hav’n’t. He’s sick they say, but is getting better, and
