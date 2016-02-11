@@ -2,4 +2,4 @@
 
 **2016-02-11**
 
-Ahab is all right, then this left arm of mine will be all right;
+Ahab is all right, then this left arm of mine will be all right; not
