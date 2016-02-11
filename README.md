@@ -2,4 +2,4 @@
 
 **2016-02-11**
 
-Ahab is all right, then this left arm of mine will be all right; not before.” “What do you know about him?” “What did they _tell_ you about him? Say that!” “They didn’t tell much of
+Ahab is all right, then this left arm of mine will be all right; not before.” “What do you know about him?” “What did they _tell_ you about him? Say that!” “They didn’t tell much of anything
