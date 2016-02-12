@@ -2,4 +2,4 @@
 
 **2016-02-12**
 
-captain to his crew.” “That’s true, that’s true—yes, both true enough. But you must jump
+captain to his crew.” “That’s true, that’s true—yes, both true enough. But you must jump when
