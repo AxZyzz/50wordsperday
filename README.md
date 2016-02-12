@@ -2,4 +2,4 @@
 
 **2016-02-12**
 
-captain to
+captain to his
