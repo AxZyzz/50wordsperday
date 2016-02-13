@@ -2,4 +2,4 @@
 
 **2016-02-13**
 
-for three
+for three days
