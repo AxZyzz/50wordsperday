@@ -2,4 +2,4 @@
 
 **2016-02-13**
 
-for three days and nights; nothing
+for three days and nights; nothing about
