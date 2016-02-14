@@ -2,4 +2,4 @@
 
 **2016-02-14**
 
-matters and something more, eh? No, I don’t think ye did; how could ye? Who knows it? Not all Nantucket, I
+matters and something more, eh? No, I don’t think ye did; how could ye? Who knows it? Not all Nantucket, I guess.
