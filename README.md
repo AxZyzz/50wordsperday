@@ -2,4 +2,4 @@
 
 **2016-02-15**
 
-knows a’most—I mean they
+knows a’most—I mean they know
