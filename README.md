@@ -2,4 +2,4 @@
 
 **2016-02-16**
 
-the head. But if you are speaking
+the head. But if you are speaking of
