@@ -2,4 +2,4 @@
 
 **2016-02-16**
 
-the head. But if you are speaking of Captain Ahab, of that ship
+the head. But if you are speaking of Captain Ahab, of that ship there,
