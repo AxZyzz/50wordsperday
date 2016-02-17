@@ -2,4 +2,4 @@
 
 **2016-02-17**
 
-stranger
+stranger stood
