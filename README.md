@@ -2,4 +2,4 @@
 
 **2016-02-17**
 
-stranger stood a moment, as if in
+stranger stood a moment, as if in a
