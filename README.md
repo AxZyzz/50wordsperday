@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-02-17**
+**2016-02-18**
 
-stranger stood a moment, as if in a troubled reverie; then starting a little, turned and said:—“Ye’ve shipped, have ye? Names down on the papers? Well, well, what’s signed, is signed; and what’s to be, will be; and then again, perhaps it won’t be, after all. Anyhow, it’s all fixed
+and
