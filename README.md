@@ -2,4 +2,4 @@
 
 **2016-02-18**
 
-and arranged a’ready; and some sailors or other must go with him, I suppose; as well these as any other men, God pity ’em! Morning to
+and arranged a’ready; and some sailors or other must go with him, I suppose; as well these as any other men, God pity ’em! Morning to ye,
