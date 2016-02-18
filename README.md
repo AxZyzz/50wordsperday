@@ -2,4 +2,4 @@
 
 **2016-02-18**
 
-and arranged
+and arranged a’ready;
