@@ -2,4 +2,4 @@
 
 **2016-02-19**
 
-tell us, out with it; but if you
+tell us, out with it; but if you are
