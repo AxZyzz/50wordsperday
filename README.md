@@ -2,4 +2,4 @@
 
 **2016-02-20**
 
-of ye. Morning to ye, shipmates,
+of ye. Morning to ye, shipmates, morning!
