@@ -2,4 +2,4 @@
 
 **2016-02-21**
 
-he had a great secret in him.” “Morning to ye,
+he had a great secret in him.” “Morning to ye, shipmates,
