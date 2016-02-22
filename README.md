@@ -2,4 +2,4 @@
 
 **2016-02-22**
 
-old sailor; and agreed that he was nothing but
+old sailor; and agreed that he was nothing but a
