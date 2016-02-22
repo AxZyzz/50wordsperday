@@ -2,4 +2,4 @@
 
 **2016-02-22**
 
-old sailor; and agreed that he was nothing but a humbug, trying to be a bugbear. But we
+old sailor; and agreed that he was nothing but a humbug, trying to be a bugbear. But we had
