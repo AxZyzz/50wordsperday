@@ -2,4 +2,4 @@
 
 **2016-02-22**
 
-old sailor; and agreed
+old sailor; and agreed that
