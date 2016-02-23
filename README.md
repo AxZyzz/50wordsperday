@@ -2,4 +2,4 @@
 
 **2016-02-23**
 
-distance. Somehow, the sight
+distance. Somehow, the sight of
