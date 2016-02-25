@@ -2,4 +2,4 @@
 
 **2016-02-25**
 
-he had lost; and the Cape Horn fit; and
+he had lost; and the Cape Horn fit; and the
