@@ -2,4 +2,4 @@
 
 **2016-02-25**
 
-he had lost;
+he had lost; and
