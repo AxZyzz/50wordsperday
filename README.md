@@ -2,4 +2,4 @@
 
 **2016-02-25**
 
-he had lost; and the Cape Horn fit; and the silver calabash; and what Captain
+he had lost; and the Cape Horn fit; and the silver calabash; and what Captain Peleg
