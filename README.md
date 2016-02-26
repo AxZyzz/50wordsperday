@@ -2,4 +2,4 @@
 
 **2016-02-26**
 
-I was resolved to satisfy myself whether this ragged Elijah was really dogging us or not, and with that
+I was resolved to satisfy myself whether this ragged Elijah was really dogging us or not, and with that intent
