@@ -2,4 +2,4 @@
 
 **2016-02-26**
 
-I was resolved to satisfy myself whether this ragged Elijah was
+I was resolved to satisfy myself whether this ragged Elijah was really
