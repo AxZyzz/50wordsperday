@@ -2,4 +2,4 @@
 
 **2016-02-26**
 
-I was resolved to
+I was resolved to satisfy
