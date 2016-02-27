@@ -2,4 +2,4 @@
 
 **2016-02-27**
 
-finally as it seemed to me, I pronounced him in my heart, a humbug. CHAPTER 20. All Astir. A day or two passed, and there was great activity aboard
+finally as it seemed to me, I pronounced him in my heart, a humbug. CHAPTER 20. All Astir. A day or two passed, and there was great activity aboard the
