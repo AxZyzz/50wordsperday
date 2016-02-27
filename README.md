@@ -2,4 +2,4 @@
 
 **2016-02-27**
 
-finally as it seemed
+finally as it seemed to
