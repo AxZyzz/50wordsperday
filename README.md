@@ -2,4 +2,4 @@
 
 **2016-02-28**
 
-and coils of rigging; in short, everything betokened that the ship’s
+and coils of rigging; in short, everything betokened that the ship’s preparations
