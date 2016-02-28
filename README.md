@@ -2,4 +2,4 @@
 
 **2016-02-28**
 
-and coils
+and coils of
