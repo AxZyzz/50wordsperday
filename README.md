@@ -2,4 +2,4 @@
 
 **2016-02-28**
 
-and coils of rigging; in
+and coils of rigging; in short,
