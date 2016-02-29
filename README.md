@@ -2,4 +2,4 @@
 
 **2016-02-29**
 
-in the hold and on the rigging were working till long after night-fall.
+in the hold and on the rigging were working till long after night-fall. On
