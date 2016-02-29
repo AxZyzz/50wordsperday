@@ -2,4 +2,4 @@
 
 **2016-02-29**
 
-in the hold and on the rigging were working till long after night-fall. On the day following Queequeg’s signing the articles, word was given at
+in the hold and on the rigging were working till long after night-fall. On the day following Queequeg’s signing the articles, word was given at all
