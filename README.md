@@ -2,4 +2,4 @@
 
 **2016-03-01**
 
-the vessel might be sailing. So Queequeg
+the vessel might be sailing. So Queequeg and
