@@ -2,4 +2,4 @@
 
 **2016-03-01**
 
-the vessel might be sailing. So Queequeg and I got down our
+the vessel might be sailing. So Queequeg and I got down our traps,
