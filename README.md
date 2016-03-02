@@ -2,4 +2,4 @@
 
 **2016-03-02**
 
-to be done, and there is no telling how many things to be thought of, before
+to be done, and there is no telling how many things to be thought of, before the
