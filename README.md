@@ -2,4 +2,4 @@
 
 **2016-03-02**
 
-to be done,
+to be done, and
