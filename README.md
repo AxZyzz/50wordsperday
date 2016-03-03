@@ -2,4 +2,4 @@
 
 **2016-03-03**
 
-with whaling, which necessitates a three-years’ housekeeping upon the wide ocean,
+with whaling, which necessitates a three-years’ housekeeping upon the wide ocean, far
