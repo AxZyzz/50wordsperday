@@ -2,4 +2,4 @@
 
 **2016-03-04**
 
-the numerous articles peculiar to
+the numerous articles peculiar to the
