@@ -2,4 +2,4 @@
 
 **2016-03-05**
 
-very things upon which the success of the voyage most depends. Hence, the spare boats, spare spars,
+very things upon which the success of the voyage most depends. Hence, the spare boats, spare spars, and
