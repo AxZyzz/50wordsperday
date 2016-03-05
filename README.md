@@ -2,4 +2,4 @@
 
 **2016-03-05**
 
-very things upon which the success of the voyage most depends. Hence,
+very things upon which the success of the voyage most depends. Hence, the
