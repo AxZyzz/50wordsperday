@@ -2,4 +2,4 @@
 
 **2016-03-06**
 
-almost completed; comprising
+almost completed; comprising her
