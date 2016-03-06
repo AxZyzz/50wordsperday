@@ -2,4 +2,4 @@
 
 **2016-03-06**
 
-almost completed; comprising her beef, bread, water,
+almost completed; comprising her beef, bread, water, fuel,
