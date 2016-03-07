@@ -2,4 +2,4 @@
 
 **2016-03-07**
 
-Captain Bildad’s sister, a lean old lady of a most determined and indefatigable spirit,
+Captain Bildad’s sister, a lean old lady of a most determined and indefatigable spirit, but
