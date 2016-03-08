@@ -2,4 +2,4 @@
 
 **2016-03-08**
 
-a jar of pickles for
+a jar of pickles for the
