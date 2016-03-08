@@ -2,4 +2,4 @@
 
 **2016-03-08**
 
-a jar of pickles for the steward’s pantry; another time with a bunch of quills
+a jar of pickles for the steward’s pantry; another time with a bunch of quills for
