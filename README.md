@@ -2,4 +2,4 @@
 
 **2016-03-10**
 
-brother Bildad
+brother Bildad was
