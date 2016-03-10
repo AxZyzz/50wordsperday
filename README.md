@@ -2,4 +2,4 @@
 
 **2016-03-10**
 
-brother Bildad was concerned, and in which she herself owned a
+brother Bildad was concerned, and in which she herself owned a score
