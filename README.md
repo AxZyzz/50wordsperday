@@ -2,4 +2,4 @@
 
 **2016-03-10**
 
-brother Bildad was concerned, and in which
+brother Bildad was concerned, and in which she
