@@ -2,4 +2,4 @@
 
 **2016-03-11**
 
-the other. Nor
+the other. Nor was
