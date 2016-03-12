@@ -2,4 +2,4 @@
 
 **2016-03-12**
 
-out of his whalebone den, roaring at
+out of his whalebone den, roaring at the
