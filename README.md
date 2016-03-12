@@ -2,4 +2,4 @@
 
 **2016-03-12**
 
-out of his whalebone den, roaring at the men down the hatchways, roaring up
+out of his whalebone den, roaring at the men down the hatchways, roaring up to
