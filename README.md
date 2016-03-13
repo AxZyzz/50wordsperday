@@ -2,4 +2,4 @@
 
 **2016-03-13**
 
-how he
+how he was,
