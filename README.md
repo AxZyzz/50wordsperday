@@ -2,4 +2,4 @@
 
 **2016-03-13**
 
-how he was, and when he was going to come on
+how he was, and when he was going to come on board
