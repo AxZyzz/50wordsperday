@@ -2,4 +2,4 @@
 
 **2016-03-13**
 
-how he was, and when he was going to come on board his ship. To these questions they would answer, that he was getting better
+how he was, and when he was going to come on board his ship. To these questions they would answer, that he was getting better and
