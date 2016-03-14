@@ -2,4 +2,4 @@
 
 **2016-03-14**
 
-the voyage. If I had been downright
+the voyage. If I had been downright honest
