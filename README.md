@@ -2,4 +2,4 @@
 
 **2016-03-15**
 
-it, so soon as the ship sailed
+it, so soon as the ship sailed out
