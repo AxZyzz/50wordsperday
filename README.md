@@ -2,4 +2,4 @@
 
 **2016-03-15**
 
-it, so soon
+it, so soon as
