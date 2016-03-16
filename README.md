@@ -2,4 +2,4 @@
 
 **2016-03-16**
 
-I said nothing,
+I said nothing, and
