@@ -2,4 +2,4 @@
 
 **2016-03-17**
 
-when we drew nigh the wharf. “There are some sailors running ahead there, if I see right,” said I to Queequeg, “it can’t be shadows; she’s off by sunrise, I guess; come on!” “Avast!” cried a
+when we drew nigh the wharf. “There are some sailors running ahead there, if I see right,” said I to Queequeg, “it can’t be shadows; she’s off by sunrise, I guess; come on!” “Avast!” cried a voice,
