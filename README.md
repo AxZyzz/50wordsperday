@@ -2,4 +2,4 @@
 
 **2016-03-18**
 
-upon both our shoulders, and then insinuating himself between us, stood
+upon both our shoulders, and then insinuating himself between us, stood stooping
