@@ -2,4 +2,4 @@
 
 **2016-03-18**
 
-upon both our shoulders, and
+upon both our shoulders, and then
