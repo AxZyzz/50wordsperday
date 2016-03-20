@@ -2,4 +2,4 @@
 
 **2016-03-20**
 
-oblige my friend and
+oblige my friend and me
