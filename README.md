@@ -2,4 +2,4 @@
 
 **2016-03-20**
 
-oblige my friend and me by withdrawing. We are going to
+oblige my friend and me by withdrawing. We are going to the
