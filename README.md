@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-03-19**
+**2016-03-20**
 
-are,” said I, “but what business is that of yours? Do you know, Mr. Elijah, that I consider you a little impertinent?” “No, no, no; I wasn’t aware of that,” said Elijah, slowly and wonderingly looking from me to Queequeg, with the most unaccountable glances. “Elijah,” said I, “you will
+oblige
