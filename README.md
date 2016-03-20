@@ -2,4 +2,4 @@
 
 **2016-03-20**
 
-oblige my friend and me by withdrawing. We are going to the Indian and Pacific Oceans, and would prefer not to be
+oblige my friend and me by withdrawing. We are going to the Indian and Pacific Oceans, and would prefer not to be detained.”
