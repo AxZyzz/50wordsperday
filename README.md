@@ -2,4 +2,4 @@
 
 **2016-03-21**
 
-paces. “Never mind him,” said I, “Queequeg,
+paces. “Never mind him,” said I, “Queequeg, come
