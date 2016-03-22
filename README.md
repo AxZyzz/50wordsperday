@@ -2,4 +2,4 @@
 
 **2016-03-22**
 
-I did see four or five men; but it
+I did see four or five men; but it was
