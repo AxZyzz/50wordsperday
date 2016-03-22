@@ -2,4 +2,4 @@
 
 **2016-03-22**
 
-I did see four or five men; but it was too dim to be sure.” “Very dim, very dim,” said Elijah.
+I did see four or five men; but it was too dim to be sure.” “Very dim, very dim,” said Elijah. “Morning
