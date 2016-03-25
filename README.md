@@ -2,4 +2,4 @@
 
 **2016-03-25**
 
-the hatches were all on, and lumbered with coils of rigging. Going forward to the forecastle, we
+the hatches were all on, and lumbered with coils of rigging. Going forward to the forecastle, we found
