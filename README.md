@@ -2,4 +2,4 @@
 
 **2016-03-25**
 
-the hatches were all on, and
+the hatches were all on, and lumbered
