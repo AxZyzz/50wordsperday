@@ -2,4 +2,4 @@
 
 **2016-03-25**
 
-the hatches were all on, and lumbered with coils of
+the hatches were all on, and lumbered with coils of rigging.
