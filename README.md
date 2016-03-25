@@ -2,4 +2,4 @@
 
 **2016-03-25**
 
-the hatches were all on,
+the hatches were all on, and
