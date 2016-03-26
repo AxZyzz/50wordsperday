@@ -2,4 +2,4 @@
 
 **2016-03-26**
 
-chests, his face
+chests, his face downwards
