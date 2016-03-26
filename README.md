@@ -2,4 +2,4 @@
 
 **2016-03-26**
 
-chests, his face downwards and inclosed in his folded arms. The profoundest slumber slept upon him. “Those sailors we saw, Queequeg, where can they have gone to?” said I, looking dubiously at the sleeper. But it seemed that, when on the wharf, Queequeg had
+chests, his face downwards and inclosed in his folded arms. The profoundest slumber slept upon him. “Those sailors we saw, Queequeg, where can they have gone to?” said I, looking dubiously at the sleeper. But it seemed that, when on the wharf, Queequeg had not
