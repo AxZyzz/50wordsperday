@@ -2,4 +2,4 @@
 
 **2016-03-26**
 
-chests, his face downwards and inclosed in
+chests, his face downwards and inclosed in his
