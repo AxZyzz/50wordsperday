@@ -2,4 +2,4 @@
 
 **2016-03-28**
 
-telling him to establish himself
+telling him to establish himself accordingly.
