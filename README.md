@@ -2,4 +2,4 @@
 
 **2016-03-28**
 
-telling him to establish himself accordingly. He put his hand upon the sleeper’s rear, as though feeling if
+telling him to establish himself accordingly. He put his hand upon the sleeper’s rear, as though feeling if it
