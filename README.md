@@ -2,4 +2,4 @@
 
 **2016-03-29**
 
-face.” “Face!” said I, “call that his face? very benevolent countenance then;
+face.” “Face!” said I, “call that his face? very benevolent countenance then; but
