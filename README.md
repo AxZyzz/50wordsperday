@@ -2,4 +2,4 @@
 
 **2016-03-30**
 
-to just beyond the head of the sleeper, and lighted his tomahawk
+to just beyond the head of the sleeper, and lighted his tomahawk pipe.
