@@ -2,4 +2,4 @@
 
 **2016-03-30**
 
-to just beyond
+to just beyond the
