@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-03-29**
+**2016-03-30**
 
-face.” “Face!” said I, “call that his face? very benevolent countenance then; but how hard he breathes, he’s heaving himself; get off, Queequeg, you are heavy, it’s grinding the face of the poor. Get off, Queequeg! Look, he’ll twitch you off soon. I wonder he don’t wake.” Queequeg removed himself
+to
