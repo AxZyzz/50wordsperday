@@ -2,4 +2,4 @@
 
 **2016-03-31**
 
-the absence of settees and sofas of all sorts, the king, chiefs, and great people generally, were in the custom of
+the absence of settees and sofas of all sorts, the king, chiefs, and great people generally, were in the custom of fattening
