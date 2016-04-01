@@ -2,4 +2,4 @@
 
 **2016-04-01**
 
-lay them round in the piers and alcoves. Besides, it was very convenient on an excursion;
+lay them round in the piers and alcoves. Besides, it was very convenient on an excursion; much
