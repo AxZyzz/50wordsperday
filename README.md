@@ -2,4 +2,4 @@
 
 **2016-04-02**
 
-marshy place. While narrating these things, every time Queequeg received the tomahawk from me, he flourished the
+marshy place. While narrating these things, every time Queequeg received the tomahawk from me, he flourished the hatchet-side
