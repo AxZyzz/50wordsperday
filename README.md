@@ -2,4 +2,4 @@
 
 **2016-04-03**
 
-its two uses both brained his
+its two uses both brained his foes
