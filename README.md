@@ -2,4 +2,4 @@
 
 **2016-04-03**
 
-its two uses both brained his foes and soothed his soul, when we
+its two uses both brained his foes and soothed his soul, when we were
