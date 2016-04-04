@@ -2,4 +2,4 @@
 
 **2016-04-04**
 
-over once or twice; then sat up
+over once or twice; then sat up and
