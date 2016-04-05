@@ -2,4 +2,4 @@
 
 **2016-04-05**
 
-him indeed?” I was going to
+him indeed?” I was going to ask
