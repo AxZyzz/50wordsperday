@@ -2,4 +2,4 @@
 
 **2016-04-05**
 
-him indeed?” I was going to ask him some further questions concerning Ahab, when we heard a noise on deck. “Holloa! Starbuck’s
+him indeed?” I was going to ask him some further questions concerning Ahab, when we heard a noise on deck. “Holloa! Starbuck’s astir,”
