@@ -2,4 +2,4 @@
 
 **2016-04-06**
 
-on deck, and
+on deck, and we
