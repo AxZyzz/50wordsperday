@@ -2,4 +2,4 @@
 
 **2016-04-06**
 
-on deck, and we followed. It was now clear sunrise. Soon the crew came on board in twos and threes; the riggers bestirred themselves;
+on deck, and we followed. It was now clear sunrise. Soon the crew came on board in twos and threes; the riggers bestirred themselves; the
