@@ -2,4 +2,4 @@
 
 **2016-04-06**
 
-on deck, and we followed. It was now clear
+on deck, and we followed. It was now clear sunrise.
