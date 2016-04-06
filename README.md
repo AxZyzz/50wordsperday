@@ -2,4 +2,4 @@
 
 **2016-04-06**
 
-on deck, and we followed. It
+on deck, and we followed. It was
