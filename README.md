@@ -2,4 +2,4 @@
 
 **2016-04-07**
 
-within his
+within his cabin.
