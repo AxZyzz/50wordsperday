@@ -2,4 +2,4 @@
 
 **2016-04-07**
 
-within his cabin. CHAPTER 22. Merry Christmas. At length, towards noon,
+within his cabin. CHAPTER 22. Merry Christmas. At length, towards noon, upon
