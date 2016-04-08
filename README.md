@@ -2,4 +2,4 @@
 
 **2016-04-08**
 
-mate, her brother-in-law, and a spare Bible for
+mate, her brother-in-law, and a spare Bible for the
