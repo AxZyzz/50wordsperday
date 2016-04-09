@@ -2,4 +2,4 @@
 
 **2016-04-09**
 
-got from
+got from shore,
