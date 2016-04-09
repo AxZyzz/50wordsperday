@@ -2,4 +2,4 @@
 
 **2016-04-09**
 
-got from shore, eh? Well, call all hands, then. Muster ’em
+got from shore, eh? Well, call all hands, then. Muster ’em aft
