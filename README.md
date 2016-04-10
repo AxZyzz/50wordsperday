@@ -2,4 +2,4 @@
 
 **2016-04-10**
 
-and Captain Bildad were going it with a high hand on the quarter-deck, just as if they were to
+and Captain Bildad were going it with a high hand on the quarter-deck, just as if they were to be
