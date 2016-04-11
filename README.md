@@ -2,4 +2,4 @@
 
 **2016-04-11**
 
-in the cabin. But then, the idea was, that his presence was by no means necessary in
+in the cabin. But then, the idea was, that his presence was by no means necessary in getting
