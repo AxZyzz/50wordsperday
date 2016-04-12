@@ -2,4 +2,4 @@
 
 **2016-04-12**
 
-they said—therefore, Captain Ahab stayed below. And all this
+they said—therefore, Captain Ahab stayed below. And all this seemed
