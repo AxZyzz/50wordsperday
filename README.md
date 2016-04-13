@@ -2,4 +2,4 @@
 
 **2016-04-13**
 
-quit the ship for good with the pilot. But there
+quit the ship for good with the pilot. But there was
