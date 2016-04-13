@@ -2,4 +2,4 @@
 
 **2016-04-13**
 
-quit the ship for good with
+quit the ship for good with the
