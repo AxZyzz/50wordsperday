@@ -2,4 +2,4 @@
 
 **2016-04-13**
 
-quit the ship for good with the pilot. But there was not much chance to think over the
+quit the ship for good with the pilot. But there was not much chance to think over the matter,
