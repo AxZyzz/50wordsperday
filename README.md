@@ -2,4 +2,4 @@
 
 **2016-04-13**
 
-quit the ship
+quit the ship for
