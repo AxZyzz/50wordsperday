@@ -2,4 +2,4 @@
 
 **2016-04-14**
 
-lingered at the main-mast. “Mr. Starbuck, drive ’em aft.”
+lingered at the main-mast. “Mr. Starbuck, drive ’em aft.” “Strike
