@@ -2,4 +2,4 @@
 
 **2016-04-14**
 
-lingered at the main-mast.
+lingered at the main-mast. “Mr.
