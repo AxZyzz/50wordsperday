@@ -2,4 +2,4 @@
 
 **2016-04-15**
 
-thing to heaving up the anchor. “Man the capstan! Blood and thunder!—jump!”—was the next command, and the crew sprang for
+thing to heaving up the anchor. “Man the capstan! Blood and thunder!—jump!”—was the next command, and the crew sprang for the
