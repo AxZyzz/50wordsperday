@@ -2,4 +2,4 @@
 
 **2016-04-15**
 
-thing to heaving up the anchor. “Man the capstan! Blood and thunder!—jump!”—was the next command, and the crew sprang for the handspikes. Now in getting under weigh, the station generally
+thing to heaving up the anchor. “Man the capstan! Blood and thunder!—jump!”—was the next command, and the crew sprang for the handspikes. Now in getting under weigh, the station generally occupied
