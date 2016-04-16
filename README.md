@@ -2,4 +2,4 @@
 
 **2016-04-16**
 
-in addition to
+in addition to his
