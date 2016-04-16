@@ -2,4 +2,4 @@
 
 **2016-04-16**
 
-in addition to his other officers,
+in addition to his other officers, was
