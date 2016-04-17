@@ -2,4 +2,4 @@
 
 **2016-04-17**
 
-be seen actively engaged in looking over the bows for the approaching anchor, and at intervals singing
+be seen actively engaged in looking over the bows for the approaching anchor, and at intervals singing what
