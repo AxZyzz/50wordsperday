@@ -2,4 +2,4 @@
 
 **2016-04-17**
 
-be seen actively
+be seen actively engaged
