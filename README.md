@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-04-16**
+**2016-04-17**
 
-in addition to his other officers, was one of the licensed pilots of the port—he being suspected to have got himself made a pilot in order to save the Nantucket pilot-fee to all the ships he was concerned in, for he never piloted any other craft—Bildad, I say, might now
+be
