@@ -2,4 +2,4 @@
 
 **2016-04-17**
 
-be seen actively engaged in looking over the bows for
+be seen actively engaged in looking over the bows for the
