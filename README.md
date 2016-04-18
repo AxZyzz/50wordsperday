@@ -2,4 +2,4 @@
 
 **2016-04-18**
 
-not three days previous, Bildad had told them that no profane songs would be allowed on board the Pequod, particularly in getting
+not three days previous, Bildad had told them that no profane songs would be allowed on board the Pequod, particularly in getting under
