@@ -2,4 +2,4 @@
 
 **2016-04-18**
 
-not three days previous, Bildad had told
+not three days previous, Bildad had told them
