@@ -2,4 +2,4 @@
 
 **2016-04-18**
 
-not three days previous, Bildad had told them that no profane songs would be allowed on
+not three days previous, Bildad had told them that no profane songs would be allowed on board
