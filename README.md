@@ -2,4 +2,4 @@
 
 **2016-04-19**
 
-ripped and swore astern in the most
+ripped and swore astern in the most frightful
