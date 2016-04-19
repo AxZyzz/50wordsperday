@@ -2,4 +2,4 @@
 
 **2016-04-19**
 
-ripped and swore astern in the most frightful
+ripped and swore astern in the most frightful manner.
