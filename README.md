@@ -2,4 +2,4 @@
 
 **2016-04-19**
 
-ripped and swore astern in the most frightful manner. I almost thought he would sink the ship before the anchor could be got
+ripped and swore astern in the most frightful manner. I almost thought he would sink the ship before the anchor could be got up;
