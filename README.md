@@ -2,4 +2,4 @@
 
 **2016-04-19**
 
-ripped and swore
+ripped and swore astern
