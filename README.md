@@ -2,4 +2,4 @@
 
 **2016-04-19**
 
-ripped and
+ripped and swore
