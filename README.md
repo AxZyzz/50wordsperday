@@ -2,4 +2,4 @@
 
 **2016-04-20**
 
-such a devil for a pilot. I was comforting myself, however, with the thought that in pious Bildad might be found some salvation, spite
+such a devil for a pilot. I was comforting myself, however, with the thought that in pious Bildad might be found some salvation, spite of
