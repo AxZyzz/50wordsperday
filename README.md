@@ -2,4 +2,4 @@
 
 **2016-04-20**
 
-such a devil for a pilot. I was comforting myself,
+such a devil for a pilot. I was comforting myself, however,
