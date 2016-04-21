@@ -2,4 +2,4 @@
 
 **2016-04-21**
 
-Captain Peleg in the act of withdrawing his leg from my immediate vicinity. That was my first kick. “Is
+Captain Peleg in the act of withdrawing his leg from my immediate vicinity. That was my first kick. “Is that
