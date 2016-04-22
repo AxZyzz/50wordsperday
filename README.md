@@ -2,4 +2,4 @@
 
 **2016-04-22**
 
-chap with the red whiskers; spring there,
+chap with the red whiskers; spring there, Scotch-cap;
