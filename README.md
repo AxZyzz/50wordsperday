@@ -2,4 +2,4 @@
 
 **2016-04-23**
 
-Captain Peleg must have
+Captain Peleg must have been
