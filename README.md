@@ -2,4 +2,4 @@
 
 **2016-04-23**
 
-Captain Peleg must have been drinking something
+Captain Peleg must have been drinking something to-day.
