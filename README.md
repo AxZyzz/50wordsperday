@@ -2,4 +2,4 @@
 
 **2016-04-23**
 
-Captain Peleg must have been drinking something to-day. At last the anchor was up, the sails were set, and off we glided. It was a short, cold
+Captain Peleg must have been drinking something to-day. At last the anchor was up, the sails were set, and off we glided. It was a short, cold Christmas;
