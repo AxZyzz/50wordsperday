@@ -2,4 +2,4 @@
 
 **2016-04-24**
 
-us in ice, as in polished armor. The long rows of teeth on the bulwarks glistened in
+us in ice, as in polished armor. The long rows of teeth on the bulwarks glistened in the
