@@ -2,4 +2,4 @@
 
 **2016-04-24**
 
-us in ice, as in
+us in ice, as in polished
