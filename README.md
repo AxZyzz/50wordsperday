@@ -2,4 +2,4 @@
 
 **2016-04-24**
 
-us in ice, as in polished armor. The long rows of teeth on the bulwarks glistened in the moonlight; and like the white ivory tusks of some huge elephant, vast curving icicles depended from the bows. Lank Bildad, as
+us in ice, as in polished armor. The long rows of teeth on the bulwarks glistened in the moonlight; and like the white ivory tusks of some huge elephant, vast curving icicles depended from the bows. Lank Bildad, as pilot,
