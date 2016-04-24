@@ -2,4 +2,4 @@
 
 **2016-04-24**
 
-us in ice, as in polished armor. The long rows of
+us in ice, as in polished armor. The long rows of teeth
