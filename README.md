@@ -2,4 +2,4 @@
 
 **2016-04-27**
 
-in store; and meads
+in store; and meads and
