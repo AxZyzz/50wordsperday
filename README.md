@@ -2,4 +2,4 @@
 
 **2016-04-27**
 
-in store; and meads and glades so eternally vernal, that the grass shot up
+in store; and meads and glades so eternally vernal, that the grass shot up by
