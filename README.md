@@ -2,4 +2,4 @@
 
 **2016-04-27**
 
-in store;
+in store; and
