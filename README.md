@@ -2,4 +2,4 @@
 
 **2016-04-28**
 
-and not unpleasing, how Peleg and
+and not unpleasing, how Peleg and Bildad
