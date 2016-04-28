@@ -2,4 +2,4 @@
 
 **2016-04-28**
 
-and not unpleasing, how Peleg and Bildad were affected at this juncture, especially Captain
+and not unpleasing, how Peleg and Bildad were affected at this juncture, especially Captain Bildad.
