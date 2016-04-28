@@ -2,4 +2,4 @@
 
 **2016-04-28**
 
-and not unpleasing, how Peleg and Bildad were affected at this juncture,
+and not unpleasing, how Peleg and Bildad were affected at this juncture, especially
