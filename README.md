@@ -2,4 +2,4 @@
 
 **2016-04-29**
 
-were invested; a ship, in which an old shipmate sailed
+were invested; a ship, in which an old shipmate sailed as
