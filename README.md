@@ -2,4 +2,4 @@
 
 **2016-04-30**
 
-long; paced the deck
+long; paced the deck with
