@@ -2,4 +2,4 @@
 
 **2016-04-30**
 
-long; paced the deck with anxious strides; ran
+long; paced the deck with anxious strides; ran down
