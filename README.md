@@ -2,4 +2,4 @@
 
 **2016-04-30**
 
-long; paced the deck with anxious strides; ran down into the cabin to speak another farewell word
+long; paced the deck with anxious strides; ran down into the cabin to speak another farewell word there;
