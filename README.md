@@ -2,4 +2,4 @@
 
 **2016-05-01**
 
-left; looked everywhere and nowhere;
+left; looked everywhere and nowhere; and
