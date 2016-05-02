@@ -2,4 +2,4 @@
 
 **2016-05-02**
 
-can.” As for Peleg himself, he took it more like a philosopher; but for
+can.” As for Peleg himself, he took it more like a philosopher; but for all
