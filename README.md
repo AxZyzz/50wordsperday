@@ -2,4 +2,4 @@
 
 **2016-05-02**
 
-can.” As for Peleg himself,
+can.” As for Peleg himself, he
