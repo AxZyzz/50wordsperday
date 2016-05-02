@@ -2,4 +2,4 @@
 
 **2016-05-02**
 
-can.” As for Peleg himself, he took it more like a philosopher; but for all his philosophy, there was a tear twinkling in his eye, when
+can.” As for Peleg himself, he took it more like a philosopher; but for all his philosophy, there was a tear twinkling in his eye, when the
