@@ -2,4 +2,4 @@
 
 **2016-05-03**
 
-with Starbuck, the chief mate. But, at last, he turned to his comrade, with a final sort of look
+with Starbuck, the chief mate. But, at last, he turned to his comrade, with a final sort of look about
