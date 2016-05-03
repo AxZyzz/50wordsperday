@@ -2,4 +2,4 @@
 
 **2016-05-03**
 
-with Starbuck, the chief
+with Starbuck, the chief mate.
