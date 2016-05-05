@@ -2,4 +2,4 @@
 
 **2016-05-05**
 
-ye’ll have fine weather now, so that Captain Ahab may soon be
+ye’ll have fine weather now, so that Captain Ahab may soon be moving
