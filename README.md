@@ -2,4 +2,4 @@
 
 **2016-05-06**
 
-plank is raised full three per cent. within the year. Don’t forget your prayers, either.
+plank is raised full three per cent. within the year. Don’t forget your prayers, either. Mr.
