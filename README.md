@@ -2,4 +2,4 @@
 
 **2016-05-06**
 
-plank is raised full three per
+plank is raised full three per cent.
