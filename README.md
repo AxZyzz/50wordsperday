@@ -2,4 +2,4 @@
 
 **2016-05-07**
 
-rejecting Heaven’s good gifts. Have an eye to the molasses
+rejecting Heaven’s good gifts. Have an eye to the molasses tierce,
