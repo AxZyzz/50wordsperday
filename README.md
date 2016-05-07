@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-05-06**
+**2016-05-07**
 
-plank is raised full three per cent. within the year. Don’t forget your prayers, either. Mr. Starbuck, mind that cooper don’t waste the spare staves. Oh! the sail-needles are in the green locker! Don’t whale it too much a’ Lord’s days, men; but don’t miss a fair chance either, that’s
+rejecting
