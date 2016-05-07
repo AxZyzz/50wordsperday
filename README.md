@@ -2,4 +2,4 @@
 
 **2016-05-07**
 
-rejecting Heaven’s
+rejecting Heaven’s good
