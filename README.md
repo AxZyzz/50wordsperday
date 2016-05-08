@@ -2,4 +2,4 @@
 
 **2016-05-08**
 
-the butter—twenty cents the pound it was, and mind ye, if—” “Come, come,
+the butter—twenty cents the pound it was, and mind ye, if—” “Come, come, Captain
