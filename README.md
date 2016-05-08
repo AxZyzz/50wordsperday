@@ -2,4 +2,4 @@
 
 **2016-05-08**
 
-the butter—twenty cents the pound
+the butter—twenty cents the pound it
