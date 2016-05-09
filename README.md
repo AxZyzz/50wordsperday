@@ -2,4 +2,4 @@
 
 **2016-05-09**
 
-hulls wildly rolled; we gave three heavy-hearted
+hulls wildly rolled; we gave three heavy-hearted cheers,
