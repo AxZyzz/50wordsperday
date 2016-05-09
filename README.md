@@ -2,4 +2,4 @@
 
 **2016-05-09**
 
-hulls wildly rolled; we gave three heavy-hearted cheers, and blindly plunged like fate into
+hulls wildly rolled; we gave three heavy-hearted cheers, and blindly plunged like fate into the
