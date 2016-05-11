@@ -2,4 +2,4 @@
 
 **2016-05-11**
 
-The land seemed scorching to his feet. Wonderfullest things are ever the unmentionable; deep memories yield no
+The land seemed scorching to his feet. Wonderfullest things are ever the unmentionable; deep memories yield no epitaphs;
