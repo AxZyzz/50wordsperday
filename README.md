@@ -2,4 +2,4 @@
 
 **2016-05-14**
 
-friend her bitterest foe! Know ye now,
+friend her bitterest foe! Know ye now, Bulkington?
