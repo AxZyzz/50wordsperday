@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-05-13**
+**2016-05-14**
 
-graze the keel, would make her shudder through and through. With all her might she crowds all sail off shore; in so doing, fights ’gainst the very winds that fain would blow her homeward; seeks all the lashed sea’s landlessness again; for refuge’s sake forlornly rushing into peril; her only
+friend
