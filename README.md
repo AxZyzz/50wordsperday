@@ -2,4 +2,4 @@
 
 **2016-05-14**
 
-friend her bitterest foe! Know ye now, Bulkington? Glimpses do ye seem to see of that
+friend her bitterest foe! Know ye now, Bulkington? Glimpses do ye seem to see of that mortally
