@@ -2,4 +2,4 @@
 
 **2016-05-14**
 
-friend her bitterest
+friend her bitterest foe!
