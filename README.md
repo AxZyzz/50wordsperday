@@ -2,4 +2,4 @@
 
 **2016-05-15**
 
-cast her on the treacherous, slavish shore? But as in landlessness alone resides highest truth, shoreless,
+cast her on the treacherous, slavish shore? But as in landlessness alone resides highest truth, shoreless, indefinite
