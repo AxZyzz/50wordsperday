@@ -2,4 +2,4 @@
 
 **2016-05-15**
 
-cast her on the treacherous, slavish
+cast her on the treacherous, slavish shore?
