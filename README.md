@@ -2,4 +2,4 @@
 
 **2016-05-16**
 
-Terrors of the terrible! is all this agony so vain? Take heart, take heart, O Bulkington! Bear thee grimly,
+Terrors of the terrible! is all this agony so vain? Take heart, take heart, O Bulkington! Bear thee grimly, demigod!
