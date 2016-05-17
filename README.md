@@ -2,4 +2,4 @@
 
 **2016-05-17**
 
-this business
+this business of
