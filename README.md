@@ -2,4 +2,4 @@
 
 **2016-05-17**
 
-this business of whaling has
+this business of whaling has somehow
