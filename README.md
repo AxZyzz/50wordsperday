@@ -2,4 +2,4 @@
 
 **2016-05-17**
 
-this business of whaling has somehow come to be regarded among landsmen as a rather unpoetical and
+this business of whaling has somehow come to be regarded among landsmen as a rather unpoetical and disreputable
