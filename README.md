@@ -2,4 +2,4 @@
 
 **2016-05-18**
 
-establish the
+establish the fact,
