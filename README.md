@@ -2,4 +2,4 @@
 
 **2016-05-19**
 
-the company as a harpooneer, say; and if in emulation of the naval officers he should append the
+the company as a harpooneer, say; and if in emulation of the naval officers he should append the initials
