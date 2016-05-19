@@ -2,4 +2,4 @@
 
 **2016-05-19**
 
-the company as
+the company as a
