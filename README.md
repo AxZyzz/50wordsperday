@@ -2,4 +2,4 @@
 
 **2016-05-19**
 
-the company as a harpooneer,
+the company as a harpooneer, say;
