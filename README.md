@@ -2,4 +2,4 @@
 
 **2016-05-20**
 
-they think that, at best, our vocation amounts to a butchering sort of business;
+they think that, at best, our vocation amounts to a butchering sort of business; and
