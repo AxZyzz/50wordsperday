@@ -2,4 +2,4 @@
 
 **2016-05-20**
 
-they think that, at best, our vocation
+they think that, at best, our vocation amounts
