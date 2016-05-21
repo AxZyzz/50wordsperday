@@ -2,4 +2,4 @@
 
 **2016-05-21**
 
-world invariably delights to honor. And as
+world invariably delights to honor. And as for
