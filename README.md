@@ -2,4 +2,4 @@
 
 **2016-05-21**
 
-world invariably delights
+world invariably delights to
