@@ -2,4 +2,4 @@
 
 **2016-05-21**
 
-world invariably delights to honor. And as for the matter of the alleged uncleanliness of our business, ye
+world invariably delights to honor. And as for the matter of the alleged uncleanliness of our business, ye shall
