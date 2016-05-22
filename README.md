@@ -2,4 +2,4 @@
 
 **2016-05-22**
 
-But even granting the charge in
+But even granting the charge in question
