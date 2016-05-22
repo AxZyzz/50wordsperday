@@ -2,4 +2,4 @@
 
 **2016-05-22**
 
-But even granting the charge in question to be true; what disordered
+But even granting the charge in question to be true; what disordered slippery
