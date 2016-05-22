@@ -2,4 +2,4 @@
 
 **2016-05-22**
 
-But even granting
+But even granting the
