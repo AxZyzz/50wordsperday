@@ -2,4 +2,4 @@
 
 **2016-05-23**
 
-of the soldier’s profession; let me assure ye that many a veteran who has
+of the soldier’s profession; let me assure ye that many a veteran who has freely
