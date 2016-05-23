@@ -2,4 +2,4 @@
 
 **2016-05-23**
 
-of the soldier’s
+of the soldier’s profession;
