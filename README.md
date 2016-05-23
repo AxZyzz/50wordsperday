@@ -2,4 +2,4 @@
 
 **2016-05-23**
 
-of the
+of the soldier’s
