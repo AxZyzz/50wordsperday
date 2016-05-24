@@ -2,4 +2,4 @@
 
 **2016-05-24**
 
-the interlinked terrors and wonders of God! But, though the world scouts at us whale hunters, yet does it
+the interlinked terrors and wonders of God! But, though the world scouts at us whale hunters, yet does it unwittingly
