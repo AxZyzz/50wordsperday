@@ -2,4 +2,4 @@
 
 **2016-05-24**
 
-the interlinked terrors and wonders of God! But, though the world
+the interlinked terrors and wonders of God! But, though the world scouts
