@@ -2,4 +2,4 @@
 
 **2016-05-24**
 
-the interlinked terrors and wonders of
+the interlinked terrors and wonders of God!
