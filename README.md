@@ -2,4 +2,4 @@
 
 **2016-05-24**
 
-the interlinked terrors and
+the interlinked terrors and wonders
