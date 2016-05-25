@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-05-24**
+**2016-05-25**
 
-the interlinked terrors and wonders of God! But, though the world scouts at us whale hunters, yet does it unwittingly pay us the profoundest homage; yea, an all-abounding adoration! for almost all the tapers, lamps, and candles that burn round the globe, burn, as before so many shrines, to our
+glory!
