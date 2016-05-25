@@ -2,4 +2,4 @@
 
 **2016-05-25**
 
-glory! But look
+glory! But look at
