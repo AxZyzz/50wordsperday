@@ -2,4 +2,4 @@
 
 **2016-05-25**
 
-glory! But look at this matter in other lights;
+glory! But look at this matter in other lights; weigh
