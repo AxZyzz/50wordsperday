@@ -2,4 +2,4 @@
 
 **2016-05-25**
 
-glory! But look at this matter in other lights; weigh it in all sorts of scales; see what we whalemen are, and have been. Why did the Dutch
+glory! But look at this matter in other lights; weigh it in all sorts of scales; see what we whalemen are, and have been. Why did the Dutch in
