@@ -2,4 +2,4 @@
 
 **2016-05-26**
 
-out whaling ships
+out whaling ships from
