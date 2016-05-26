@@ -2,4 +2,4 @@
 
 **2016-05-26**
 
-out whaling ships from
+out whaling ships from Dunkirk,
