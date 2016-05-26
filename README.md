@@ -2,4 +2,4 @@
 
 **2016-05-26**
 
-out whaling ships from Dunkirk, and politely invite to that town some score or
+out whaling ships from Dunkirk, and politely invite to that town some score or two
