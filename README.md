@@ -2,4 +2,4 @@
 
 **2016-05-27**
 
-America now outnumber all the rest of the
+America now outnumber all the rest of the banded
