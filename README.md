@@ -2,4 +2,4 @@
 
 **2016-05-27**
 
-America now outnumber all the rest of the banded whalemen in the world; sail a navy
+America now outnumber all the rest of the banded whalemen in the world; sail a navy of
