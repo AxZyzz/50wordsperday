@@ -2,4 +2,4 @@
 
 **2016-05-28**
 
-reaped harvest of $7,000,000. How comes all this, if there be not something puissant in whaling?
+reaped harvest of $7,000,000. How comes all this, if there be not something puissant in whaling? But
