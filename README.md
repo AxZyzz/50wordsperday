@@ -2,4 +2,4 @@
 
 **2016-05-28**
 
-reaped harvest of
+reaped harvest of $7,000,000.
