@@ -2,4 +2,4 @@
 
 **2016-05-28**
 
-reaped harvest of $7,000,000. How
+reaped harvest of $7,000,000. How comes
