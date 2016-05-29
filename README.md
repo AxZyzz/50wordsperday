@@ -2,4 +2,4 @@
 
 **2016-05-29**
 
-potentially upon the whole broad world,
+potentially upon the whole broad world, taken
