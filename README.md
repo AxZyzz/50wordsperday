@@ -2,4 +2,4 @@
 
 **2016-05-29**
 
-potentially upon the whole broad world, taken in one aggregate, than the high and
+potentially upon the whole broad world, taken in one aggregate, than the high and mighty
