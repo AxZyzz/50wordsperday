@@ -2,4 +2,4 @@
 
 **2016-05-30**
 
-offspring themselves pregnant from her womb. It would be a hopeless, endless task to catalogue all these things. Let a handful
+offspring themselves pregnant from her womb. It would be a hopeless, endless task to catalogue all these things. Let a handful suffice.
