@@ -2,4 +2,4 @@
 
 **2016-05-31**
 
-which had no chart, where no Cook or Vancouver had ever sailed. If American and European men-of-war
+which had no chart, where no Cook or Vancouver had ever sailed. If American and European men-of-war now
