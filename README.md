@@ -2,4 +2,4 @@
 
 **2016-06-01**
 
-They may celebrate as they will the
+They may celebrate as they will the heroes
