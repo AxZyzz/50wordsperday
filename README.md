@@ -2,4 +2,4 @@
 
 **2016-06-01**
 
-They may celebrate
+They may celebrate as
