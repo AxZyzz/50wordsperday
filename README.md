@@ -2,4 +2,4 @@
 
 **2016-06-01**
 
-They may celebrate as they will the heroes of Exploring Expeditions, your Cooks, your Krusensterns;
+They may celebrate as they will the heroes of Exploring Expeditions, your Cooks, your Krusensterns; but
