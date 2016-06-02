@@ -2,4 +2,4 @@
 
 **2016-06-02**
 
-waters,
+waters, and
