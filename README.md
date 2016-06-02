@@ -2,4 +2,4 @@
 
 **2016-06-02**
 
-waters, and by the beaches of unrecorded,
+waters, and by the beaches of unrecorded, javelin
