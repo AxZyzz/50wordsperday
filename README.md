@@ -2,4 +2,4 @@
 
 **2016-06-03**
 
-our heroic Nantucketers. Often, adventures which
+our heroic Nantucketers. Often, adventures which Vancouver
