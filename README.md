@@ -2,4 +2,4 @@
 
 **2016-06-03**
 
-our heroic Nantucketers. Often, adventures which Vancouver dedicates three
+our heroic Nantucketers. Often, adventures which Vancouver dedicates three chapters
