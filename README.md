@@ -2,4 +2,4 @@
 
 **2016-06-04**
 
-Europe and the long line of the opulent Spanish provinces on the Pacific coast. It
+Europe and the long line of the opulent Spanish provinces on the Pacific coast. It was
