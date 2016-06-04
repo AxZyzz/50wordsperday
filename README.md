@@ -2,4 +2,4 @@
 
 **2016-06-04**
 
-Europe and
+Europe and the
