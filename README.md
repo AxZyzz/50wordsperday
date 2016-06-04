@@ -2,4 +2,4 @@
 
 **2016-06-04**
 
-Europe and the long line of
+Europe and the long line of the
