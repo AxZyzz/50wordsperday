@@ -2,4 +2,4 @@
 
 **2016-06-05**
 
-of Peru, Chili, and Bolivia from the yoke of Old Spain, and the establishment
+of Peru, Chili, and Bolivia from the yoke of Old Spain, and the establishment of
