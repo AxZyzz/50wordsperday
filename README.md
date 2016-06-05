@@ -2,4 +2,4 @@
 
 **2016-06-05**
 
-of Peru, Chili, and Bolivia from the yoke of Old Spain, and the establishment of the eternal democracy in those parts. That great America on the other side of the sphere, Australia,
+of Peru, Chili, and Bolivia from the yoke of Old Spain, and the establishment of the eternal democracy in those parts. That great America on the other side of the sphere, Australia, was
