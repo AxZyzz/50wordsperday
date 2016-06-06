@@ -2,4 +2,4 @@
 
 **2016-06-06**
 
-other ships long shunned those shores as pestiferously barbarous; but the whale-ship touched there. The whale-ship is the true mother of
+other ships long shunned those shores as pestiferously barbarous; but the whale-ship touched there. The whale-ship is the true mother of that
