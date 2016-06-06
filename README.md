@@ -2,4 +2,4 @@
 
 **2016-06-06**
 
-other ships long
+other ships long shunned
