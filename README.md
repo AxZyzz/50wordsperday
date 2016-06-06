@@ -2,4 +2,4 @@
 
 **2016-06-06**
 
-other ships long shunned those shores as pestiferously
+other ships long shunned those shores as pestiferously barbarous;
