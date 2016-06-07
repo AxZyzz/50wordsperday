@@ -2,4 +2,4 @@
 
 **2016-06-07**
 
-dropping an anchor in their waters. The uncounted isles of
+dropping an anchor in their waters. The uncounted isles of all
