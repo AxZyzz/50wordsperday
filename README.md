@@ -2,4 +2,4 @@
 
 **2016-06-07**
 
-dropping an anchor in
+dropping an anchor in their
