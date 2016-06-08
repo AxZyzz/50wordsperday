@@ -2,4 +2,4 @@
 
 **2016-06-08**
 
-is ever to become hospitable, it is the whale-ship alone to
+is ever to become hospitable, it is the whale-ship alone to whom
