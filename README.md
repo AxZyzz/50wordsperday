@@ -2,4 +2,4 @@
 
 **2016-06-09**
 
-shiver fifty lances with you there, and unhorse you
+shiver fifty lances with you there, and unhorse you with
