@@ -2,4 +2,4 @@
 
 **2016-06-10**
 
-Job! And who composed the first narrative of a whaling-voyage? Who,
+Job! And who composed the first narrative of a whaling-voyage? Who, but
