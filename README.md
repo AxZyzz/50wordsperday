@@ -2,4 +2,4 @@
 
 **2016-06-11**
 
-True enough,
+True enough, but
