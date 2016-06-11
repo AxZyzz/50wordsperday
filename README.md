@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-06-10**
+**2016-06-11**
 
-Job! And who composed the first narrative of a whaling-voyage? Who, but no less a prince than Alfred the Great, who, with his own royal pen, took down the words from Other, the Norwegian whale-hunter of those times! And who pronounced our glowing eulogy in Parliament? Who, but Edmund Burke!
+True
