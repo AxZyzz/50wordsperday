@@ -2,4 +2,4 @@
 
 **2016-06-11**
 
-True enough, but then whalemen themselves are poor devils; they have no good
+True enough, but then whalemen themselves are poor devils; they have no good blood
