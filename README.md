@@ -2,4 +2,4 @@
 
 **2016-06-12**
 
-Nantucket, and the ancestress to a long line
+Nantucket, and the ancestress to a long line of
