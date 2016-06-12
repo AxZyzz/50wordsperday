@@ -2,4 +2,4 @@
 
 **2016-06-12**
 
-Nantucket, and the ancestress to
+Nantucket, and the ancestress to a
