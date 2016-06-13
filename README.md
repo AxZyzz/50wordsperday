@@ -2,4 +2,4 @@
 
 **2016-06-13**
 
-By old English statutory law, the whale
+By old English statutory law, the whale is
