@@ -2,4 +2,4 @@
 
 **2016-06-13**
 
-By old English statutory law, the whale is declared “a royal fish.” * Oh, that’s only nominal! The whale himself has
+By old English statutory law, the whale is declared “a royal fish.” * Oh, that’s only nominal! The whale himself has never
