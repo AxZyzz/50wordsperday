@@ -2,4 +2,4 @@
 
 **2016-06-14**
 
-entering the world’s capital, the bones of a whale, brought all the
+entering the world’s capital, the bones of a whale, brought all the way
