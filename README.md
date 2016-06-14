@@ -2,4 +2,4 @@
 
 **2016-06-14**
 
-entering
+entering the
