@@ -2,4 +2,4 @@
 
 **2016-06-15**
 
-dignity in whaling. _No dignity in whaling?_ The dignity of our calling the very heavens attest. Cetus is a constellation in the South! No more!
+dignity in whaling. _No dignity in whaling?_ The dignity of our calling the very heavens attest. Cetus is a constellation in the South! No more! Drive
