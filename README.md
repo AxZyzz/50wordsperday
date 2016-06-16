@@ -2,4 +2,4 @@
 
 **2016-06-16**
 
-has taken three hundred and
+has taken three hundred and fifty
