@@ -2,4 +2,4 @@
 
 **2016-06-16**
 
-has taken three hundred and fifty whales. I account that man more honorable than that great
+has taken three hundred and fifty whales. I account that man more honorable than that great captain
