@@ -2,4 +2,4 @@
 
 **2016-06-16**
 
-has taken three hundred and fifty whales.
+has taken three hundred and fifty whales. I
