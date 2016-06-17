@@ -2,4 +2,4 @@
 
 **2016-06-17**
 
-any real repute in that small but high hushed world which I might not be unreasonably ambitious
+any real repute in that small but high hushed world which I might not be unreasonably ambitious of;
