@@ -2,4 +2,4 @@
 
 **2016-06-18**
 
-find any precious MSS. in my desk, then here I prospectively ascribe
+find any precious MSS. in my desk, then here I prospectively ascribe all
