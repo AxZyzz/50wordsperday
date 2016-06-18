@@ -2,4 +2,4 @@
 
 **2016-06-18**
 
-find any precious MSS. in my desk, then here I prospectively ascribe all the honor and the glory to whaling; for
+find any precious MSS. in my desk, then here I prospectively ascribe all the honor and the glory to whaling; for a
