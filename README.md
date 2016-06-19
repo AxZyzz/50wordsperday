@@ -2,4 +2,4 @@
 
 **2016-06-19**
 
-embattling his
+embattling his facts,
