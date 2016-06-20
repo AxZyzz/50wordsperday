@@ -2,4 +2,4 @@
 
 **2016-06-20**
 
-their functions
+their functions is
