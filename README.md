@@ -2,4 +2,4 @@
 
 **2016-06-20**
 
-their functions is gone through.
+their functions is gone through. There
