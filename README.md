@@ -2,4 +2,4 @@
 
 **2016-06-21**
 
-be, though, that they anoint it with a view of making its interior run well, as they anoint machinery? Much might be ruminated here, concerning
+be, though, that they anoint it with a view of making its interior run well, as they anoint machinery? Much might be ruminated here, concerning the
