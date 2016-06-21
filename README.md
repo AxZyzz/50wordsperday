@@ -2,4 +2,4 @@
 
 **2016-06-21**
 
-be, though, that they
+be, though, that they anoint
