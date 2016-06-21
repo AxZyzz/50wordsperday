@@ -2,4 +2,4 @@
 
 **2016-06-21**
 
-be, though, that they anoint it with a view of making its interior run well,
+be, though, that they anoint it with a view of making its interior run well, as
