@@ -2,4 +2,4 @@
 
 **2016-06-22**
 
-smells of that anointing. In truth,
+smells of that anointing. In truth, a
