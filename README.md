@@ -2,4 +2,4 @@
 
 **2016-06-22**
 
-smells
+smells of
