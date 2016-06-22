@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-06-21**
+**2016-06-22**
 
-be, though, that they anoint it with a view of making its interior run well, as they anoint machinery? Much might be ruminated here, concerning the essential dignity of this regal process, because in common life we esteem but meanly and contemptibly a fellow who anoints his hair, and palpably
+smells
