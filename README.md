@@ -2,4 +2,4 @@
 
 **2016-06-22**
 
-smells of that anointing. In truth, a mature
+smells of that anointing. In truth, a mature man
