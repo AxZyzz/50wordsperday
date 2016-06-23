@@ -2,4 +2,4 @@
 
 **2016-06-23**
 
-is used at coronations? Certainly it cannot be olive oil, nor macassar oil, nor castor oil,
+is used at coronations? Certainly it cannot be olive oil, nor macassar oil, nor castor oil, nor
