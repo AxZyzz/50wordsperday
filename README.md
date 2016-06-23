@@ -2,4 +2,4 @@
 
 **2016-06-23**
 
-is used at coronations? Certainly it
+is used at coronations? Certainly it cannot
