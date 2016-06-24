@@ -2,4 +2,4 @@
 
 **2016-06-24**
 
-we whalemen supply your kings and queens with coronation
+we whalemen supply your kings and queens with coronation stuff!
