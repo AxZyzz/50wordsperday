@@ -2,4 +2,4 @@
 
 **2016-06-24**
 
-we whalemen supply your
+we whalemen supply your kings
