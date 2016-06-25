@@ -2,4 +2,4 @@
 
 **2016-06-25**
 
-hot latitudes, his flesh being hard as twice-baked biscuit. Transported to the Indies,
+hot latitudes, his flesh being hard as twice-baked biscuit. Transported to the Indies, his
