@@ -2,4 +2,4 @@
 
 **2016-06-26**
 
-thirty arid summers had he seen; those summers had dried up all his physical superfluousness. But this,
+thirty arid summers had he seen; those summers had dried up all his physical superfluousness. But this, his
