@@ -2,4 +2,4 @@
 
 **2016-06-26**
 
-thirty arid summers had he seen; those
+thirty arid summers had he seen; those summers
