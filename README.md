@@ -2,4 +2,4 @@
 
 **2016-06-26**
 
-thirty arid summers
+thirty arid summers had
