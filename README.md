@@ -2,4 +2,4 @@
 
 **2016-06-27**
 
-was by no means ill-looking; quite the
+was by no means ill-looking; quite the contrary.
