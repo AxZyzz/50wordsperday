@@ -2,4 +2,4 @@
 
 **2016-06-27**
 
-was by no means ill-looking; quite the contrary. His pure tight skin was an excellent
+was by no means ill-looking; quite the contrary. His pure tight skin was an excellent fit;
