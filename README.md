@@ -2,4 +2,4 @@
 
 **2016-06-28**
 
-for be it Polar snow or
+for be it Polar snow or torrid
