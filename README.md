@@ -2,4 +2,4 @@
 
 **2016-06-28**
 
-for be it Polar snow or torrid sun, like a
+for be it Polar snow or torrid sun, like a patent
