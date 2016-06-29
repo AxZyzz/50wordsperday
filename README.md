@@ -2,4 +2,4 @@
 
 **2016-06-29**
 
-whose life for the most part was a telling pantomime of action,
+whose life for the most part was a telling pantomime of action, and
