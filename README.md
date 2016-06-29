@@ -2,4 +2,4 @@
 
 **2016-06-29**
 
-whose life for
+whose life for the
