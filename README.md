@@ -2,4 +2,4 @@
 
 **2016-06-30**
 
-conscientious for a
+conscientious for a seaman,
