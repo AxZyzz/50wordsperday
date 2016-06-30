@@ -2,4 +2,4 @@
 
 **2016-06-30**
 
-conscientious for a seaman, and endued with a deep natural reverence, the wild watery loneliness
+conscientious for a seaman, and endued with a deep natural reverence, the wild watery loneliness of
