@@ -2,4 +2,4 @@
 
 **2016-07-01**
 
-were his. And if at times these things bent the welded iron of his soul, much more did his far-away domestic memories of his young Cape
+were his. And if at times these things bent the welded iron of his soul, much more did his far-away domestic memories of his young Cape wife
