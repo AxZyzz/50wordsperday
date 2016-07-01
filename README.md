@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-06-30**
+**2016-07-01**
 
-conscientious for a seaman, and endued with a deep natural reverence, the wild watery loneliness of his life did therefore strongly incline him to superstition; but to that sort of superstition, which in some organizations seems rather to spring, somehow, from intelligence than from ignorance. Outward portents and inward presentiments
+were
