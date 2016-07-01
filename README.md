@@ -2,4 +2,4 @@
 
 **2016-07-01**
 
-were his. And if at times these
+were his. And if at times these things
