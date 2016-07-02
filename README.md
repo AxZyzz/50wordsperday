@@ -2,4 +2,4 @@
 
 **2016-07-02**
 
-influences which, in some honest-hearted
+influences which, in some honest-hearted men,
