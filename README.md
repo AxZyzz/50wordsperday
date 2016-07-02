@@ -2,4 +2,4 @@
 
 **2016-07-02**
 
-influences which, in
+influences which, in some
