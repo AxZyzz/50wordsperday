@@ -2,4 +2,4 @@
 
 **2016-07-02**
 
-influences which, in some honest-hearted men, restrain the gush of dare-devil daring, so often evinced by others in the
+influences which, in some honest-hearted men, restrain the gush of dare-devil daring, so often evinced by others in the more
