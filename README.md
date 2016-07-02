@@ -2,4 +2,4 @@
 
 **2016-07-02**
 
-influences which, in some
+influences which, in some honest-hearted
