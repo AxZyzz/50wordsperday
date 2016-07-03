@@ -2,4 +2,4 @@
 
 **2016-07-03**
 
-that the most reliable and useful courage was that which arises from the fair estimation of the encountered peril, but that an utterly fearless man is a
+that the most reliable and useful courage was that which arises from the fair estimation of the encountered peril, but that an utterly fearless man is a far
