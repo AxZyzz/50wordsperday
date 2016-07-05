@@ -2,4 +2,4 @@
 
 **2016-07-05**
 
-and always at hand
+and always at hand upon
