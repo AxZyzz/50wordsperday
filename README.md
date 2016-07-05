@@ -2,4 +2,4 @@
 
 **2016-07-05**
 
-and always at hand upon all
+and always at hand upon all mortally
