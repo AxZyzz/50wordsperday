@@ -2,4 +2,4 @@
 
 **2016-07-05**
 
-and always at hand upon all mortally practical occasions. Besides, he thought, perhaps, that in this business of
+and always at hand upon all mortally practical occasions. Besides, he thought, perhaps, that in this business of whaling,
