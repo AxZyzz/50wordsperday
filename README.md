@@ -2,4 +2,4 @@
 
 **2016-07-06**
 
-whales after sun-down; nor
+whales after sun-down; nor for
