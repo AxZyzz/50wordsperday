@@ -2,4 +2,4 @@
 
 **2016-07-06**
 
-whales after sun-down; nor for persisting in
+whales after sun-down; nor for persisting in fighting
