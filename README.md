@@ -2,4 +2,4 @@
 
 **2016-07-06**
 
-whales after sun-down; nor for persisting in fighting a fish that too much
+whales after sun-down; nor for persisting in fighting a fish that too much persisted
