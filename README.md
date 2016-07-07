@@ -2,4 +2,4 @@
 
 **2016-07-07**
 
-killed Starbuck
+killed Starbuck well
