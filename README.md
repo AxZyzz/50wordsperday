@@ -2,4 +2,4 @@
 
 **2016-07-07**
 
-killed Starbuck well knew. What doom
+killed Starbuck well knew. What doom was
