@@ -2,4 +2,4 @@
 
 **2016-07-08**
 
-flourish, must indeed have been extreme. But it was not in reasonable nature
+flourish, must indeed have been extreme. But it was not in reasonable nature that
