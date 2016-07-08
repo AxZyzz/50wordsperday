@@ -2,4 +2,4 @@
 
 **2016-07-08**
 
-flourish, must indeed have been extreme.
+flourish, must indeed have been extreme. But
