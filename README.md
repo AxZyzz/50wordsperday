@@ -2,4 +2,4 @@
 
 **2016-07-09**
 
-break out from its confinement, and burn all his courage up. And brave as he might be, it was that
+break out from its confinement, and burn all his courage up. And brave as he might be, it was that sort
