@@ -2,4 +2,4 @@
 
 **2016-07-09**
 
-break out
+break out from
