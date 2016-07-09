@@ -2,4 +2,4 @@
 
 **2016-07-09**
 
-break out from its confinement,
+break out from its confinement, and
