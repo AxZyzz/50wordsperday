@@ -2,4 +2,4 @@
 
 **2016-07-10**
 
-of the world, yet cannot withstand those more terrific, because more spiritual terrors, which sometimes menace you from the
+of the world, yet cannot withstand those more terrific, because more spiritual terrors, which sometimes menace you from the concentrating
