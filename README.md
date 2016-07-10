@@ -2,4 +2,4 @@
 
 **2016-07-10**
 
-of the world, yet
+of the world, yet cannot
