@@ -2,4 +2,4 @@
 
 **2016-07-10**
 
-of the world, yet cannot
+of the world, yet cannot withstand
