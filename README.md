@@ -2,4 +2,4 @@
 
 **2016-07-11**
 
-to write it; for it
+to write it; for it is
