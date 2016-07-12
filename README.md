@@ -2,4 +2,4 @@
 
 **2016-07-12**
 
-so noble and so sparkling, such a
+so noble and so sparkling, such a grand
