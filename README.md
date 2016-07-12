@@ -2,4 +2,4 @@
 
 **2016-07-12**
 
-so noble and so sparkling, such a grand and glowing creature, that over any ignominious blemish in him all his fellows should run to throw
+so noble and so sparkling, such a grand and glowing creature, that over any ignominious blemish in him all his fellows should run to throw their
