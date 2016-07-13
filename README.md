@@ -2,4 +2,4 @@
 
 **2016-07-13**
 
-bleeds with keenest anguish at the undraped spectacle of a valor-ruined man. Nor
+bleeds with keenest anguish at the undraped spectacle of a valor-ruined man. Nor can
