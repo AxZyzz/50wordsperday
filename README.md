@@ -2,4 +2,4 @@
 
 **2016-07-13**
 
-bleeds with keenest anguish at the undraped spectacle of
+bleeds with keenest anguish at the undraped spectacle of a
