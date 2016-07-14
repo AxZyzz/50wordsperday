@@ -2,4 +2,4 @@
 
 **2016-07-14**
 
-no robed
+no robed investiture.
