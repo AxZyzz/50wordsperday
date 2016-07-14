@@ -2,4 +2,4 @@
 
 **2016-07-14**
 
-no robed investiture. Thou shalt see it
+no robed investiture. Thou shalt see it shining
