@@ -2,4 +2,4 @@
 
 **2016-07-14**
 
-no robed investiture. Thou
+no robed investiture. Thou shalt
