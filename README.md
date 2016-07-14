@@ -2,4 +2,4 @@
 
 **2016-07-14**
 
-no robed investiture.
+no robed investiture. Thou
