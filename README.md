@@ -2,4 +2,4 @@
 
 **2016-07-15**
 
-to meanest mariners, and renegades and castaways, I shall hereafter ascribe high qualities, though dark; weave round them
+to meanest mariners, and renegades and castaways, I shall hereafter ascribe high qualities, though dark; weave round them tragic
