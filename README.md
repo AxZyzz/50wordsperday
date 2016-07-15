@@ -2,4 +2,4 @@
 
 **2016-07-15**
 
-to meanest mariners,
+to meanest mariners, and
