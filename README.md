@@ -2,4 +2,4 @@
 
 **2016-07-16**
 
-ethereal light; if I shall
+ethereal light; if I shall spread
