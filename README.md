@@ -2,4 +2,4 @@
 
 **2016-07-17**
 
-who didst not refuse to the swart convict, Bunyan, the
+who didst not refuse to the swart convict, Bunyan, the pale,
