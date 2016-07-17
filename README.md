@@ -2,4 +2,4 @@
 
 **2016-07-17**
 
-who didst not refuse to the swart
+who didst not refuse to the swart convict,
