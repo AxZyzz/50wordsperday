@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-07-17**
+**2016-07-18**
 
-who didst not refuse to the swart convict, Bunyan, the pale, poetic pearl; Thou who didst clothe with doubly hammered leaves of finest gold, the stumped and paupered arm of old Cervantes; Thou who didst pick up Andrew Jackson from the pebbles; who didst hurl him upon a war-horse; who
+didst
