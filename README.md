@@ -2,4 +2,4 @@
 
 **2016-07-18**
 
-didst thunder
+didst thunder him
