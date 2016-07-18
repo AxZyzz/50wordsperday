@@ -2,4 +2,4 @@
 
 **2016-07-18**
 
-didst thunder him higher than a throne! Thou who, in all Thy
+didst thunder him higher than a throne! Thou who, in all Thy mighty,
