@@ -2,4 +2,4 @@
 
 **2016-07-19**
 
-according to local usage,
+according to local usage, was
