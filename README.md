@@ -2,4 +2,4 @@
 
 **2016-07-19**
 
-according to local usage, was called a
+according to local usage, was called a Cape-Cod-man.
