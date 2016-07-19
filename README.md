@@ -2,4 +2,4 @@
 
 **2016-07-19**
 
-according to local usage, was called a Cape-Cod-man. A
+according to local usage, was called a Cape-Cod-man. A happy-go-lucky;
