@@ -2,4 +2,4 @@
 
 **2016-07-20**
 
-careless, he presided over his whale-boat as if the most deadly encounter were but a dinner, and his
+careless, he presided over his whale-boat as if the most deadly encounter were but a dinner, and his crew
