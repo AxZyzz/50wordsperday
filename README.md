@@ -2,4 +2,4 @@
 
 **2016-07-20**
 
-careless, he presided
+careless, he presided over
