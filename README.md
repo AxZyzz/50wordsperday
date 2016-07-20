@@ -2,4 +2,4 @@
 
 **2016-07-20**
 
-careless, he presided over his whale-boat as
+careless, he presided over his whale-boat as if
