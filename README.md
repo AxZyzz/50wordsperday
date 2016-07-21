@@ -2,4 +2,4 @@
 
 **2016-07-21**
 
-the whale, in the very death-lock of the fight, he handled
+the whale, in the very death-lock of the fight, he handled his
