@@ -2,4 +2,4 @@
 
 **2016-07-22**
 
-death into an easy chair. What he thought of death itself, there
+death into an easy chair. What he thought of death itself, there is
