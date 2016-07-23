@@ -2,4 +2,4 @@
 
 **2016-07-23**
 
-took it to be a sort of call of the watch to tumble aloft, and bestir
+took it to be a sort of call of the watch to tumble aloft, and bestir themselves
