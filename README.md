@@ -2,4 +2,4 @@
 
 **2016-07-23**
 
-took it to be a sort of call of
+took it to be a sort of call of the
