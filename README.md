@@ -2,4 +2,4 @@
 
 **2016-07-24**
 
-the burden of life in a world full of grave pedlars, all
+the burden of life in a world full of grave pedlars, all bowed
