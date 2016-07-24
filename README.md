@@ -2,4 +2,4 @@
 
 **2016-07-24**
 
-the burden of life in a world full
+the burden of life in a world full of
