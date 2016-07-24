@@ -2,4 +2,4 @@
 
 **2016-07-24**
 
-the burden of life in
+the burden of life in a
