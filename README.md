@@ -2,4 +2,4 @@
 
 **2016-07-24**
 
-the burden
+the burden of
