@@ -2,4 +2,4 @@
 
 **2016-07-25**
 
-regular features of his face. You would
+regular features of his face. You would almost
