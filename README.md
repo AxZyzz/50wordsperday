@@ -2,4 +2,4 @@
 
 **2016-07-25**
 
-regular features
+regular features of
