@@ -2,4 +2,4 @@
 
 **2016-07-25**
 
-regular features of
+regular features of his
