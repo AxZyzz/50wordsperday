@@ -2,4 +2,4 @@
 
 **2016-07-26**
 
-in, he smoked them all out in succession, lighting one from the other
+in, he smoked them all out in succession, lighting one from the other to
