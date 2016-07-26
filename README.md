@@ -2,4 +2,4 @@
 
 **2016-07-26**
 
-in, he smoked them
+in, he smoked them all
