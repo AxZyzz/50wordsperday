@@ -2,4 +2,4 @@
 
 **2016-07-26**
 
-in, he smoked them all out in succession, lighting one from the other to the end of the chapter; then loading them again to
+in, he smoked them all out in succession, lighting one from the other to the end of the chapter; then loading them again to be
