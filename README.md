@@ -2,4 +2,4 @@
 
 **2016-07-27**
 
-this continual smoking must have been
+this continual smoking must have been one
