@@ -2,4 +2,4 @@
 
 **2016-07-27**
 
-this continual smoking must have been one cause, at least, of
+this continual smoking must have been one cause, at least, of his
