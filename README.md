@@ -2,4 +2,4 @@
 
 **2016-07-28**
 
-people go about with a camphorated handkerchief to their
+people go about with a camphorated handkerchief to their mouths;
