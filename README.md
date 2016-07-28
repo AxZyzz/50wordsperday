@@ -2,4 +2,4 @@
 
 **2016-07-28**
 
-people go about with a camphorated handkerchief
+people go about with a camphorated handkerchief to
