@@ -2,4 +2,4 @@
 
 **2016-07-28**
 
-people go about with a camphorated handkerchief to their mouths; so, likewise, against
+people go about with a camphorated handkerchief to their mouths; so, likewise, against all
