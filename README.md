@@ -2,4 +2,4 @@
 
 **2016-07-28**
 
-people go about
+people go about with
