@@ -2,4 +2,4 @@
 
 **2016-07-29**
 
-who somehow seemed to think that the great leviathans had personally and hereditarily affronted
+who somehow seemed to think that the great leviathans had personally and hereditarily affronted him;
