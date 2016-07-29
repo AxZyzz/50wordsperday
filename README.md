@@ -2,4 +2,4 @@
 
 **2016-07-29**
 
-who somehow seemed to
+who somehow seemed to think
