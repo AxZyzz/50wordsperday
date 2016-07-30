@@ -2,4 +2,4 @@
 
 **2016-07-30**
 
-and mystic ways; and so dead to anything like an apprehension of
+and mystic ways; and so dead to anything like an apprehension of any
