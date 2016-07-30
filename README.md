@@ -2,4 +2,4 @@
 
 **2016-07-30**
 
-and mystic ways; and so dead to anything like an apprehension of any possible danger from encountering them; that
+and mystic ways; and so dead to anything like an apprehension of any possible danger from encountering them; that in
