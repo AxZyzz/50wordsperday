@@ -2,4 +2,4 @@
 
 **2016-07-31**
 
-in order to kill and boil. This ignorant, unconscious fearlessness of his made him a little waggish in the
+in order to kill and boil. This ignorant, unconscious fearlessness of his made him a little waggish in the matter
