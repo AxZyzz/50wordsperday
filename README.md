@@ -2,4 +2,4 @@
 
 **2016-07-31**
 
-in order to kill
+in order to kill and
