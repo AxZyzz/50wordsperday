@@ -2,4 +2,4 @@
 
 **2016-07-31**
 
-in order
+in order to
