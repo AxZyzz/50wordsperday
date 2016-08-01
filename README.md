@@ -2,4 +2,4 @@
 
 **2016-08-01**
 
-As a carpenter’s nails are divided
+As a carpenter’s nails are divided into
