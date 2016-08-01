@@ -2,4 +2,4 @@
 
 **2016-08-01**
 
-As a carpenter’s nails are divided into wrought nails and cut nails; so mankind may
+As a carpenter’s nails are divided into wrought nails and cut nails; so mankind may be
