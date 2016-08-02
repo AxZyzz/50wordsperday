@@ -2,4 +2,4 @@
 
 **2016-08-02**
 
-to the short, square timber known by that name in Arctic whalers; and which by the means
+to the short, square timber known by that name in Arctic whalers; and which by the means of
