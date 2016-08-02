@@ -2,4 +2,4 @@
 
 **2016-08-02**
 
-to the short, square timber
+to the short, square timber known
