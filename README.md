@@ -2,4 +2,4 @@
 
 **2016-08-03**
 
-was who by universal prescription commanded three of the Pequod’s boats as headsmen.
+was who by universal prescription commanded three of the Pequod’s boats as headsmen. In
