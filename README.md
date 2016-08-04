@@ -2,4 +2,4 @@
 
 **2016-08-04**
 
-they were as a
+they were as a picked
