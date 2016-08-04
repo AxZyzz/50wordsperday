@@ -2,4 +2,4 @@
 
 **2016-08-04**
 
-they were
+they were as
