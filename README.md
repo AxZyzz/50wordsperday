@@ -2,4 +2,4 @@
 
 **2016-08-04**
 
-they were as a picked trio of lancers; even as the harpooneers were flingers of javelins. And since in this famous fishery, each mate or headsman, like a Gothic Knight of old,
+they were as a picked trio of lancers; even as the harpooneers were flingers of javelins. And since in this famous fishery, each mate or headsman, like a Gothic Knight of old, is
