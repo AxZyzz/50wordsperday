@@ -2,4 +2,4 @@
 
 **2016-08-04**
 
-they were as a picked
+they were as a picked trio
