@@ -2,4 +2,4 @@
 
 **2016-08-05**
 
-when the former one has been badly twisted, or elbowed in the assault; and moreover, as there generally subsists between the two, a close intimacy
+when the former one has been badly twisted, or elbowed in the assault; and moreover, as there generally subsists between the two, a close intimacy and
