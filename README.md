@@ -2,4 +2,4 @@
 
 **2016-08-05**
 
-when the former one has been badly twisted, or elbowed
+when the former one has been badly twisted, or elbowed in
