@@ -2,4 +2,4 @@
 
 **2016-08-06**
 
-them belonged. First of all was Queequeg, whom Starbuck,
+them belonged. First of all was Queequeg, whom Starbuck, the
