@@ -2,4 +2,4 @@
 
 **2016-08-07**
 
-men, which has long supplied the neighboring island of Nantucket with many of her
+men, which has long supplied the neighboring island of Nantucket with many of her most
