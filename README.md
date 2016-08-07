@@ -2,4 +2,4 @@
 
 **2016-08-07**
 
-men, which has long supplied the neighboring island of Nantucket with many of her most daring harpooneers. In the fishery,
+men, which has long supplied the neighboring island of Nantucket with many of her most daring harpooneers. In the fishery, they
