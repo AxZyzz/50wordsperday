@@ -2,4 +2,4 @@
 
 **2016-08-08**
 
-in their glittering expression—all
+in their glittering expression—all this
