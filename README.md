@@ -2,4 +2,4 @@
 
 **2016-08-08**
 
-in their glittering expression—all this sufficiently proclaimed
+in their glittering expression—all this sufficiently proclaimed him
