@@ -2,4 +2,4 @@
 
 **2016-08-09**
 
-of the woodland, Tashtego now hunted in the wake of
+of the woodland, Tashtego now hunted in the wake of the
