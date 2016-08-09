@@ -2,4 +2,4 @@
 
 **2016-08-09**
 
-of the woodland, Tashtego now hunted
+of the woodland, Tashtego now hunted in
