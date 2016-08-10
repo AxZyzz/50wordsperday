@@ -2,4 +2,4 @@
 
 **2016-08-10**
 
-of the earlier Puritans,
+of the earlier Puritans, and
