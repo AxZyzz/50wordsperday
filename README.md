@@ -2,4 +2,4 @@
 
 **2016-08-10**
 
-of the earlier Puritans, and half-believed
+of the earlier Puritans, and half-believed this
