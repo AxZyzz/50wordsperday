@@ -2,4 +2,4 @@
 
 **2016-08-10**
 
-of the
+of the earlier
