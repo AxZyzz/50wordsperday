@@ -2,4 +2,4 @@
 
 **2016-08-10**
 
-of the earlier Puritans, and half-believed this wild Indian to be a son of the Prince
+of the earlier Puritans, and half-believed this wild Indian to be a son of the Prince of
