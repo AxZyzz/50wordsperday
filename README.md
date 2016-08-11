@@ -2,4 +2,4 @@
 
 **2016-08-11**
 
-were two golden hoops, so large that the sailors
+were two golden hoops, so large that the sailors called
