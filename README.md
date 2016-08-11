@@ -2,4 +2,4 @@
 
 **2016-08-11**
 
-were two golden hoops, so large that the sailors called them ring-bolts, and would talk
+were two golden hoops, so large that the sailors called them ring-bolts, and would talk of
