@@ -2,4 +2,4 @@
 
 **2016-08-11**
 
-were two golden
+were two golden hoops,
