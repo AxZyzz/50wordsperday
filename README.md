@@ -2,4 +2,4 @@
 
 **2016-08-11**
 
-were two golden hoops, so
+were two golden hoops, so large
