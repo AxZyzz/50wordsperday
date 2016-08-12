@@ -2,4 +2,4 @@
 
 **2016-08-12**
 
-world but in Africa, Nantucket, and the pagan harbors most frequented by whalemen; and having now
+world but in Africa, Nantucket, and the pagan harbors most frequented by whalemen; and having now led
