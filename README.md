@@ -2,4 +2,4 @@
 
 **2016-08-13**
 
-giraffe, moved about the decks in all the pomp of six feet five in his socks.
+giraffe, moved about the decks in all the pomp of six feet five in his socks. There
