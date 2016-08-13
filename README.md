@@ -2,4 +2,4 @@
 
 **2016-08-13**
 
-giraffe, moved about the decks in all
+giraffe, moved about the decks in all the
