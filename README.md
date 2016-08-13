@@ -2,4 +2,4 @@
 
 **2016-08-13**
 
-giraffe, moved about
+giraffe, moved about the
