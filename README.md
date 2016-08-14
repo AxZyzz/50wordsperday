@@ -2,4 +2,4 @@
 
 **2016-08-14**
 
-Ahasuerus Daggoo, was the Squire
+Ahasuerus Daggoo, was the Squire of
