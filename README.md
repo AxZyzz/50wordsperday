@@ -2,4 +2,4 @@
 
 **2016-08-14**
 
-Ahasuerus Daggoo, was the Squire of little Flask, who looked like a chess-man beside him. As for the residue of
+Ahasuerus Daggoo, was the Squire of little Flask, who looked like a chess-man beside him. As for the residue of the
