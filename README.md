@@ -2,4 +2,4 @@
 
 **2016-08-14**
 
-Ahasuerus Daggoo, was the Squire of little Flask, who
+Ahasuerus Daggoo, was the Squire of little Flask, who looked
