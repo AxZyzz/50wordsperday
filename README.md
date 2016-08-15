@@ -2,4 +2,4 @@
 
 **2016-08-15**
 
-Americans born, though pretty nearly all
+Americans born, though pretty nearly all the
