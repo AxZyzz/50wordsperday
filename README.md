@@ -2,4 +2,4 @@
 
 **2016-08-15**
 
-Americans born, though pretty
+Americans born, though pretty nearly
