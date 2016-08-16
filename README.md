@@ -2,4 +2,4 @@
 
 **2016-08-16**
 
-these cases the native American liberally provides the brains, the rest of the world as generously supplying
+these cases the native American liberally provides the brains, the rest of the world as generously supplying the
