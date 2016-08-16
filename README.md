@@ -2,4 +2,4 @@
 
 **2016-08-16**
 
-these cases the native American liberally provides
+these cases the native American liberally provides the
