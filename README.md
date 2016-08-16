@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-08-15**
+**2016-08-16**
 
-Americans born, though pretty nearly all the officers are. Herein it is the same with the American whale fishery as with the American army and military and merchant navies, and the engineering forces employed in the construction of the American Canals and Railroads. The same, I say, because in all
+these
