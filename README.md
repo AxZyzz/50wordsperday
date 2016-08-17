@@ -2,4 +2,4 @@
 
 **2016-08-17**
 
-In like manner, the Greenland whalers sailing out of Hull or London, put in
+In like manner, the Greenland whalers sailing out of Hull or London, put in at
