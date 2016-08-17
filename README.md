@@ -2,4 +2,4 @@
 
 **2016-08-17**
 
-In like manner, the Greenland
+In like manner, the Greenland whalers
