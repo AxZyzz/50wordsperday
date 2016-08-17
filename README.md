@@ -2,4 +2,4 @@
 
 **2016-08-17**
 
-In like
+In like manner,
