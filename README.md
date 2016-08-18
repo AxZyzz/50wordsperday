@@ -2,4 +2,4 @@
 
 **2016-08-18**
 
-They were nearly all Islanders in the Pequod, _Isolatoes_ too, I call such, not acknowledging the common continent of men, but each _Isolato_ living on a separate continent of his own. Yet now, federated along one
+They were nearly all Islanders in the Pequod, _Isolatoes_ too, I call such, not acknowledging the common continent of men, but each _Isolato_ living on a separate continent of his own. Yet now, federated along one keel,
