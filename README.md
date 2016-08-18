@@ -2,4 +2,4 @@
 
 **2016-08-18**
 
-They were
+They were nearly
