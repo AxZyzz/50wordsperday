@@ -2,4 +2,4 @@
 
 **2016-08-18**
 
-They were nearly all Islanders in the Pequod,
+They were nearly all Islanders in the Pequod, _Isolatoes_
