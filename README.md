@@ -2,4 +2,4 @@
 
 **2016-08-19**
 
-isles of the sea,
+isles of the sea, and
