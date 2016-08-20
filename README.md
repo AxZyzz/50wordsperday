@@ -2,4 +2,4 @@
 
 **2016-08-20**
 
-Pequod’s forecastle, ye shall ere long see
+Pequod’s forecastle, ye shall ere long see him,
