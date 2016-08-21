@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-08-20**
+**2016-08-21**
 
-Pequod’s forecastle, ye shall ere long see him, beating his tambourine; prelusive of the eternal time, when sent for, to the great quarter-deck on high, he was bid strike in with angels, and beat his tambourine in glory; called a coward here, hailed a hero there! CHAPTER 28. Ahab. For
+several
