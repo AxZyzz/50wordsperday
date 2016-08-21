@@ -2,4 +2,4 @@
 
 **2016-08-21**
 
-several days after leaving Nantucket,
+several days after leaving Nantucket, nothing
