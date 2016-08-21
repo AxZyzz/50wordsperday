@@ -2,4 +2,4 @@
 
 **2016-08-21**
 
-several days after leaving Nantucket, nothing above hatches was seen of Captain Ahab. The
+several days after leaving Nantucket, nothing above hatches was seen of Captain Ahab. The mates
