@@ -2,4 +2,4 @@
 
 **2016-08-22**
 
-orders so sudden and peremptory, that after all it was
+orders so sudden and peremptory, that after all it was plain
