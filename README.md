@@ -2,4 +2,4 @@
 
 **2016-08-22**
 
-orders so sudden and
+orders so sudden and peremptory,
