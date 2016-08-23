@@ -2,4 +2,4 @@
 
 **2016-08-23**
 
-watches below, I instantly gazed aft to mark if any strange face were
+watches below, I instantly gazed aft to mark if any strange face were visible;
