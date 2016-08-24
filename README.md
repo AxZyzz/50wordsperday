@@ -2,4 +2,4 @@
 
 **2016-08-24**
 
-with a subtle energy I
+with a subtle energy I could
