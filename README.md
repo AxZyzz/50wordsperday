@@ -2,4 +2,4 @@
 
 **2016-08-24**
 
-with a subtle energy I could not have before conceived of. But poorly could I withstand them, much as in other moods I was almost ready to smile
+with a subtle energy I could not have before conceived of. But poorly could I withstand them, much as in other moods I was almost ready to smile at
