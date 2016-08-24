@@ -2,4 +2,4 @@
 
 **2016-08-24**
 
-with a subtle energy I could not have before conceived of. But poorly could
+with a subtle energy I could not have before conceived of. But poorly could I
