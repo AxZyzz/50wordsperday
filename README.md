@@ -2,4 +2,4 @@
 
 **2016-08-25**
 
-I felt, yet whenever I came to look about me in the ship, it seemed against
+I felt, yet whenever I came to look about me in the ship, it seemed against all
