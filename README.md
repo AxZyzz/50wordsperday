@@ -2,4 +2,4 @@
 
 **2016-08-25**
 
-I felt, yet whenever
+I felt, yet whenever I
