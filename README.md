@@ -2,4 +2,4 @@
 
 **2016-08-26**
 
-my previous experiences had made me
+my previous experiences had made me acquainted
