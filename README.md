@@ -2,4 +2,4 @@
 
 **2016-08-27**
 
-which was most
+which was most forcibly
