@@ -2,4 +2,4 @@
 
 **2016-08-27**
 
-which was most forcibly calculated to allay these colourless
+which was most forcibly calculated to allay these colourless misgivings,
