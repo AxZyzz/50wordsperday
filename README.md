@@ -2,4 +2,4 @@
 
 **2016-08-28**
 
-Vineyarder, a Cape man. Now, it being Christmas when the ship shot from out her harbor, for a space
+Vineyarder, a Cape man. Now, it being Christmas when the ship shot from out her harbor, for a space we
