@@ -2,4 +2,4 @@
 
 **2016-08-28**
 
-Vineyarder, a Cape man. Now, it being Christmas
+Vineyarder, a Cape man. Now, it being Christmas when
