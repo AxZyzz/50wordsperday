@@ -2,4 +2,4 @@
 
 **2016-08-28**
 
-Vineyarder, a Cape man. Now,
+Vineyarder, a Cape man. Now, it
