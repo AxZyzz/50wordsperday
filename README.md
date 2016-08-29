@@ -2,4 +2,4 @@
 
 **2016-08-29**
 
-winter, and all its intolerable
+winter, and all its intolerable weather
