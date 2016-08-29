@@ -2,4 +2,4 @@
 
 **2016-08-29**
 
-winter, and all
+winter, and all its
