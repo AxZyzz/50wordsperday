@@ -2,4 +2,4 @@
 
 **2016-08-29**
 
-winter, and all its intolerable weather behind us. It was one of those
+winter, and all its intolerable weather behind us. It was one of those less
