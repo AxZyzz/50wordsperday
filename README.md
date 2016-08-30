@@ -2,4 +2,4 @@
 
 **2016-08-30**
 
-to the deck at the call of the forenoon watch, so soon as I levelled my glance towards the taffrail, foreboding
+to the deck at the call of the forenoon watch, so soon as I levelled my glance towards the taffrail, foreboding shivers
