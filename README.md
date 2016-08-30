@@ -2,4 +2,4 @@
 
 **2016-08-30**
 
-to the deck at the
+to the deck at the call
