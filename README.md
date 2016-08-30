@@ -2,4 +2,4 @@
 
 **2016-08-30**
 
-to the deck at the call of the forenoon watch, so soon as
+to the deck at the call of the forenoon watch, so soon as I
