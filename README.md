@@ -2,4 +2,4 @@
 
 **2016-08-31**
 
-He looked like a man cut away from the stake, when
+He looked like a man cut away from the stake, when the
