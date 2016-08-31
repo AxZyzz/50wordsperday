@@ -2,4 +2,4 @@
 
 **2016-08-31**
 
-He looked like a man cut away
+He looked like a man cut away from
