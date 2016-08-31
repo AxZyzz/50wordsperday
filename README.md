@@ -2,4 +2,4 @@
 
 **2016-08-31**
 
-He looked like
+He looked like a
