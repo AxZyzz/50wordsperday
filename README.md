@@ -2,4 +2,4 @@
 
 **2016-08-31**
 
-He looked like a man
+He looked like a man cut
