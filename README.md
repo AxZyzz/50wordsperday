@@ -2,4 +2,4 @@
 
 **2016-08-31**
 
-He looked like a man cut away from the stake, when the fire has overrunningly
+He looked like a man cut away from the stake, when the fire has overrunningly wasted
