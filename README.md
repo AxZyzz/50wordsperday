@@ -2,4 +2,4 @@
 
 **2016-09-01**
 
-cast Perseus. Threading its way out
+cast Perseus. Threading its way out from
