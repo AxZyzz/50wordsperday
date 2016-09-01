@@ -2,4 +2,4 @@
 
 **2016-09-01**
 
-cast Perseus. Threading
+cast Perseus. Threading its
