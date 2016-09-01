@@ -2,4 +2,4 @@
 
 **2016-09-01**
 
-cast Perseus. Threading its way out from among his grey hairs, and continuing right down one side of his tawny scorched face and neck,
+cast Perseus. Threading its way out from among his grey hairs, and continuing right down one side of his tawny scorched face and neck, till
