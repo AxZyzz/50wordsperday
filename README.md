@@ -2,4 +2,4 @@
 
 **2016-09-02**
 
-of a great tree, when the upper lightning
+of a great tree, when the upper lightning tearingly
