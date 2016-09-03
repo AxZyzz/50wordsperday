@@ -2,4 +2,4 @@
 
 **2016-09-03**
 
-whether it was the
+whether it was the scar
