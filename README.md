@@ -2,4 +2,4 @@
 
 **2016-09-04**
 
-he was full forty years old did Ahab become that way
+he was full forty years old did Ahab become that way branded,
