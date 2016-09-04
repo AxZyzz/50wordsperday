@@ -2,4 +2,4 @@
 
 **2016-09-04**
 
-he was full forty years old did Ahab become that way branded, and then it came upon him,
+he was full forty years old did Ahab become that way branded, and then it came upon him, not
