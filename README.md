@@ -2,4 +2,4 @@
 
 **2016-09-04**
 
-he was full forty
+he was full forty years
