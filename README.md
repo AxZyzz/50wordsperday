@@ -2,4 +2,4 @@
 
 **2016-09-05**
 
-who, having never before
+who, having never before sailed
