@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-09-05**
+**2016-09-06**
 
-who, having never before sailed out of Nantucket, had never ere this laid eye upon wild Ahab. Nevertheless, the old sea-traditions, the immemorial credulities, popularly invested this old Manxman with preternatural powers of discernment. So that no white sailor seriously contradicted him when he said that if ever Captain Ahab
+should
