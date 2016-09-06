@@ -2,4 +2,4 @@
 
 **2016-09-06**
 
-should be tranquilly laid out—which might hardly come to pass, so
+should be tranquilly laid out—which might hardly come to pass, so he
