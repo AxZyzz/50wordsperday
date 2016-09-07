@@ -2,4 +2,4 @@
 
 **2016-09-07**
 
-that for the first few moments I hardly noted that not a little of this overbearing
+that for the first few moments I hardly noted that not a little of this overbearing grimness
