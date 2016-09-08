@@ -2,4 +2,4 @@
 
 **2016-09-08**
 
-sperm whale’s jaw. “Aye, he
+sperm whale’s jaw. “Aye, he was
