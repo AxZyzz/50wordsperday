@@ -2,4 +2,4 @@
 
 **2016-09-09**
 
-quarter deck, and pretty close to the mizzen shrouds, there was an auger hole, bored about half an inch or so, into the plank.
+quarter deck, and pretty close to the mizzen shrouds, there was an auger hole, bored about half an inch or so, into the plank. His
