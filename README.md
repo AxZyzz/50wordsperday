@@ -2,4 +2,4 @@
 
 **2016-09-09**
 
-quarter deck, and
+quarter deck, and pretty
