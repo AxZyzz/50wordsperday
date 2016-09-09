@@ -2,4 +2,4 @@
 
 **2016-09-09**
 
-quarter deck, and pretty close to the mizzen shrouds, there was
+quarter deck, and pretty close to the mizzen shrouds, there was an
