@@ -2,4 +2,4 @@
 
 **2016-09-10**
 
-prow. There was an infinity
+prow. There was an infinity of
