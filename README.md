@@ -2,4 +2,4 @@
 
 **2016-09-10**
 
-prow. There was an infinity of firmest fortitude, a determinate, unsurrenderable wilfulness, in the
+prow. There was an infinity of firmest fortitude, a determinate, unsurrenderable wilfulness, in the fixed
