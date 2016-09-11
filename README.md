@@ -2,4 +2,4 @@
 
 **2016-09-11**
 
-painful, consciousness of being under a troubled master-eye. And not only that, but moody stricken Ahab stood before them
+painful, consciousness of being under a troubled master-eye. And not only that, but moody stricken Ahab stood before them with
