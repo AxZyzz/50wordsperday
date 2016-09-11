@@ -2,4 +2,4 @@
 
 **2016-09-11**
 
-painful, consciousness of being under
+painful, consciousness of being under a
