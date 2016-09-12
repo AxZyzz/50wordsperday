@@ -2,4 +2,4 @@
 
 **2016-09-12**
 
-But after that morning,
+But after that morning, he
