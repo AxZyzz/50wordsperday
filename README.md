@@ -2,4 +2,4 @@
 
 **2016-09-12**
 
-But after that morning, he was every day visible
+But after that morning, he was every day visible to
