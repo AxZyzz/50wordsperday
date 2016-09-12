@@ -2,4 +2,4 @@
 
 **2016-09-12**
 
-But after that morning, he was every day visible to the
+But after that morning, he was every day visible to the crew;
