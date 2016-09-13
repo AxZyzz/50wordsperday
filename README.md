@@ -2,4 +2,4 @@
 
 **2016-09-13**
 
-recluse; as
+recluse; as if,
