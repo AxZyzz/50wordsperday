@@ -2,4 +2,4 @@
 
 **2016-09-13**
 
-recluse; as if, when the ship
+recluse; as if, when the ship had
