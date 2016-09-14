@@ -2,4 +2,4 @@
 
 **2016-09-14**
 
-perceptibly did, on the at last sunny deck, he seemed as unnecessary there
+perceptibly did, on the at last sunny deck, he seemed as unnecessary there as
