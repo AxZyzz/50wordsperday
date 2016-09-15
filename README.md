@@ -2,4 +2,4 @@
 
 **2016-09-15**
 
-to employ
+to employ or
