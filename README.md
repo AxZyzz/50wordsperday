@@ -2,4 +2,4 @@
 
 **2016-09-15**
 
-to employ or excite Ahab, now; and thus chase
+to employ or excite Ahab, now; and thus chase away,
