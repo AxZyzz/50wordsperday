@@ -2,4 +2,4 @@
 
 **2016-09-16**
 
-came to, seemed
+came to, seemed gradually
