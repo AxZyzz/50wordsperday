@@ -2,4 +2,4 @@
 
 **2016-09-16**
 
-came to, seemed gradually to charm him from his mood. For, as when the red-cheeked, dancing girls, April and May, trip home
+came to, seemed gradually to charm him from his mood. For, as when the red-cheeked, dancing girls, April and May, trip home to
