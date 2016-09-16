@@ -2,4 +2,4 @@
 
 **2016-09-16**
 
-came to, seemed gradually to charm him from his mood. For, as when the red-cheeked,
+came to, seemed gradually to charm him from his mood. For, as when the red-cheeked, dancing
