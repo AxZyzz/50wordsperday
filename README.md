@@ -2,4 +2,4 @@
 
 **2016-09-17**
 
-Ahab did, in the end, a little respond to the playful allurings of
+Ahab did, in the end, a little respond to the playful allurings of that
