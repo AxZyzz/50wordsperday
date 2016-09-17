@@ -2,4 +2,4 @@
 
 **2016-09-17**
 
-Ahab did, in the end, a little respond to the playful allurings of that girlish air. More than once did he put forth the faint blossom of a
+Ahab did, in the end, a little respond to the playful allurings of that girlish air. More than once did he put forth the faint blossom of a look,
