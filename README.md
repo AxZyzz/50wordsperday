@@ -2,4 +2,4 @@
 
 **2016-09-17**
 
-Ahab did, in the end, a little respond
+Ahab did, in the end, a little respond to
