@@ -2,4 +2,4 @@
 
 **2016-09-18**
 
-days elapsed, and ice and icebergs all astern, the Pequod
+days elapsed, and ice and icebergs all astern, the Pequod now
