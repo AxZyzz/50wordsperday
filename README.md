@@ -2,4 +2,4 @@
 
 **2016-09-18**
 
-days elapsed, and ice and icebergs all astern,
+days elapsed, and ice and icebergs all astern, the
