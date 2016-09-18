@@ -2,4 +2,4 @@
 
 **2016-09-18**
 
-days elapsed, and
+days elapsed, and ice
