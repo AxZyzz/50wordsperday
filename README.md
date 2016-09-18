@@ -2,4 +2,4 @@
 
 **2016-09-18**
 
-days elapsed, and ice and icebergs all astern, the Pequod now went rolling through the bright Quito
+days elapsed, and ice and icebergs all astern, the Pequod now went rolling through the bright Quito spring,
