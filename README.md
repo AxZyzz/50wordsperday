@@ -2,4 +2,4 @@
 
 **2016-09-19**
 
-heaped up—flaked up, with rose-water snow. The starred and stately nights seemed haughty
+heaped up—flaked up, with rose-water snow. The starred and stately nights seemed haughty dames
