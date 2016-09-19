@@ -2,4 +2,4 @@
 
 **2016-09-19**
 
-heaped up—flaked up, with rose-water snow. The
+heaped up—flaked up, with rose-water snow. The starred
