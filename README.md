@@ -2,4 +2,4 @@
 
 **2016-09-19**
 
-heaped up—flaked up, with
+heaped up—flaked up, with rose-water
