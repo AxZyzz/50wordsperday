@@ -2,4 +2,4 @@
 
 **2016-09-21**
 
-all these subtle agencies, more and more they
+all these subtle agencies, more and more they wrought
