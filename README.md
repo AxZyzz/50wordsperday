@@ -2,4 +2,4 @@
 
 **2016-09-21**
 
-all these subtle agencies, more and more they wrought on Ahab’s texture. Old age is always wakeful; as if, the longer linked with
+all these subtle agencies, more and more they wrought on Ahab’s texture. Old age is always wakeful; as if, the longer linked with life,
