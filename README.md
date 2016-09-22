@@ -2,4 +2,4 @@
 
 **2016-09-22**
 
-deck. It was so with Ahab; only that now, of
+deck. It was so with Ahab; only that now, of late,
