@@ -2,4 +2,4 @@
 
 **2016-09-23**
 
-an old captain like me to be descending this narrow scuttle, to
+an old captain like me to be descending this narrow scuttle, to go
