@@ -2,4 +2,4 @@
 
 **2016-09-23**
 
-an old captain like me to be descending this narrow scuttle, to go to my grave-dug berth.” So, almost every twenty-four hours, when
+an old captain like me to be descending this narrow scuttle, to go to my grave-dug berth.” So, almost every twenty-four hours, when the
