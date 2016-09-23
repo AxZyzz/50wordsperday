@@ -2,4 +2,4 @@
 
 **2016-09-23**
 
-an old captain like
+an old captain like me
