@@ -2,4 +2,4 @@
 
 **2016-09-24**
 
-hauled upon the forecastle, the sailors flung it not rudely down, as by day, but with some cautiousness dropt it to its
+hauled upon the forecastle, the sailors flung it not rudely down, as by day, but with some cautiousness dropt it to its place
