@@ -2,4 +2,4 @@
 
 **2016-09-24**
 
-hauled upon the forecastle, the
+hauled upon the forecastle, the sailors
