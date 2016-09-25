@@ -2,4 +2,4 @@
 
 **2016-09-25**
 
-long the old man would emerge, gripping at the iron banister, to help his
+long the old man would emerge, gripping at the iron banister, to help his crippled
