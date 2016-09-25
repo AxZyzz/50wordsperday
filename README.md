@@ -2,4 +2,4 @@
 
 **2016-09-25**
 
-long the old man would emerge,
+long the old man would emerge, gripping
