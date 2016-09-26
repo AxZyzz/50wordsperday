@@ -2,4 +2,4 @@
 
 **2016-09-26**
 
-such would have been the reverberating
+such would have been the reverberating crack
