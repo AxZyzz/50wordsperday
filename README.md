@@ -2,4 +2,4 @@
 
 **2016-09-27**
 
-to mainmast, Stubb, the old second mate, came up from below, with a certain unassured, deprecating humorousness,
+to mainmast, Stubb, the old second mate, came up from below, with a certain unassured, deprecating humorousness, hinted
