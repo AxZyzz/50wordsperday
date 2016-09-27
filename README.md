@@ -2,4 +2,4 @@
 
 **2016-09-27**
 
-to mainmast, Stubb, the old second
+to mainmast, Stubb, the old second mate,
