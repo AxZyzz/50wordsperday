@@ -2,4 +2,4 @@
 
 **2016-09-28**
 
-a globe of tow,
+a globe of tow, and
