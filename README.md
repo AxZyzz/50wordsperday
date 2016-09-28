@@ -2,4 +2,4 @@
 
 **2016-09-28**
 
-a globe of tow, and the insertion into it, of
+a globe of tow, and the insertion into it, of the
