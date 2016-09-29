@@ -2,4 +2,4 @@
 
 **2016-09-29**
 
-ye sleep between shrouds, to use ye to the filling one at last.—Down, dog, and
+ye sleep between shrouds, to use ye to the filling one at last.—Down, dog, and kennel!”
