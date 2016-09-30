@@ -2,4 +2,4 @@
 
 **2016-09-30**
 
-but less than half like it, sir.” “Avast! gritted Ahab between his set teeth, and violently moving away, as if to avoid some
+but less than half like it, sir.” “Avast! gritted Ahab between his set teeth, and violently moving away, as if to avoid some passionate
