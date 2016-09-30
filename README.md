@@ -2,4 +2,4 @@
 
 **2016-09-30**
 
-but less than
+but less than half
