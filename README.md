@@ -2,4 +2,4 @@
 
 **2016-10-01**
 
-mule, and an ass, and begone, or I’ll clear the world of thee!” As he said this, Ahab advanced upon him with such overbearing terrors in
+mule, and an ass, and begone, or I’ll clear the world of thee!” As he said this, Ahab advanced upon him with such overbearing terrors in his
