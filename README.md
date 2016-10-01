@@ -2,4 +2,4 @@
 
 **2016-10-01**
 
-mule, and an ass, and begone, or I’ll clear the world of thee!” As he said this,
+mule, and an ass, and begone, or I’ll clear the world of thee!” As he said this, Ahab
