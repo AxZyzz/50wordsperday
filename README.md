@@ -2,4 +2,4 @@
 
 **2016-10-02**
 
-himself descending
+himself descending the
