@@ -2,4 +2,4 @@
 
 **2016-10-02**
 
-himself descending the cabin-scuttle.
+himself descending the cabin-scuttle. “It’s
