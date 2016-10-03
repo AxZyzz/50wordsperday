@@ -2,4 +2,4 @@
 
 **2016-10-03**
 
-_did_ pray. It’s queer; very queer; and he’s queer too; aye, take him fore and aft, he’s
+_did_ pray. It’s queer; very queer; and he’s queer too; aye, take him fore and aft, he’s about
