@@ -2,4 +2,4 @@
 
 **2016-10-03**
 
-_did_ pray. It’s queer; very queer;
+_did_ pray. It’s queer; very queer; and
