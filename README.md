@@ -2,4 +2,4 @@
 
 **2016-10-04**
 
-on a deck when
+on a deck when it
