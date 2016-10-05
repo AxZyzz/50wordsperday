@@ -2,4 +2,4 @@
 
 **2016-10-05**
 
-the sheets down at the foot, and the coverlid almost tied
+the sheets down at the foot, and the coverlid almost tied into
