@@ -2,4 +2,4 @@
 
 **2016-10-05**
 
-the sheets down at the foot,
+the sheets down at the foot, and
