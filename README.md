@@ -2,4 +2,4 @@
 
 **2016-10-06**
 
-they say—worse
+they say—worse nor
