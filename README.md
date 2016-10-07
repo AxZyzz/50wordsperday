@@ -2,4 +2,4 @@
 
 **2016-10-07**
 
-know? Who’s made appointments with him in the hold? Ain’t that
+know? Who’s made appointments with him in the hold? Ain’t that queer,
