@@ -2,4 +2,4 @@
 
 **2016-10-07**
 
-know? Who’s made appointments
+know? Who’s made appointments with
