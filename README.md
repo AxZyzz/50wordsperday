@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-10-06**
+**2016-10-07**
 
-they say—worse nor a toothache. Well, well; I don’t know what it is, but the Lord keep me from catching it. He’s full of riddles; I wonder what he goes into the after hold for, every night, as Dough-Boy tells me he suspects; what’s that for, I should like to
+know?
