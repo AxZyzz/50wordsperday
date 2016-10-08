@@ -2,4 +2,4 @@
 
 **2016-10-08**
 
-it, that’s about the first thing babies do, and that’s a sort of queer, too.
+it, that’s about the first thing babies do, and that’s a sort of queer, too. Damn
