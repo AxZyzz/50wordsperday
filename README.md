@@ -2,4 +2,4 @@
 
 **2016-10-09**
 
-how’s that? didn’t he call me a dog?
+how’s that? didn’t he call me a dog? blazes!
