@@ -2,4 +2,4 @@
 
 **2016-10-09**
 
-how’s that? didn’t he call me a dog? blazes! he called me ten times a donkey, and piled a lot of jackasses on top of _that!_ He might as well have kicked me,
+how’s that? didn’t he call me a dog? blazes! he called me ten times a donkey, and piled a lot of jackasses on top of _that!_ He might as well have kicked me, and
