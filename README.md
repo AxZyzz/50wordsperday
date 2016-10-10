@@ -2,4 +2,4 @@
 
 **2016-10-10**
 
-taken
+taken all
