@@ -2,4 +2,4 @@
 
 **2016-10-10**
 
-taken all aback with his brow, somehow. It flashed like a bleached bone. What the devil’s the matter with me?
+taken all aback with his brow, somehow. It flashed like a bleached bone. What the devil’s the matter with me? I
