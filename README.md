@@ -2,4 +2,4 @@
 
 **2016-10-10**
 
-taken all aback with his brow, somehow. It flashed like a bleached bone.
+taken all aback with his brow, somehow. It flashed like a bleached bone. What
