@@ -2,4 +2,4 @@
 
 **2016-10-10**
 
-taken all aback with his brow,
+taken all aback with his brow, somehow.
