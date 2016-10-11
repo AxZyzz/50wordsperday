@@ -2,4 +2,4 @@
 
 **2016-10-11**
 
-though—How? how? how?—but the only way’s to stash
+though—How? how? how?—but the only way’s to stash it;
