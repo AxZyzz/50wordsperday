@@ -2,4 +2,4 @@
 
 **2016-10-12**
 
-been usual with him
+been usual with him of
