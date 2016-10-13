@@ -2,4 +2,4 @@
 
 **2016-10-13**
 
-the thrones of the sea-loving Danish kings were fabricated, saith tradition, of the tusks of
+the thrones of the sea-loving Danish kings were fabricated, saith tradition, of the tusks of the
