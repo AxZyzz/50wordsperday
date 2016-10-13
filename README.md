@@ -2,4 +2,4 @@
 
 **2016-10-13**
 
-the thrones
+the thrones of
