@@ -2,4 +2,4 @@
 
 **2016-10-13**
 
-the thrones of the sea-loving
+the thrones of the sea-loving Danish
