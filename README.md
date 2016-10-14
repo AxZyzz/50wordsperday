@@ -2,4 +2,4 @@
 
 **2016-10-14**
 
-and a great lord of Leviathans was Ahab.
+and a great lord of Leviathans was Ahab. Some
