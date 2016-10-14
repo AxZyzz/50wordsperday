@@ -2,4 +2,4 @@
 
 **2016-10-14**
 
-and a great lord of Leviathans
+and a great lord of Leviathans was
