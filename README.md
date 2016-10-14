@@ -2,4 +2,4 @@
 
 **2016-10-14**
 
-and a great lord of Leviathans was Ahab. Some moments passed, during which the thick vapor came from his mouth in quick and
+and a great lord of Leviathans was Ahab. Some moments passed, during which the thick vapor came from his mouth in quick and constant
