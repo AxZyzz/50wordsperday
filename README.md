@@ -2,4 +2,4 @@
 
 **2016-10-15**
 
-must it go with me if thy charm be gone! Here have
+must it go with me if thy charm be gone! Here have I
