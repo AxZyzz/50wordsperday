@@ -2,4 +2,4 @@
 
 **2016-10-16**
 
-business have I with this pipe? This thing that is
+business have I with this pipe? This thing that is meant
