@@ -2,4 +2,4 @@
 
 **2016-10-16**
 
-business have I with this pipe? This thing that is meant for sereneness, to send up mild white vapors among mild
+business have I with this pipe? This thing that is meant for sereneness, to send up mild white vapors among mild white
