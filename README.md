@@ -2,4 +2,4 @@
 
 **2016-10-17**
 
-same instant the ship
+same instant the ship shot
