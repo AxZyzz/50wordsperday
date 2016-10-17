@@ -2,4 +2,4 @@
 
 **2016-10-17**
 
-same instant the ship shot by the bubble the sinking pipe made. With slouched hat, Ahab lurchingly
+same instant the ship shot by the bubble the sinking pipe made. With slouched hat, Ahab lurchingly paced
