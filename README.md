@@ -2,4 +2,4 @@
 
 **2016-10-17**
 
-same instant the ship shot by the bubble the sinking pipe
+same instant the ship shot by the bubble the sinking pipe made.
