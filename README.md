@@ -2,4 +2,4 @@
 
 **2016-10-18**
 
-with it; and when I tried to kick back, upon my soul, my little man,
+with it; and when I tried to kick back, upon my soul, my little man, I
