@@ -2,4 +2,4 @@
 
 **2016-10-18**
 
-with it; and when
+with it; and when I
