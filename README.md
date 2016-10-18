@@ -2,4 +2,4 @@
 
 **2016-10-18**
 
-with it; and when I tried to kick back,
+with it; and when I tried to kick back, upon
