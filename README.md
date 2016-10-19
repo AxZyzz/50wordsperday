@@ -2,4 +2,4 @@
 
 **2016-10-19**
 
-are—through all this rage that I was in, I somehow seemed
+are—through all this rage that I was in, I somehow seemed to
