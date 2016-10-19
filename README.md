@@ -2,4 +2,4 @@
 
 **2016-10-19**
 
-are—through all this rage that I was in, I somehow seemed to be thinking to myself, that after all, it was not much of an insult, that
+are—through all this rage that I was in, I somehow seemed to be thinking to myself, that after all, it was not much of an insult, that kick
