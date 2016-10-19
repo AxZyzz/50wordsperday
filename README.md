@@ -2,4 +2,4 @@
 
 **2016-10-19**
 
-are—through all this rage that I was in, I somehow seemed to be thinking to myself, that after all,
+are—through all this rage that I was in, I somehow seemed to be thinking to myself, that after all, it
