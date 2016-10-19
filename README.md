@@ -2,4 +2,4 @@
 
 **2016-10-19**
 
-are—through all this rage that I was in,
+are—through all this rage that I was in, I
