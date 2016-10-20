@@ -2,4 +2,4 @@
 
 **2016-10-20**
 
-between a living thump and a dead
+between a living thump and a dead thump.
