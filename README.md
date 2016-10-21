@@ -2,4 +2,4 @@
 
 **2016-10-21**
 
-was stubbing my silly toes against that
+was stubbing my silly toes against that cursed
