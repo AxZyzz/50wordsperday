@@ -2,4 +2,4 @@
 
 **2016-10-21**
 
-was stubbing my silly toes against that cursed pyramid—so confoundedly contradictory was it all, all the
+was stubbing my silly toes against that cursed pyramid—so confoundedly contradictory was it all, all the while,
