@@ -2,4 +2,4 @@
 
 **2016-10-22**
 
-a base kick. Besides,’ thinks I, ‘look at it once; why, the end of it—the foot part—what a small
+a base kick. Besides,’ thinks I, ‘look at it once; why, the end of it—the foot part—what a small sort
