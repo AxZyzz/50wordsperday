@@ -2,4 +2,4 @@
 
 **2016-10-22**
 
-a base kick. Besides,’ thinks I, ‘look
+a base kick. Besides,’ thinks I, ‘look at
