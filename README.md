@@ -2,4 +2,4 @@
 
 **2016-10-23**
 
-the greatest joke of
+the greatest joke of the
