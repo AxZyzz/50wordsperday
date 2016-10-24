@@ -2,4 +2,4 @@
 
 **2016-10-24**
 
-phiz! But, somehow, next
+phiz! But, somehow, next moment
