@@ -2,4 +2,4 @@
 
 **2016-10-25**
 
-round his stern to
+round his stern to me,
