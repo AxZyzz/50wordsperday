@@ -2,4 +2,4 @@
 
 **2016-10-25**
 
-round his stern to me, bent over, and dragging up a
+round his stern to me, bent over, and dragging up a lot
