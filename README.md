@@ -2,4 +2,4 @@
 
 **2016-10-25**
 
-round his stern
+round his stern to
