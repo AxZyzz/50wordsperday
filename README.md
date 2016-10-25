@@ -2,4 +2,4 @@
 
 **2016-10-25**
 
-round his stern to me,
+round his stern to me, bent
