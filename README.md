@@ -2,4 +2,4 @@
 
 **2016-10-26**
 
-fellow.’ ‘Wise Stubb,’ said he, ‘wise Stubb;’ and kept muttering it all
+fellow.’ ‘Wise Stubb,’ said he, ‘wise Stubb;’ and kept muttering it all the
