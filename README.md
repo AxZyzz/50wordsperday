@@ -2,4 +2,4 @@
 
 **2016-10-26**
 
-fellow.’ ‘Wise Stubb,’ said
+fellow.’ ‘Wise Stubb,’ said he,
