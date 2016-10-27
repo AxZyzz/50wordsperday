@@ -2,4 +2,4 @@
 
 **2016-10-27**
 
-again. But I had only just lifted my foot for it,
+again. But I had only just lifted my foot for it, when
