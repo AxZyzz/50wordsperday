@@ -2,4 +2,4 @@
 
 **2016-10-27**
 
-again. But I had only
+again. But I had only just
