@@ -2,4 +2,4 @@
 
 **2016-10-28**
 
-‘Very good,’ says he—‘he used his ivory
+‘Very good,’ says he—‘he used his ivory leg,
