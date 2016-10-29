@@ -2,4 +2,4 @@
 
 **2016-10-29**
 
-by a great man, and with a beautiful
+by a great man, and with a beautiful ivory
