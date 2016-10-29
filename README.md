@@ -2,4 +2,4 @@
 
 **2016-10-29**
 
-by a great man,
+by a great man, and
