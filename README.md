@@ -2,4 +2,4 @@
 
 **2016-10-29**
 
-by a great man, and with a beautiful ivory leg, Stubb. It’s an honor; I consider it an honor.
+by a great man, and with a beautiful ivory leg, Stubb. It’s an honor; I consider it an honor. Listen,
