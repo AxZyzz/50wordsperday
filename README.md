@@ -2,4 +2,4 @@
 
 **2016-10-30**
 
-kicked by old
+kicked by old Ahab,
