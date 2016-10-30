@@ -2,4 +2,4 @@
 
 **2016-10-30**
 
-kicked by old Ahab, and made a wise
+kicked by old Ahab, and made a wise man
