@@ -2,4 +2,4 @@
 
 **2016-10-31**
 
-some queer fashion, to swim off into the air. I snored; rolled over; and there I was in my hammock! Now, what do you think of that dream, Flask?” “I don’t know; it seems
+some queer fashion, to swim off into the air. I snored; rolled over; and there I was in my hammock! Now, what do you think of that dream, Flask?” “I don’t know; it seems a
