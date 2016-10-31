@@ -2,4 +2,4 @@
 
 **2016-10-31**
 
-some queer fashion, to swim off into the air. I snored; rolled over; and there I
+some queer fashion, to swim off into the air. I snored; rolled over; and there I was
