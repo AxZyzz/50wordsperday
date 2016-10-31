@@ -2,4 +2,4 @@
 
 **2016-10-31**
 
-some queer
+some queer fashion,
