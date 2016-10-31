@@ -2,4 +2,4 @@
 
 **2016-10-31**
 
-some queer fashion, to swim off
+some queer fashion, to swim off into
