@@ -2,4 +2,4 @@
 
 **2016-11-01**
 
-man of me, Flask. D’ye see Ahab
+man of me, Flask. D’ye see Ahab standing
