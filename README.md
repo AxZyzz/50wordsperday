@@ -2,4 +2,4 @@
 
 **2016-11-02**
 
-are whales hereabouts! “If ye see a white one, split your lungs for him! “What
+are whales hereabouts! “If ye see a white one, split your lungs for him! “What do
