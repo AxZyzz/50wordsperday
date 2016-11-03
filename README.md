@@ -2,4 +2,4 @@
 
 **2016-11-03**
 
-it, Flask. Ahab has that that’s bloody on his mind. But, mum; he comes this way.” CHAPTER 32. Cetology. Already we are boldly launched upon the deep; but soon we shall be lost in its
+it, Flask. Ahab has that that’s bloody on his mind. But, mum; he comes this way.” CHAPTER 32. Cetology. Already we are boldly launched upon the deep; but soon we shall be lost in its unshored,
