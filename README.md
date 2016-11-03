@@ -2,4 +2,4 @@
 
 **2016-11-03**
 
-it, Flask. Ahab has that that’s bloody on his mind.
+it, Flask. Ahab has that that’s bloody on his mind. But,
