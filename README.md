@@ -2,4 +2,4 @@
 
 **2016-11-04**
 
-by side
+by side with
