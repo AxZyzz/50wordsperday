@@ -2,4 +2,4 @@
 
 **2016-11-04**
 
-by side with the barnacled hulls of the leviathan; at
+by side with the barnacled hulls of the leviathan; at the
