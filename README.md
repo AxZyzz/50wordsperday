@@ -2,4 +2,4 @@
 
 **2016-11-05**
 
-whale in his broad genera, that I would now fain put before
+whale in his broad genera, that I would now fain put before you.
