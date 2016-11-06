@@ -2,4 +2,4 @@
 
 **2016-11-06**
 
-involved as that which is entitled Cetology,” says Captain Scoresby, A.D.
+involved as that which is entitled Cetology,” says Captain Scoresby, A.D. 1820.
