@@ -2,4 +2,4 @@
 
 **2016-11-06**
 
-involved as that which is
+involved as that which is entitled
