@@ -2,4 +2,4 @@
 
 **2016-11-07**
 
-this animal” (sperm whale), says Surgeon Beale, A.D. 1839. “Unfitness
+this animal” (sperm whale), says Surgeon Beale, A.D. 1839. “Unfitness to
