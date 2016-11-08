@@ -2,4 +2,4 @@
 
 **2016-11-08**
 
-John Hunter, and Lesson,
+John Hunter, and Lesson, those
