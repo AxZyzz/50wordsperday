@@ -2,4 +2,4 @@
 
 **2016-11-08**
 
-John Hunter, and Lesson, those lights of zoology and anatomy.
+John Hunter, and Lesson, those lights of zoology and anatomy. Nevertheless,
