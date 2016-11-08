@@ -2,4 +2,4 @@
 
 **2016-11-08**
 
-John Hunter,
+John Hunter, and
