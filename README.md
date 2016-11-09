@@ -2,4 +2,4 @@
 
 **2016-11-09**
 
-seamen, who
+seamen, who have
