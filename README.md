@@ -2,4 +2,4 @@
 
 **2016-11-10**
 
-Ross Browne; the Author of Miriam
+Ross Browne; the Author of Miriam Coffin;
