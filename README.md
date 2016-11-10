@@ -2,4 +2,4 @@
 
 **2016-11-10**
 
-Ross Browne; the Author of Miriam Coffin; Olmstead; and the Rev. T. Cheever.
+Ross Browne; the Author of Miriam Coffin; Olmstead; and the Rev. T. Cheever. But
