@@ -2,4 +2,4 @@
 
 **2016-11-10**
 
-Ross Browne; the Author
+Ross Browne; the Author of
