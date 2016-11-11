@@ -2,4 +2,4 @@
 
 **2016-11-11**
 
-them was a real professional harpooneer and whaleman. I
+them was a real professional harpooneer and whaleman. I mean
