@@ -2,4 +2,4 @@
 
 **2016-11-11**
 
-them was a real professional harpooneer and whaleman. I mean Captain Scoresby. On the separate
+them was a real professional harpooneer and whaleman. I mean Captain Scoresby. On the separate subject
