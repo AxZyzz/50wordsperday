@@ -2,4 +2,4 @@
 
 **2016-11-12**
 
-here be it said, that the Greenland whale is
+here be it said, that the Greenland whale is an
