@@ -2,4 +2,4 @@
 
 **2016-11-13**
 
-then fabulous or utterly unknown sperm-whale, and which ignorance to this present day still reigns in
+then fabulous or utterly unknown sperm-whale, and which ignorance to this present day still reigns in all
