@@ -2,4 +2,4 @@
 
 **2016-11-13**
 
-then fabulous or utterly unknown sperm-whale,
+then fabulous or utterly unknown sperm-whale, and
