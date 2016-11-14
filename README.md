@@ -2,4 +2,4 @@
 
 **2016-11-14**
 
-Greenland whale, without
+Greenland whale, without one
