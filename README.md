@@ -2,4 +2,4 @@
 
 **2016-11-14**
 
-Greenland whale, without one rival, was to them the monarch of the seas. But the time
+Greenland whale, without one rival, was to them the monarch of the seas. But the time has
