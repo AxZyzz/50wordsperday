@@ -2,4 +2,4 @@
 
 **2016-11-14**
 
-Greenland whale, without one rival,
+Greenland whale, without one rival, was
