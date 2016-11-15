@@ -2,4 +2,4 @@
 
 **2016-11-15**
 
-at all pretend to put the living sperm whale before you,
+at all pretend to put the living sperm whale before you, and
