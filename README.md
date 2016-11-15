@@ -2,4 +2,4 @@
 
 **2016-11-15**
 
-at all pretend
+at all pretend to
