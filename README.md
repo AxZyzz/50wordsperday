@@ -2,4 +2,4 @@
 
 **2016-11-15**
 
-at all pretend to put the living sperm whale before you, and at the same time, in the remotest
+at all pretend to put the living sperm whale before you, and at the same time, in the remotest degree
