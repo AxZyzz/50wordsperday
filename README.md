@@ -2,4 +2,4 @@
 
 **2016-11-16**
 
-sperm whale to be found in their volumes is necessarily small; but so far
+sperm whale to be found in their volumes is necessarily small; but so far as
