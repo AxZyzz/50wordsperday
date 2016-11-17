@@ -2,4 +2,4 @@
 
 **2016-11-17**
 
-is an unwritten life.
+is an unwritten life. Now
