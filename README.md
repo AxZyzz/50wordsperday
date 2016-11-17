@@ -2,4 +2,4 @@
 
 **2016-11-17**
 
-is an unwritten life. Now the various species of whales need some
+is an unwritten life. Now the various species of whales need some sort
