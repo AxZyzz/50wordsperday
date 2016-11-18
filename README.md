@@ -2,4 +2,4 @@
 
 **2016-11-18**
 
-offer my own poor endeavors. I
+offer my own poor endeavors. I promise
