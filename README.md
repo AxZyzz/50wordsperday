@@ -2,4 +2,4 @@
 
 **2016-11-18**
 
-offer my own poor endeavors. I promise nothing complete; because any human thing supposed to
+offer my own poor endeavors. I promise nothing complete; because any human thing supposed to be
