@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-11-17**
+**2016-11-18**
 
-is an unwritten life. Now the various species of whales need some sort of popular comprehensive classification, if only an easy outline one for the present, hereafter to be filled in all its departments by subsequent laborers. As no better man advances to take this matter in hand, I hereupon
+offer
