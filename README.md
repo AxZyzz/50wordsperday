@@ -2,4 +2,4 @@
 
 **2016-11-18**
 
-offer my own poor
+offer my own poor endeavors.
