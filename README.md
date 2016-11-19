@@ -2,4 +2,4 @@
 
 **2016-11-19**
 
-is simply to project the draught of a systematization
+is simply to project the draught of a systematization of
