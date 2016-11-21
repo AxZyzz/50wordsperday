@@ -2,4 +2,4 @@
 
 **2016-11-21**
 
-of him is vain! But I have swam through libraries and sailed through oceans; I have had to
+of him is vain! But I have swam through libraries and sailed through oceans; I have had to do
