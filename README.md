@@ -2,4 +2,4 @@
 
 **2016-11-22**
 
-in the very vestibule attested by the fact, that in some
+in the very vestibule attested by the fact, that in some quarters
