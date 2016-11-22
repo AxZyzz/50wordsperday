@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-11-21**
+**2016-11-22**
 
-of him is vain! But I have swam through libraries and sailed through oceans; I have had to do with whales with these visible hands; I am in earnest; and I will try. There are some preliminaries to settle. First: The uncertain, unsettled condition of this science of Cetology is
+in
