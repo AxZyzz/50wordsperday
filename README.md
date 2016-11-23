@@ -2,4 +2,4 @@
 
 **2016-11-23**
 
-to the year 1850, sharks and shad, alewives and herring, against Linnæus’s express edict, were still found dividing the possession of the same seas with the Leviathan. The grounds upon which Linnæus would
+to the year 1850, sharks and shad, alewives and herring, against Linnæus’s express edict, were still found dividing the possession of the same seas with the Leviathan. The grounds upon which Linnæus would fain
