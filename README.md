@@ -2,4 +2,4 @@
 
 **2016-11-23**
 
-to the year 1850, sharks and shad, alewives
+to the year 1850, sharks and shad, alewives and
