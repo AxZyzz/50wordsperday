@@ -2,4 +2,4 @@
 
 **2016-11-25**
 
-that the reasons set forth were altogether insufficient. Charley profanely hinted they were humbug. Be it known that, waiving all argument, I take the good old fashioned ground that the whale is a fish, and
+that the reasons set forth were altogether insufficient. Charley profanely hinted they were humbug. Be it known that, waiving all argument, I take the good old fashioned ground that the whale is a fish, and call
