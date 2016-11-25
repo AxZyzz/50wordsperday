@@ -2,4 +2,4 @@
 
 **2016-11-25**
 
-that the reasons set forth were altogether insufficient. Charley profanely hinted they
+that the reasons set forth were altogether insufficient. Charley profanely hinted they were
