@@ -2,4 +2,4 @@
 
 **2016-11-25**
 
-that the reasons set
+that the reasons set forth
