@@ -2,4 +2,4 @@
 
 **2016-11-26**
 
-in what internal respect
+in what internal respect does
