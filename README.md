@@ -2,4 +2,4 @@
 
 **2016-11-26**
 
-in what internal respect does the whale differ from other fish. Above,
+in what internal respect does the whale differ from other fish. Above, Linnæus
