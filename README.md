@@ -2,4 +2,4 @@
 
 **2016-11-27**
 
-conspicuously to label him for all time to come? To be
+conspicuously to label him for all time to come? To be short,
