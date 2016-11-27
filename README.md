@@ -2,4 +2,4 @@
 
 **2016-11-27**
 
-conspicuously to label him for all
+conspicuously to label him for all time
