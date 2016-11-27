@@ -2,4 +2,4 @@
 
 **2016-11-27**
 
-conspicuously to label him for all time to come? To be short, then, a whale is _a
+conspicuously to label him for all time to come? To be short, then, a whale is _a spouting
