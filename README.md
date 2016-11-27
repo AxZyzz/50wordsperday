@@ -2,4 +2,4 @@
 
 **2016-11-27**
 
-conspicuously to
+conspicuously to label
