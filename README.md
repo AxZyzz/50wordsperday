@@ -2,4 +2,4 @@
 
 **2016-11-27**
 
-conspicuously to label
+conspicuously to label him
