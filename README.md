@@ -2,4 +2,4 @@
 
 **2016-11-29**
 
-though it may be similarly shaped, invariably assumes a horizontal position. By the above definition
+though it may be similarly shaped, invariably assumes a horizontal position. By the above definition of
