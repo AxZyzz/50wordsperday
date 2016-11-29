@@ -2,4 +2,4 @@
 
 **2016-11-29**
 
-though it may be
+though it may be similarly
