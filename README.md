@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-11-30**
+**2016-12-01**
 
-it any fish hitherto authoritatively regarded as alien.* Hence, all the smaller, spouting, and horizontal tailed fish must be included in this ground-plan of Cetology. Now, then, come the grand divisions of the entire whale host. *I am aware that down to the present time, the fish styled Lamatins and
+Dugongs
