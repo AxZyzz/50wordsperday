@@ -2,4 +2,4 @@
 
 **2016-12-02**
 
-whales; and have presented them with their passports to quit the Kingdom of Cetology. First: According
+whales; and have presented them with their passports to quit the Kingdom of Cetology. First: According to
