@@ -2,4 +2,4 @@
 
 **2016-12-03**
 
-WHALE. As the type of the FOLIO I
+WHALE. As the type of the FOLIO I present
