@@ -2,4 +2,4 @@
 
 **2016-12-03**
 
-WHALE. As the type of the FOLIO I present the _Sperm
+WHALE. As the type of the FOLIO I present the _Sperm Whale_;
