@@ -2,4 +2,4 @@
 
 **2016-12-03**
 
-WHALE. As the type
+WHALE. As the type of
