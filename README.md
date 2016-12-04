@@ -2,4 +2,4 @@
 
 **2016-12-04**
 
-Whale_; VI. the _Sulphur Bottom Whale_. BOOK I. (_Folio_),
+Whale_; VI. the _Sulphur Bottom Whale_. BOOK I. (_Folio_), CHAPTER
