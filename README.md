@@ -2,4 +2,4 @@
 
 **2016-12-04**
 
-Whale_; VI. the _Sulphur Bottom Whale_. BOOK I. (_Folio_), CHAPTER I. (_Sperm Whale_).—This whale, among the English of old vaguely known as the Trumpa whale, and
+Whale_; VI. the _Sulphur Bottom Whale_. BOOK I. (_Folio_), CHAPTER I. (_Sperm Whale_).—This whale, among the English of old vaguely known as the Trumpa whale, and the
