@@ -2,4 +2,4 @@
 
 **2016-12-05**
 
-of the Long Words. He is, without doubt, the largest inhabitant
+of the Long Words. He is, without doubt, the largest inhabitant of
