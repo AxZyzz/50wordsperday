@@ -2,4 +2,4 @@
 
 **2016-12-06**
 
-his peculiarities will, in many other places, be enlarged upon. It is chiefly with his
+his peculiarities will, in many other places, be enlarged upon. It is chiefly with his name
