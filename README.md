@@ -2,4 +2,4 @@
 
 **2016-12-06**
 
-his
+his peculiarities
