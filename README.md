@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-12-05**
+**2016-12-06**
 
-of the Long Words. He is, without doubt, the largest inhabitant of the globe; the most formidable of all whales to encounter; the most majestic in aspect; and lastly, by far the most valuable in commerce; he being the only creature from which that valuable substance, spermaceti, is obtained. All
+his
