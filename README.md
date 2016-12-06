@@ -2,4 +2,4 @@
 
 **2016-12-06**
 
-his peculiarities will, in many other places, be
+his peculiarities will, in many other places, be enlarged
