@@ -2,4 +2,4 @@
 
 **2016-12-07**
 
-obtained from the stranded fish; in those
+obtained from the stranded fish; in those days
