@@ -2,4 +2,4 @@
 
 **2016-12-07**
 
-obtained from the stranded fish; in those days spermaceti, it would seem, was popularly supposed to be derived
+obtained from the stranded fish; in those days spermaceti, it would seem, was popularly supposed to be derived from
