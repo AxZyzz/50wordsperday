@@ -2,4 +2,4 @@
 
 **2016-12-07**
 
-obtained from the stranded
+obtained from the stranded fish;
