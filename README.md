@@ -2,4 +2,4 @@
 
 **2016-12-08**
 
-Greenland Whale which the first syllable
+Greenland Whale which the first syllable of
