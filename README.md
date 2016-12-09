@@ -2,4 +2,4 @@
 
 **2016-12-09**
 
-I opine, in the course
+I opine, in the course of
