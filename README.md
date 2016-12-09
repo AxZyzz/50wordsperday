@@ -2,4 +2,4 @@
 
 **2016-12-09**
 
-I opine, in the course of time, the true nature of spermaceti became known,
+I opine, in the course of time, the true nature of spermaceti became known, its
