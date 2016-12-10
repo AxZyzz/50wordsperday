@@ -2,4 +2,4 @@
 
 **2016-12-10**
 
-upon the whale from which this
+upon the whale from which this spermaceti
