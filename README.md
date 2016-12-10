@@ -2,4 +2,4 @@
 
 **2016-12-10**
 
-upon the whale from which this spermaceti was really derived. BOOK I. (_Folio_),
+upon the whale from which this spermaceti was really derived. BOOK I. (_Folio_), CHAPTER
