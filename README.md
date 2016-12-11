@@ -2,4 +2,4 @@
 
 **2016-12-11**
 
-as “whale oil,” an inferior article
+as “whale oil,” an inferior article in
