@@ -2,4 +2,4 @@
 
 **2016-12-11**
 
-as “whale oil,” an inferior article in commerce. Among the fishermen, he is
+as “whale oil,” an inferior article in commerce. Among the fishermen, he is indiscriminately
