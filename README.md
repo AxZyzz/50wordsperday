@@ -2,4 +2,4 @@
 
 **2016-12-12**
 
-multitudinously baptised. What then is the whale, which I include in the second species of my Folios? It is the Great Mysticetus
+multitudinously baptised. What then is the whale, which I include in the second species of my Folios? It is the Great Mysticetus of
