@@ -2,4 +2,4 @@
 
 **2016-12-12**
 
-multitudinously baptised. What
+multitudinously baptised. What then
