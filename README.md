@@ -2,4 +2,4 @@
 
 **2016-12-12**
 
-multitudinously baptised. What then is the
+multitudinously baptised. What then is the whale,
