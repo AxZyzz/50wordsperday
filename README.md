@@ -2,4 +2,4 @@
 
 **2016-12-13**
 
-which for more than two centuries
+which for more than two centuries past
