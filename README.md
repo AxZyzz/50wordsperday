@@ -2,4 +2,4 @@
 
 **2016-12-13**
 
-which for more than two centuries past has been hunted by the Dutch and English in the Arctic seas; it is the
+which for more than two centuries past has been hunted by the Dutch and English in the Arctic seas; it is the whale
