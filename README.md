@@ -2,4 +2,4 @@
 
 **2016-12-14**
 
-designated by them Right Whale Cruising Grounds. Some pretend
+designated by them Right Whale Cruising Grounds. Some pretend to
