@@ -2,4 +2,4 @@
 
 **2016-12-15**
 
-a radical distinction. It is by endless subdivisions based upon the most inconclusive differences, that
+a radical distinction. It is by endless subdivisions based upon the most inconclusive differences, that some
