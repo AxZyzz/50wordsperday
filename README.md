@@ -2,4 +2,4 @@
 
 **2016-12-15**
 
-a radical distinction. It is by endless subdivisions
+a radical distinction. It is by endless subdivisions based
