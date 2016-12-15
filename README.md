@@ -2,4 +2,4 @@
 
 **2016-12-15**
 
-a radical distinction.
+a radical distinction. It
