@@ -2,4 +2,4 @@
 
 **2016-12-16**
 
-I reckon a monster which, by the various names of
+I reckon a monster which, by the various names of Fin-Back,
