@@ -2,4 +2,4 @@
 
 **2016-12-17**
 
-his baleen, the Fin-back resembles the right whale, but is of a less portly girth, and a lighter colour,
+his baleen, the Fin-back resembles the right whale, but is of a less portly girth, and a lighter colour, approaching
