@@ -2,4 +2,4 @@
 
 **2016-12-17**
 
-his baleen, the Fin-back resembles the right whale, but is
+his baleen, the Fin-back resembles the right whale, but is of
