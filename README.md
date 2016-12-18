@@ -2,4 +2,4 @@
 
 **2016-12-18**
 
-is often a conspicuous
+is often a conspicuous object.
