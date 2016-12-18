@@ -2,4 +2,4 @@
 
 **2016-12-18**
 
-is often a conspicuous object. This fin is some three or four feet long, growing vertically from
+is often a conspicuous object. This fin is some three or four feet long, growing vertically from the
