@@ -2,4 +2,4 @@
 
 **2016-12-19**
 
-at times, be seen plainly projecting from
+at times, be seen plainly projecting from the
