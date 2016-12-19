@@ -2,4 +2,4 @@
 
 **2016-12-19**
 
-at times, be seen plainly projecting from the surface. When the sea is moderately calm, and slightly
+at times, be seen plainly projecting from the surface. When the sea is moderately calm, and slightly marked
