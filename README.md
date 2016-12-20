@@ -2,4 +2,4 @@
 
 **2016-12-20**
 
-its style and wavy hour-lines graved on it. On that Ahaz-dial the shadow often goes
+its style and wavy hour-lines graved on it. On that Ahaz-dial the shadow often goes back.
