@@ -2,4 +2,4 @@
 
 **2016-12-20**
 
-its style and wavy hour-lines graved on it.
+its style and wavy hour-lines graved on it. On
