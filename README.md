@@ -2,4 +2,4 @@
 
 **2016-12-21**
 
-single lofty jet rising like a
+single lofty jet rising like a tall
