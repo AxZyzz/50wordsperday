@@ -2,4 +2,4 @@
 
 **2016-12-21**
 
-single lofty jet rising like a tall misanthropic spear upon a barren plain; gifted with
+single lofty jet rising like a tall misanthropic spear upon a barren plain; gifted with such
