@@ -2,4 +2,4 @@
 
 **2016-12-22**
 
-From having the baleen in his mouth, the Fin-Back is sometimes
+From having the baleen in his mouth, the Fin-Back is sometimes included
