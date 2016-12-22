@@ -2,4 +2,4 @@
 
 **2016-12-22**
 
-From having the baleen in
+From having the baleen in his
