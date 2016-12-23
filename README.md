@@ -2,4 +2,4 @@
 
 **2016-12-23**
 
-and beaked whales; pike-headed whales; bunched whales;
+and beaked whales; pike-headed whales; bunched whales; under-jawed
