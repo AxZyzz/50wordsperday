@@ -2,4 +2,4 @@
 
 **2016-12-23**
 
-and beaked
+and beaked whales;
