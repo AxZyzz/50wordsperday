@@ -2,4 +2,4 @@
 
 **2016-12-23**
 
-and beaked whales; pike-headed whales; bunched whales; under-jawed whales and rostrated whales, are the fishermen’s names for a few sorts. In connection with
+and beaked whales; pike-headed whales; bunched whales; under-jawed whales and rostrated whales, are the fishermen’s names for a few sorts. In connection with this
