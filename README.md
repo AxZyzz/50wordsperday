@@ -2,4 +2,4 @@
 
 **2016-12-25**
 
-detached bodily distinctions, which the whale, in his
+detached bodily distinctions, which the whale, in his kinds,
