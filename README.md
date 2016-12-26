@@ -2,4 +2,4 @@
 
 **2016-12-26**
 
-the sperm whale and
+the sperm whale and the
