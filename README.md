@@ -2,4 +2,4 @@
 
 **2016-12-26**
 
-the sperm whale and the humpbacked whale, each
+the sperm whale and the humpbacked whale, each has
