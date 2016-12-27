@@ -2,4 +2,4 @@
 
 **2016-12-27**
 
-sorts of whales,
+sorts of whales, they
