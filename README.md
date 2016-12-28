@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2016-12-27**
+**2016-12-28**
 
-sorts of whales, they form such irregular combinations; or, in the case of any one of them detached, such an irregular isolation; as utterly to defy all general methodization formed upon such a basis. On this rock every one of the whale-naturalists has split. But it may possibly be conceived
+that,
