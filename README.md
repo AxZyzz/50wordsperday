@@ -2,4 +2,4 @@
 
 **2016-12-28**
 
-that, in the internal parts of
+that, in the internal parts of the
