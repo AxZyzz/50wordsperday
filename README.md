@@ -2,4 +2,4 @@
 
 **2016-12-28**
 
-that, in the internal parts of the whale, in his anatomy—there, at least, we shall be able to hit the
+that, in the internal parts of the whale, in his anatomy—there, at least, we shall be able to hit the right
