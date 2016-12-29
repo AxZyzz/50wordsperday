@@ -2,4 +2,4 @@
 
 **2016-12-29**
 
-correctly to classify
+correctly to classify the
