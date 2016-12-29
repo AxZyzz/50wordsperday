@@ -2,4 +2,4 @@
 
 **2016-12-29**
 
-correctly to classify the Greenland whale. And if you descend into the bowels
+correctly to classify the Greenland whale. And if you descend into the bowels of
