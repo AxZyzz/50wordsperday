@@ -2,4 +2,4 @@
 
 **2016-12-30**
 
-in their
+in their entire
