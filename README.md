@@ -2,4 +2,4 @@
 
 **2016-12-30**
 
-in their entire liberal volume, and boldly sort them that way. And this is the Bibliographical system here adopted; and it is
+in their entire liberal volume, and boldly sort them that way. And this is the Bibliographical system here adopted; and it is the
