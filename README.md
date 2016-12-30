@@ -2,4 +2,4 @@
 
 **2016-12-30**
 
-in their entire liberal volume, and
+in their entire liberal volume, and boldly
