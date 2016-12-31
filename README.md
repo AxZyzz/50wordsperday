@@ -2,4 +2,4 @@
 
 **2016-12-31**
 
-American coast. He has been frequently captured there, and towed into harbor. He
+American coast. He has been frequently captured there, and towed into harbor. He has
