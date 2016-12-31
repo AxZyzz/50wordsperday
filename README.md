@@ -2,4 +2,4 @@
 
 **2016-12-31**
 
-American coast. He has been frequently
+American coast. He has been frequently captured
