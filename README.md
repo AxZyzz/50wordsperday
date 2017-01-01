@@ -2,4 +2,4 @@
 
 **2017-01-01**
 
-has a hump though a smaller one. His oil is not
+has a hump though a smaller one. His oil is not very
