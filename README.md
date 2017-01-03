@@ -2,4 +2,4 @@
 
 **2017-01-03**
 
-I know little more of him, nor does anybody else. BOOK I. (_Folio_), CHAPTER VI. (_Sulphur Bottom_).—Another retiring gentleman, with
+I know little more of him, nor does anybody else. BOOK I. (_Folio_), CHAPTER VI. (_Sulphur Bottom_).—Another retiring gentleman, with a
