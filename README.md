@@ -2,4 +2,4 @@
 
 **2017-01-03**
 
-I know little more of him, nor does anybody
+I know little more of him, nor does anybody else.
