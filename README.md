@@ -2,4 +2,4 @@
 
 **2017-01-04**
 
-the remoter southern seas, and then always at too great a distance to study his
+the remoter southern seas, and then always at too great a distance to study his countenance.
