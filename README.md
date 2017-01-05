@@ -2,4 +2,4 @@
 
 **2017-01-05**
 
-Nantucketer.
+Nantucketer. Thus
