@@ -2,4 +2,4 @@
 
 **2017-01-05**
 
-Nantucketer. Thus ends BOOK I.
+Nantucketer. Thus ends BOOK I. (_Folio_),
