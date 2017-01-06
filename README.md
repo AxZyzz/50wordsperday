@@ -2,4 +2,4 @@
 
 **2017-01-06**
 
-is very plain. Because, while the whales of this order, though smaller than those of
+is very plain. Because, while the whales of this order, though smaller than those of the
