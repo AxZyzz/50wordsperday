@@ -2,4 +2,4 @@
 
 **2017-01-06**
 
-is very plain.
+is very plain. Because,
