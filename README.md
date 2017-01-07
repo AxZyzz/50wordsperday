@@ -2,4 +2,4 @@
 
 **2017-01-07**
 
-BOOK II. (_Octavo_), CHAPTER I. (_Grampus_).—Though this fish, whose loud sonorous
+BOOK II. (_Octavo_), CHAPTER I. (_Grampus_).—Though this fish, whose loud sonorous breathing,
