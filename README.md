@@ -2,4 +2,4 @@
 
 **2017-01-07**
 
-BOOK II. (_Octavo_),
+BOOK II. (_Octavo_), CHAPTER
