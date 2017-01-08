@@ -2,4 +2,4 @@
 
 **2017-01-08**
 
-have recognised him for one.
+have recognised him for one. He
