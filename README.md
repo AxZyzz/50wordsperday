@@ -2,4 +2,4 @@
 
 **2017-01-08**
 
-have recognised him for one. He is of moderate octavo size, varying from
+have recognised him for one. He is of moderate octavo size, varying from fifteen
