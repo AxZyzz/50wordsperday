@@ -2,4 +2,4 @@
 
 **2017-01-09**
 
-his approach is regarded as premonitory of the advance of the great sperm whale. BOOK II. (_Octavo_), CHAPTER II. (_Black
+his approach is regarded as premonitory of the advance of the great sperm whale. BOOK II. (_Octavo_), CHAPTER II. (_Black Fish_).—I
