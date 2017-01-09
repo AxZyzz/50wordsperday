@@ -2,4 +2,4 @@
 
 **2017-01-09**
 
-his approach is regarded
+his approach is regarded as
