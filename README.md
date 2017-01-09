@@ -2,4 +2,4 @@
 
 **2017-01-09**
 
-his approach is regarded as premonitory of the advance of the great sperm whale. BOOK
+his approach is regarded as premonitory of the advance of the great sperm whale. BOOK II.
