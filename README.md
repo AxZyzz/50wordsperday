@@ -2,4 +2,4 @@
 
 **2017-01-10**
 
-suggest another. I do so now, touching the Black Fish, so-called, because
+suggest another. I do so now, touching the Black Fish, so-called, because blackness
