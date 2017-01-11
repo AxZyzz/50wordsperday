@@ -2,4 +2,4 @@
 
 **2017-01-11**
 
-an everlasting Mephistophelean grin on his face. This whale averages some sixteen or
+an everlasting Mephistophelean grin on his face. This whale averages some sixteen or eighteen
