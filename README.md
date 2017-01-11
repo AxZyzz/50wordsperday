@@ -2,4 +2,4 @@
 
 **2017-01-11**
 
-an everlasting Mephistophelean
+an everlasting Mephistophelean grin
