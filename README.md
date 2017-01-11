@@ -2,4 +2,4 @@
 
 **2017-01-11**
 
-an everlasting Mephistophelean grin on his face. This whale
+an everlasting Mephistophelean grin on his face. This whale averages
