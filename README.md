@@ -2,4 +2,4 @@
 
 **2017-01-12**
 
-sperm whale hunters sometimes capture
+sperm whale hunters sometimes capture the
