@@ -2,4 +2,4 @@
 
 **2017-01-12**
 
-sperm whale hunters sometimes capture the Hyena whale, to keep up the supply of cheap oil for
+sperm whale hunters sometimes capture the Hyena whale, to keep up the supply of cheap oil for domestic
