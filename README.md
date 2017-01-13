@@ -2,4 +2,4 @@
 
 **2017-01-13**
 
-yield you upwards of thirty gallons of oil. BOOK II. (_Octavo_), CHAPTER III. (_Narwhale_), that is, _Nostril whale_.—Another instance of a curiously named whale, so named I suppose from his peculiar horn being originally
+yield you upwards of thirty gallons of oil. BOOK II. (_Octavo_), CHAPTER III. (_Narwhale_), that is, _Nostril whale_.—Another instance of a curiously named whale, so named I suppose from his peculiar horn being originally mistaken
