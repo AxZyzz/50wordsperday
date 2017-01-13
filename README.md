@@ -2,4 +2,4 @@
 
 **2017-01-13**
 
-yield you upwards of thirty gallons
+yield you upwards of thirty gallons of
