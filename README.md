@@ -2,4 +2,4 @@
 
 **2017-01-13**
 
-yield you upwards of thirty gallons of oil. BOOK II. (_Octavo_), CHAPTER III.
+yield you upwards of thirty gallons of oil. BOOK II. (_Octavo_), CHAPTER III. (_Narwhale_),
