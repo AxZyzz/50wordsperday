@@ -2,4 +2,4 @@
 
 **2017-01-14**
 
-averages five feet,
+averages five feet, though
