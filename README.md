@@ -2,4 +2,4 @@
 
 **2017-01-14**
 
-averages five feet, though some exceed ten, and even attain to fifteen feet. Strictly speaking, this horn is but
+averages five feet, though some exceed ten, and even attain to fifteen feet. Strictly speaking, this horn is but a
