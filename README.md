@@ -2,4 +2,4 @@
 
 **2017-01-15**
 
-giving its owner
+giving its owner something
