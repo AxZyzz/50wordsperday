@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-01-14**
+**2017-01-15**
 
-averages five feet, though some exceed ten, and even attain to fifteen feet. Strictly speaking, this horn is but a lengthened tusk, growing out from the jaw in a line a little depressed from the horizontal. But it is only found on the sinister side, which has an ill effect,
+giving
