@@ -2,4 +2,4 @@
 
 **2017-01-15**
 
-giving its owner something analogous to the aspect of
+giving its owner something analogous to the aspect of a
