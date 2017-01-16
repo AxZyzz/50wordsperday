@@ -2,4 +2,4 @@
 
 **2017-01-16**
 
-Narwhale employs
+Narwhale employs it
