@@ -2,4 +2,4 @@
 
 **2017-01-16**
 
-Narwhale employs it for a rake in turning over
+Narwhale employs it for a rake in turning over the
