@@ -2,4 +2,4 @@
 
 **2017-01-17**
 
-But you cannot prove either of these surmises
+But you cannot prove either of these surmises to
