@@ -2,4 +2,4 @@
 
 **2017-01-18**
 
-Tusked whale,
+Tusked whale, the
