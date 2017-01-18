@@ -2,4 +2,4 @@
 
 **2017-01-18**
 
-Tusked whale, the Horned whale, and the Unicorn whale. He is certainly a curious example of the Unicornism to be found in
+Tusked whale, the Horned whale, and the Unicorn whale. He is certainly a curious example of the Unicornism to be found in almost
