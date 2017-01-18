@@ -2,4 +2,4 @@
 
 **2017-01-18**
 
-Tusked whale, the Horned whale, and
+Tusked whale, the Horned whale, and the
