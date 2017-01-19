@@ -2,4 +2,4 @@
 
 **2017-01-19**
 
-against poison, and
+against poison, and as
