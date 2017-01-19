@@ -2,4 +2,4 @@
 
 **2017-01-19**
 
-against poison, and as such, preparations of
+against poison, and as such, preparations of it
