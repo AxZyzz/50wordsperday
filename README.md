@@ -2,4 +2,4 @@
 
 **2017-01-20**
 
-me that Sir Martin Frobisher on his return
+me that Sir Martin Frobisher on his return from
