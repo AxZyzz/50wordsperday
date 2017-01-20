@@ -2,4 +2,4 @@
 
 **2017-01-20**
 
-me that Sir Martin Frobisher on his return from that voyage, when Queen Bess did gallantly wave her jewelled hand to
+me that Sir Martin Frobisher on his return from that voyage, when Queen Bess did gallantly wave her jewelled hand to him
