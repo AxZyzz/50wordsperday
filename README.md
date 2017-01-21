@@ -2,4 +2,4 @@
 
 **2017-01-21**
 
-presented to her highness a prodigious long horn of the Narwhale, which for a long period after
+presented to her highness a prodigious long horn of the Narwhale, which for a long period after hung
