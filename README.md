@@ -2,4 +2,4 @@
 
 **2017-01-21**
 
-presented to
+presented to her
