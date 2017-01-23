@@ -2,4 +2,4 @@
 
 **2017-01-23**
 
-seas. BOOK II. (_Octavo_),
+seas. BOOK II. (_Octavo_), CHAPTER
