@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-01-22**
+**2017-01-23**
 
-unicorn nature. The Narwhale has a very picturesque, leopard-like look, being of a milk-white ground colour, dotted with round and oblong spots of black. His oil is very superior, clear and fine; but there is little of it, and he is seldom hunted. He is mostly found in the circumpolar
+seas.
