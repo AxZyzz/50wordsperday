@@ -2,4 +2,4 @@
 
 **2017-01-24**
 
-sort of Feegee fish. He sometimes takes the great Folio whales by the lip, and
+sort of Feegee fish. He sometimes takes the great Folio whales by the lip, and hangs
