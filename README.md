@@ -2,4 +2,4 @@
 
 **2017-01-25**
 
-upon this whale, on the ground of its indistinctness. For we
+upon this whale, on the ground of its indistinctness. For we are
