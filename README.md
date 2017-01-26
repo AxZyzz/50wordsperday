@@ -2,4 +2,4 @@
 
 **2017-01-26**
 
-back, and as he swims,
+back, and as he swims, he
