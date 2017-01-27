@@ -2,4 +2,4 @@
 
 **2017-01-27**
 
-BOOK III. (_Duodecimo_). DUODECIMOES.—These include the smaller
+BOOK III. (_Duodecimo_). DUODECIMOES.—These include the smaller whales.
