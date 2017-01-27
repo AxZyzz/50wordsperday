@@ -2,4 +2,4 @@
 
 **2017-01-27**
 
-BOOK III.
+BOOK III. (_Duodecimo_).
