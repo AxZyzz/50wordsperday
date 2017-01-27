@@ -2,4 +2,4 @@
 
 **2017-01-27**
 
-BOOK III. (_Duodecimo_).
+BOOK III. (_Duodecimo_). DUODECIMOES.—These
