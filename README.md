@@ -2,4 +2,4 @@
 
 **2017-01-28**
 
-word, which, in the popular sense, always conveys
+word, which, in the popular sense, always conveys an
