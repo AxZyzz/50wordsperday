@@ -2,4 +2,4 @@
 
 **2017-01-30**
 
-themselves to heaven like caps in a
+themselves to heaven like caps in a Fourth-of-July
