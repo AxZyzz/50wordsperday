@@ -2,4 +2,4 @@
 
 **2017-01-30**
 
-themselves to
+themselves to heaven
