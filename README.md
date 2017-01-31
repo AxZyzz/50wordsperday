@@ -2,4 +2,4 @@
 
 **2017-01-31**
 
-yourself can withstand three cheers
+yourself can withstand three cheers at
