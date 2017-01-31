@@ -2,4 +2,4 @@
 
 **2017-01-31**
 
-yourself can
+yourself can withstand
