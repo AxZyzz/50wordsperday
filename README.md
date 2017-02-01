@@ -2,4 +2,4 @@
 
 **2017-02-01**
 
-It is in request among jewellers
+It is in request among jewellers and
