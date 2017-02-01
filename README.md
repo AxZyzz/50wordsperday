@@ -2,4 +2,4 @@
 
 **2017-02-01**
 
-It is in request among jewellers and watchmakers. Sailors put it on their hones. Porpoise meat
+It is in request among jewellers and watchmakers. Sailors put it on their hones. Porpoise meat is
