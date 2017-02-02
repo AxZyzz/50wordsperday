@@ -2,4 +2,4 @@
 
 **2017-02-02**
 
-have a chance, watch him; and you will then see the great Sperm whale
+have a chance, watch him; and you will then see the great Sperm whale himself
