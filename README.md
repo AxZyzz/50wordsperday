@@ -2,4 +2,4 @@
 
 **2017-02-02**
 
-have a chance, watch him; and
+have a chance, watch him; and you
