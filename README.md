@@ -2,4 +2,4 @@
 
 **2017-02-03**
 
-make. Provoke him, and he will buckle to a shark. I have
+make. Provoke him, and he will buckle to a shark. I have lowered
