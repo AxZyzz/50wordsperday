@@ -2,4 +2,4 @@
 
 **2017-02-03**
 
-make. Provoke him, and
+make. Provoke him, and he
