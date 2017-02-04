@@ -2,4 +2,4 @@
 
 **2017-02-04**
 
-by which he has hitherto been designated, is that of the
+by which he has hitherto been designated, is that of the fishers—Right-Whale
