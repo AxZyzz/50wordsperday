@@ -2,4 +2,4 @@
 
 **2017-02-04**
 
-by which he has
+by which he has hitherto
