@@ -2,4 +2,4 @@
 
 **2017-02-04**
 
-by which he has hitherto been designated, is that
+by which he has hitherto been designated, is that of
