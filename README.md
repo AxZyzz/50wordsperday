@@ -2,4 +2,4 @@
 
 **2017-02-05**
 
-quite a neat and gentleman-like figure. He has no fins on his back (most
+quite a neat and gentleman-like figure. He has no fins on his back (most other
