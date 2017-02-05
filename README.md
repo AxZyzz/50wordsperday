@@ -2,4 +2,4 @@
 
 **2017-02-05**
 
-quite a neat and gentleman-like
+quite a neat and gentleman-like figure.
