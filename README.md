@@ -2,4 +2,4 @@
 
 **2017-02-06**
 
-a boundary line,
+a boundary line, distinct
