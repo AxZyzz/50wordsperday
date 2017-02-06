@@ -2,4 +2,4 @@
 
 **2017-02-06**
 
-a boundary line, distinct as the mark in a ship’s
+a boundary line, distinct as the mark in a ship’s hull,
