@@ -2,4 +2,4 @@
 
 **2017-02-07**
 
-if he had just escaped
+if he had just escaped from
