@@ -2,4 +2,4 @@
 
 **2017-02-07**
 
-if he had just escaped from a felonious visit to a meal-bag. A most mean
+if he had just escaped from a felonious visit to a meal-bag. A most mean and
