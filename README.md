@@ -2,4 +2,4 @@
 
 **2017-02-07**
 
-if he had
+if he had just
