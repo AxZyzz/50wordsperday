@@ -2,4 +2,4 @@
 
 **2017-02-07**
 
-if he had just escaped from a felonious visit to a meal-bag. A most mean and mealy
+if he had just escaped from a felonious visit to a meal-bag. A most mean and mealy aspect!
