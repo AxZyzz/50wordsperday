@@ -2,4 +2,4 @@
 
 **2017-02-08**
 
-the whales. Above, you have all the Leviathans of note. But there are a rabble of uncertain,
+the whales. Above, you have all the Leviathans of note. But there are a rabble of uncertain, fugitive,
