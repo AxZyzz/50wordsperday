@@ -2,4 +2,4 @@
 
 **2017-02-08**
 
-the whales. Above, you have
+the whales. Above, you have all
