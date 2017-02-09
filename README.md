@@ -2,4 +2,4 @@
 
 **2017-02-09**
 
-investigators, who may complete
+investigators, who may complete what
