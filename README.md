@@ -2,4 +2,4 @@
 
 **2017-02-09**
 
-investigators, who may complete what I have here but
+investigators, who may complete what I have here but begun.
