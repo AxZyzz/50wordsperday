@@ -2,4 +2,4 @@
 
 **2017-02-10**
 
-the Leading Whale; the Cannon Whale; the Scragg
+the Leading Whale; the Cannon Whale; the Scragg Whale;
