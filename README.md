@@ -2,4 +2,4 @@
 
 **2017-02-10**
 
-the Leading Whale; the Cannon Whale; the Scragg Whale; the Coppered Whale; the Elephant Whale;
+the Leading Whale; the Cannon Whale; the Scragg Whale; the Coppered Whale; the Elephant Whale; the
