@@ -2,4 +2,4 @@
 
 **2017-02-10**
 
-the Leading Whale; the Cannon
+the Leading Whale; the Cannon Whale;
