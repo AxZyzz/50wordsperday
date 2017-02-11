@@ -2,4 +2,4 @@
 
 **2017-02-11**
 
-omit them as altogether
+omit them as altogether obsolete;
