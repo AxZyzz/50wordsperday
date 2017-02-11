@@ -2,4 +2,4 @@
 
 **2017-02-11**
 
-omit them as altogether obsolete; and can hardly help suspecting
+omit them as altogether obsolete; and can hardly help suspecting them
