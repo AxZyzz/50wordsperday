@@ -2,4 +2,4 @@
 
 **2017-02-11**
 
-omit them as altogether obsolete; and can hardly help suspecting them for mere sounds, full of Leviathanism, but signifying nothing. Finally: It was stated at the outset, that this system would not be
+omit them as altogether obsolete; and can hardly help suspecting them for mere sounds, full of Leviathanism, but signifying nothing. Finally: It was stated at the outset, that this system would not be here,
