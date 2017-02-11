@@ -2,4 +2,4 @@
 
 **2017-02-11**
 
-omit them as
+omit them as altogether
