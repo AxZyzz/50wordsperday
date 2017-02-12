@@ -2,4 +2,4 @@
 
 **2017-02-12**
 
-I now leave my cetological System standing thus unfinished, even as the great Cathedral of Cologne was
+I now leave my cetological System standing thus unfinished, even as the great Cathedral of Cologne was left,
