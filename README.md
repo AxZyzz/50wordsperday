@@ -2,4 +2,4 @@
 
 **2017-02-13**
 
-God keep me from ever completing anything. This
+God keep me from ever completing anything. This whole
