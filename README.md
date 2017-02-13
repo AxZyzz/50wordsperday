@@ -2,4 +2,4 @@
 
 **2017-02-13**
 
-God keep me
+God keep me from
