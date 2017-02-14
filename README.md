@@ -2,4 +2,4 @@
 
 **2017-02-14**
 
-peculiarity on ship-board,
+peculiarity on ship-board, arising
