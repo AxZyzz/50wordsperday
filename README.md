@@ -2,4 +2,4 @@
 
 **2017-02-14**
 
-peculiarity on ship-board, arising from the existence of the harpooneer class of officers,
+peculiarity on ship-board, arising from the existence of the harpooneer class of officers, a
