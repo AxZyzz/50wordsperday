@@ -2,4 +2,4 @@
 
 **2017-02-15**
 
-the command of a whale ship was
+the command of a whale ship was not
