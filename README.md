@@ -2,4 +2,4 @@
 
 **2017-02-15**
 
-the command of a whale ship was not wholly lodged in the person now called the captain, but was divided between him and an
+the command of a whale ship was not wholly lodged in the person now called the captain, but was divided between him and an officer
