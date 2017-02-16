@@ -2,4 +2,4 @@
 
 **2017-02-16**
 
-restricted to the navigation and general management of the vessel;
+restricted to the navigation and general management of the vessel; while
