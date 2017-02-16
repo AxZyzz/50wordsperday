@@ -2,4 +2,4 @@
 
 **2017-02-16**
 
-restricted to the
+restricted to the navigation
