@@ -2,4 +2,4 @@
 
 **2017-02-16**
 
-restricted to the navigation and general management of the vessel; while over the whale-hunting department and all
+restricted to the navigation and general management of the vessel; while over the whale-hunting department and all its
