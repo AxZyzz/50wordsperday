@@ -2,4 +2,4 @@
 
 **2017-02-17**
 
-abridged. At present he ranks
+abridged. At present he ranks simply
