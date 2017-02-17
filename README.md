@@ -2,4 +2,4 @@
 
 **2017-02-17**
 
-abridged. At
+abridged. At present
