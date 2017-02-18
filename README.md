@@ -2,4 +2,4 @@
 
 **2017-02-18**
 
-officer in the boat, but under certain circumstances (night watches on a whaling ground) the command of
+officer in the boat, but under certain circumstances (night watches on a whaling ground) the command of the
