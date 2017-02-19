@@ -2,4 +2,4 @@
 
 **2017-02-19**
 
-as their professional superior; though always, by
+as their professional superior; though always, by them,
