@@ -2,4 +2,4 @@
 
 **2017-02-20**
 
-in most of the American whalers the harpooneers are lodged in the after part of the ship.
+in most of the American whalers the harpooneers are lodged in the after part of the ship. That
