@@ -2,4 +2,4 @@
 
 **2017-02-20**
 
-in most of
+in most of the
