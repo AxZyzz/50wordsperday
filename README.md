@@ -2,4 +2,4 @@
 
 **2017-02-21**
 
-longest of all voyages now or ever made by man), the peculiar perils of it, and the
+longest of all voyages now or ever made by man), the peculiar perils of it, and the community
