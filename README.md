@@ -2,4 +2,4 @@
 
 **2017-02-21**
 
-longest of
+longest of all
