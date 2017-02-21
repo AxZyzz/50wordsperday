@@ -2,4 +2,4 @@
 
 **2017-02-21**
 
-longest of all voyages now or ever
+longest of all voyages now or ever made
