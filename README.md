@@ -2,4 +2,4 @@
 
 **2017-02-22**
 
-hard work; though
+hard work; though all
