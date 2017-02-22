@@ -2,4 +2,4 @@
 
 **2017-02-22**
 
-hard work; though all these things do in some cases
+hard work; though all these things do in some cases tend
