@@ -2,4 +2,4 @@
 
 **2017-02-23**
 
-quarter-deck are
+quarter-deck are seldom
