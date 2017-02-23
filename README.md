@@ -2,4 +2,4 @@
 
 **2017-02-23**
 
-quarter-deck are seldom materially relaxed, and in no instance done away. Indeed, many are the
+quarter-deck are seldom materially relaxed, and in no instance done away. Indeed, many are the Nantucket
