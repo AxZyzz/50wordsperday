@@ -2,4 +2,4 @@
 
 **2017-02-23**
 
-quarter-deck are seldom materially
+quarter-deck are seldom materially relaxed,
