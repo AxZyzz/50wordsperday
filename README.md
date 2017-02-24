@@ -2,4 +2,4 @@
 
 **2017-02-24**
 
-purple, and not the shabbiest of pilot-cloth. And though of all men the moody captain of the Pequod was the least given to that sort of shallowest assumption; and though
+purple, and not the shabbiest of pilot-cloth. And though of all men the moody captain of the Pequod was the least given to that sort of shallowest assumption; and though the
