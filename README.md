@@ -2,4 +2,4 @@
 
 **2017-02-24**
 
-purple,
+purple, and
