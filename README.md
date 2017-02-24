@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-02-23**
+**2017-02-24**
 
-quarter-deck are seldom materially relaxed, and in no instance done away. Indeed, many are the Nantucket ships in which you will see the skipper parading his quarter-deck with an elated grandeur not surpassed in any military navy; nay, extorting almost as much outward homage as if he wore the imperial
+purple,
