@@ -2,4 +2,4 @@
 
 **2017-02-24**
 
-purple, and not the shabbiest of pilot-cloth. And though of all men the moody captain of the Pequod
+purple, and not the shabbiest of pilot-cloth. And though of all men the moody captain of the Pequod was
