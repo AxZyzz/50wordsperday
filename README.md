@@ -2,4 +2,4 @@
 
 **2017-02-25**
 
-his feet ere stepping upon the quarter-deck; and though there were times when, owing to peculiar circumstances connected with events hereafter
+his feet ere stepping upon the quarter-deck; and though there were times when, owing to peculiar circumstances connected with events hereafter to
