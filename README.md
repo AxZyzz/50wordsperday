@@ -2,4 +2,4 @@
 
 **2017-02-25**
 
-his feet ere stepping upon the quarter-deck; and though there were
+his feet ere stepping upon the quarter-deck; and though there were times
