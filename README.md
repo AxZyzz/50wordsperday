@@ -2,4 +2,4 @@
 
 **2017-02-26**
 
-forms and usages of the sea. Nor, perhaps, will it fail to be eventually perceived, that behind those forms and usages, as it were, he sometimes masked himself; incidentally making
+forms and usages of the sea. Nor, perhaps, will it fail to be eventually perceived, that behind those forms and usages, as it were, he sometimes masked himself; incidentally making use
