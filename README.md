@@ -2,4 +2,4 @@
 
 **2017-02-26**
 
-forms and usages
+forms and usages of
