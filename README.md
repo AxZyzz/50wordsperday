@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-02-25**
+**2017-02-26**
 
-his feet ere stepping upon the quarter-deck; and though there were times when, owing to peculiar circumstances connected with events hereafter to be detailed, he addressed them in unusual terms, whether of condescension or _in terrorem_, or otherwise; yet even Captain Ahab was by no means unobservant of the paramount
+forms
