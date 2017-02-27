@@ -2,4 +2,4 @@
 
 **2017-02-27**
 
-his brain, which
+his brain, which had
