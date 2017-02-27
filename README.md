@@ -2,4 +2,4 @@
 
 **2017-02-27**
 
-his brain, which had otherwise in a good
+his brain, which had otherwise in a good degree
