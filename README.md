@@ -2,4 +2,4 @@
 
 **2017-02-27**
 
-his brain, which had otherwise in a good degree remained unmanifested; through
+his brain, which had otherwise in a good degree remained unmanifested; through those
