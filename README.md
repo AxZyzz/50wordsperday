@@ -2,4 +2,4 @@
 
 **2017-02-28**
 
-external arts and
+external arts and entrenchments,
