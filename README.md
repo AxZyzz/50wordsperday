@@ -2,4 +2,4 @@
 
 **2017-02-28**
 
-external arts and entrenchments, always, in themselves, more or less
+external arts and entrenchments, always, in themselves, more or less paltry
