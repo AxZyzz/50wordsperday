@@ -2,4 +2,4 @@
 
 **2017-02-28**
 
-external arts and entrenchments, always, in themselves, more or less paltry and base. This it is, that for ever keeps God’s true
+external arts and entrenchments, always, in themselves, more or less paltry and base. This it is, that for ever keeps God’s true princes
