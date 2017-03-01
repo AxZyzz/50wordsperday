@@ -2,4 +2,4 @@
 
 **2017-03-01**
 
-inferiority to the
+inferiority to the choice
