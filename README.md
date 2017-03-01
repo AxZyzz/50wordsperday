@@ -2,4 +2,4 @@
 
 **2017-03-01**
 
-inferiority to the choice hidden handful of the Divine Inert, than through their undoubted superiority over the dead level of the mass.
+inferiority to the choice hidden handful of the Divine Inert, than through their undoubted superiority over the dead level of the mass. Such
