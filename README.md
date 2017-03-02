@@ -2,4 +2,4 @@
 
 **2017-03-02**
 
-when, as in the case of Nicholas the Czar, the ringed
+when, as in the case of Nicholas the Czar, the ringed crown
