@@ -2,4 +2,4 @@
 
 **2017-03-02**
 
-when, as in the
+when, as in the case
