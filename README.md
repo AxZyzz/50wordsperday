@@ -2,4 +2,4 @@
 
 **2017-03-03**
 
-incidentally
+incidentally so
