@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-03-02**
+**2017-03-03**
 
-when, as in the case of Nicholas the Czar, the ringed crown of geographical empire encircles an imperial brain; then, the plebeian herds crouch abased before the tremendous centralization. Nor, will the tragic dramatist who would depict mortal indomitableness in its fullest sweep and direct swing, ever forget a hint,
+incidentally
