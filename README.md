@@ -2,4 +2,4 @@
 
 **2017-03-03**
 
-incidentally so important in his art, as the one
+incidentally so important in his art, as the one now
