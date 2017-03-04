@@ -2,4 +2,4 @@
 
 **2017-03-04**
 
-like him; and,
+like him; and, therefore,
