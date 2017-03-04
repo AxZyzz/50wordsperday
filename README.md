@@ -2,4 +2,4 @@
 
 **2017-03-04**
 
-like him; and, therefore, all outward majestical
+like him; and, therefore, all outward majestical trappings
