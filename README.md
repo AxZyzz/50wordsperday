@@ -2,4 +2,4 @@
 
 **2017-03-05**
 
-Dough-Boy, the steward, thrusting his pale loaf-of-bread face from
+Dough-Boy, the steward, thrusting his pale loaf-of-bread face from the
