@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-03-05**
+**2017-03-06**
 
-Dough-Boy, the steward, thrusting his pale loaf-of-bread face from the cabin-scuttle, announces dinner to his lord and master; who, sitting in the lee quarter-boat, has just been taking an observation of the sun; and is now mutely reckoning the latitude on the smooth, medallion-shaped tablet, reserved for that daily purpose
+on
