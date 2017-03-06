@@ -2,4 +2,4 @@
 
 **2017-03-06**
 
-on the upper part of his ivory leg. From his complete
+on the upper part of his ivory leg. From his complete inattention
