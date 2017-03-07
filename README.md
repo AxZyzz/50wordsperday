@@ -2,4 +2,4 @@
 
 **2017-03-07**
 
-disappears into the cabin. When the last echo of his sultan’s step has died away, and Starbuck, the first Emir, has every reason to suppose that he is
+disappears into the cabin. When the last echo of his sultan’s step has died away, and Starbuck, the first Emir, has every reason to suppose that he is seated,
