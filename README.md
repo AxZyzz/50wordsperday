@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-03-06**
+**2017-03-07**
 
-on the upper part of his ivory leg. From his complete inattention to the tidings, you would think that moody Ahab had not heard his menial. But presently, catching hold of the mizen shrouds, he swings himself to the deck, and in an even, unexhilarated voice, saying, “Dinner, Mr. Starbuck,”
+disappears
