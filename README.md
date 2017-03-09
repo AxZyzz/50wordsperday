@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-03-08**
+**2017-03-09**
 
-says, with some touch of pleasantness, “Dinner, Mr. Stubb,” and descends the scuttle. The second Emir lounges about the rigging awhile, and then slightly shaking the main brace, to see whether it will be all right with that important rope, he likewise takes up the old burden, and with a
+rapid
