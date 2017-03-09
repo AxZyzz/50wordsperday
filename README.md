@@ -2,4 +2,4 @@
 
 **2017-03-09**
 
-rapid “Dinner, Mr. Flask,” follows after his predecessors.
+rapid “Dinner, Mr. Flask,” follows after his predecessors. But
