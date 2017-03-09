@@ -2,4 +2,4 @@
 
 **2017-03-09**
 
-rapid “Dinner, Mr. Flask,” follows after his predecessors. But the third Emir, now seeing himself all alone on
+rapid “Dinner, Mr. Flask,” follows after his predecessors. But the third Emir, now seeing himself all alone on the
