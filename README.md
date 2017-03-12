@@ -2,4 +2,4 @@
 
 **2017-03-12**
 
-artificialness of sea-usages, that while in
+artificialness of sea-usages, that while in the
