@@ -2,4 +2,4 @@
 
 **2017-03-12**
 
-artificialness of sea-usages, that while in the open air of the deck some officers will, upon
+artificialness of sea-usages, that while in the open air of the deck some officers will, upon provocation,
