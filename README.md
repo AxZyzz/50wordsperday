@@ -2,4 +2,4 @@
 
 **2017-03-13**
 
-their inoffensive, not to say
+their inoffensive, not to say deprecatory
