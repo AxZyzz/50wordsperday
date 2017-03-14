@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-03-13**
+**2017-03-14**
 
-their inoffensive, not to say deprecatory and humble air towards him, as he sits at the head of the table; this is marvellous, sometimes most comical. Wherefore this difference? A problem? Perhaps not. To have been Belshazzar, King of Babylon; and to have been Belshazzar, not haughtily but courteously, therein
+certainly
