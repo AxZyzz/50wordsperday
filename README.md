@@ -2,4 +2,4 @@
 
 **2017-03-14**
 
-certainly must have been some touch of mundane grandeur. But he who in the rightly regal and
+certainly must have been some touch of mundane grandeur. But he who in the rightly regal and intelligent
