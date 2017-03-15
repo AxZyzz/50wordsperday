@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-03-14**
+**2017-03-15**
 
-certainly must have been some touch of mundane grandeur. But he who in the rightly regal and intelligent spirit presides over his own private dinner-table of invited guests, that man’s unchallenged power and dominion of individual influence for the time; that man’s royalty of state transcends Belshazzar’s, for Belshazzar was
+not
