@@ -2,4 +2,4 @@
 
 **2017-03-15**
 
-not the greatest. Who has but once dined his friends, has tasted what
+not the greatest. Who has but once dined his friends, has tasted what it
