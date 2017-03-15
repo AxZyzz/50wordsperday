@@ -2,4 +2,4 @@
 
 **2017-03-15**
 
-not the greatest. Who has but once
+not the greatest. Who has but once dined
