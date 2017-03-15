@@ -2,4 +2,4 @@
 
 **2017-03-15**
 
-not the greatest. Who has but once dined his friends, has tasted what it is to be Cæsar. It is a witchery of social czarship which there
+not the greatest. Who has but once dined his friends, has tasted what it is to be Cæsar. It is a witchery of social czarship which there is
