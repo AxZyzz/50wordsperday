@@ -2,4 +2,4 @@
 
 **2017-03-16**
 
-cause of that peculiarity of sea-life just mentioned. Over his ivory-inlaid table,
+cause of that peculiarity of sea-life just mentioned. Over his ivory-inlaid table, Ahab
