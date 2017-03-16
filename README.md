@@ -2,4 +2,4 @@
 
 **2017-03-16**
 
-cause of that peculiarity
+cause of that peculiarity of
