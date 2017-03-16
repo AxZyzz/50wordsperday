@@ -2,4 +2,4 @@
 
 **2017-03-16**
 
-cause of that peculiarity of sea-life just mentioned. Over his ivory-inlaid table, Ahab presided like a mute, maned sea-lion on the white coral beach, surrounded by his
+cause of that peculiarity of sea-life just mentioned. Over his ivory-inlaid table, Ahab presided like a mute, maned sea-lion on the white coral beach, surrounded by his warlike
