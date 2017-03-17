@@ -2,4 +2,4 @@
 
 **2017-03-17**
 
-and yet, in Ahab, there seemed not
+and yet, in Ahab, there seemed not to
