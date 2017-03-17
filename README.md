@@ -2,4 +2,4 @@
 
 **2017-03-17**
 
-and yet, in Ahab, there seemed not to lurk the smallest
+and yet, in Ahab, there seemed not to lurk the smallest social
