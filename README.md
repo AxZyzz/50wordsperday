@@ -2,4 +2,4 @@
 
 **2017-03-17**
 
-and yet, in
+and yet, in Ahab,
