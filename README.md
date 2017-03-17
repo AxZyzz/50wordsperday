@@ -2,4 +2,4 @@
 
 **2017-03-17**
 
-and yet, in Ahab, there seemed not to lurk the smallest social arrogance. With one mind, their intent eyes all fastened
+and yet, in Ahab, there seemed not to lurk the smallest social arrogance. With one mind, their intent eyes all fastened upon
