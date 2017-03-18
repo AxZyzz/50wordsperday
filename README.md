@@ -2,4 +2,4 @@
 
 **2017-03-18**
 
-slightest observation, even upon so
+slightest observation, even upon so neutral
