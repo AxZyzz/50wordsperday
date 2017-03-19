@@ -2,4 +2,4 @@
 
 **2017-03-19**
 
-little started if, perchance, the knife grazed
+little started if, perchance, the knife grazed against
