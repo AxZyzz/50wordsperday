@@ -2,4 +2,4 @@
 
 **2017-03-20**
 
-and yet at table old Ahab
+and yet at table old Ahab forbade
