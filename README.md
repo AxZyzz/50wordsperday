@@ -2,4 +2,4 @@
 
 **2017-03-20**
 
-and yet at table old Ahab forbade not conversation; only he himself was dumb. What a relief
+and yet at table old Ahab forbade not conversation; only he himself was dumb. What a relief it
