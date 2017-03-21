@@ -2,4 +2,4 @@
 
 **2017-03-21**
 
-His were
+His were the
