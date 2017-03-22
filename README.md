@@ -2,4 +2,4 @@
 
 **2017-03-22**
 
-to hold his head up in this
+to hold his head up in this honest
