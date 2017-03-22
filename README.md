@@ -2,4 +2,4 @@
 
 **2017-03-22**
 
-to hold his head up in this honest world; nevertheless, strange to say, Ahab never forbade him.
+to hold his head up in this honest world; nevertheless, strange to say, Ahab never forbade him. And
