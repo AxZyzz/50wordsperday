@@ -2,4 +2,4 @@
 
 **2017-03-22**
 
-to hold his head
+to hold his head up
