@@ -2,4 +2,4 @@
 
 **2017-03-23**
 
-the ship denied it to him, on account of its clotting
+the ship denied it to him, on account of its clotting his
