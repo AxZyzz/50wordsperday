@@ -2,4 +2,4 @@
 
 **2017-03-24**
 
-man! Another thing. Flask was the last person down at the dinner,
+man! Another thing. Flask was the last person down at the dinner, and
