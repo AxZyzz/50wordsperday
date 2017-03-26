@@ -2,4 +2,4 @@
 
 **2017-03-26**
 
-Stubb to precede Flask to the deck. Therefore it
+Stubb to precede Flask to the deck. Therefore it was
