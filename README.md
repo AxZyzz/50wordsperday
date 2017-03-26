@@ -2,4 +2,4 @@
 
 **2017-03-26**
 
-Stubb to precede Flask to the deck. Therefore it was that Flask once admitted in private, that ever since he had
+Stubb to precede Flask to the deck. Therefore it was that Flask once admitted in private, that ever since he had arisen
