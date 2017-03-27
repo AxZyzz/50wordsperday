@@ -2,4 +2,4 @@
 
 **2017-03-27**
 
-did not so much relieve his hunger, as keep it immortal in him. Peace and satisfaction, thought Flask, have for
+did not so much relieve his hunger, as keep it immortal in him. Peace and satisfaction, thought Flask, have for ever
