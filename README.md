@@ -2,4 +2,4 @@
 
 **2017-03-27**
 
-did not so much relieve his hunger, as keep it immortal
+did not so much relieve his hunger, as keep it immortal in
