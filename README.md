@@ -2,4 +2,4 @@
 
 **2017-03-28**
 
-was before the mast. There’s the fruits of
+was before the mast. There’s the fruits of promotion
