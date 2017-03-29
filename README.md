@@ -2,4 +2,4 @@
 
 **2017-03-29**
 
-obtain ample vengeance,
+obtain ample vengeance, was
