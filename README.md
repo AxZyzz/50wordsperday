@@ -2,4 +2,4 @@
 
 **2017-03-29**
 
-obtain ample vengeance, was to go aft at
+obtain ample vengeance, was to go aft at dinner-time,
