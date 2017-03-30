@@ -2,4 +2,4 @@
 
 **2017-03-30**
 
-inverted order to their
+inverted order to their arrival,
