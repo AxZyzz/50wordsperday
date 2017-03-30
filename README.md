@@ -2,4 +2,4 @@
 
 **2017-03-30**
 
-inverted order to their arrival, the canvas cloth was cleared, or rather
+inverted order to their arrival, the canvas cloth was cleared, or rather was
