@@ -2,4 +2,4 @@
 
 **2017-03-31**
 
-cabin. In strange contrast
+cabin. In strange contrast to
