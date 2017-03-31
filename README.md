@@ -2,4 +2,4 @@
 
 **2017-03-31**
 
-cabin. In strange contrast to the hardly tolerable constraint and nameless invisible domineerings of the captain’s table, was the entire care-free license
+cabin. In strange contrast to the hardly tolerable constraint and nameless invisible domineerings of the captain’s table, was the entire care-free license and
