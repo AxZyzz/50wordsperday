@@ -2,4 +2,4 @@
 
 **2017-04-01**
 
-jaws, the harpooneers chewed their food with
+jaws, the harpooneers chewed their food with such
