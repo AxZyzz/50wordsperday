@@ -2,4 +2,4 @@
 
 **2017-04-01**
 
-jaws, the harpooneers chewed their food with such a relish that there was
+jaws, the harpooneers chewed their food with such a relish that there was a
