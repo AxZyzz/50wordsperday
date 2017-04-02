@@ -2,4 +2,4 @@
 
 **2017-04-02**
 
-repast, often the pale Dough-Boy was fain
+repast, often the pale Dough-Boy was fain to
