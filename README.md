@@ -2,4 +2,4 @@
 
 **2017-04-03**
 
-a fork at his back, harpoon-wise.
+a fork at his back, harpoon-wise. And
