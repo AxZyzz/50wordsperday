@@ -2,4 +2,4 @@
 
 **2017-04-03**
 
-a fork at his back, harpoon-wise. And once Daggoo, seized with a
+a fork at his back, harpoon-wise. And once Daggoo, seized with a sudden
