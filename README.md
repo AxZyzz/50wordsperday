@@ -2,4 +2,4 @@
 
 **2017-04-04**
 
-very nervous, shuddering sort of little fellow, this bread-faced steward; the progeny of a bankrupt baker
+very nervous, shuddering sort of little fellow, this bread-faced steward; the progeny of a bankrupt baker and
