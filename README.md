@@ -2,4 +2,4 @@
 
 **2017-04-04**
 
-very nervous, shuddering sort
+very nervous, shuddering sort of
