@@ -2,4 +2,4 @@
 
 **2017-04-05**
 
-the harpooneers furnished with all things they demanded, he
+the harpooneers furnished with all things they demanded, he would
