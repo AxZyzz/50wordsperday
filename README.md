@@ -2,4 +2,4 @@
 
 **2017-04-05**
 
-the harpooneers furnished
+the harpooneers furnished with
