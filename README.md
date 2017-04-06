@@ -2,4 +2,4 @@
 
 **2017-04-06**
 
-to the Indian’s:
+to the Indian’s: crosswise
