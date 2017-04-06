@@ -2,4 +2,4 @@
 
 **2017-04-06**
 
-to the Indian’s: crosswise to them, Daggoo seated on the floor, for a bench
+to the Indian’s: crosswise to them, Daggoo seated on the floor, for a bench would
