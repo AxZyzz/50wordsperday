@@ -2,4 +2,4 @@
 
 **2017-04-07**
 
-all this, the great negro was wonderfully abstemious, not to say dainty. It seemed
+all this, the great negro was wonderfully abstemious, not to say dainty. It seemed hardly
