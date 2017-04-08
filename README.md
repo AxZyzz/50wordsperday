@@ -2,4 +2,4 @@
 
 **2017-04-08**
 
-element of air; and through his dilated nostrils snuffed
+element of air; and through his dilated nostrils snuffed in
