@@ -2,4 +2,4 @@
 
 **2017-04-08**
 
-element of air; and through his dilated nostrils snuffed in the sublime life of the worlds. Not by beef or
+element of air; and through his dilated nostrils snuffed in the sublime life of the worlds. Not by beef or by
