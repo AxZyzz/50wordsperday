@@ -2,4 +2,4 @@
 
 **2017-04-09**
 
-looked to see whether any marks of teeth lurked in his own lean arms. And when he
+looked to see whether any marks of teeth lurked in his own lean arms. And when he would
