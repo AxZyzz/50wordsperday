@@ -2,4 +2,4 @@
 
 **2017-04-09**
 
-looked to see
+looked to see whether
