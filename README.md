@@ -2,4 +2,4 @@
 
 **2017-04-10**
 
-fits of the palsy. Nor did the whetstone which the harpooneers carried in their pockets, for their lances and other weapons;
+fits of the palsy. Nor did the whetstone which the harpooneers carried in their pockets, for their lances and other weapons; and
