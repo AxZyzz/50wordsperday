@@ -2,4 +2,4 @@
 
 **2017-04-11**
 
-in his Island days, Queequeg, for one, must certainly have been guilty of
+in his Island days, Queequeg, for one, must certainly have been guilty of some
