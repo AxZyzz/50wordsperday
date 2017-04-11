@@ -2,4 +2,4 @@
 
 **2017-04-11**
 
-in his Island days,
+in his Island days, Queequeg,
