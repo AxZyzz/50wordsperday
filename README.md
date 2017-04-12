@@ -2,4 +2,4 @@
 
 **2017-04-12**
 
-salt-sea warriors would
+salt-sea warriors would rise
