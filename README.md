@@ -2,4 +2,4 @@
 
 **2017-04-13**
 
-in it except at mealtimes, and just
+in it except at mealtimes, and just before
