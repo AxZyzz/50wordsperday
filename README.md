@@ -2,4 +2,4 @@
 
 **2017-04-13**
 
-in it except at mealtimes, and just before sleeping-time, when they passed through it to their own
+in it except at mealtimes, and just before sleeping-time, when they passed through it to their own peculiar
