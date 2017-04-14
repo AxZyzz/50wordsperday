@@ -2,4 +2,4 @@
 
 **2017-04-14**
 
-and that it is by courtesy alone
+and that it is by courtesy alone that
