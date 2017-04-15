@@ -2,4 +2,4 @@
 
 **2017-04-15**
 
-was something as a street-door enters a
+was something as a street-door enters a house;
