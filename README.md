@@ -2,4 +2,4 @@
 
 **2017-04-15**
 
-was something as a street-door enters a house; turning inwards for a moment, only to be
+was something as a street-door enters a house; turning inwards for a moment, only to be turned
