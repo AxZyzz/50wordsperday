@@ -2,4 +2,4 @@
 
 **2017-04-15**
 
-was something as
+was something as a
