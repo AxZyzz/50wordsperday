@@ -2,4 +2,4 @@
 
 **2017-04-16**
 
-the census of Christendom, he was still an alien to it. He lived in the world, as
+the census of Christendom, he was still an alien to it. He lived in the world, as the
