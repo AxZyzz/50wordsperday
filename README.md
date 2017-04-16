@@ -2,4 +2,4 @@
 
 **2017-04-16**
 
-the census of Christendom, he
+the census of Christendom, he was
