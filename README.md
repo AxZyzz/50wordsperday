@@ -2,4 +2,4 @@
 
 **2017-04-17**
 
-out the winter there, sucking his own paws; so, in
+out the winter there, sucking his own paws; so, in his
