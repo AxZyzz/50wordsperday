@@ -2,4 +2,4 @@
 
 **2017-04-18**
 
-with the other seamen my first mast-head came round.
+with the other seamen my first mast-head came round. In
