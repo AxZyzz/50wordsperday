@@ -2,4 +2,4 @@
 
 **2017-04-18**
 
-with the other seamen my first mast-head came round. In most American whalemen the mast-heads are manned almost simultaneously with the vessel’s leaving her port; even though she may have fifteen thousand miles, and more, to sail
+with the other seamen my first mast-head came round. In most American whalemen the mast-heads are manned almost simultaneously with the vessel’s leaving her port; even though she may have fifteen thousand miles, and more, to sail ere
