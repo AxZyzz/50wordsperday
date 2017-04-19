@@ -2,4 +2,4 @@
 
 **2017-04-19**
 
-five years’ voyage she is drawing nigh home with anything empty in her—say, an
+five years’ voyage she is drawing nigh home with anything empty in her—say, an empty
