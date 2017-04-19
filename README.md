@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-04-18**
+**2017-04-19**
 
-with the other seamen my first mast-head came round. In most American whalemen the mast-heads are manned almost simultaneously with the vessel’s leaving her port; even though she may have fifteen thousand miles, and more, to sail ere reaching her proper cruising ground. And if, after a three, four, or
+five
