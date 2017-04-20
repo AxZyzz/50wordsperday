@@ -2,4 +2,4 @@
 
 **2017-04-20**
 
-as the business of standing mast-heads, ashore or afloat, is a very
+as the business of standing mast-heads, ashore or afloat, is a very ancient
