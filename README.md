@@ -2,4 +2,4 @@
 
 **2017-04-20**
 
-as the business
+as the business of
