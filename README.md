@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-04-21**
+**2017-04-22**
 
-progenitors, the builders of Babel, must doubtless, by their tower, have intended to rear the loftiest mast-head in all Asia, or Africa either; yet (ere the final truck was put to it) as that great stone mast of theirs may be said to have gone by the board, in the
+dread
