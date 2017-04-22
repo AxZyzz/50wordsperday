@@ -2,4 +2,4 @@
 
 **2017-04-22**
 
-dread gale of God’s wrath; therefore,
+dread gale of God’s wrath; therefore, we
