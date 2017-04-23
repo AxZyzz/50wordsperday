@@ -2,4 +2,4 @@
 
 **2017-04-23**
 
-the peculiar stair-like formation
+the peculiar stair-like formation of
