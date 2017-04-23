@@ -2,4 +2,4 @@
 
 **2017-04-23**
 
-the peculiar
+the peculiar stair-like
