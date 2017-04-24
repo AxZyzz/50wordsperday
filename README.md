@@ -2,4 +2,4 @@
 
 **2017-04-24**
 
-whale just bearing in sight. In Saint Stylites, the
+whale just bearing in sight. In Saint Stylites, the famous
