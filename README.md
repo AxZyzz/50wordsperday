@@ -2,4 +2,4 @@
 
 **2017-04-24**
 
-whale just bearing in
+whale just bearing in sight.
