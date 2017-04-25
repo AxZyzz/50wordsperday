@@ -2,4 +2,4 @@
 
 **2017-04-25**
 
-a remarkable instance
+a remarkable instance of
