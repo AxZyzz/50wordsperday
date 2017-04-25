@@ -2,4 +2,4 @@
 
 **2017-04-25**
 
-a remarkable instance of a dauntless stander-of-mast-heads;
+a remarkable instance of a dauntless stander-of-mast-heads; who
