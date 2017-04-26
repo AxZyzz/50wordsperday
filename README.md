@@ -2,4 +2,4 @@
 
 **2017-04-26**
 
-bronze men; who, though
+bronze men; who, though well
