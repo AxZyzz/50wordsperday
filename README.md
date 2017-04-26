@@ -2,4 +2,4 @@
 
 **2017-04-26**
 
-bronze men; who, though well capable of facing out a stiff gale, are still entirely incompetent to the business of singing out upon
+bronze men; who, though well capable of facing out a stiff gale, are still entirely incompetent to the business of singing out upon discovering
