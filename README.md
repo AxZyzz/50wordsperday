@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-04-26**
+**2017-04-27**
 
-bronze men; who, though well capable of facing out a stiff gale, are still entirely incompetent to the business of singing out upon discovering any strange sight. There is Napoleon; who, upon the top of the column of Vendome, stands with arms folded, some one hundred and fifty feet in
+the
