@@ -2,4 +2,4 @@
 
 **2017-04-28**
 
-Admiral Nelson, also, on a capstan of gun-metal,
+Admiral Nelson, also, on a capstan of gun-metal, stands
