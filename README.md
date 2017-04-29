@@ -2,4 +2,4 @@
 
 **2017-04-29**
 
-answer a single hail from below, however madly invoked to befriend by their counsels the distracted decks upon which they gaze; however it may be
+answer a single hail from below, however madly invoked to befriend by their counsels the distracted decks upon which they gaze; however it may be surmised,
