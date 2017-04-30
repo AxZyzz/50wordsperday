@@ -2,4 +2,4 @@
 
 **2017-04-30**
 
-unwarrantable to
+unwarrantable to couple
