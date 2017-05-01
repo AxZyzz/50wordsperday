@@ -2,4 +2,4 @@
 
 **2017-05-01**
 
-early times of the whale
+early times of the whale fishery,
