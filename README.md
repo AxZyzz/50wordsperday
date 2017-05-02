@@ -2,4 +2,4 @@
 
 **2017-05-02**
 
-same plan was
+same plan was adopted
