@@ -2,4 +2,4 @@
 
 **2017-05-02**
 
-same plan was adopted by the Bay whalemen of New Zealand, who,
+same plan was adopted by the Bay whalemen of New Zealand, who, upon
