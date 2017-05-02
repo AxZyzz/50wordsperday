@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-05-01**
+**2017-05-02**
 
-early times of the whale fishery, ere ships were regularly launched in pursuit of the game, the people of that island erected lofty spars along the sea-coast, to which the look-outs ascended by means of nailed cleats, something as fowls go upstairs in a hen-house. A few years ago this
+same
