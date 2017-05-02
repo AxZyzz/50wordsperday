@@ -2,4 +2,4 @@
 
 **2017-05-02**
 
-same plan was adopted by the Bay whalemen
+same plan was adopted by the Bay whalemen of
