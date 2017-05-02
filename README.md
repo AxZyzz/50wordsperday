@@ -2,4 +2,4 @@
 
 **2017-05-02**
 
-same plan was adopted by the Bay whalemen of New Zealand, who, upon descrying the game, gave notice to the
+same plan was adopted by the Bay whalemen of New Zealand, who, upon descrying the game, gave notice to the ready-manned
