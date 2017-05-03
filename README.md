@@ -2,4 +2,4 @@
 
 **2017-05-03**
 
-kept manned from sun-rise to sun-set; the seamen taking their regular turns (as at the
+kept manned from sun-rise to sun-set; the seamen taking their regular turns (as at the helm),
