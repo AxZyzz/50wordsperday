@@ -2,4 +2,4 @@
 
 **2017-05-03**
 
-kept manned from sun-rise to sun-set;
+kept manned from sun-rise to sun-set; the
