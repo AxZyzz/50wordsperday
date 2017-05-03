@@ -2,4 +2,4 @@
 
 **2017-05-03**
 
-kept manned from
+kept manned from sun-rise
