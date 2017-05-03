@@ -2,4 +2,4 @@
 
 **2017-05-03**
 
-kept
+kept manned
