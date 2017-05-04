@@ -2,4 +2,4 @@
 
 **2017-05-04**
 
-feet above the silent decks, striding
+feet above the silent decks, striding along
