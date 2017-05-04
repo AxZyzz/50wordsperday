@@ -2,4 +2,4 @@
 
 **2017-05-04**
 
-feet above the silent decks, striding along the deep, as if the masts were gigantic stilts, while beneath you and between
+feet above the silent decks, striding along the deep, as if the masts were gigantic stilts, while beneath you and between your
