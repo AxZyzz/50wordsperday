@@ -2,4 +2,4 @@
 
 **2017-05-05**
 
-stand, lost in the infinite
+stand, lost in the infinite series
