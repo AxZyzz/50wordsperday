@@ -2,4 +2,4 @@
 
 **2017-05-05**
 
-stand, lost in the infinite series of the sea, with nothing ruffled but the waves. The tranced ship indolently rolls; the
+stand, lost in the infinite series of the sea, with nothing ruffled but the waves. The tranced ship indolently rolls; the drowsy
