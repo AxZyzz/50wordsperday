@@ -2,4 +2,4 @@
 
 **2017-05-05**
 
-stand,
+stand, lost
