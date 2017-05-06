@@ -2,4 +2,4 @@
 
 **2017-05-06**
 
-gazettes; extras with startling accounts
+gazettes; extras with startling accounts of
