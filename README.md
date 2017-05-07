@@ -2,4 +2,4 @@
 
 **2017-05-07**
 
-and your bill
+and your bill of
