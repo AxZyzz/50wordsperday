@@ -2,4 +2,4 @@
 
 **2017-05-07**
 
-and your bill of fare is
+and your bill of fare is immutable.
