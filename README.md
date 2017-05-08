@@ -2,4 +2,4 @@
 
 **2017-05-08**
 
-place to which you devote so considerable a
+place to which you devote so considerable a portion
