@@ -2,4 +2,4 @@
 
 **2017-05-08**
 
-place to which you
+place to which you devote
