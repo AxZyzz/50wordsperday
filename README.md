@@ -2,4 +2,4 @@
 
 **2017-05-09**
 
-box, a pulpit, a coach, or any other of those small and snug contrivances in which men
+box, a pulpit, a coach, or any other of those small and snug contrivances in which men temporarily
