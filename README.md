@@ -2,4 +2,4 @@
 
 **2017-05-09**
 
-box, a pulpit, a coach, or any other of those
+box, a pulpit, a coach, or any other of those small
