@@ -2,4 +2,4 @@
 
 **2017-05-10**
 
-Here, tossed about by the sea, the beginner feels about
+Here, tossed about by the sea, the beginner feels about as
