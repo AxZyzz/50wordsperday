@@ -2,4 +2,4 @@
 
 **2017-05-10**
 
-Here, tossed about by the sea, the beginner feels about as cosy as he would standing on a
+Here, tossed about by the sea, the beginner feels about as cosy as he would standing on a bull’s
