@@ -2,4 +2,4 @@
 
 **2017-05-11**
 
-a house than the unclad body; for as the soul
+a house than the unclad body; for as the soul is
