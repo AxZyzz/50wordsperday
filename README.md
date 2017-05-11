@@ -2,4 +2,4 @@
 
 **2017-05-11**
 
-a house than the unclad body; for as the soul is glued inside of its fleshy tabernacle, and cannot freely move about
+a house than the unclad body; for as the soul is glued inside of its fleshy tabernacle, and cannot freely move about in
