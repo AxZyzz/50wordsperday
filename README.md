@@ -2,4 +2,4 @@
 
 **2017-05-12**
 
-not so much of a house as
+not so much of a house as it
