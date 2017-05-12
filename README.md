@@ -2,4 +2,4 @@
 
 **2017-05-12**
 
-not so much of a house as it is a mere envelope, or additional skin encasing you. You cannot put
+not so much of a house as it is a mere envelope, or additional skin encasing you. You cannot put a
