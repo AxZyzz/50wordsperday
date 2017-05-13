@@ -2,4 +2,4 @@
 
 **2017-05-13**
 
-that the mast-heads of a southern whale ship are unprovided with those enviable little tents or pulpits, called _crow’s-nests_, in which the look-outs of a Greenland whaler are
+that the mast-heads of a southern whale ship are unprovided with those enviable little tents or pulpits, called _crow’s-nests_, in which the look-outs of a Greenland whaler are protected
