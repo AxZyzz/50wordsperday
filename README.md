@@ -2,4 +2,4 @@
 
 **2017-05-13**
 
-that the mast-heads of a southern whale ship are
+that the mast-heads of a southern whale ship are unprovided
