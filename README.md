@@ -2,4 +2,4 @@
 
 **2017-05-14**
 
-in quest
+in quest of
