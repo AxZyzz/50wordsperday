@@ -2,4 +2,4 @@
 
 **2017-05-14**
 
-in quest of the Greenland
+in quest of the Greenland Whale,
