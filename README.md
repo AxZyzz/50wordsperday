@@ -2,4 +2,4 @@
 
 **2017-05-14**
 
-in quest of the Greenland Whale, and incidentally for the re-discovery of the Lost Icelandic Colonies of Old Greenland;” in this admirable volume, all
+in quest of the Greenland Whale, and incidentally for the re-discovery of the Lost Icelandic Colonies of Old Greenland;” in this admirable volume, all standers
