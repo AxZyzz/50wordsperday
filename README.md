@@ -2,4 +2,4 @@
 
 **2017-05-15**
 
-good craft. He called
+good craft. He called it
