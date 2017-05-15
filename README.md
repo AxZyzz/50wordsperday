@@ -2,4 +2,4 @@
 
 **2017-05-15**
 
-good craft. He called it the _Sleet’s crow’s-nest_, in
+good craft. He called it the _Sleet’s crow’s-nest_, in honor
