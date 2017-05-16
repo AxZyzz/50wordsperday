@@ -2,4 +2,4 @@
 
 **2017-05-16**
 
-we denominate after ourselves any other apparatus we may beget. In shape, the Sleet’s crow’s-nest
+we denominate after ourselves any other apparatus we may beget. In shape, the Sleet’s crow’s-nest is
