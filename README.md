@@ -2,4 +2,4 @@
 
 **2017-05-16**
 
-we
+we denominate
