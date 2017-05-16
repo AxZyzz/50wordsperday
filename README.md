@@ -2,4 +2,4 @@
 
 **2017-05-16**
 
-we denominate after ourselves any other apparatus we may beget.
+we denominate after ourselves any other apparatus we may beget. In
