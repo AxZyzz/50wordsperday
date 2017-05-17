@@ -2,4 +2,4 @@
 
 **2017-05-17**
 
-the summit
+the summit of
