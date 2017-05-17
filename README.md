@@ -2,4 +2,4 @@
 
 **2017-05-17**
 
-the summit of the mast, you ascend into it through a little trap-hatch in the bottom. On
+the summit of the mast, you ascend into it through a little trap-hatch in the bottom. On the
