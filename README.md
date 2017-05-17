@@ -2,4 +2,4 @@
 
 **2017-05-17**
 
-the summit of the mast, you
+the summit of the mast, you ascend
