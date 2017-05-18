@@ -2,4 +2,4 @@
 
 **2017-05-18**
 
-keep your speaking trumpet, pipe,
+keep your speaking trumpet, pipe, telescope,
