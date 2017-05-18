@@ -2,4 +2,4 @@
 
 **2017-05-18**
 
-keep your speaking trumpet, pipe, telescope, and other nautical conveniences. When Captain Sleet in person stood
+keep your speaking trumpet, pipe, telescope, and other nautical conveniences. When Captain Sleet in person stood his
