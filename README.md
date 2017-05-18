@@ -2,4 +2,4 @@
 
 **2017-05-18**
 
-keep your speaking
+keep your speaking trumpet,
