@@ -2,4 +2,4 @@
 
 **2017-05-18**
 
-keep your speaking trumpet, pipe, telescope, and other nautical conveniences. When Captain
+keep your speaking trumpet, pipe, telescope, and other nautical conveniences. When Captain Sleet
