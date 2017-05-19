@@ -2,4 +2,4 @@
 
 **2017-05-19**
 
-popping off the
+popping off the stray
