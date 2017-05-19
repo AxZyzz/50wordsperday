@@ -2,4 +2,4 @@
 
 **2017-05-19**
 
-popping off the stray narwhales,
+popping off the stray narwhales, or
