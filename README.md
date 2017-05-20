@@ -2,4 +2,4 @@
 
 **2017-05-20**
 
-Sleet to describe,
+Sleet to describe, as
