@@ -2,4 +2,4 @@
 
 **2017-05-20**
 
-Sleet to describe, as he does, all
+Sleet to describe, as he does, all the
