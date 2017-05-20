@@ -2,4 +2,4 @@
 
 **2017-05-20**
 
-Sleet to describe, as he does, all the little detailed conveniences of his crow’s-nest; but though he so enlarges
+Sleet to describe, as he does, all the little detailed conveniences of his crow’s-nest; but though he so enlarges upon
