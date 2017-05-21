@@ -2,4 +2,4 @@
 
 **2017-05-21**
 
-counteracting the errors
+counteracting the errors resulting
