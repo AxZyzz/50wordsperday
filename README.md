@@ -2,4 +2,4 @@
 
 **2017-05-21**
 
-counteracting
+counteracting the
