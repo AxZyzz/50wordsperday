@@ -2,4 +2,4 @@
 
 **2017-05-21**
 
-counteracting the errors resulting from what is called the “local attraction” of all binnacle magnets;
+counteracting the errors resulting from what is called the “local attraction” of all binnacle magnets; an
