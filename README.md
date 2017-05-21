@@ -2,4 +2,4 @@
 
 **2017-05-21**
 
-counteracting the errors resulting from what is
+counteracting the errors resulting from what is called
