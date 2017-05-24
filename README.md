@@ -2,4 +2,4 @@
 
 **2017-05-24**
 
-case-bottle, seeing what a faithful friend and comforter it must have
+case-bottle, seeing what a faithful friend and comforter it must have been,
