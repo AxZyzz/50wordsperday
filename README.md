@@ -2,4 +2,4 @@
 
 **2017-05-24**
 
-case-bottle, seeing what a
+case-bottle, seeing what a faithful
