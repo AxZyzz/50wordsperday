@@ -2,4 +2,4 @@
 
 **2017-05-25**
 
-Captain Sleet and his
+Captain Sleet and his Greenlandmen
