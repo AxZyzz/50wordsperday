@@ -2,4 +2,4 @@
 
 **2017-05-25**
 
-Captain Sleet and his Greenlandmen were; yet that disadvantage
+Captain Sleet and his Greenlandmen were; yet that disadvantage is
