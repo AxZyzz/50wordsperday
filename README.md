@@ -2,4 +2,4 @@
 
 **2017-05-26**
 
-any one else off duty whom I might find there; then ascending a little way further, and throwing a lazy leg over
+any one else off duty whom I might find there; then ascending a little way further, and throwing a lazy leg over the
