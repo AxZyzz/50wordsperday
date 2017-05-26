@@ -2,4 +2,4 @@
 
 **2017-05-26**
 
-any one else off duty whom I might find there; then ascending a
+any one else off duty whom I might find there; then ascending a little
