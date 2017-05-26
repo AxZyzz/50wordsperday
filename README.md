@@ -2,4 +2,4 @@
 
 **2017-05-26**
 
-any one else off
+any one else off duty
