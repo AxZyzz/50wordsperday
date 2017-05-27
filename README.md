@@ -2,4 +2,4 @@
 
 **2017-05-27**
 
-here, and frankly admit that I kept but sorry guard. With the problem of the universe revolving in me, how could I—being
+here, and frankly admit that I kept but sorry guard. With the problem of the universe revolving in me, how could I—being left
