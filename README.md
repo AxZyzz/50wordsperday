@@ -2,4 +2,4 @@
 
 **2017-05-27**
 
-here, and frankly admit
+here, and frankly admit that
