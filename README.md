@@ -2,4 +2,4 @@
 
 **2017-05-28**
 
-sing out every time.” And let
+sing out every time.” And let me
