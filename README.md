@@ -2,4 +2,4 @@
 
 **2017-05-28**
 
-sing out every time.” And let me in this place movingly admonish you, ye ship-owners of Nantucket! Beware of enlisting in your
+sing out every time.” And let me in this place movingly admonish you, ye ship-owners of Nantucket! Beware of enlisting in your vigilant
