@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-05-27**
+**2017-05-28**
 
-here, and frankly admit that I kept but sorry guard. With the problem of the universe revolving in me, how could I—being left completely to myself at such a thought-engendering altitude—how could I but lightly hold my obligations to observe all whale-ships’ standing orders, “Keep your weather eye open, and
+sing
