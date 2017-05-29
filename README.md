@@ -2,4 +2,4 @@
 
 **2017-05-29**
 
-Beware
+Beware of
