@@ -2,4 +2,4 @@
 
 **2017-05-29**
 
-Beware of such an one, I say; your whales must
+Beware of such an one, I say; your whales must be
