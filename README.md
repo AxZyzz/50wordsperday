@@ -2,4 +2,4 @@
 
 **2017-05-29**
 
-Beware of such an one, I
+Beware of such an one, I say;
