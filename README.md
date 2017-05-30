@@ -2,4 +2,4 @@
 
 **2017-05-30**
 
-whale-fishery furnishes an asylum for many romantic, melancholy, and absent-minded young
+whale-fishery furnishes an asylum for many romantic, melancholy, and absent-minded young men,
