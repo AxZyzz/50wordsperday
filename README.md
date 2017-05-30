@@ -2,4 +2,4 @@
 
 **2017-05-30**
 
-whale-fishery furnishes an
+whale-fishery furnishes an asylum
