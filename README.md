@@ -2,4 +2,4 @@
 
 **2017-05-31**
 
-dark blue ocean, roll! Ten thousand blubber-hunters sweep over thee in vain.” Very often do the captains of such ships take those absent-minded young philosophers to task, upbraiding them with not feeling sufficient
+dark blue ocean, roll! Ten thousand blubber-hunters sweep over thee in vain.” Very often do the captains of such ships take those absent-minded young philosophers to task, upbraiding them with not feeling sufficient “interest”
