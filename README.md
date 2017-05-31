@@ -2,4 +2,4 @@
 
 **2017-05-31**
 
-dark blue ocean, roll! Ten thousand blubber-hunters sweep over thee in vain.” Very often do
+dark blue ocean, roll! Ten thousand blubber-hunters sweep over thee in vain.” Very often do the
