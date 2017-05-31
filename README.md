@@ -2,4 +2,4 @@
 
 **2017-05-31**
 
-dark blue ocean, roll! Ten thousand
+dark blue ocean, roll! Ten thousand blubber-hunters
