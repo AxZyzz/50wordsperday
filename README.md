@@ -2,4 +2,4 @@
 
 **2017-06-01**
 
-in their secret souls they would rather not see whales than otherwise. But
+in their secret souls they would rather not see whales than otherwise. But all
