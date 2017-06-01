@@ -2,4 +2,4 @@
 
 **2017-06-01**
 
-in their secret souls they would rather not see whales than otherwise. But all in
+in their secret souls they would rather not see whales than otherwise. But all in vain;
