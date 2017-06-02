@@ -2,4 +2,4 @@
 
 **2017-06-02**
 
-harpooneer to one of these lads, “we’ve been cruising now hard
+harpooneer to one of these lads, “we’ve been cruising now hard upon
