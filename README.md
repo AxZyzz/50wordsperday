@@ -2,4 +2,4 @@
 
 **2017-06-02**
 
-harpooneer to one
+harpooneer to one of
