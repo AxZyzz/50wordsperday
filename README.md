@@ -2,4 +2,4 @@
 
 **2017-06-03**
 
-lulled into such an opium-like listlessness of vacant, unconscious reverie
+lulled into such an opium-like listlessness of vacant, unconscious reverie is
