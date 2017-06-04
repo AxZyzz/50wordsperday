@@ -2,4 +2,4 @@
 
 **2017-06-04**
 
-and every strange, half-seen, gliding, beautiful thing that eludes him; every dimly-discovered, uprising fin of some
+and every strange, half-seen, gliding, beautiful thing that eludes him; every dimly-discovered, uprising fin of some undiscernible
