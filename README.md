@@ -2,4 +2,4 @@
 
 **2017-06-04**
 
-and every strange, half-seen, gliding, beautiful thing that eludes him;
+and every strange, half-seen, gliding, beautiful thing that eludes him; every
