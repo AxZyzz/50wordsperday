@@ -2,4 +2,4 @@
 
 **2017-06-05**
 
-diffused through time and space; like Cranmer’s sprinkled Pantheistic ashes, forming at last a part
+diffused through time and space; like Cranmer’s sprinkled Pantheistic ashes, forming at last a part of
