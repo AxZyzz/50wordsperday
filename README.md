@@ -2,4 +2,4 @@
 
 **2017-06-05**
 
-diffused
+diffused through
