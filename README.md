@@ -2,4 +2,4 @@
 
 **2017-06-05**
 
-diffused through time and space; like Cranmer’s sprinkled Pantheistic ashes, forming at last a part of every shore the round globe over. There
+diffused through time and space; like Cranmer’s sprinkled Pantheistic ashes, forming at last a part of every shore the round globe over. There is
