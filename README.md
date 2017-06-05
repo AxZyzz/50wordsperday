@@ -2,4 +2,4 @@
 
 **2017-06-05**
 
-diffused through time and space;
+diffused through time and space; like
