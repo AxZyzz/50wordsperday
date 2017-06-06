@@ -2,4 +2,4 @@
 
 **2017-06-06**
 
-inscrutable tides of
+inscrutable tides of God.
