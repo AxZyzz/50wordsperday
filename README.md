@@ -2,4 +2,4 @@
 
 **2017-06-06**
 
-inscrutable tides of God. But
+inscrutable tides of God. But while
