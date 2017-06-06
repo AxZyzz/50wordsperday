@@ -2,4 +2,4 @@
 
 **2017-06-06**
 
-inscrutable tides of God. But while this sleep, this dream is on ye, move your
+inscrutable tides of God. But while this sleep, this dream is on ye, move your foot
