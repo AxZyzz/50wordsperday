@@ -2,4 +2,4 @@
 
 **2017-06-07**
 
-drop through that transparent air into the summer sea, no more to rise for ever. Heed it
+drop through that transparent air into the summer sea, no more to rise for ever. Heed it well,
