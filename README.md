@@ -2,4 +2,4 @@
 
 **2017-06-08**
 
-wont, ascended the cabin-gangway to the deck. There most
+wont, ascended the cabin-gangway to the deck. There most sea-captains
