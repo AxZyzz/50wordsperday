@@ -2,4 +2,4 @@
 
 **2017-06-08**
 
-wont, ascended the cabin-gangway to the deck. There most sea-captains usually walk at that hour, as country
+wont, ascended the cabin-gangway to the deck. There most sea-captains usually walk at that hour, as country gentlemen,
