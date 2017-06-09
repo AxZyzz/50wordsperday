@@ -2,4 +2,4 @@
 
 **2017-06-09**
 
-his tread, that they were all over dented,
+his tread, that they were all over dented, like
