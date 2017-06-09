@@ -2,4 +2,4 @@
 
 **2017-06-09**
 
-his tread, that they were all over dented, like geological stones, with the peculiar mark of his walk. Did you fixedly
+his tread, that they were all over dented, like geological stones, with the peculiar mark of his walk. Did you fixedly gaze,
