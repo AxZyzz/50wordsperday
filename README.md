@@ -2,4 +2,4 @@
 
 **2017-06-10**
 
-those dents looked deeper, even as his nervous step that morning left a deeper
+those dents looked deeper, even as his nervous step that morning left a deeper mark.
