@@ -2,4 +2,4 @@
 
 **2017-06-10**
 
-those dents looked deeper,
+those dents looked deeper, even
