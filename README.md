@@ -2,4 +2,4 @@
 
 **2017-06-11**
 
-he turned, and pace in him as he paced; so completely possessing him, indeed, that it all but seemed the inward mould
+he turned, and pace in him as he paced; so completely possessing him, indeed, that it all but seemed the inward mould of
