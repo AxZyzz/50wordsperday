@@ -2,4 +2,4 @@
 
 **2017-06-11**
 
-he turned, and pace in him as he paced; so completely
+he turned, and pace in him as he paced; so completely possessing
