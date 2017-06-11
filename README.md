@@ -2,4 +2,4 @@
 
 **2017-06-11**
 
-he turned, and pace in
+he turned, and pace in him
