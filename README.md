@@ -2,4 +2,4 @@
 
 **2017-06-12**
 
-up within his cabin; anon, pacing the deck, with the same intense bigotry
+up within his cabin; anon, pacing the deck, with the same intense bigotry of
