@@ -2,4 +2,4 @@
 
 **2017-06-12**
 
-up within his cabin; anon, pacing the deck, with
+up within his cabin; anon, pacing the deck, with the
