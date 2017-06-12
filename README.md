@@ -2,4 +2,4 @@
 
 **2017-06-12**
 
-up within his
+up within his cabin;
