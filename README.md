@@ -2,4 +2,4 @@
 
 **2017-06-13**
 
-he ordered Starbuck to send everybody aft.
+he ordered Starbuck to send everybody aft. “Sir!”
