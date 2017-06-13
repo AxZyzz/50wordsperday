@@ -2,4 +2,4 @@
 
 **2017-06-13**
 
-he ordered Starbuck to send everybody aft. “Sir!” said the mate, astonished at an order seldom or never given on ship-board except in
+he ordered Starbuck to send everybody aft. “Sir!” said the mate, astonished at an order seldom or never given on ship-board except in some
