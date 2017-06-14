@@ -2,4 +2,4 @@
 
 **2017-06-14**
 
-were eyeing him, for he looked not unlike the weather horizon when a storm is
+were eyeing him, for he looked not unlike the weather horizon when a storm is coming
