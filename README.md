@@ -2,4 +2,4 @@
 
 **2017-06-14**
 
-were eyeing him, for he
+were eyeing him, for he looked
