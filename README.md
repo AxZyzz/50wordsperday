@@ -2,4 +2,4 @@
 
 **2017-06-14**
 
-were
+were eyeing
