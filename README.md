@@ -2,4 +2,4 @@
 
 **2017-06-15**
 
-the deck. With bent head and half-slouched hat he continued to pace, unmindful
+the deck. With bent head and half-slouched hat he continued to pace, unmindful of
