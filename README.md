@@ -2,4 +2,4 @@
 
 **2017-06-15**
 
-the deck. With bent head
+the deck. With bent head and
