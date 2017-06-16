@@ -2,4 +2,4 @@
 
 **2017-06-16**
 
-cried:— “What do ye do when ye see a whale, men?” “Sing out for him!” was
+cried:— “What do ye do when ye see a whale, men?” “Sing out for him!” was the
