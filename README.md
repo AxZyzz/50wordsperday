@@ -2,4 +2,4 @@
 
 **2017-06-17**
 
-what do ye next, men?” “Lower away,
+what do ye next, men?” “Lower away, and
