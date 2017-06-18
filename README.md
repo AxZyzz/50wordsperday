@@ -2,4 +2,4 @@
 
 **2017-06-18**
 
-gaze curiously at each other, as if marvelling how it was that they themselves became so excited at such seemingly purposeless questions. But, they were all
+gaze curiously at each other, as if marvelling how it was that they themselves became so excited at such seemingly purposeless questions. But, they were all eagerness
