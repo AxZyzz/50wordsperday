@@ -2,4 +2,4 @@
 
 **2017-06-18**
 
-gaze curiously at each other, as if marvelling how it was that they themselves became so
+gaze curiously at each other, as if marvelling how it was that they themselves became so excited
