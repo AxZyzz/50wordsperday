@@ -2,4 +2,4 @@
 
 **2017-06-18**
 
-gaze curiously at
+gaze curiously at each
