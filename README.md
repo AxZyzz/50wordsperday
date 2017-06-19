@@ -2,4 +2,4 @@
 
 **2017-06-19**
 
-them thus:— “All ye mast-headers have
+them thus:— “All ye mast-headers have before
