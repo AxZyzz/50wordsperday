@@ -2,4 +2,4 @@
 
 **2017-06-19**
 
-them thus:—
+them thus:— “All
