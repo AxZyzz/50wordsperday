@@ -2,4 +2,4 @@
 
 **2017-06-20**
 
-mate was getting the hammer, Ahab, without speaking, was slowly rubbing the gold piece against
+mate was getting the hammer, Ahab, without speaking, was slowly rubbing the gold piece against the
