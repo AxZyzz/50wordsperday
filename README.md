@@ -2,4 +2,4 @@
 
 **2017-06-20**
 
-mate was getting the
+mate was getting the hammer,
