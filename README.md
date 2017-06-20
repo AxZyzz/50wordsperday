@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-06-19**
+**2017-06-20**
 
-them thus:— “All ye mast-headers have before now heard me give orders about a white whale. Look ye! d’ye see this Spanish ounce of gold?”—holding up a broad bright coin to the sun—“it is a sixteen dollar piece, men. D’ye see it? Mr. Starbuck, hand me yon top-maul.” While the
+mate
