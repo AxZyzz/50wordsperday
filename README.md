@@ -2,4 +2,4 @@
 
 **2017-06-21**
 
-humming of the wheels of his vitality in him. Receiving the
+humming of the wheels of his vitality in him. Receiving the top-maul
