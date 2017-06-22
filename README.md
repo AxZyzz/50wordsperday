@@ -2,4 +2,4 @@
 
 **2017-06-22**
 
-brow and a crooked jaw;
+brow and a crooked jaw; whosoever
