@@ -2,4 +2,4 @@
 
 **2017-06-22**
 
-brow and a crooked jaw; whosoever of ye raises me that white-headed whale, with three holes
+brow and a crooked jaw; whosoever of ye raises me that white-headed whale, with three holes punctured
