@@ -2,4 +2,4 @@
 
 **2017-06-23**
 
-the act of nailing the
+the act of nailing the gold
