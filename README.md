@@ -2,4 +2,4 @@
 
 **2017-06-23**
 
-the act of nailing the gold to the mast. “It’s a white whale, I say,” resumed Ahab, as he threw down the topmaul: “a white whale. Skin your eyes
+the act of nailing the gold to the mast. “It’s a white whale, I say,” resumed Ahab, as he threw down the topmaul: “a white whale. Skin your eyes for
