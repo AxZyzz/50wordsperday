@@ -2,4 +2,4 @@
 
 **2017-06-24**
 
-and Queequeg had looked on with even more intense interest and surprise than the rest, and
+and Queequeg had looked on with even more intense interest and surprise than the rest, and at
