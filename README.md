@@ -2,4 +2,4 @@
 
 **2017-06-24**
 
-and Queequeg had looked on with even more intense
+and Queequeg had looked on with even more intense interest
