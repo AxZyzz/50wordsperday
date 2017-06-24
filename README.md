@@ -2,4 +2,4 @@
 
 **2017-06-24**
 
-and Queequeg had looked
+and Queequeg had looked on
