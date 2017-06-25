@@ -2,4 +2,4 @@
 
 **2017-06-25**
 
-that some call Moby Dick.” “Moby Dick?” shouted Ahab. “Do ye know the white whale then, Tash?” “Does he fan-tail a little curious, sir,
+that some call Moby Dick.” “Moby Dick?” shouted Ahab. “Do ye know the white whale then, Tash?” “Does he fan-tail a little curious, sir, before
