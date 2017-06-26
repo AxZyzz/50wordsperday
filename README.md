@@ -2,4 +2,4 @@
 
 **2017-06-26**
 
-Captain Ahab?” “And he have one, two,
+Captain Ahab?” “And he have one, two, three—oh!
