@@ -2,4 +2,4 @@
 
 **2017-06-27**
 
-all twisted and wrenched in him; aye,
+all twisted and wrenched in him; aye, Daggoo,
