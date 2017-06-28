@@ -2,4 +2,4 @@
 
 **2017-06-28**
 
-it is Moby Dick ye have seen—Moby Dick—Moby Dick!” “Captain
+it is Moby Dick ye have seen—Moby Dick—Moby Dick!” “Captain Ahab,”
