@@ -2,4 +2,4 @@
 
 **2017-06-29**
 
-it was not Moby Dick that took off thy leg?” “Who told thee that?” cried Ahab; then pausing,
+it was not Moby Dick that took off thy leg?” “Who told thee that?” cried Ahab; then pausing, “Aye,
