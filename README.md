@@ -2,4 +2,4 @@
 
 **2017-06-29**
 
-it was not Moby Dick that
+it was not Moby Dick that took
