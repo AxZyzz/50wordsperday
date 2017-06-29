@@ -2,4 +2,4 @@
 
 **2017-06-29**
 
-it was not Moby Dick that took off thy leg?” “Who told thee that?” cried Ahab; then pausing, “Aye, Starbuck; aye, my hearties all round; it was Moby Dick that dismasted me; Moby Dick that brought me to this dead stump I stand
+it was not Moby Dick that took off thy leg?” “Who told thee that?” cried Ahab; then pausing, “Aye, Starbuck; aye, my hearties all round; it was Moby Dick that dismasted me; Moby Dick that brought me to this dead stump I stand on
