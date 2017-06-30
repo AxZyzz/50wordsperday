@@ -2,4 +2,4 @@
 
 **2017-06-30**
 
-a terrific, loud, animal sob, like that of a heart-stricken moose; “Aye, aye! it was that accursed white whale that
+a terrific, loud, animal sob, like that of a heart-stricken moose; “Aye, aye! it was that accursed white whale that razeed
