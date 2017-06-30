@@ -2,4 +2,4 @@
 
 **2017-06-30**
 
-a terrific, loud, animal sob, like that of a
+a terrific, loud, animal sob, like that of a heart-stricken
