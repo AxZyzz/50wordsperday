@@ -2,4 +2,4 @@
 
 **2017-07-01**
 
-round Good Hope, and round the
+round Good Hope, and round the Horn,
