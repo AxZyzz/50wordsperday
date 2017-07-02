@@ -2,4 +2,4 @@
 
 **2017-07-02**
 
-blood and rolls fin out. What say ye, men, will ye splice hands on it, now? I think ye do
+blood and rolls fin out. What say ye, men, will ye splice hands on it, now? I think ye do look
