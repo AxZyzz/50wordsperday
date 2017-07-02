@@ -2,4 +2,4 @@
 
 **2017-07-02**
 
-blood and rolls fin out.
+blood and rolls fin out. What
