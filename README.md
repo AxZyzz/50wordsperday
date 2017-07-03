@@ -2,4 +2,4 @@
 
 **2017-07-03**
 
-bless ye,” he seemed to half sob and half shout. “God bless ye, men. Steward! go draw the
+bless ye,” he seemed to half sob and half shout. “God bless ye, men. Steward! go draw the great
