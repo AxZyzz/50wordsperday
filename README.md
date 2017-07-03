@@ -2,4 +2,4 @@
 
 **2017-07-03**
 
-bless ye,” he seemed to
+bless ye,” he seemed to half
