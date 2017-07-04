@@ -2,4 +2,4 @@
 
 **2017-07-04**
 
-and for the jaws of Death too, Captain Ahab, if it fairly comes in the way of the business we
+and for the jaws of Death too, Captain Ahab, if it fairly comes in the way of the business we follow;
