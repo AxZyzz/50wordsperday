@@ -2,4 +2,4 @@
 
 **2017-07-04**
 
-and for the jaws of Death too, Captain
+and for the jaws of Death too, Captain Ahab,
