@@ -2,4 +2,4 @@
 
 **2017-07-04**
 
-and for the jaws
+and for the jaws of
