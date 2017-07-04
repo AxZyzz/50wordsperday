@@ -2,4 +2,4 @@
 
 **2017-07-04**
 
-and for
+and for the
