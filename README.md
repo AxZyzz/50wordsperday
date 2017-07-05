@@ -2,4 +2,4 @@
 
 **2017-07-05**
 
-fetch thee much in our Nantucket market.” “Nantucket market! Hoot! But come closer, Starbuck; thou requirest a little lower layer. If money’s to be
+fetch thee much in our Nantucket market.” “Nantucket market! Hoot! But come closer, Starbuck; thou requirest a little lower layer. If money’s to be the
