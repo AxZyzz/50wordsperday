@@ -2,4 +2,4 @@
 
 **2017-07-06**
 
-then, let
+then, let me
