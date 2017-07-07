@@ -2,4 +2,4 @@
 
 **2017-07-07**
 
-dumb thing, Captain Ahab, seems blasphemous.” “Hark ye yet again—the little lower layer. All visible objects, man, are
+dumb thing, Captain Ahab, seems blasphemous.” “Hark ye yet again—the little lower layer. All visible objects, man, are but
