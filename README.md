@@ -2,4 +2,4 @@
 
 **2017-07-07**
 
-dumb thing, Captain Ahab, seems
+dumb thing, Captain Ahab, seems blasphemous.”
