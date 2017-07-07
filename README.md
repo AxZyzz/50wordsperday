@@ -2,4 +2,4 @@
 
 **2017-07-07**
 
-dumb thing, Captain
+dumb thing, Captain Ahab,
