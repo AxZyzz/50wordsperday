@@ -2,4 +2,4 @@
 
 **2017-07-07**
 
-dumb thing, Captain Ahab, seems blasphemous.” “Hark ye yet
+dumb thing, Captain Ahab, seems blasphemous.” “Hark ye yet again—the
