@@ -2,4 +2,4 @@
 
 **2017-07-08**
 
-If man will
+If man will strike,
