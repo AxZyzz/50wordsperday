@@ -2,4 +2,4 @@
 
 **2017-07-08**
 
-If man will strike, strike through the
+If man will strike, strike through the mask!
