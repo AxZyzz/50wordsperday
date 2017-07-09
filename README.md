@@ -2,4 +2,4 @@
 
 **2017-07-09**
 
-him outrageous strength, with an inscrutable
+him outrageous strength, with an inscrutable malice
