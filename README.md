@@ -2,4 +2,4 @@
 
 **2017-07-09**
 
-him outrageous
+him outrageous strength,
