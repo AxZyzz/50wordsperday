@@ -2,4 +2,4 @@
 
 **2017-07-09**
 
-him outrageous strength, with an inscrutable malice sinewing it. That
+him outrageous strength, with an inscrutable malice sinewing it. That inscrutable
