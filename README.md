@@ -2,4 +2,4 @@
 
 **2017-07-10**
 
-me. For could the sun do that,
+me. For could the sun do that, then
