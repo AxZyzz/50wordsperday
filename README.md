@@ -2,4 +2,4 @@
 
 **2017-07-10**
 
-me. For could the sun do that, then could I do the other; since there is ever a sort of fair play herein, jealousy presiding
+me. For could the sun do that, then could I do the other; since there is ever a sort of fair play herein, jealousy presiding over
