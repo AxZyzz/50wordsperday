@@ -2,4 +2,4 @@
 
 **2017-07-11**
 
-intolerable than fiends’ glarings is a doltish stare! So, so; thou reddenest and palest; my
+intolerable than fiends’ glarings is a doltish stare! So, so; thou reddenest and palest; my heat
