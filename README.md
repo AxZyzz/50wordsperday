@@ -2,4 +2,4 @@
 
 **2017-07-11**
 
-intolerable than fiends’ glarings is
+intolerable than fiends’ glarings is a
