@@ -2,4 +2,4 @@
 
 **2017-07-12**
 
-Let it go.
+Let it go. Look!
