@@ -2,4 +2,4 @@
 
 **2017-07-12**
 
-Let it go. Look! see yonder Turkish cheeks of spotted tawn—living, breathing
+Let it go. Look! see yonder Turkish cheeks of spotted tawn—living, breathing pictures
