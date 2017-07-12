@@ -2,4 +2,4 @@
 
 **2017-07-12**
 
-Let it go. Look! see yonder Turkish cheeks
+Let it go. Look! see yonder Turkish cheeks of
