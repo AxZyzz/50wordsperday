@@ -2,4 +2,4 @@
 
 **2017-07-13**
 
-Ahab, in this matter of the whale? See Stubb! he laughs! See yonder Chilian! he snorts to think of
+Ahab, in this matter of the whale? See Stubb! he laughs! See yonder Chilian! he snorts to think of it.
