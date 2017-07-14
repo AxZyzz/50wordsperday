@@ -2,4 +2,4 @@
 
 **2017-07-14**
 
-What is it more? From this one poor hunt, then, the best lance out of
+What is it more? From this one poor hunt, then, the best lance out of all
