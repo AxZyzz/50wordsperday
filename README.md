@@ -2,4 +2,4 @@
 
 **2017-07-15**
 
-(_Aside_) Something
+(_Aside_) Something shot
