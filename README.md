@@ -2,4 +2,4 @@
 
 **2017-07-15**
 
-(_Aside_) Something shot from my dilated nostrils, he has inhaled it in his lungs. Starbuck now is mine; cannot oppose me now,
+(_Aside_) Something shot from my dilated nostrils, he has inhaled it in his lungs. Starbuck now is mine; cannot oppose me now, without
