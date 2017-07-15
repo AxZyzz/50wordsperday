@@ -2,4 +2,4 @@
 
 **2017-07-15**
 
-(_Aside_) Something shot from my dilated nostrils, he has
+(_Aside_) Something shot from my dilated nostrils, he has inhaled
