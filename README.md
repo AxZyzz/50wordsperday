@@ -2,4 +2,4 @@
 
 **2017-07-16**
 
-invocation; nor
+invocation; nor yet
