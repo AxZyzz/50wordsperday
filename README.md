@@ -2,4 +2,4 @@
 
 **2017-07-16**
 
-invocation; nor yet the low laugh
+invocation; nor yet the low laugh from
