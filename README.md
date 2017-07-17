@@ -2,4 +2,4 @@
 
 **2017-07-17**
 
-life; the subterranean laugh died
+life; the subterranean laugh died away;
