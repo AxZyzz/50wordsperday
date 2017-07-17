@@ -2,4 +2,4 @@
 
 **2017-07-17**
 
-life; the subterranean laugh died away; the winds blew on; the sails filled out; the
+life; the subterranean laugh died away; the winds blew on; the sails filled out; the ship
