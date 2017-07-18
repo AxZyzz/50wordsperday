@@ -2,4 +2,4 @@
 
 **2017-07-18**
 
-verifications
+verifications of
