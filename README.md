@@ -2,4 +2,4 @@
 
 **2017-07-18**
 
-verifications of the foregoing things within. For with little external to constrain us, the innermost necessities in our being,
+verifications of the foregoing things within. For with little external to constrain us, the innermost necessities in our being, these
