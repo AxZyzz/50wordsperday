@@ -2,4 +2,4 @@
 
 **2017-07-18**
 
-verifications of the foregoing things within. For with
+verifications of the foregoing things within. For with little
