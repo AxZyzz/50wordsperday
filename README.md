@@ -2,4 +2,4 @@
 
 **2017-07-19**
 
-him near the
+him near the capstan,
