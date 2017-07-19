@@ -2,4 +2,4 @@
 
 **2017-07-19**
 
-him near the capstan, with their harpoons
+him near the capstan, with their harpoons in
