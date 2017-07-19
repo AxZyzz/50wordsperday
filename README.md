@@ -2,4 +2,4 @@
 
 **2017-07-19**
 
-him near the capstan, with their harpoons in their hands, while his three mates
+him near the capstan, with their harpoons in their hands, while his three mates stood
