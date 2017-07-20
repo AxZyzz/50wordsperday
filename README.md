@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-07-19**
+**2017-07-20**
 
-him near the capstan, with their harpoons in their hands, while his three mates stood at his side with their lances, and the rest of the ship’s company formed a circle round the group; he stood for an instant searchingly eyeing every man of his crew. But those wild eyes
+met
