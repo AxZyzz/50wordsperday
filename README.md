@@ -2,4 +2,4 @@
 
 **2017-07-20**
 
-met his, as the bloodshot eyes of the prairie
+met his, as the bloodshot eyes of the prairie wolves
