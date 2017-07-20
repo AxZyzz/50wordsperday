@@ -2,4 +2,4 @@
 
 **2017-07-20**
 
-met his, as the bloodshot eyes of the prairie wolves meet the eye of their leader, ere he rushes on at
+met his, as the bloodshot eyes of the prairie wolves meet the eye of their leader, ere he rushes on at their
