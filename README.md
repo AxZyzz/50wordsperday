@@ -2,4 +2,4 @@
 
 **2017-07-20**
 
-met his, as the
+met his, as the bloodshot
