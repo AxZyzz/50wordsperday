@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-07-20**
+**2017-07-21**
 
-met his, as the bloodshot eyes of the prairie wolves meet the eye of their leader, ere he rushes on at their head in the trail of the bison; but, alas! only to fall into the hidden snare of the Indian. “Drink and pass!” he cried, handing the heavy charged
+flagon
