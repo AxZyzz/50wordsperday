@@ -2,4 +2,4 @@
 
 **2017-07-21**
 
-flagon to the nearest seaman. “The crew alone now drink. Round with it, round!
+flagon to the nearest seaman. “The crew alone now drink. Round with it, round! Short
