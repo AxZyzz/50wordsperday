@@ -2,4 +2,4 @@
 
 **2017-07-23**
 
-stout mariners,
+stout mariners, ring
