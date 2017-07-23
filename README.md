@@ -2,4 +2,4 @@
 
 **2017-07-23**
 
-stout mariners, ring me in, that I may in some sort revive a noble
+stout mariners, ring me in, that I may in some sort revive a noble custom
