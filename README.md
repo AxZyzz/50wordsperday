@@ -2,4 +2,4 @@
 
 **2017-07-24**
 
-St. Vitus’ imp—away,
+St. Vitus’ imp—away, thou
