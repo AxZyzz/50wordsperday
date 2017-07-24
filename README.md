@@ -2,4 +2,4 @@
 
 **2017-07-24**
 
-St. Vitus’ imp—away, thou ague! “Advance, ye mates! Cross your lances full before me. Well done! Let me touch the axis.” So saying, with extended arm, he grasped the three level, radiating lances at their crossed centre;
+St. Vitus’ imp—away, thou ague! “Advance, ye mates! Cross your lances full before me. Well done! Let me touch the axis.” So saying, with extended arm, he grasped the three level, radiating lances at their crossed centre; while
