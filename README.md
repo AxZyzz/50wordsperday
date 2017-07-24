@@ -2,4 +2,4 @@
 
 **2017-07-24**
 
-St. Vitus’ imp—away, thou ague! “Advance, ye mates! Cross your lances
+St. Vitus’ imp—away, thou ague! “Advance, ye mates! Cross your lances full
