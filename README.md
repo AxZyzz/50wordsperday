@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-07-24**
+**2017-07-25**
 
-St. Vitus’ imp—away, thou ague! “Advance, ye mates! Cross your lances full before me. Well done! Let me touch the axis.” So saying, with extended arm, he grasped the three level, radiating lances at their crossed centre; while so doing, suddenly and nervously twitched them; meanwhile, glancing intently from Starbuck
+to
