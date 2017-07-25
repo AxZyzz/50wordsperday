@@ -2,4 +2,4 @@
 
 **2017-07-25**
 
-to Stubb;
+to Stubb; from
