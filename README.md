@@ -2,4 +2,4 @@
 
 **2017-07-25**
 
-to Stubb; from Stubb to Flask. It seemed as though, by some nameless,
+to Stubb; from Stubb to Flask. It seemed as though, by some nameless, interior
