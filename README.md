@@ -2,4 +2,4 @@
 
 **2017-07-26**
 
-looked sideways from him; the honest eye of Starbuck
+looked sideways from him; the honest eye of Starbuck fell
