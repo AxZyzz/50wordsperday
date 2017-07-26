@@ -2,4 +2,4 @@
 
 **2017-07-26**
 
-looked sideways from him; the honest eye of Starbuck fell downright. “In vain!” cried Ahab; “but, maybe, ’tis well. For
+looked sideways from him; the honest eye of Starbuck fell downright. “In vain!” cried Ahab; “but, maybe, ’tis well. For did
