@@ -2,4 +2,4 @@
 
 **2017-07-27**
 
-ye need it not. Down lances!
+ye need it not. Down lances! And
