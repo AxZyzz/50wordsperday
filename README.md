@@ -2,4 +2,4 @@
 
 **2017-07-27**
 
-ye need it not. Down lances! And now, ye mates, I do appoint ye three cupbearers to my three pagan
+ye need it not. Down lances! And now, ye mates, I do appoint ye three cupbearers to my three pagan kinsmen
