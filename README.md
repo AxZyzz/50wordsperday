@@ -2,4 +2,4 @@
 
 **2017-07-28**
 
-my sweet cardinals! your own condescension, _that_ shall bend ye to it. I do not order ye; ye will it. Cut your seizings and
+my sweet cardinals! your own condescension, _that_ shall bend ye to it. I do not order ye; ye will it. Cut your seizings and draw
