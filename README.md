@@ -2,4 +2,4 @@
 
 **2017-07-28**
 
-my sweet cardinals! your
+my sweet cardinals! your own
