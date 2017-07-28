@@ -2,4 +2,4 @@
 
 **2017-07-28**
 
-my sweet cardinals! your own condescension, _that_ shall bend ye
+my sweet cardinals! your own condescension, _that_ shall bend ye to
