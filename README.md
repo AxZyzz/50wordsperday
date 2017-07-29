@@ -2,4 +2,4 @@
 
 **2017-07-29**
 
-held, barbs up,
+held, barbs up, before
