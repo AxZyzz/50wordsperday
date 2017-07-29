@@ -2,4 +2,4 @@
 
 **2017-07-29**
 
-held, barbs up, before him. “Stab me
+held, barbs up, before him. “Stab me not
