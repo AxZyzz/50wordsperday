@@ -2,4 +2,4 @@
 
 **2017-07-30**
 
-other, he brimmed the harpoon sockets with the fiery waters from the pewter. “Now, three
+other, he brimmed the harpoon sockets with the fiery waters from the pewter. “Now, three to
