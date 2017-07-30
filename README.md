@@ -2,4 +2,4 @@
 
 **2017-07-30**
 
-other, he brimmed the harpoon sockets with the fiery waters from the pewter. “Now, three to three, ye stand. Commend the murderous
+other, he brimmed the harpoon sockets with the fiery waters from the pewter. “Now, three to three, ye stand. Commend the murderous chalices!
