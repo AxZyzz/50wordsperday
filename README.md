@@ -2,4 +2,4 @@
 
 **2017-07-30**
 
-other, he brimmed
+other, he brimmed the
