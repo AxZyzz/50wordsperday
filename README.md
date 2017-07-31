@@ -2,4 +2,4 @@
 
 **2017-07-31**
 
-it. Drink, ye harpooneers! drink and swear, ye men
+it. Drink, ye harpooneers! drink and swear, ye men that
