@@ -2,4 +2,4 @@
 
 **2017-08-01**
 
-were simultaneously quaffed down with a hiss. Starbuck paled, and
+were simultaneously quaffed down with a hiss. Starbuck paled, and turned,
