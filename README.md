@@ -2,4 +2,4 @@
 
 **2017-08-01**
 
-were simultaneously quaffed
+were simultaneously quaffed down
