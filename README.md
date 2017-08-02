@@ -2,4 +2,4 @@
 
 **2017-08-02**
 
-stern windows; Ahab sitting alone, and gazing
+stern windows; Ahab sitting alone, and gazing out_.)
