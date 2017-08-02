@@ -2,4 +2,4 @@
 
 **2017-08-02**
 
-stern windows; Ahab sitting alone, and gazing out_.) I leave a white and turbid wake; pale waters,
+stern windows; Ahab sitting alone, and gazing out_.) I leave a white and turbid wake; pale waters, paler
