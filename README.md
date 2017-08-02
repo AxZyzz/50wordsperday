@@ -2,4 +2,4 @@
 
 **2017-08-02**
 
-stern windows; Ahab
+stern windows; Ahab sitting
