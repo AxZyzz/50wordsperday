@@ -2,4 +2,4 @@
 
 **2017-08-03**
 
-brow plumbs the blue. The diver
+brow plumbs the blue. The diver sun—slow
