@@ -2,4 +2,4 @@
 
 **2017-08-03**
 
-brow plumbs the blue. The diver sun—slow dived from noon—goes down; my soul mounts up!
+brow plumbs the blue. The diver sun—slow dived from noon—goes down; my soul mounts up! she
