@@ -2,4 +2,4 @@
 
 **2017-08-04**
 
-flashings; but darkly feel that
+flashings; but darkly feel that I
