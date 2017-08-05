@@ -2,4 +2,4 @@
 
 **2017-08-05**
 
-fight! Dry heat upon my brow? Oh! time was,
+fight! Dry heat upon my brow? Oh! time was, when
