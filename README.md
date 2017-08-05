@@ -2,4 +2,4 @@
 
 **2017-08-05**
 
-fight! Dry
+fight! Dry heat
