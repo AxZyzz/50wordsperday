@@ -2,4 +2,4 @@
 
 **2017-08-05**
 
-fight! Dry heat upon my brow? Oh! time was, when as the sunrise nobly spurred me, so the sunset soothed. No
+fight! Dry heat upon my brow? Oh! time was, when as the sunrise nobly spurred me, so the sunset soothed. No more.
