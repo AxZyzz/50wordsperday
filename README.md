@@ -2,4 +2,4 @@
 
 **2017-08-06**
 
-power; damned, most subtly and most malignantly!
+power; damned, most subtly and most malignantly! damned
