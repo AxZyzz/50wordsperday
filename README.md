@@ -2,4 +2,4 @@
 
 **2017-08-06**
 
-power; damned, most subtly and most malignantly! damned in the midst of Paradise! Good night—good night! (_waving his hand, he
+power; damned, most subtly and most malignantly! damned in the midst of Paradise! Good night—good night! (_waving his hand, he moves
