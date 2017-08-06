@@ -2,4 +2,4 @@
 
 **2017-08-06**
 
-power; damned, most subtly and most malignantly! damned in the midst of
+power; damned, most subtly and most malignantly! damned in the midst of Paradise!
