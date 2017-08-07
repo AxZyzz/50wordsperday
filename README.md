@@ -2,4 +2,4 @@
 
 **2017-08-07**
 
-and they revolve. Or, if you will, like so many ant-hills of powder, they all
+and they revolve. Or, if you will, like so many ant-hills of powder, they all stand
