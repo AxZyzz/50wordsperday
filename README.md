@@ -2,4 +2,4 @@
 
 **2017-08-07**
 
-and they revolve.
+and they revolve. Or,
