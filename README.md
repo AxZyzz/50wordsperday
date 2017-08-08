@@ -2,4 +2,4 @@
 
 **2017-08-08**
 
-does; but I’m demoniac, I
+does; but I’m demoniac, I am
