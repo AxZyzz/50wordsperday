@@ -2,4 +2,4 @@
 
 **2017-08-09**
 
-than ye, ye great gods, ever were. I laugh and hoot at ye, ye
+than ye, ye great gods, ever were. I laugh and hoot at ye, ye cricket-players,
