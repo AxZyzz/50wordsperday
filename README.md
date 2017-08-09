@@ -2,4 +2,4 @@
 
 **2017-08-09**
 
-than ye, ye great
+than ye, ye great gods,
