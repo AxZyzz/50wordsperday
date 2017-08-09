@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-08-08**
+**2017-08-09**
 
-does; but I’m demoniac, I am madness maddened! That wild madness that’s only calm to comprehend itself! The prophecy was that I should be dismembered; and—Aye! I lost this leg. I now prophesy that I will dismember my dismemberer. Now, then, be the prophet and the fulfiller one. That’s more
+than
