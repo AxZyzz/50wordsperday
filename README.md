@@ -2,4 +2,4 @@
 
 **2017-08-10**
 
-again; but _ye_ have run and hidden. Come forth from behind your cotton bags! I have no
+again; but _ye_ have run and hidden. Come forth from behind your cotton bags! I have no long
