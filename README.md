@@ -2,4 +2,4 @@
 
 **2017-08-11**
 
-me? The path to my fixed purpose is laid
+me? The path to my fixed purpose is laid with
