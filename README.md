@@ -2,4 +2,4 @@
 
 **2017-08-12**
 
-Starbuck leaning against it_.) My
+Starbuck leaning against it_.) My soul
