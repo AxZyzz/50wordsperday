@@ -2,4 +2,4 @@
 
 **2017-08-12**
 
-Starbuck leaning against it_.) My soul is more than matched; she’s overmanned; and by a
+Starbuck leaning against it_.) My soul is more than matched; she’s overmanned; and by a madman!
