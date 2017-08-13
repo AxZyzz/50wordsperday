@@ -2,4 +2,4 @@
 
 **2017-08-13**
 
-I must help him to it. Will
+I must help him to it. Will I,
