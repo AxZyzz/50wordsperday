@@ -2,4 +2,4 @@
 
 **2017-08-13**
 
-I must help him to it. Will I, nill I, the ineffable thing has tied me to him; tows me with a cable I have no knife
+I must help him to it. Will I, nill I, the ineffable thing has tied me to him; tows me with a cable I have no knife to
