@@ -2,4 +2,4 @@
 
 **2017-08-14**
 
-over all below! Oh! I plainly see my miserable office,—to obey, rebelling; and worse yet, to hate with
+over all below! Oh! I plainly see my miserable office,—to obey, rebelling; and worse yet, to hate with touch
