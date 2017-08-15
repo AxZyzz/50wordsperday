@@ -2,4 +2,4 @@
 
 **2017-08-15**
 
-the round watery world to swim in, as the small gold-fish has its glassy
+the round watery world to swim in, as the small gold-fish has its glassy globe.
