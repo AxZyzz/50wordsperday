@@ -2,4 +2,4 @@
 
 **2017-08-16**
 
-burst of revelry from the forecastle_.] Oh, God! to sail with such a heathen crew that have small touch of human mothers in them! Whelped somewhere by the
+burst of revelry from the forecastle_.] Oh, God! to sail with such a heathen crew that have small touch of human mothers in them! Whelped somewhere by the sharkish
