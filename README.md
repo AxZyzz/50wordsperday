@@ -2,4 +2,4 @@
 
 **2017-08-16**
 
-burst of
+burst of revelry
