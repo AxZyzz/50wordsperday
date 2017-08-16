@@ -2,4 +2,4 @@
 
 **2017-08-16**
 
-burst of revelry from the forecastle_.] Oh, God! to sail
+burst of revelry from the forecastle_.] Oh, God! to sail with
