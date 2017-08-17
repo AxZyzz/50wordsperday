@@ -2,4 +2,4 @@
 
 **2017-08-17**
 
-it pictures life. Foremost through
+it pictures life. Foremost through the
