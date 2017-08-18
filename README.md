@@ -2,4 +2,4 @@
 
 **2017-08-18**
 
-me through! Peace! ye
+me through! Peace! ye revellers,
