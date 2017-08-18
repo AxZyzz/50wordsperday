@@ -2,4 +2,4 @@
 
 **2017-08-18**
 
-me through! Peace! ye revellers, and set the watch! Oh,
+me through! Peace! ye revellers, and set the watch! Oh, life!
