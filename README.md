@@ -2,4 +2,4 @@
 
 **2017-08-18**
 
-me through! Peace! ye revellers, and set the watch! Oh, life! ’tis in an
+me through! Peace! ye revellers, and set the watch! Oh, life! ’tis in an hour
