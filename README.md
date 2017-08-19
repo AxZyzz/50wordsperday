@@ -2,4 +2,4 @@
 
 **2017-08-19**
 
-out of me! and with the soft feeling of the human in me, yet will I try to fight ye, ye grim, phantom futures! Stand by
+out of me! and with the soft feeling of the human in me, yet will I try to fight ye, ye grim, phantom futures! Stand by me,
