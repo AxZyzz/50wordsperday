@@ -2,4 +2,4 @@
 
 **2017-08-20**
 
-hem! clear my
+hem! clear my throat!—I’ve
