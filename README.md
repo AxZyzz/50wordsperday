@@ -2,4 +2,4 @@
 
 **2017-08-20**
 
-hem! clear my throat!—I’ve been thinking over it ever
+hem! clear my throat!—I’ve been thinking over it ever since,
