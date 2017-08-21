@@ -2,4 +2,4 @@
 
 **2017-08-21**
 
-with Starbuck;
+with Starbuck; but
