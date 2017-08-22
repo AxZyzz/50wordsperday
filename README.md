@@ -2,4 +2,4 @@
 
 **2017-08-22**
 
-it. Well, Stubb,
+it. Well, Stubb, _wise_
