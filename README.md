@@ -2,4 +2,4 @@
 
 **2017-08-22**
 
-it. Well, Stubb, _wise_ Stubb—that’s my
+it. Well, Stubb, _wise_ Stubb—that’s my title—well,
