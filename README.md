@@ -2,4 +2,4 @@
 
 **2017-08-23**
 
-skirra! What’s my juicy little
+skirra! What’s my juicy little pear
