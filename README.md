@@ -2,4 +2,4 @@
 
 **2017-08-25**
 
-(_Foresail rises and discovers the watch standing, lounging, leaning, and lying in various attitudes, all singing in
+(_Foresail rises and discovers the watch standing, lounging, leaning, and lying in various attitudes, all singing in chorus_.)
