@@ -2,4 +2,4 @@
 
 **2017-08-25**
 
-(_Foresail rises and discovers the watch standing,
+(_Foresail rises and discovers the watch standing, lounging,
