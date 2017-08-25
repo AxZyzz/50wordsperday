@@ -2,4 +2,4 @@
 
 **2017-08-25**
 
-(_Foresail rises and
+(_Foresail rises and discovers
