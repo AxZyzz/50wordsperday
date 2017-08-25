@@ -2,4 +2,4 @@
 
 **2017-08-25**
 
-(_Foresail
+(_Foresail rises
