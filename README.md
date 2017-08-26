@@ -2,4 +2,4 @@
 
 **2017-08-26**
 
-a tonic, follow
+a tonic, follow me!
