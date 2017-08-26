@@ -2,4 +2,4 @@
 
 **2017-08-26**
 
-a tonic, follow me! (_Sings, and all follow._) Our captain stood
+a tonic, follow me! (_Sings, and all follow._) Our captain stood upon
