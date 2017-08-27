@@ -2,4 +2,4 @@
 
 **2017-08-27**
 
-whales, Hand, boys, over hand! So, be cheery, my lads! may
+whales, Hand, boys, over hand! So, be cheery, my lads! may your
