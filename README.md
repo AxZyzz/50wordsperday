@@ -2,4 +2,4 @@
 
 **2017-08-27**
 
-whales, Hand, boys, over
+whales, Hand, boys, over hand!
