@@ -2,4 +2,4 @@
 
 **2017-08-28**
 
-thou blackling! and let me call the watch. I’ve the sort of mouth for that—the hogshead
+thou blackling! and let me call the watch. I’ve the sort of mouth for that—the hogshead mouth.
