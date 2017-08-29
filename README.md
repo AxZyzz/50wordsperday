@@ -2,4 +2,4 @@
 
 **2017-08-29**
 
-wine; it’s quite as deadening to some as filliping to others. We sing;
+wine; it’s quite as deadening to some as filliping to others. We sing; they
