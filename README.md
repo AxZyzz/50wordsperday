@@ -2,4 +2,4 @@
 
 **2017-08-29**
 
-wine; it’s quite as deadening to
+wine; it’s quite as deadening to some
