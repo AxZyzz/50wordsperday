@@ -2,4 +2,4 @@
 
 **2017-08-30**
 
-last, and come to judgment. That’s
+last, and come to judgment. That’s the
