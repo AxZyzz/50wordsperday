@@ -2,4 +2,4 @@
 
 **2017-08-30**
 
-last, and come to judgment. That’s the way—_that’s_ it; thy throat ain’t spoiled
+last, and come to judgment. That’s the way—_that’s_ it; thy throat ain’t spoiled with
