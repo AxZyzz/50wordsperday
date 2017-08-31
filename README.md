@@ -2,4 +2,4 @@
 
 **2017-08-31**
 
-hurrah with your tambourine! PIP. (_Sulky and
+hurrah with your tambourine! PIP. (_Sulky and sleepy._)
