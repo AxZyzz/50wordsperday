@@ -2,4 +2,4 @@
 
 **2017-08-31**
 
-hurrah with your tambourine! PIP. (_Sulky and sleepy._) Don’t know where it is.
+hurrah with your tambourine! PIP. (_Sulky and sleepy._) Don’t know where it is. FRENCH
