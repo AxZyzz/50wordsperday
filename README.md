@@ -2,4 +2,4 @@
 
 **2017-09-01**
 
-SAILOR. I don’t like your floor, maty; it’s too springy to my taste. I’m used
+SAILOR. I don’t like your floor, maty; it’s too springy to my taste. I’m used to
