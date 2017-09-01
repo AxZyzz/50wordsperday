@@ -2,4 +2,4 @@
 
 **2017-09-01**
 
-SAILOR. I don’t
+SAILOR. I don’t like
