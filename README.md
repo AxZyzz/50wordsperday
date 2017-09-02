@@ -2,4 +2,4 @@
 
 **2017-09-02**
 
-to himself,
+to himself, how
