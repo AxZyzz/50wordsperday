@@ -2,4 +2,4 @@
 
 **2017-09-02**
 
-to himself, how d’ye do? Partners! I must have partners! SICILIAN
+to himself, how d’ye do? Partners! I must have partners! SICILIAN SAILOR.
