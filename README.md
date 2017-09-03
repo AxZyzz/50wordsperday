@@ -2,4 +2,4 @@
 
 **2017-09-03**
 
-comes the music; now for it! AZORE SAILOR. (_Ascending, and pitching the tambourine
+comes the music; now for it! AZORE SAILOR. (_Ascending, and pitching the tambourine up
