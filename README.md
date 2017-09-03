@@ -2,4 +2,4 @@
 
 **2017-09-03**
 
-comes the music; now for it! AZORE SAILOR. (_Ascending,
+comes the music; now for it! AZORE SAILOR. (_Ascending, and
