@@ -2,4 +2,4 @@
 
 **2017-09-04**
 
-a-plenty_.) AZORE SAILOR. (_Dancing_) Go it, Pip! Bang it, bell-boy! Rig it, dig it, stig it, quig it,
+a-plenty_.) AZORE SAILOR. (_Dancing_) Go it, Pip! Bang it, bell-boy! Rig it, dig it, stig it, quig it, bell-boy!
