@@ -2,4 +2,4 @@
 
 **2017-09-04**
 
-a-plenty_.) AZORE
+a-plenty_.) AZORE SAILOR.
