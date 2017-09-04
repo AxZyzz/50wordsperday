@@ -2,4 +2,4 @@
 
 **2017-09-04**
 
-a-plenty_.) AZORE SAILOR.
+a-plenty_.) AZORE SAILOR. (_Dancing_)
