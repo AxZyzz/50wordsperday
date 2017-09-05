@@ -2,4 +2,4 @@
 
 **2017-09-05**
 
-FRENCH SAILOR. Merry-mad! Hold up thy hoop, Pip, till I jump through it!
+FRENCH SAILOR. Merry-mad! Hold up thy hoop, Pip, till I jump through it! Split
