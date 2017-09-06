@@ -2,4 +2,4 @@
 
 **2017-09-06**
 
-I’ll dance over your grave, I will—that’s the bitterest
+I’ll dance over your grave, I will—that’s the bitterest threat
