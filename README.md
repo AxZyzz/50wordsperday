@@ -2,4 +2,4 @@
 
 **2017-09-08**
 
-douse sail soon. The sky-born, high-tide Ganges turned to wind! Thou showest thy black brow, Seeva! MALTESE SAILOR. (_Reclining and shaking his cap_.) It’s the waves—the snow’s caps
+douse sail soon. The sky-born, high-tide Ganges turned to wind! Thou showest thy black brow, Seeva! MALTESE SAILOR. (_Reclining and shaking his cap_.) It’s the waves—the snow’s caps turn
