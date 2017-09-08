@@ -2,4 +2,4 @@
 
 **2017-09-08**
 
-douse sail soon. The sky-born,
+douse sail soon. The sky-born, high-tide
