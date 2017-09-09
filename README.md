@@ -2,4 +2,4 @@
 
 **2017-09-09**
 
-chassee with them evermore! There’s naught so sweet on earth—heaven
+chassee with them evermore! There’s naught so sweet on earth—heaven may
