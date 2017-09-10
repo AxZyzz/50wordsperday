@@ -2,4 +2,4 @@
 
 **2017-09-10**
 
-heart! hip! all graze: unceasing touch and
+heart! hip! all graze: unceasing touch and go!
