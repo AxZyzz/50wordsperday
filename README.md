@@ -2,4 +2,4 @@
 
 **2017-09-10**
 
-heart! hip! all graze: unceasing touch and go! not taste, observe ye, else come satiety. Eh, Pagan? (_Nudging_.) TAHITAN SAILOR.
+heart! hip! all graze: unceasing touch and go! not taste, observe ye, else come satiety. Eh, Pagan? (_Nudging_.) TAHITAN SAILOR. (_Reclining
