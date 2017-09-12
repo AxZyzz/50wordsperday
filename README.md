@@ -2,4 +2,4 @@
 
 **2017-09-12**
 
-spears, when they leap down the crags and drown the villages?—The blast!
+spears, when they leap down the crags and drown the villages?—The blast! the
