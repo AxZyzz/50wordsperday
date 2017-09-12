@@ -2,4 +2,4 @@
 
 **2017-09-12**
 
-spears, when they leap down
+spears, when they leap down the
