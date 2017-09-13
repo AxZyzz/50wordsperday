@@ -2,4 +2,4 @@
 
 **2017-09-13**
 
-SAILOR. Crack, crack, old ship! so long as thou crackest, thou holdest! Well done! The mate there
+SAILOR. Crack, crack, old ship! so long as thou crackest, thou holdest! Well done! The mate there holds
