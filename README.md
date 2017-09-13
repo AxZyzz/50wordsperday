@@ -2,4 +2,4 @@
 
 **2017-09-13**
 
-SAILOR. Crack, crack, old ship! so long as thou
+SAILOR. Crack, crack, old ship! so long as thou crackest,
