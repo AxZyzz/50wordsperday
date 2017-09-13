@@ -2,4 +2,4 @@
 
 **2017-09-13**
 
-SAILOR. Crack, crack, old
+SAILOR. Crack, crack, old ship!
