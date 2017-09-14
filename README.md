@@ -2,4 +2,4 @@
 
 **2017-09-14**
 
-has his orders, mind ye that. I heard old Ahab tell
+has his orders, mind ye that. I heard old Ahab tell him
