@@ -2,4 +2,4 @@
 
 **2017-09-14**
 
-has his orders,
+has his orders, mind
