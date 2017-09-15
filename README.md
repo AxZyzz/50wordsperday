@@ -2,4 +2,4 @@
 
 **2017-09-15**
 
-up his whale! ALL.
+up his whale! ALL. Aye!
