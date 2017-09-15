@@ -2,4 +2,4 @@
 
 **2017-09-15**
 
-up his whale! ALL. Aye! aye! OLD MANX SAILOR. How the three pines shake! Pines are the hardest sort of tree to live when shifted to any other
+up his whale! ALL. Aye! aye! OLD MANX SAILOR. How the three pines shake! Pines are the hardest sort of tree to live when shifted to any other soil,
