@@ -2,4 +2,4 @@
 
 **2017-09-15**
 
-up his whale! ALL. Aye! aye! OLD MANX SAILOR. How the three pines
+up his whale! ALL. Aye! aye! OLD MANX SAILOR. How the three pines shake!
