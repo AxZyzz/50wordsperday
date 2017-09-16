@@ -2,4 +2,4 @@
 
 **2017-09-16**
 
-snap ashore, and keeled hulls split at sea. Our captain has
+snap ashore, and keeled hulls split at sea. Our captain has his
