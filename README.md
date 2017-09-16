@@ -2,4 +2,4 @@
 
 **2017-09-16**
 
-snap ashore, and
+snap ashore, and keeled
