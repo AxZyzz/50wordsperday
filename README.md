@@ -2,4 +2,4 @@
 
 **2017-09-17**
 
-ah!—the old grudge makes me touchy (_Advancing_.)
+ah!—the old grudge makes me touchy (_Advancing_.) Aye,
