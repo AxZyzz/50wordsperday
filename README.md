@@ -2,4 +2,4 @@
 
 **2017-09-18**
 
-long in working. 5TH NANTUCKET SAILOR. What’s that I saw—lightning?
+long in working. 5TH NANTUCKET SAILOR. What’s that I saw—lightning? Yes.
