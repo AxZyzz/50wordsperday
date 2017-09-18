@@ -2,4 +2,4 @@
 
 **2017-09-18**
 
-long in working. 5TH NANTUCKET SAILOR. What’s that I saw—lightning? Yes. SPANISH SAILOR. No; Daggoo showing his teeth.
+long in working. 5TH NANTUCKET SAILOR. What’s that I saw—lightning? Yes. SPANISH SAILOR. No; Daggoo showing his teeth. DAGGOO
