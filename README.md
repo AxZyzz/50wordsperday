@@ -2,4 +2,4 @@
 
 **2017-09-19**
 
-row a’low, and a row
+row a’low, and a row aloft—Gods
