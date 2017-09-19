@@ -2,4 +2,4 @@
 
 **2017-09-19**
 
-row a’low,
+row a’low, and
