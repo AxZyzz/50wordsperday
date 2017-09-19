@@ -2,4 +2,4 @@
 
 **2017-09-19**
 
-row a’low, and a row aloft—Gods and men—both brawlers! Humph! BELFAST SAILOR. A row! arrah a
+row a’low, and a row aloft—Gods and men—both brawlers! Humph! BELFAST SAILOR. A row! arrah a row!
