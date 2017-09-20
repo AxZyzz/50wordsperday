@@ -2,4 +2,4 @@
 
 **2017-09-20**
 
-ring Cain struck
+ring Cain struck Abel.
