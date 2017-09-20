@@ -2,4 +2,4 @@
 
 **2017-09-20**
 
-ring Cain
+ring Cain struck
