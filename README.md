@@ -2,4 +2,4 @@
 
 **2017-09-20**
 
-ring Cain struck Abel. Sweet work, right work! No? Why then, God, mad’st thou the ring? MATE’S VOICE FROM THE QUARTER-DECK.
+ring Cain struck Abel. Sweet work, right work! No? Why then, God, mad’st thou the ring? MATE’S VOICE FROM THE QUARTER-DECK. Hands
