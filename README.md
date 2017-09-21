@@ -2,4 +2,4 @@
 
 **2017-09-21**
 
-help such jollies! Crish,
+help such jollies! Crish, crash!
