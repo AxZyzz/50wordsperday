@@ -2,4 +2,4 @@
 
 **2017-09-22**
 
-prospects to ’em;
+prospects to ’em; they’re
