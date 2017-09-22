@@ -2,4 +2,4 @@
 
 **2017-09-22**
 
-prospects to ’em; they’re on the road to heaven. Hold on hard! Jimmini, what a
+prospects to ’em; they’re on the road to heaven. Hold on hard! Jimmini, what a squall!
