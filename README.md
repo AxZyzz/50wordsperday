@@ -2,4 +2,4 @@
 
 **2017-09-23**
 
-once! and
+once! and only
