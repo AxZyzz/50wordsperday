@@ -2,4 +2,4 @@
 
 **2017-09-24**
 
-have no bowels to feel fear! CHAPTER 41. Moby Dick. I, Ishmael, was one of that crew; my shouts had gone up with
+have no bowels to feel fear! CHAPTER 41. Moby Dick. I, Ishmael, was one of that crew; my shouts had gone up with the
