@@ -2,4 +2,4 @@
 
 **2017-09-24**
 
-have no bowels
+have no bowels to
