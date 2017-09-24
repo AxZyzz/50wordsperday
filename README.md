@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-09-23**
+**2017-09-24**
 
-once! and only this evening—it makes me jingle all over like my tambourine—that anaconda of an old man swore ’em in to hunt him! Oh, thou big white God aloft there somewhere in yon darkness, have mercy on this small black boy down here; preserve him from all men that
+have
