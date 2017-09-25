@@ -2,4 +2,4 @@
 
 **2017-09-25**
 
-my soul. A wild, mystical,
+my soul. A wild, mystical, sympathetical
