@@ -2,4 +2,4 @@
 
 **2017-09-25**
 
-my soul. A wild, mystical, sympathetical feeling was
+my soul. A wild, mystical, sympathetical feeling was in
