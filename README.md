@@ -2,4 +2,4 @@
 
 **2017-09-26**
 
-unaccompanied, secluded White Whale had
+unaccompanied, secluded White Whale had haunted
