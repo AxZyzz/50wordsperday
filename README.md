@@ -2,4 +2,4 @@
 
 **2017-09-26**
 
-unaccompanied,
+unaccompanied, secluded
