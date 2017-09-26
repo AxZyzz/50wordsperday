@@ -2,4 +2,4 @@
 
 **2017-09-26**
 
-unaccompanied, secluded White Whale had haunted those uncivilized seas mostly frequented by
+unaccompanied, secluded White Whale had haunted those uncivilized seas mostly frequented by the
