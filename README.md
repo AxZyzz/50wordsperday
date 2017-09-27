@@ -2,4 +2,4 @@
 
 **2017-09-27**
 
-small indeed. For,
+small indeed. For, owing
