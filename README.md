@@ -2,4 +2,4 @@
 
 **2017-09-27**
 
-small indeed. For, owing to the large number of whale-cruisers;
+small indeed. For, owing to the large number of whale-cruisers; the
