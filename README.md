@@ -2,4 +2,4 @@
 
 **2017-09-28**
 
-sail of any sort; the inordinate length of each separate voyage; the irregularity of the times of sailing from home; all these, with other
+sail of any sort; the inordinate length of each separate voyage; the irregularity of the times of sailing from home; all these, with other circumstances,
