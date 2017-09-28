@@ -2,4 +2,4 @@
 
 **2017-09-28**
 
-sail of any sort; the inordinate length of each
+sail of any sort; the inordinate length of each separate
