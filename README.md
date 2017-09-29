@@ -2,4 +2,4 @@
 
 **2017-09-29**
 
-doubted, that several vessels reported to have encountered, at such
+doubted, that several vessels reported to have encountered, at such or
