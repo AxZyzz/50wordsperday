@@ -2,4 +2,4 @@
 
 **2017-09-30**
 
-presumption, I say,
+presumption, I say, that
