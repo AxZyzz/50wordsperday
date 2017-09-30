@@ -2,4 +2,4 @@
 
 **2017-09-30**
 
-presumption, I say, that the whale in question must have been
+presumption, I say, that the whale in question must have been no
