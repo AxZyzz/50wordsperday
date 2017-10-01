@@ -2,4 +2,4 @@
 
 **2017-10-01**
 
-accident ignorantly gave battle
+accident ignorantly gave battle to
