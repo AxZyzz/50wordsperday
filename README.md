@@ -2,4 +2,4 @@
 
 **2017-10-01**
 
-accident ignorantly gave battle to Moby Dick; such hunters, perhaps, for the most
+accident ignorantly gave battle to Moby Dick; such hunters, perhaps, for the most part,
