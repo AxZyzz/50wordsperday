@@ -2,4 +2,4 @@
 
 **2017-10-02**
 
-Ahab and the
+Ahab and the whale
