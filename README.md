@@ -2,4 +2,4 @@
 
 **2017-10-02**
 
-Ahab and the whale had hitherto been
+Ahab and the whale had hitherto been popularly
