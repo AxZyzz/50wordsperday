@@ -2,4 +2,4 @@
 
 **2017-10-03**
 
-whale of that species. But at length, such calamities did ensue in these assaults—not restricted to
+whale of that species. But at length, such calamities did ensue in these assaults—not restricted to sprained
