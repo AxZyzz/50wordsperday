@@ -2,4 +2,4 @@
 
 **2017-10-04**
 
-to shake the fortitude
+to shake the fortitude of
