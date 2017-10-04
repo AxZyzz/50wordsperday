@@ -2,4 +2,4 @@
 
 **2017-10-04**
 
-to shake the fortitude of many brave hunters, to whom the story of the White Whale had eventually come. Nor did wild rumors of all sorts fail to exaggerate, and still the more horrify
+to shake the fortitude of many brave hunters, to whom the story of the White Whale had eventually come. Nor did wild rumors of all sorts fail to exaggerate, and still the more horrify the
