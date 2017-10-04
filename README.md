@@ -2,4 +2,4 @@
 
 **2017-10-04**
 
-to shake the fortitude of many brave
+to shake the fortitude of many brave hunters,
