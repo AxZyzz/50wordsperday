@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-10-04**
+**2017-10-05**
 
-to shake the fortitude of many brave hunters, to whom the story of the White Whale had eventually come. Nor did wild rumors of all sorts fail to exaggerate, and still the more horrify the true histories of these deadly encounters. For not only do fabulous rumors naturally grow out
+of
