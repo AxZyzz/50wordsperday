@@ -2,4 +2,4 @@
 
 **2017-10-05**
 
-of the very body of
+of the very body of all
