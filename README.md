@@ -2,4 +2,4 @@
 
 **2017-10-05**
 
-of the very body of all surprising terrible events,—as the smitten tree gives birth to its fungi; but, in
+of the very body of all surprising terrible events,—as the smitten tree gives birth to its fungi; but, in maritime
