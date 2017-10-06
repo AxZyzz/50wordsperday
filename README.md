@@ -2,4 +2,4 @@
 
 **2017-10-06**
 
-in this matter, so
+in this matter, so the
