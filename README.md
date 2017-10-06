@@ -2,4 +2,4 @@
 
 **2017-10-06**
 
-in this matter, so the whale fishery surpasses every other sort of
+in this matter, so the whale fishery surpasses every other sort of maritime
