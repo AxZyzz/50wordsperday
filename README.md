@@ -2,4 +2,4 @@
 
 **2017-10-07**
 
-by all odds the most directly brought into contact
+by all odds the most directly brought into contact with
