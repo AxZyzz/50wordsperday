@@ -2,4 +2,4 @@
 
 **2017-10-07**
 
-by all odds the most directly brought
+by all odds the most directly brought into
