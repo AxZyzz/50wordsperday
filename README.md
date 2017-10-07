@@ -2,4 +2,4 @@
 
 **2017-10-07**
 
-by all
+by all odds
