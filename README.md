@@ -2,4 +2,4 @@
 
 **2017-10-08**
 
-thousand
+thousand shores,
