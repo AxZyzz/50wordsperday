@@ -2,4 +2,4 @@
 
 **2017-10-08**
 
-thousand shores, you would not come to any chiseled
+thousand shores, you would not come to any chiseled hearth-stone,
