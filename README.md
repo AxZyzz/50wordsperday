@@ -2,4 +2,4 @@
 
 **2017-10-09**
 
-No wonder, then, that ever
+No wonder, then, that ever gathering
