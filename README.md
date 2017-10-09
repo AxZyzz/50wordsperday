@@ -2,4 +2,4 @@
 
 **2017-10-09**
 
-No wonder, then,
+No wonder, then, that
