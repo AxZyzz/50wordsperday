@@ -2,4 +2,4 @@
 
 **2017-10-10**
 
-unborrowed from anything that visibly appears. So that
+unborrowed from anything that visibly appears. So that in
