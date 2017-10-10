@@ -2,4 +2,4 @@
 
 **2017-10-10**
 
-unborrowed from anything that visibly appears. So that in many cases such a panic did he finally strike, that few who
+unborrowed from anything that visibly appears. So that in many cases such a panic did he finally strike, that few who by
