@@ -2,4 +2,4 @@
 
 **2017-10-11**
 
-and more vital practical influences at work. Not
+and more vital practical influences at work. Not even
