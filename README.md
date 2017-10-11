@@ -2,4 +2,4 @@
 
 **2017-10-11**
 
-and more vital practical
+and more vital practical influences
