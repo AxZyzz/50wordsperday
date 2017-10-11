@@ -2,4 +2,4 @@
 
 **2017-10-11**
 
-and more vital
+and more vital practical
