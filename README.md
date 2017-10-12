@@ -2,4 +2,4 @@
 
 **2017-10-12**
 
-though
+though intelligent
