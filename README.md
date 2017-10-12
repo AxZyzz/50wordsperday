@@ -2,4 +2,4 @@
 
 **2017-10-12**
 
-though intelligent and
+though intelligent and courageous
