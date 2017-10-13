@@ -2,4 +2,4 @@
 
 **2017-10-13**
 
-have never hostilely encountered the Sperm Whale, but whose sole knowledge of the
+have never hostilely encountered the Sperm Whale, but whose sole knowledge of the leviathan
