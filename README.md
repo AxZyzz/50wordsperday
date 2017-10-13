@@ -2,4 +2,4 @@
 
 **2017-10-13**
 
-have never hostilely
+have never hostilely encountered
