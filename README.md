@@ -2,4 +2,4 @@
 
 **2017-10-14**
 
-the pre-eminent tremendousness of the great Sperm Whale anywhere
+the pre-eminent tremendousness of the great Sperm Whale anywhere more
