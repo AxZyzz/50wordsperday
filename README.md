@@ -2,4 +2,4 @@
 
 **2017-10-14**
 
-the pre-eminent tremendousness
+the pre-eminent tremendousness of
