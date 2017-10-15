@@ -2,4 +2,4 @@
 
 **2017-10-15**
 
-Whale not only to be a consternation
+Whale not only to be a consternation to
