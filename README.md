@@ -2,4 +2,4 @@
 
 **2017-10-15**
 
-Whale not
+Whale not only
