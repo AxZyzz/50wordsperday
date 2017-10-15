@@ -2,4 +2,4 @@
 
 **2017-10-15**
 
-Whale not only to be a consternation to every other creature in the sea, but also to be so incredibly ferocious
+Whale not only to be a consternation to every other creature in the sea, but also to be so incredibly ferocious as
