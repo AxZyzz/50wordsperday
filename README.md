@@ -2,4 +2,4 @@
 
 **2017-10-16**
 
-History, the Baron himself affirms that at sight of the Sperm Whale, all fish (sharks included)
+History, the Baron himself affirms that at sight of the Sperm Whale, all fish (sharks included) are
