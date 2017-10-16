@@ -2,4 +2,4 @@
 
 **2017-10-16**
 
-History,
+History, the
