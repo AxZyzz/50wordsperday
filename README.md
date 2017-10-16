@@ -2,4 +2,4 @@
 
 **2017-10-16**
 
-History, the Baron himself affirms
+History, the Baron himself affirms that
