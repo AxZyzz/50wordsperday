@@ -2,4 +2,4 @@
 
 **2017-10-17**
 
-the fishery may amend such reports as these;
+the fishery may amend such reports as these; yet
