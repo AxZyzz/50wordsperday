@@ -2,4 +2,4 @@
 
 **2017-10-17**
 
-the fishery may
+the fishery may amend
