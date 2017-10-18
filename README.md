@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-10-17**
+**2017-10-18**
 
-the fishery may amend such reports as these; yet in their full terribleness, even to the bloodthirsty item of Povelson, the superstitious belief in them is, in some vicissitudes of their vocation, revived in the minds of the hunters. So that overawed by the rumors and portents concerning him, not
+a
