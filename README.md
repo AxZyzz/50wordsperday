@@ -2,4 +2,4 @@
 
 **2017-10-18**
 
-a few of the fishermen recalled, in reference to Moby Dick, the earlier days of the Sperm Whale fishery,
+a few of the fishermen recalled, in reference to Moby Dick, the earlier days of the Sperm Whale fishery, when
