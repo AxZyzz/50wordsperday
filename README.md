@@ -2,4 +2,4 @@
 
 **2017-10-19**
 
-hopefully pursued, yet to chase and point lance at such an apparition as the Sperm Whale was not for mortal
+hopefully pursued, yet to chase and point lance at such an apparition as the Sperm Whale was not for mortal man.
