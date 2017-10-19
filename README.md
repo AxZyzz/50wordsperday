@@ -2,4 +2,4 @@
 
 **2017-10-19**
 
-hopefully
+hopefully pursued,
