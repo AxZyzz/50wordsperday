@@ -2,4 +2,4 @@
 
 **2017-10-19**
 
-hopefully pursued, yet to chase and point lance
+hopefully pursued, yet to chase and point lance at
