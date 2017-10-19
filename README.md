@@ -2,4 +2,4 @@
 
 **2017-10-19**
 
-hopefully pursued, yet to chase and
+hopefully pursued, yet to chase and point
