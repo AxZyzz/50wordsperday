@@ -2,4 +2,4 @@
 
 **2017-10-20**
 
-were, who even in the face
+were, who even in the face of
