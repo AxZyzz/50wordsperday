@@ -2,4 +2,4 @@
 
 **2017-10-21**
 
-from the battle
+from the battle if
