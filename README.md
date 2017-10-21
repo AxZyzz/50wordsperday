@@ -2,4 +2,4 @@
 
 **2017-10-21**
 
-from the battle if offered. One of the wild suggestions referred to,
+from the battle if offered. One of the wild suggestions referred to, as
