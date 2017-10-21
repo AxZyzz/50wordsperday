@@ -2,4 +2,4 @@
 
 **2017-10-21**
 
-from the battle if offered. One of the
+from the battle if offered. One of the wild
