@@ -2,4 +2,4 @@
 
 **2017-10-22**
 
-and the
+and the same
