@@ -2,4 +2,4 @@
 
 **2017-10-22**
 
-and the same instant of time. Nor, credulous
+and the same instant of time. Nor, credulous as
