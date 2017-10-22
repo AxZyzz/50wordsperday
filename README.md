@@ -2,4 +2,4 @@
 
 **2017-10-22**
 
-and the same instant of time. Nor, credulous as such minds must have been, was this conceit
+and the same instant of time. Nor, credulous as such minds must have been, was this conceit altogether
