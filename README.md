@@ -2,4 +2,4 @@
 
 **2017-10-22**
 
-and the same instant of time. Nor, credulous as such minds
+and the same instant of time. Nor, credulous as such minds must
