@@ -2,4 +2,4 @@
 
 **2017-10-23**
 
-of the Sperm Whale when beneath the
+of the Sperm Whale when beneath the surface
