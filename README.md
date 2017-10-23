@@ -2,4 +2,4 @@
 
 **2017-10-23**
 
-of the Sperm Whale when beneath the surface remain, in great part, unaccountable to his pursuers; and from time
+of the Sperm Whale when beneath the surface remain, in great part, unaccountable to his pursuers; and from time to
