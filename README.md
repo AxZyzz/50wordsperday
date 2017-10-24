@@ -2,4 +2,4 @@
 
 **2017-10-24**
 
-to the most widely
+to the most widely distant
