@@ -2,4 +2,4 @@
 
 **2017-10-24**
 
-to the most widely distant points. It is a thing well known to both American and English whale-ships, and as well a
+to the most widely distant points. It is a thing well known to both American and English whale-ships, and as well a thing
