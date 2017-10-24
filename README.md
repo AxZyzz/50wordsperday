@@ -2,4 +2,4 @@
 
 **2017-10-24**
 
-to the most widely distant points. It is
+to the most widely distant points. It is a
