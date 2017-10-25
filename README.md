@@ -2,4 +2,4 @@
 
 **2017-10-25**
 
-of harpoons darted in the Greenland seas. Nor is it to be gainsaid, that in some of these instances
+of harpoons darted in the Greenland seas. Nor is it to be gainsaid, that in some of these instances it
