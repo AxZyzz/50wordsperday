@@ -2,4 +2,4 @@
 
 **2017-10-25**
 
-of harpoons
+of harpoons darted
