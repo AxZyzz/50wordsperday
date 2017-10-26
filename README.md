@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-10-25**
+**2017-10-26**
 
-of harpoons darted in the Greenland seas. Nor is it to be gainsaid, that in some of these instances it has been declared that the interval of time between the two assaults could not have exceeded very many days. Hence, by inference, it has been believed by some whalemen, that
+the
