@@ -2,4 +2,4 @@
 
 **2017-10-26**
 
-the Nor’ West Passage, so long a problem to man, was never a problem
+the Nor’ West Passage, so long a problem to man, was never a problem to
