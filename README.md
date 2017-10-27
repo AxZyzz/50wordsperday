@@ -2,4 +2,4 @@
 
 **2017-10-27**
 
-lake in which the wrecks of ships floated up to the surface); and that still more wonderful story of the Arethusa fountain near
+lake in which the wrecks of ships floated up to the surface); and that still more wonderful story of the Arethusa fountain near Syracuse
