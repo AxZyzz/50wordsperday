@@ -2,4 +2,4 @@
 
 **2017-10-27**
 
-lake in which the wrecks of ships floated up to
+lake in which the wrecks of ships floated up to the
