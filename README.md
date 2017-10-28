@@ -2,4 +2,4 @@
 
 **2017-10-28**
 
-the whalemen. Forced into familiarity,
+the whalemen. Forced into familiarity, then,
