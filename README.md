@@ -2,4 +2,4 @@
 
 **2017-10-28**
 
-the whalemen. Forced into familiarity, then, with such prodigies as these;
+the whalemen. Forced into familiarity, then, with such prodigies as these; and
