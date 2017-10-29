@@ -2,4 +2,4 @@
 
 **2017-10-29**
 
-immortality is but ubiquity in time); that though groves
+immortality is but ubiquity in time); that though groves of
