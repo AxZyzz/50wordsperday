@@ -2,4 +2,4 @@
 
 **2017-10-29**
 
-immortality is but
+immortality is but ubiquity
