@@ -2,4 +2,4 @@
 
 **2017-10-30**
 
-of leagues away, his unsullied jet would once
+of leagues away, his unsullied jet would once more
