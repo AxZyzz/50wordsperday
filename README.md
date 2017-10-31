@@ -2,4 +2,4 @@
 
 **2017-10-31**
 
-distinguished him from other sperm whales, but, as was elsewhere
+distinguished him from other sperm whales, but, as was elsewhere thrown
