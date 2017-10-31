@@ -2,4 +2,4 @@
 
 **2017-10-31**
 
-distinguished him from other sperm whales, but, as was elsewhere thrown out—a peculiar snow-white wrinkled forehead,
+distinguished him from other sperm whales, but, as was elsewhere thrown out—a peculiar snow-white wrinkled forehead, and
