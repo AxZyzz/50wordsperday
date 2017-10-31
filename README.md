@@ -2,4 +2,4 @@
 
 **2017-10-31**
 
-distinguished him from
+distinguished him from other
