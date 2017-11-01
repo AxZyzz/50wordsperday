@@ -2,4 +2,4 @@
 
 **2017-11-01**
 
-rest of his body was so streaked, and spotted, and marbled with the same shrouded hue, that, in the end, he
+rest of his body was so streaked, and spotted, and marbled with the same shrouded hue, that, in the end, he had
