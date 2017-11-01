@@ -2,4 +2,4 @@
 
 **2017-11-01**
 
-rest of
+rest of his
