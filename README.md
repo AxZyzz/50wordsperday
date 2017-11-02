@@ -2,4 +2,4 @@
 
 **2017-11-02**
 
-leaving a milky-way wake
+leaving a milky-way wake of
