@@ -2,4 +2,4 @@
 
 **2017-11-02**
 
-leaving a milky-way wake of creamy foam, all
+leaving a milky-way wake of creamy foam, all spangled
