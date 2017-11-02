@@ -2,4 +2,4 @@
 
 **2017-11-02**
 
-leaving a milky-way wake of creamy foam, all spangled with golden gleamings. Nor was it his unwonted magnitude, nor his remarkable
+leaving a milky-way wake of creamy foam, all spangled with golden gleamings. Nor was it his unwonted magnitude, nor his remarkable hue,
