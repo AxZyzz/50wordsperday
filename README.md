@@ -2,4 +2,4 @@
 
 **2017-11-03**
 
-and over again evinced in his assaults. More than all, his treacherous retreats struck more of
+and over again evinced in his assaults. More than all, his treacherous retreats struck more of dismay
