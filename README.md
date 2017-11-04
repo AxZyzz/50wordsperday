@@ -2,4 +2,4 @@
 
 **2017-11-04**
 
-stave their boats to splinters, or drive them back
+stave their boats to splinters, or drive them back in
