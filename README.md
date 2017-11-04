@@ -2,4 +2,4 @@
 
 **2017-11-04**
 
-stave their boats to splinters,
+stave their boats to splinters, or
