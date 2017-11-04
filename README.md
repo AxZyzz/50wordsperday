@@ -2,4 +2,4 @@
 
 **2017-11-04**
 
-stave their boats to splinters, or drive them back in consternation to their ship. Already several fatalities had attended his chase. But though similar disasters, however little
+stave their boats to splinters, or drive them back in consternation to their ship. Already several fatalities had attended his chase. But though similar disasters, however little bruited
