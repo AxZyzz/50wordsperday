@@ -2,4 +2,4 @@
 
 **2017-11-05**
 
-that every dismembering or death that he
+that every dismembering or death that he caused,
