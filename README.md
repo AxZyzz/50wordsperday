@@ -2,4 +2,4 @@
 
 **2017-11-05**
 
-that every dismembering or death that he caused, was not wholly regarded as having been inflicted by an unintelligent agent. Judge, then, to what pitches of inflamed, distracted fury the minds of his more
+that every dismembering or death that he caused, was not wholly regarded as having been inflicted by an unintelligent agent. Judge, then, to what pitches of inflamed, distracted fury the minds of his more desperate
