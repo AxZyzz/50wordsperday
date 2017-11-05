@@ -2,4 +2,4 @@
 
 **2017-11-05**
 
-that every dismembering or death that he caused, was not wholly regarded as having
+that every dismembering or death that he caused, was not wholly regarded as having been
