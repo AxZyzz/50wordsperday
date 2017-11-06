@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-11-05**
+**2017-11-06**
 
-that every dismembering or death that he caused, was not wholly regarded as having been inflicted by an unintelligent agent. Judge, then, to what pitches of inflamed, distracted fury the minds of his more desperate hunters were impelled, when amid the chips of chewed boats, and the sinking limbs of
+torn
