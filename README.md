@@ -2,4 +2,4 @@
 
 **2017-11-06**
 
-torn comrades,
+torn comrades, they
