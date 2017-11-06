@@ -2,4 +2,4 @@
 
 **2017-11-06**
 
-torn comrades, they swam out of the white curds of the whale’s
+torn comrades, they swam out of the white curds of the whale’s direful
