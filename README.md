@@ -2,4 +2,4 @@
 
 **2017-11-06**
 
-torn
+torn comrades,
