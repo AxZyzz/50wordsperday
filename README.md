@@ -2,4 +2,4 @@
 
 **2017-11-07**
 
-from his broken prow, had dashed at the whale, as an Arkansas duellist at his foe, blindly
+from his broken prow, had dashed at the whale, as an Arkansas duellist at his foe, blindly seeking
