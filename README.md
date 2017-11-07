@@ -2,4 +2,4 @@
 
 **2017-11-07**
 
-from his broken prow, had dashed at
+from his broken prow, had dashed at the
