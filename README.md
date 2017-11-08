@@ -2,4 +2,4 @@
 
 **2017-11-08**
 
-had reaped away Ahab’s leg, as a
+had reaped away Ahab’s leg, as a mower
