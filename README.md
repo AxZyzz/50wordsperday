@@ -2,4 +2,4 @@
 
 **2017-11-08**
 
-had reaped away Ahab’s
+had reaped away Ahab’s leg,
