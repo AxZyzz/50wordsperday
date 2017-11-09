@@ -2,4 +2,4 @@
 
 **2017-11-09**
 
-vindictiveness against the whale, all the
+vindictiveness against the whale, all the more
