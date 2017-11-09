@@ -2,4 +2,4 @@
 
 **2017-11-09**
 
-vindictiveness against
+vindictiveness against the
