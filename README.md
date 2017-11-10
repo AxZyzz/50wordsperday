@@ -2,4 +2,4 @@
 
 **2017-11-10**
 
-which some deep men feel eating in them, till they are left living on with half a heart
+which some deep men feel eating in them, till they are left living on with half a heart and
