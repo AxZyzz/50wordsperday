@@ -2,4 +2,4 @@
 
 **2017-11-11**
 
-reverenced in their
+reverenced in their statue
