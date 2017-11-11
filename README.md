@@ -2,4 +2,4 @@
 
 **2017-11-11**
 
-reverenced in their statue devil;—Ahab did not fall down and worship it like them; but deliriously transferring its idea to
+reverenced in their statue devil;—Ahab did not fall down and worship it like them; but deliriously transferring its idea to the
