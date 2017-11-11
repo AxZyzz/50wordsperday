@@ -2,4 +2,4 @@
 
 **2017-11-11**
 
-reverenced in their statue devil;—Ahab did
+reverenced in their statue devil;—Ahab did not
