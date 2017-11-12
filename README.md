@@ -2,4 +2,4 @@
 
 **2017-11-12**
 
-it; all that cracks the sinews
+it; all that cracks the sinews and
