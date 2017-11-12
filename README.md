@@ -2,4 +2,4 @@
 
 **2017-11-12**
 
-it; all that cracks the sinews and cakes the brain; all the subtle demonisms of life
+it; all that cracks the sinews and cakes the brain; all the subtle demonisms of life and
