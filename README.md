@@ -2,4 +2,4 @@
 
 **2017-11-13**
 
-by his whole race from Adam down; and then, as if his chest
+by his whole race from Adam down; and then, as if his chest had
