@@ -2,4 +2,4 @@
 
 **2017-11-13**
 
-by his whole race from Adam down;
+by his whole race from Adam down; and
