@@ -2,4 +2,4 @@
 
 **2017-11-13**
 
-by his whole
+by his whole race
