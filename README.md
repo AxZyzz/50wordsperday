@@ -2,4 +2,4 @@
 
 **2017-11-14**
 
-the monster, knife in hand, he
+the monster, knife in hand, he had
