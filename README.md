@@ -2,4 +2,4 @@
 
 **2017-11-15**
 
-of days and weeks,
+of days and weeks, Ahab
