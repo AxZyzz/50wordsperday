@@ -2,4 +2,4 @@
 
 **2017-11-15**
 
-of days and weeks, Ahab and anguish lay stretched together in one hammock, rounding in mid winter that dreary, howling
+of days and weeks, Ahab and anguish lay stretched together in one hammock, rounding in mid winter that dreary, howling Patagonian
