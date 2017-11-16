@@ -2,4 +2,4 @@
 
 **2017-11-16**
 
-voyage, after the
+voyage, after the encounter,
