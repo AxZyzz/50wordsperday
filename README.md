@@ -2,4 +2,4 @@
 
 **2017-11-16**
 
-voyage, after the encounter, that the final monomania seized him, seems all but certain from the fact that, at
+voyage, after the encounter, that the final monomania seized him, seems all but certain from the fact that, at intervals
