@@ -2,4 +2,4 @@
 
 **2017-11-17**
 
-delirium, that his mates were forced to lace him fast, even there, as he sailed, raving in his hammock.
+delirium, that his mates were forced to lace him fast, even there, as he sailed, raving in his hammock. In
