@@ -2,4 +2,4 @@
 
 **2017-11-17**
 
-delirium, that his mates
+delirium, that his mates were
