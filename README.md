@@ -2,4 +2,4 @@
 
 **2017-11-17**
 
-delirium, that his mates were forced to lace him fast,
+delirium, that his mates were forced to lace him fast, even
