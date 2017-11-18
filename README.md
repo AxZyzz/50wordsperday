@@ -2,4 +2,4 @@
 
 **2017-11-18**
 
-to all appearances, the old man’s
+to all appearances, the old man’s delirium
