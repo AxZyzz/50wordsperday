@@ -2,4 +2,4 @@
 
 **2017-11-18**
 
-to all appearances, the old man’s delirium seemed left behind him with the Cape Horn swells, and he came forth from his
+to all appearances, the old man’s delirium seemed left behind him with the Cape Horn swells, and he came forth from his dark
