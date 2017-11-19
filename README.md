@@ -2,4 +2,4 @@
 
 **2017-11-19**
 
-mates thanked God the direful madness
+mates thanked God the direful madness was
