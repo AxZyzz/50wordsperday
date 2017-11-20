@@ -2,4 +2,4 @@
 
 **2017-11-20**
 
-deepeningly contracted; like the unabated Hudson, when
+deepeningly contracted; like the unabated Hudson, when that
