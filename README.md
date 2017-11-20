@@ -2,4 +2,4 @@
 
 **2017-11-20**
 
-deepeningly
+deepeningly contracted;
