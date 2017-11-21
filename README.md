@@ -2,4 +2,4 @@
 
 **2017-11-21**
 
-That before living agent, now
+That before living agent, now became
