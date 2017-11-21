@@ -2,4 +2,4 @@
 
 **2017-11-21**
 
-That before living agent, now became the living instrument.
+That before living agent, now became the living instrument. If
