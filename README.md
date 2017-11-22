@@ -2,4 +2,4 @@
 
 **2017-11-22**
 
-did now possess a thousand fold more potency than ever he had sanely brought to bear upon any one reasonable object. This is much; yet Ahab’s larger,
+did now possess a thousand fold more potency than ever he had sanely brought to bear upon any one reasonable object. This is much; yet Ahab’s larger, darker,
