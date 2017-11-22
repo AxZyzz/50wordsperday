@@ -2,4 +2,4 @@
 
 **2017-11-22**
 
-did now possess a thousand fold
+did now possess a thousand fold more
