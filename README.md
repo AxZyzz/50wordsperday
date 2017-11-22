@@ -2,4 +2,4 @@
 
 **2017-11-22**
 
-did now
+did now possess
