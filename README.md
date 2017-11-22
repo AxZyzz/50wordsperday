@@ -2,4 +2,4 @@
 
 **2017-11-22**
 
-did now possess a thousand fold more potency than ever he had sanely brought to bear upon
+did now possess a thousand fold more potency than ever he had sanely brought to bear upon any
