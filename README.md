@@ -2,4 +2,4 @@
 
 **2017-11-23**
 
-of this spiked Hotel de Cluny where we here stand—however grand and wonderful,
+of this spiked Hotel de Cluny where we here stand—however grand and wonderful, now
