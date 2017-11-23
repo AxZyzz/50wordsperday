@@ -2,4 +2,4 @@
 
 **2017-11-23**
 
-of this spiked Hotel
+of this spiked Hotel de
