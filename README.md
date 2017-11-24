@@ -2,4 +2,4 @@
 
 **2017-11-24**
 
-bearded state; an antique buried beneath antiquities,
+bearded state; an antique buried beneath antiquities, and
