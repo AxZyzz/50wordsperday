@@ -2,4 +2,4 @@
 
 **2017-11-24**
 
-bearded state; an antique
+bearded state; an antique buried
