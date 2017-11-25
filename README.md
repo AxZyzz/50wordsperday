@@ -2,4 +2,4 @@
 
 **2017-11-25**
 
-proud, sad king! A family likeness! aye, he did beget ye, ye young exiled royalties; and from your grim sire only
+proud, sad king! A family likeness! aye, he did beget ye, ye young exiled royalties; and from your grim sire only will
