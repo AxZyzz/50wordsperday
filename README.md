@@ -2,4 +2,4 @@
 
 **2017-11-26**
 
-power to kill, or change, or shun the fact;
+power to kill, or change, or shun the fact; he
