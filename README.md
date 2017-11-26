@@ -2,4 +2,4 @@
 
 **2017-11-26**
 
-power to kill, or
+power to kill, or change,
