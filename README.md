@@ -2,4 +2,4 @@
 
 **2017-11-26**
 
-power to kill, or change, or shun the fact; he likewise knew that to mankind he did long dissemble; in some sort, did still. But
+power to kill, or change, or shun the fact; he likewise knew that to mankind he did long dissemble; in some sort, did still. But that
