@@ -2,4 +2,4 @@
 
 **2017-11-27**
 
-that when with ivory leg
+that when with ivory leg he
