@@ -2,4 +2,4 @@
 
 **2017-11-27**
 
-that when with ivory leg he stepped ashore at
+that when with ivory leg he stepped ashore at last,
