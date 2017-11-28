@@ -2,4 +2,4 @@
 
 **2017-11-28**
 
-too, all the added moodiness which always afterwards, to
+too, all the added moodiness which always afterwards, to the
