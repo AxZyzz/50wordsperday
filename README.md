@@ -2,4 +2,4 @@
 
 **2017-11-28**
 
-too, all the added moodiness which always afterwards, to the very day of sailing in the Pequod on the present voyage, sat brooding
+too, all the added moodiness which always afterwards, to the very day of sailing in the Pequod on the present voyage, sat brooding on
