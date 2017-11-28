@@ -2,4 +2,4 @@
 
 **2017-11-28**
 
-too, all the added moodiness which always afterwards, to the very day of
+too, all the added moodiness which always afterwards, to the very day of sailing
