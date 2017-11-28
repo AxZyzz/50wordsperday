@@ -2,4 +2,4 @@
 
 **2017-11-28**
 
-too, all
+too, all the
