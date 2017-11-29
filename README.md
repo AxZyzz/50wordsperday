@@ -2,4 +2,4 @@
 
 **2017-11-29**
 
-people of that prudent isle were inclined to harbor the conceit, that for those very reasons he
+people of that prudent isle were inclined to harbor the conceit, that for those very reasons he was
