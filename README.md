@@ -2,4 +2,4 @@
 
 **2017-11-29**
 
-people of that prudent isle
+people of that prudent isle were
