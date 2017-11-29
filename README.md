@@ -2,4 +2,4 @@
 
 **2017-11-29**
 
-people
+people of
