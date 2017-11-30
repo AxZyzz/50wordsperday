@@ -2,4 +2,4 @@
 
 **2017-11-30**
 
-fangs of some incurable idea; such an one, could he be found, would seem the very man to dart his iron and lift his lance against the most appalling
+fangs of some incurable idea; such an one, could he be found, would seem the very man to dart his iron and lift his lance against the most appalling of
