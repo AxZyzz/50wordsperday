@@ -2,4 +2,4 @@
 
 **2017-11-30**
 
-fangs of some incurable
+fangs of some incurable idea;
