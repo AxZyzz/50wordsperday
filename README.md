@@ -2,4 +2,4 @@
 
 **2017-12-01**
 
-superlatively competent to cheer and howl on his underlings to the
+superlatively competent to cheer and howl on his underlings to the attack.
