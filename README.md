@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2017-11-30**
+**2017-12-01**
 
-fangs of some incurable idea; such an one, could he be found, would seem the very man to dart his iron and lift his lance against the most appalling of all brutes. Or, if for any reason thought to be corporeally incapacitated for that, yet such an one would seem
+superlatively
