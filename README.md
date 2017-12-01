@@ -2,4 +2,4 @@
 
 **2017-12-01**
 
-superlatively competent
+superlatively competent to
