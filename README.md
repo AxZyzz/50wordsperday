@@ -2,4 +2,4 @@
 
 **2017-12-01**
 
-superlatively competent to cheer
+superlatively competent to cheer and
