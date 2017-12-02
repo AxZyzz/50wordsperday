@@ -2,4 +2,4 @@
 
 **2017-12-02**
 
-all-engrossing object of hunting the
+all-engrossing object of hunting the White
