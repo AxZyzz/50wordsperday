@@ -2,4 +2,4 @@
 
 **2017-12-03**
 
-profit to be counted
+profit to be counted down
