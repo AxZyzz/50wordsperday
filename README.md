@@ -2,4 +2,4 @@
 
 **2017-12-04**
 
-and castaways, and
+and castaways, and cannibals—morally
