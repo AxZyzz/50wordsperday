@@ -2,4 +2,4 @@
 
 **2017-12-04**
 
-and castaways, and cannibals—morally enfeebled also,
+and castaways, and cannibals—morally enfeebled also, by
