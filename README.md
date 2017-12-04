@@ -2,4 +2,4 @@
 
 **2017-12-04**
 
-and castaways, and cannibals—morally enfeebled also, by the
+and castaways, and cannibals—morally enfeebled also, by the incompetence
