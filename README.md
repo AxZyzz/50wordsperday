@@ -2,4 +2,4 @@
 
 **2017-12-05**
 
-his monomaniac revenge. How it was that they so aboundingly responded
+his monomaniac revenge. How it was that they so aboundingly responded to
