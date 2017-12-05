@@ -2,4 +2,4 @@
 
 **2017-12-05**
 
-his monomaniac revenge. How
+his monomaniac revenge. How it
