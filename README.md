@@ -2,4 +2,4 @@
 
 **2017-12-06**
 
-was to them,
+was to them, or
