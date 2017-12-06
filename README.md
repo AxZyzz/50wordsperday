@@ -2,4 +2,4 @@
 
 **2017-12-06**
 
-was to
+was to them,
