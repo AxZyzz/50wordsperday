@@ -2,4 +2,4 @@
 
 **2017-12-06**
 
-was to them, or how to their unconscious
+was to them, or how to their unconscious understandings,
