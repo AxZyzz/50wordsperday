@@ -2,4 +2,4 @@
 
 **2017-12-07**
 
-one tell whither leads his shaft by the ever shifting,
+one tell whither leads his shaft by the ever shifting, muffled
