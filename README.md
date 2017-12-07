@@ -2,4 +2,4 @@
 
 **2017-12-07**
 
-one tell whither leads his shaft by the ever shifting, muffled sound of his pick? Who does not
+one tell whither leads his shaft by the ever shifting, muffled sound of his pick? Who does not feel
