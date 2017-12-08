@@ -2,4 +2,4 @@
 
 **2017-12-08**
 
-yet all a-rush to encounter the whale, could see naught in that brute but the deadliest ill. CHAPTER 42. The Whiteness of the Whale. What the white whale was to Ahab, has been hinted;
+yet all a-rush to encounter the whale, could see naught in that brute but the deadliest ill. CHAPTER 42. The Whiteness of the Whale. What the white whale was to Ahab, has been hinted; what,
