@@ -2,4 +2,4 @@
 
 **2017-12-08**
 
-yet all a-rush to encounter the whale, could see
+yet all a-rush to encounter the whale, could see naught
