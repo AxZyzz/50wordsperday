@@ -2,4 +2,4 @@
 
 **2017-12-09**
 
-considerations touching Moby Dick, which could not but occasionally awaken in
+considerations touching Moby Dick, which could not but occasionally awaken in any
