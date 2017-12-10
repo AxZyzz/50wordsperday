@@ -2,4 +2,4 @@
 
 **2017-12-10**
 
-almost despair of putting it in a comprehensible form. It
+almost despair of putting it in a comprehensible form. It was
