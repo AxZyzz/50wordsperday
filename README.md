@@ -2,4 +2,4 @@
 
 **2017-12-11**
 
-in many natural objects, whiteness
+in many natural objects, whiteness refiningly
