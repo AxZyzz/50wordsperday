@@ -2,4 +2,4 @@
 
 **2017-12-11**
 
-in many natural objects, whiteness refiningly enhances beauty, as if imparting some
+in many natural objects, whiteness refiningly enhances beauty, as if imparting some special
