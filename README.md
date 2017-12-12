@@ -2,4 +2,4 @@
 
 **2017-12-12**
 
-“Lord of
+“Lord of the
