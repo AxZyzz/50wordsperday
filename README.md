@@ -2,4 +2,4 @@
 
 **2017-12-12**
 
-“Lord of the White Elephants” above all their other magniloquent ascriptions
+“Lord of the White Elephants” above all their other magniloquent ascriptions of
