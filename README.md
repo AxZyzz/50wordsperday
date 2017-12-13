@@ -2,4 +2,4 @@
 
 **2017-12-13**
 
-having for the imperial colour the
+having for the imperial colour the same
