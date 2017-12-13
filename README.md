@@ -2,4 +2,4 @@
 
 **2017-12-13**
 
-having for the imperial colour the same imperial hue; and though this pre-eminence in
+having for the imperial colour the same imperial hue; and though this pre-eminence in it
