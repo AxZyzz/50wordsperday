@@ -2,4 +2,4 @@
 
 **2017-12-13**
 
-having for the imperial colour the same imperial hue; and though this pre-eminence in it applies to the human race
+having for the imperial colour the same imperial hue; and though this pre-eminence in it applies to the human race itself,
