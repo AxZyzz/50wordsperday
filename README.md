@@ -2,4 +2,4 @@
 
 **2017-12-14**
 
-stone marked a joyful day; and though in other
+stone marked a joyful day; and though in other mortal
