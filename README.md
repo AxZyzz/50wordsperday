@@ -2,4 +2,4 @@
 
 **2017-12-15**
 
-pledge of honor;
+pledge of honor; though
