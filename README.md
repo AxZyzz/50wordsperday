@@ -2,4 +2,4 @@
 
 **2017-12-15**
 
-pledge of honor; though in many climes, whiteness typifies the majesty of Justice in
+pledge of honor; though in many climes, whiteness typifies the majesty of Justice in the
