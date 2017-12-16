@@ -2,4 +2,4 @@
 
 **2017-12-16**
 
-of the
+of the divine
