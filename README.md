@@ -2,4 +2,4 @@
 
 **2017-12-16**
 
-of the divine
+of the divine spotlessness
