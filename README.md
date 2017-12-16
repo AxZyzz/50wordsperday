@@ -2,4 +2,4 @@
 
 **2017-12-16**
 
-of the divine spotlessness and power; by the Persian fire worshippers, the white forked flame being held
+of the divine spotlessness and power; by the Persian fire worshippers, the white forked flame being held the
