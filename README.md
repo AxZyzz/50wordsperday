@@ -2,4 +2,4 @@
 
 **2017-12-17**
 
-Dog was
+Dog was by
