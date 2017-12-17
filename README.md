@@ -2,4 +2,4 @@
 
 **2017-12-17**
 
-Dog was by far the holiest festival of their theology, that spotless, faithful creature
+Dog was by far the holiest festival of their theology, that spotless, faithful creature being
