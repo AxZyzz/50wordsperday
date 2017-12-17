@@ -2,4 +2,4 @@
 
 **2017-12-17**
 
-Dog was by far
+Dog was by far the
