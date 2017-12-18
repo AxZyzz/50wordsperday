@@ -2,4 +2,4 @@
 
 **2017-12-18**
 
-one part of their sacred vesture, the alb or tunic, worn
+one part of their sacred vesture, the alb or tunic, worn beneath
