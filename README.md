@@ -2,4 +2,4 @@
 
 **2017-12-18**
 
-one part of their sacred vesture, the alb or tunic, worn beneath the cassock; and though
+one part of their sacred vesture, the alb or tunic, worn beneath the cassock; and though among
