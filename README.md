@@ -2,4 +2,4 @@
 
 **2017-12-18**
 
-one part
+one part of
