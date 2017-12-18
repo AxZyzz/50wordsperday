@@ -2,4 +2,4 @@
 
 **2017-12-18**
 
-one part of their sacred vesture,
+one part of their sacred vesture, the
