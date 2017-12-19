@@ -2,4 +2,4 @@
 
 **2017-12-19**
 
-redeemed, and the four-and-twenty elders stand
+redeemed, and the four-and-twenty elders stand clothed
