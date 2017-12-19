@@ -2,4 +2,4 @@
 
 **2017-12-19**
 
-redeemed,
+redeemed, and
