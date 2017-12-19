@@ -2,4 +2,4 @@
 
 **2017-12-19**
 
-redeemed, and the four-and-twenty elders stand clothed in white before
+redeemed, and the four-and-twenty elders stand clothed in white before the
