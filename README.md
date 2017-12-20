@@ -2,4 +2,4 @@
 
 **2017-12-20**
 
-hue, which strikes more of panic to the soul than that redness
+hue, which strikes more of panic to the soul than that redness which
