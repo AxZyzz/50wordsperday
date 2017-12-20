@@ -2,4 +2,4 @@
 
 **2017-12-20**
 
-hue, which strikes more of panic
+hue, which strikes more of panic to
