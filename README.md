@@ -2,4 +2,4 @@
 
 **2017-12-20**
 
-hue, which strikes
+hue, which strikes more
