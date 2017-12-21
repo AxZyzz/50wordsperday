@@ -2,4 +2,4 @@
 
 **2017-12-21**
 
-the white bear of
+the white bear of the
