@@ -2,4 +2,4 @@
 
 **2017-12-21**
 
-the white bear of the poles, and the white shark of the tropics; what
+the white bear of the poles, and the white shark of the tropics; what but
