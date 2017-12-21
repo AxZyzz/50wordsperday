@@ -2,4 +2,4 @@
 
 **2017-12-21**
 
-the white bear of the poles, and the
+the white bear of the poles, and the white
