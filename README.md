@@ -2,4 +2,4 @@
 
 **2017-12-22**
 
-that not the fierce-fanged tiger in his
+that not the fierce-fanged tiger in his heraldic
