@@ -2,4 +2,4 @@
 
 **2017-12-22**
 
-that not the fierce-fanged tiger in his heraldic coat can so stagger courage as the white-shrouded bear or shark.*
+that not the fierce-fanged tiger in his heraldic coat can so stagger courage as the white-shrouded bear or shark.* *With
