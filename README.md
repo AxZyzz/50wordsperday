@@ -2,4 +2,4 @@
 
 **2017-12-23**
 
-heightens the intolerable hideousness of that brute; for, analysed, that heightened hideousness, it
+heightens the intolerable hideousness of that brute; for, analysed, that heightened hideousness, it might
