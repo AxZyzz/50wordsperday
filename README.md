@@ -2,4 +2,4 @@
 
 **2017-12-23**
 
-heightens
+heightens the
