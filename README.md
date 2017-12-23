@@ -2,4 +2,4 @@
 
 **2017-12-23**
 
-heightens the intolerable hideousness
+heightens the intolerable hideousness of
