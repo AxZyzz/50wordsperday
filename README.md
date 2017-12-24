@@ -2,4 +2,4 @@
 
 **2017-12-24**
 
-the Polar bear
+the Polar bear frightens
