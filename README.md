@@ -2,4 +2,4 @@
 
 **2017-12-24**
 
-the Polar bear frightens us with so unnatural a contrast. But even assuming all this to be true; yet, were it not
+the Polar bear frightens us with so unnatural a contrast. But even assuming all this to be true; yet, were it not for
