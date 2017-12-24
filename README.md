@@ -2,4 +2,4 @@
 
 **2017-12-24**
 
-the Polar bear frightens us with so unnatural a contrast.
+the Polar bear frightens us with so unnatural a contrast. But
