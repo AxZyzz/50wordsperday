@@ -2,4 +2,4 @@
 
 **2017-12-25**
 
-ordinary moods, strangely tallies with
+ordinary moods, strangely tallies with the
