@@ -2,4 +2,4 @@
 
 **2017-12-25**
 
-ordinary moods,
+ordinary moods, strangely
