@@ -2,4 +2,4 @@
 
 **2017-12-25**
 
-ordinary moods, strangely tallies with the same quality in the Polar quadruped. This peculiarity
+ordinary moods, strangely tallies with the same quality in the Polar quadruped. This peculiarity is
