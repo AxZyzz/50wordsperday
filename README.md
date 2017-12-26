@@ -2,4 +2,4 @@
 
 **2017-12-26**
 
-funeral music. Now, in allusion to the white, silent stillness
+funeral music. Now, in allusion to the white, silent stillness of
