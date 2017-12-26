@@ -2,4 +2,4 @@
 
 **2017-12-26**
 
-funeral music. Now, in allusion
+funeral music. Now, in allusion to
