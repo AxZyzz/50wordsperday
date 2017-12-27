@@ -2,4 +2,4 @@
 
 **2017-12-27**
 
-imaginations? Not
+imaginations? Not Coleridge
