@@ -2,4 +2,4 @@
 
 **2017-12-27**
 
-imaginations? Not Coleridge first threw that spell; but
+imaginations? Not Coleridge first threw that spell; but God’s
