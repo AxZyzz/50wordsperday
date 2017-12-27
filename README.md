@@ -2,4 +2,4 @@
 
 **2017-12-27**
 
-imaginations? Not Coleridge first threw that spell; but God’s great, unflattering laureate, Nature.* *I remember the first albatross I ever saw. It was during a prolonged gale,
+imaginations? Not Coleridge first threw that spell; but God’s great, unflattering laureate, Nature.* *I remember the first albatross I ever saw. It was during a prolonged gale, in
