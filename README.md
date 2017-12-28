@@ -2,4 +2,4 @@
 
 **2017-12-28**
 
-main hatches, I saw a regal, feathery thing
+main hatches, I saw a regal, feathery thing of
