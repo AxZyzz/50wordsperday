@@ -2,4 +2,4 @@
 
 **2017-12-29**
 
-in supernatural distress. Through its inexpressible, strange eyes, methought I peeped to secrets
+in supernatural distress. Through its inexpressible, strange eyes, methought I peeped to secrets which
