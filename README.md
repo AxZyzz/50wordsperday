@@ -2,4 +2,4 @@
 
 **2017-12-29**
 
-in supernatural distress. Through its
+in supernatural distress. Through its inexpressible,
