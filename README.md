@@ -2,4 +2,4 @@
 
 **2017-12-30**
 
-of traditions and of
+of traditions and of towns.
