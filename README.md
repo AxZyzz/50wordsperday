@@ -2,4 +2,4 @@
 
 **2017-12-30**
 
-of traditions
+of traditions and
