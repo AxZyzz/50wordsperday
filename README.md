@@ -2,4 +2,4 @@
 
 **2017-12-30**
 
-of traditions and of towns. Long I gazed at that prodigy of plumage. I cannot tell, can only hint, the things that darted
+of traditions and of towns. Long I gazed at that prodigy of plumage. I cannot tell, can only hint, the things that darted through
