@@ -2,4 +2,4 @@
 
 **2017-12-31**
 
-before; is it conceivable that this glorious thing is utterly unknown to men ashore! never!
+before; is it conceivable that this glorious thing is utterly unknown to men ashore! never! But
