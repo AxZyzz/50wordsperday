@@ -2,4 +2,4 @@
 
 **2018-01-01**
 
-when I saw that bird upon our deck. For neither had
+when I saw that bird upon our deck. For neither had I
