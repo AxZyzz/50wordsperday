@@ -2,4 +2,4 @@
 
 **2018-01-02**
 
-the wondrous bodily whiteness of
+the wondrous bodily whiteness of the
