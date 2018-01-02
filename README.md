@@ -2,4 +2,4 @@
 
 **2018-01-02**
 
-the wondrous bodily whiteness of the bird
+the wondrous bodily whiteness of the bird chiefly
