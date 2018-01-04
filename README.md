@@ -2,4 +2,4 @@
 
 **2018-01-04**
 
-and place; and then letting it escape.
+and place; and then letting it escape. But
