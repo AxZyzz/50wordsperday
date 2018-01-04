@@ -2,4 +2,4 @@
 
 **2018-01-04**
 
-and place; and
+and place; and then
