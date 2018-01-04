@@ -2,4 +2,4 @@
 
 **2018-01-04**
 
-and place; and then letting it escape. But I doubt not, that leathern tally, meant for man, was taken off in Heaven, when the white fowl flew to join the wing-folding, the invoking, and adoring cherubim! Most famous in our Western annals and
+and place; and then letting it escape. But I doubt not, that leathern tally, meant for man, was taken off in Heaven, when the white fowl flew to join the wing-folding, the invoking, and adoring cherubim! Most famous in our Western annals and Indian
