@@ -2,4 +2,4 @@
 
 **2018-01-05**
 
-Steed of the Prairies; a magnificent
+Steed of the Prairies; a magnificent milk-white
