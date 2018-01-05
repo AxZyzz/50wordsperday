@@ -2,4 +2,4 @@
 
 **2018-01-05**
 
-Steed of the
+Steed of the Prairies;
