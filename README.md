@@ -2,4 +2,4 @@
 
 **2018-01-05**
 
-Steed of the Prairies; a magnificent milk-white charger, large-eyed,
+Steed of the Prairies; a magnificent milk-white charger, large-eyed, small-headed,
