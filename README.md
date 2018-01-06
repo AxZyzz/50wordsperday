@@ -2,4 +2,4 @@
 
 **2018-01-06**
 
-At their flaming head he westward trooped it like that
+At their flaming head he westward trooped it like that chosen
