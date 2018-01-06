@@ -2,4 +2,4 @@
 
 **2018-01-06**
 
-At their flaming head he westward trooped it like that chosen star which every evening leads on
+At their flaming head he westward trooped it like that chosen star which every evening leads on the
