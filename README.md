@@ -2,4 +2,4 @@
 
 **2018-01-06**
 
-At their flaming head
+At their flaming head he
