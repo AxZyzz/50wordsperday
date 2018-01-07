@@ -2,4 +2,4 @@
 
 **2018-01-07**
 
-and archangelical apparition of that unfallen, western world, which to the
+and archangelical apparition of that unfallen, western world, which to the eyes
