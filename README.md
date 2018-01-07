@@ -2,4 +2,4 @@
 
 **2018-01-07**
 
-and archangelical apparition
+and archangelical apparition of
