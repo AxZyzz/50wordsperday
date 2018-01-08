@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-01-07**
+**2018-01-08**
 
-and archangelical apparition of that unfallen, western world, which to the eyes of the old trappers and hunters revived the glories of those primeval times when Adam walked majestic as a god, bluff-browed and fearless as this mighty steed. Whether marching amid his aides and marshals in the van of
+countless
