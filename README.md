@@ -2,4 +2,4 @@
 
 **2018-01-08**
 
-countless cohorts that endlessly streamed it over the plains, like an Ohio; or whether with his circumambient subjects browsing
+countless cohorts that endlessly streamed it over the plains, like an Ohio; or whether with his circumambient subjects browsing all
