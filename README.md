@@ -2,4 +2,4 @@
 
 **2018-01-09**
 
-was the object
+was the object of
