@@ -2,4 +2,4 @@
 
 **2018-01-09**
 
-was the object of trembling reverence and awe. Nor can it be questioned from
+was the object of trembling reverence and awe. Nor can it be questioned from what
