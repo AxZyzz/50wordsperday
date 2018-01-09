@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-01-08**
+**2018-01-09**
 
-countless cohorts that endlessly streamed it over the plains, like an Ohio; or whether with his circumambient subjects browsing all around at the horizon, the White Steed gallopingly reviewed them with warm nostrils reddening through his cool milkiness; in whatever aspect he presented himself, always to the bravest Indians he
+was
