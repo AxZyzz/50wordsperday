@@ -2,4 +2,4 @@
 
 **2018-01-10**
 
-same time
+same time enforced
