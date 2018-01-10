@@ -2,4 +2,4 @@
 
 **2018-01-10**
 
-same time enforced a certain nameless terror. But there are other instances where
+same time enforced a certain nameless terror. But there are other instances where this
