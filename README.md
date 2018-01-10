@@ -2,4 +2,4 @@
 
 **2018-01-10**
 
-same time enforced a certain nameless terror. But there
+same time enforced a certain nameless terror. But there are
