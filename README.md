@@ -2,4 +2,4 @@
 
 **2018-01-11**
 
-he is loathed by his own
+he is loathed by his own kith
