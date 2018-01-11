@@ -2,4 +2,4 @@
 
 **2018-01-11**
 
-he is loathed by his own kith and kin! It is that whiteness which invests him, a thing expressed by the name he
+he is loathed by his own kith and kin! It is that whiteness which invests him, a thing expressed by the name he bears.
