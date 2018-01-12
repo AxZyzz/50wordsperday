@@ -2,4 +2,4 @@
 
 **2018-01-12**
 
-ugliest abortion. Why should this be so? Nor, in quite other aspects, does Nature in her least palpable but not the
+ugliest abortion. Why should this be so? Nor, in quite other aspects, does Nature in her least palpable but not the less
