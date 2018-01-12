@@ -2,4 +2,4 @@
 
 **2018-01-12**
 
-ugliest abortion. Why should this be
+ugliest abortion. Why should this be so?
