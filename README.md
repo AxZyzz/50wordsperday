@@ -2,4 +2,4 @@
 
 **2018-01-13**
 
-the White Squall. Nor,
+the White Squall. Nor, in
