@@ -2,4 +2,4 @@
 
 **2018-01-13**
 
-the White Squall. Nor, in some historic instances, has the art of human malice omitted so potent
+the White Squall. Nor, in some historic instances, has the art of human malice omitted so potent an
