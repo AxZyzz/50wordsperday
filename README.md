@@ -2,4 +2,4 @@
 
 **2018-01-14**
 
-market-place! Nor, in some things, does the common, hereditary experience of all mankind fail to bear witness to the supernaturalism of this
+market-place! Nor, in some things, does the common, hereditary experience of all mankind fail to bear witness to the supernaturalism of this hue.
