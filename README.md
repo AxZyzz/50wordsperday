@@ -2,4 +2,4 @@
 
 **2018-01-14**
 
-market-place! Nor, in some
+market-place! Nor, in some things,
