@@ -2,4 +2,4 @@
 
 **2018-01-14**
 
-market-place! Nor,
+market-place! Nor, in
