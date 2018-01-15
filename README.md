@@ -2,4 +2,4 @@
 
 **2018-01-15**
 
-as if indeed that pallor
+as if indeed that pallor were
