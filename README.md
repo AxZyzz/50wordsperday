@@ -2,4 +2,4 @@
 
 **2018-01-15**
 
-as if indeed that pallor were as much like the badge of consternation in
+as if indeed that pallor were as much like the badge of consternation in the
