@@ -2,4 +2,4 @@
 
 **2018-01-15**
 
-as if indeed that pallor were as much like the
+as if indeed that pallor were as much like the badge
