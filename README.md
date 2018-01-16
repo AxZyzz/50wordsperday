@@ -2,4 +2,4 @@
 
 **2018-01-16**
 
-to throw the
+to throw the same
