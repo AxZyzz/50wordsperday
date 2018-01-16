@@ -2,4 +2,4 @@
 
 **2018-01-16**
 
-to throw the same snowy mantle round our phantoms; all
+to throw the same snowy mantle round our phantoms; all ghosts
