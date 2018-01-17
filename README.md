@@ -2,4 +2,4 @@
 
 **2018-01-17**
 
-thing he will by whiteness, no
+thing he will by whiteness, no man
