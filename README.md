@@ -2,4 +2,4 @@
 
 **2018-01-17**
 
-thing he will by whiteness, no man can deny that in its profoundest idealized significance it calls up a
+thing he will by whiteness, no man can deny that in its profoundest idealized significance it calls up a peculiar
