@@ -2,4 +2,4 @@
 
 **2018-01-18**
 
-the citation of some of those instances wherein this thing of whiteness—though for
+the citation of some of those instances wherein this thing of whiteness—though for the
