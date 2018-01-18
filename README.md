@@ -2,4 +2,4 @@
 
 **2018-01-18**
 
-the citation of some
+the citation of some of
