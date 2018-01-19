@@ -2,4 +2,4 @@
 
 **2018-01-19**
 
-light upon some chance clue to conduct us to the hidden cause we seek? Let us try. But in a matter like this, subtlety appeals to subtlety, and
+light upon some chance clue to conduct us to the hidden cause we seek? Let us try. But in a matter like this, subtlety appeals to subtlety, and without
