@@ -2,4 +2,4 @@
 
 **2018-01-19**
 
-light upon some chance clue to conduct us to the hidden cause we
+light upon some chance clue to conduct us to the hidden cause we seek?
