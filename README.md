@@ -2,4 +2,4 @@
 
 **2018-01-19**
 
-light upon some
+light upon some chance
