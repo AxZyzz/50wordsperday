@@ -2,4 +2,4 @@
 
 **2018-01-20**
 
-be presented may have been shared
+be presented may have been shared by
