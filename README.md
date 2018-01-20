@@ -2,4 +2,4 @@
 
 **2018-01-20**
 
-be presented may have been shared by most men, yet few perhaps were entirely conscious of them at the time, and therefore may not be able
+be presented may have been shared by most men, yet few perhaps were entirely conscious of them at the time, and therefore may not be able to
