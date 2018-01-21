@@ -2,4 +2,4 @@
 
 **2018-01-21**
 
-day, does
+day, does the
