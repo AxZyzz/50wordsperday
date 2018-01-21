@@ -2,4 +2,4 @@
 
 **2018-01-21**
 
-day, does the bare mention of Whitsuntide marshal in the fancy such long, dreary, speechless processions
+day, does the bare mention of Whitsuntide marshal in the fancy such long, dreary, speechless processions of
