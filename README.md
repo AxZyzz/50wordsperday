@@ -2,4 +2,4 @@
 
 **2018-01-21**
 
-day, does the bare mention of
+day, does the bare mention of Whitsuntide
