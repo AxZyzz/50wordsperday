@@ -2,4 +2,4 @@
 
 **2018-01-22**
 
-such an eyeless statue in the soul? Or what is
+such an eyeless statue in the soul? Or what is there
