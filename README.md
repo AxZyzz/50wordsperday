@@ -2,4 +2,4 @@
 
 **2018-01-23**
 
-structures, its neighbors—the Byward Tower, or even the Bloody? And those sublimer towers, the White
+structures, its neighbors—the Byward Tower, or even the Bloody? And those sublimer towers, the White Mountains
