@@ -2,4 +2,4 @@
 
 **2018-01-23**
 
-structures, its neighbors—the Byward
+structures, its neighbors—the Byward Tower,
