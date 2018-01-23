@@ -2,4 +2,4 @@
 
 **2018-01-23**
 
-structures, its
+structures, its neighbors—the
