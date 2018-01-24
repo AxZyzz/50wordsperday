@@ -2,4 +2,4 @@
 
 **2018-01-24**
 
-distant dreaminess? Or why, irrespective of all latitudes
+distant dreaminess? Or why, irrespective of all latitudes and
