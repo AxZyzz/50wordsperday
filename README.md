@@ -2,4 +2,4 @@
 
 **2018-01-24**
 
-distant dreaminess? Or why, irrespective of
+distant dreaminess? Or why, irrespective of all
