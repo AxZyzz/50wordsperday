@@ -2,4 +2,4 @@
 
 **2018-01-25**
 
-of sunsets? Or, to choose a wholly unsubstantial instance, purely
+of sunsets? Or, to choose a wholly unsubstantial instance, purely addressed
