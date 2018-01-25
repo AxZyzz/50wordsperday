@@ -2,4 +2,4 @@
 
 **2018-01-25**
 
-of sunsets? Or, to
+of sunsets? Or, to choose
