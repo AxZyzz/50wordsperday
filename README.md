@@ -2,4 +2,4 @@
 
 **2018-01-26**
 
-all the whooping imps of the Blocksburg? Nor is it, altogether, the remembrance of her cathedral-toppling earthquakes; nor the stampedoes of her frantic seas; nor the tearlessness of arid skies
+all the whooping imps of the Blocksburg? Nor is it, altogether, the remembrance of her cathedral-toppling earthquakes; nor the stampedoes of her frantic seas; nor the tearlessness of arid skies that
