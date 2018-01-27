@@ -2,4 +2,4 @@
 
 **2018-01-27**
 
-canted yards of anchored fleets); and her suburban avenues
+canted yards of anchored fleets); and her suburban avenues of
