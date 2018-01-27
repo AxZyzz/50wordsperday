@@ -2,4 +2,4 @@
 
 **2018-01-27**
 
-canted yards of
+canted yards of anchored
