@@ -2,4 +2,4 @@
 
 **2018-01-28**
 
-horror in this whiteness of
+horror in this whiteness of her
