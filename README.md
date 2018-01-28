@@ -2,4 +2,4 @@
 
 **2018-01-28**
 
-horror in this whiteness of her woe. Old as Pizarro, this whiteness keeps her ruins for ever new; admits not
+horror in this whiteness of her woe. Old as Pizarro, this whiteness keeps her ruins for ever new; admits not the
