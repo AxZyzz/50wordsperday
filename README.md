@@ -2,4 +2,4 @@
 
 **2018-01-29**
 
-phenomenon of
+phenomenon of whiteness
