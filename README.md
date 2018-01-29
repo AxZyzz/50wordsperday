@@ -2,4 +2,4 @@
 
 **2018-01-29**
 
-phenomenon of whiteness is not confessed to be the prime agent in exaggerating the terror of
+phenomenon of whiteness is not confessed to be the prime agent in exaggerating the terror of objects
