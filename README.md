@@ -2,4 +2,4 @@
 
 **2018-01-29**
 
-phenomenon of whiteness is not confessed to be the
+phenomenon of whiteness is not confessed to be the prime
