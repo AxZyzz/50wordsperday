@@ -2,4 +2,4 @@
 
 **2018-01-29**
 
-phenomenon of whiteness is not confessed to
+phenomenon of whiteness is not confessed to be
