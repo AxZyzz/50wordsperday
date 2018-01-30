@@ -2,4 +2,4 @@
 
 **2018-01-30**
 
-at all approaching to muteness or universality. What I mean by
+at all approaching to muteness or universality. What I mean by these
