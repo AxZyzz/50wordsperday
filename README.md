@@ -2,4 +2,4 @@
 
 **2018-01-31**
 
-of trepidation to sharpen all his faculties; but under precisely similar circumstances, let him be
+of trepidation to sharpen all his faculties; but under precisely similar circumstances, let him be called
