@@ -2,4 +2,4 @@
 
 **2018-01-31**
 
-of trepidation to sharpen
+of trepidation to sharpen all
