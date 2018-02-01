@@ -2,4 +2,4 @@
 
 **2018-02-01**
 
-dread; the shrouded phantom
+dread; the shrouded phantom of
