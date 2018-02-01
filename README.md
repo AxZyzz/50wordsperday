@@ -2,4 +2,4 @@
 
 **2018-02-01**
 
-dread; the shrouded phantom of the whitened waters is
+dread; the shrouded phantom of the whitened waters is horrible
