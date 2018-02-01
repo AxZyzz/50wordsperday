@@ -2,4 +2,4 @@
 
 **2018-02-01**
 
-dread; the shrouded phantom of the whitened waters is horrible to him as a real ghost; in vain
+dread; the shrouded phantom of the whitened waters is horrible to him as a real ghost; in vain the
