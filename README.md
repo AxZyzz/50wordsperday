@@ -2,4 +2,4 @@
 
 **2018-02-02**
 
-will tell thee, “Sir, it was not so much the fear of striking hidden
+will tell thee, “Sir, it was not so much the fear of striking hidden rocks,
