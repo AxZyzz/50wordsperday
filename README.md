@@ -2,4 +2,4 @@
 
 **2018-02-02**
 
-will tell thee, “Sir, it was
+will tell thee, “Sir, it was not
