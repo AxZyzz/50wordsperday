@@ -2,4 +2,4 @@
 
 **2018-02-03**
 
-of the eternal frosted desolateness reigning at such vast altitudes,
+of the eternal frosted desolateness reigning at such vast altitudes, and
