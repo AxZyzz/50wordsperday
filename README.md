@@ -2,4 +2,4 @@
 
 **2018-02-04**
 
-snow, no shadow of tree or twig to break
+snow, no shadow of tree or twig to break the
