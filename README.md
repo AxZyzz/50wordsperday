@@ -2,4 +2,4 @@
 
 **2018-02-04**
 
-snow, no shadow
+snow, no shadow of
