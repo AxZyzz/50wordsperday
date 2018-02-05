@@ -2,4 +2,4 @@
 
 **2018-02-05**
 
-hope and solace to his misery, views what seems a boundless churchyard grinning upon
+hope and solace to his misery, views what seems a boundless churchyard grinning upon him
