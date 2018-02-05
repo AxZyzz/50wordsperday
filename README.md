@@ -2,4 +2,4 @@
 
 **2018-02-05**
 
-hope and solace to
+hope and solace to his
