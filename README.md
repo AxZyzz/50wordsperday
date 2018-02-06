@@ -2,4 +2,4 @@
 
 **2018-02-06**
 
-me, why this
+me, why this strong
