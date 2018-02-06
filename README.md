@@ -2,4 +2,4 @@
 
 **2018-02-06**
 
-me, why this strong young colt, foaled in some peaceful valley of Vermont, far removed from all
+me, why this strong young colt, foaled in some peaceful valley of Vermont, far removed from all beasts
