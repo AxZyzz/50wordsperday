@@ -2,4 +2,4 @@
 
 **2018-02-06**
 
-me, why this strong young
+me, why this strong young colt,
