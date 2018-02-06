@@ -2,4 +2,4 @@
 
 **2018-02-06**
 
-me, why this strong young colt, foaled in
+me, why this strong young colt, foaled in some
