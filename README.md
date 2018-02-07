@@ -2,4 +2,4 @@
 
 **2018-02-07**
 
-muskiness—why will he start, snort, and with bursting eyes paw the ground in
+muskiness—why will he start, snort, and with bursting eyes paw the ground in phrensies
