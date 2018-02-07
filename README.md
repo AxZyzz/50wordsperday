@@ -2,4 +2,4 @@
 
 **2018-02-07**
 
-muskiness—why will he start, snort, and with bursting
+muskiness—why will he start, snort, and with bursting eyes
