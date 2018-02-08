@@ -2,4 +2,4 @@
 
 **2018-02-08**
 
-former perils; for what knows he, this New England colt, of the black bisons of distant Oregon? No: but here thou beholdest even in a dumb
+former perils; for what knows he, this New England colt, of the black bisons of distant Oregon? No: but here thou beholdest even in a dumb brute,
