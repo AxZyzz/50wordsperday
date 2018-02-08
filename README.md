@@ -2,4 +2,4 @@
 
 **2018-02-08**
 
-former perils; for what knows he, this New England
+former perils; for what knows he, this New England colt,
