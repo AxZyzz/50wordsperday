@@ -2,4 +2,4 @@
 
 **2018-02-08**
 
-former perils; for what knows he, this New England colt, of the black bisons of distant Oregon? No:
+former perils; for what knows he, this New England colt, of the black bisons of distant Oregon? No: but
