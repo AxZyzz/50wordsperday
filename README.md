@@ -2,4 +2,4 @@
 
 **2018-02-09**
 
-musk, the rending,
+musk, the rending, goring
