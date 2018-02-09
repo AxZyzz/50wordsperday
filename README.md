@@ -2,4 +2,4 @@
 
 **2018-02-09**
 
-musk, the rending, goring bison herds are as present as to the deserted wild foal of the prairies, which this instant they may be trampling into dust. Thus, then, the muffled rollings of a
+musk, the rending, goring bison herds are as present as to the deserted wild foal of the prairies, which this instant they may be trampling into dust. Thus, then, the muffled rollings of a milky
