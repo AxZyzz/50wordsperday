@@ -2,4 +2,4 @@
 
 **2018-02-09**
 
-musk, the rending, goring bison herds are as present as to the deserted wild foal of
+musk, the rending, goring bison herds are as present as to the deserted wild foal of the
