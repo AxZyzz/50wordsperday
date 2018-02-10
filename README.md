@@ -2,4 +2,4 @@
 
 **2018-02-10**
 
-windrowed snows of prairies; all
+windrowed snows of prairies; all these,
