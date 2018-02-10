@@ -2,4 +2,4 @@
 
 **2018-02-10**
 
-windrowed snows of prairies; all these, to Ishmael, are as the shaking of that
+windrowed snows of prairies; all these, to Ishmael, are as the shaking of that buffalo
