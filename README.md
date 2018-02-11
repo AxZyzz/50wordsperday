@@ -2,4 +2,4 @@
 
 **2018-02-11**
 
-in many of its aspects this visible world seems formed in love, the invisible spheres were formed in fright. But not yet have we solved the incantation of this whiteness, and learned
+in many of its aspects this visible world seems formed in love, the invisible spheres were formed in fright. But not yet have we solved the incantation of this whiteness, and learned why
