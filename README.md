@@ -2,4 +2,4 @@
 
 **2018-02-11**
 
-in many of its aspects this visible world seems formed in love, the invisible spheres were formed in
+in many of its aspects this visible world seems formed in love, the invisible spheres were formed in fright.
