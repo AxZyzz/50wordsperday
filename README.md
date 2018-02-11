@@ -2,4 +2,4 @@
 
 **2018-02-11**
 
-in many
+in many of
