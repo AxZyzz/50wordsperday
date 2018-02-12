@@ -2,4 +2,4 @@
 
 **2018-02-12**
 
-have seen, it
+have seen, it is
