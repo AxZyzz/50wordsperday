@@ -2,4 +2,4 @@
 
 **2018-02-12**
 
-have seen, it is at once the most meaning symbol of spiritual
+have seen, it is at once the most meaning symbol of spiritual things,
