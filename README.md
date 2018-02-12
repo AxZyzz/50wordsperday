@@ -2,4 +2,4 @@
 
 **2018-02-12**
 
-have seen, it is at once the most meaning
+have seen, it is at once the most meaning symbol
