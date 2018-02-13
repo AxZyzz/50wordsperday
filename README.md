@@ -2,4 +2,4 @@
 
 **2018-02-13**
 
-and immensities of the universe,
+and immensities of the universe, and
