@@ -2,4 +2,4 @@
 
 **2018-02-14**
 
-the concrete of all colours; is it for these reasons that there is such a dumb blankness, full of meaning,
+the concrete of all colours; is it for these reasons that there is such a dumb blankness, full of meaning, in
