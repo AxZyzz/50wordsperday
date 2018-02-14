@@ -2,4 +2,4 @@
 
 **2018-02-14**
 
-the concrete of all colours; is
+the concrete of all colours; is it
