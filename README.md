@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-02-14**
+**2018-02-15**
 
-the concrete of all colours; is it for these reasons that there is such a dumb blankness, full of meaning, in a wide landscape of snows—a colourless, all-colour of atheism from which we shrink? And when we consider that other theory of the natural philosophers, that all other earthly hues—every
+stately
