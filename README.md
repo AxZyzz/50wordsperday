@@ -2,4 +2,4 @@
 
 **2018-02-15**
 
-stately or lovely
+stately or lovely emblazoning—the
