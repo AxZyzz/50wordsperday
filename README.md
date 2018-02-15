@@ -2,4 +2,4 @@
 
 **2018-02-15**
 
-stately or lovely emblazoning—the sweet tinges of sunset skies and woods;
+stately or lovely emblazoning—the sweet tinges of sunset skies and woods; yea,
