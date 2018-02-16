@@ -2,4 +2,4 @@
 
 **2018-02-16**
 
-the harlot, whose allurements cover nothing but the charnel-house within; and when we proceed further,
+the harlot, whose allurements cover nothing but the charnel-house within; and when we proceed further, and
