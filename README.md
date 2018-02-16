@@ -2,4 +2,4 @@
 
 **2018-02-16**
 
-the harlot, whose allurements cover nothing but
+the harlot, whose allurements cover nothing but the
