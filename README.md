@@ -2,4 +2,4 @@
 
 **2018-02-16**
 
-the harlot, whose
+the harlot, whose allurements
