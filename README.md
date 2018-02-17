@@ -2,4 +2,4 @@
 
 **2018-02-17**
 
-all objects, even tulips and roses, with its own blank tinge—pondering all this, the palsied
+all objects, even tulips and roses, with its own blank tinge—pondering all this, the palsied universe
