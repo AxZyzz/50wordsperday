@@ -2,4 +2,4 @@
 
 **2018-02-18**
 
-that wraps all the prospect around
+that wraps all the prospect around him.
