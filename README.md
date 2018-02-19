@@ -2,4 +2,4 @@
 
 **2018-02-19**
 
-from one of
+from one of the
