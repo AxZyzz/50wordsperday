@@ -2,4 +2,4 @@
 
 **2018-02-19**
 
-from one of the fresh-water butts in the waist, to the scuttle-butt near the taffrail. In this manner, they
+from one of the fresh-water butts in the waist, to the scuttle-butt near the taffrail. In this manner, they passed
