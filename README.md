@@ -2,4 +2,4 @@
 
 **2018-02-20**
 
-to hand, the buckets went
+to hand, the buckets went in
