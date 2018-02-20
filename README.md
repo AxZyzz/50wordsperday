@@ -2,4 +2,4 @@
 
 **2018-02-20**
 
-to hand, the buckets went in the deepest silence, only broken by the occasional flap of a sail, and the steady hum of the unceasingly advancing keel. It was in the midst of this repose, that Archy, one of the cordon, whose post was near the after-hatches,
+to hand, the buckets went in the deepest silence, only broken by the occasional flap of a sail, and the steady hum of the unceasingly advancing keel. It was in the midst of this repose, that Archy, one of the cordon, whose post was near the after-hatches, whispered
