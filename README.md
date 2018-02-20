@@ -2,4 +2,4 @@
 
 **2018-02-20**
 
-to hand, the buckets went in the deepest silence, only broken
+to hand, the buckets went in the deepest silence, only broken by
