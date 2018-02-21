@@ -2,4 +2,4 @@
 
 **2018-02-21**
 
-neighbor, a Cholo, the words above. “Hist! did you hear that noise, Cabaco?” “Take
+neighbor, a Cholo, the words above. “Hist! did you hear that noise, Cabaco?” “Take the
