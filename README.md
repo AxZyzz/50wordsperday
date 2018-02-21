@@ -2,4 +2,4 @@
 
 **2018-02-21**
 
-neighbor, a Cholo, the words above. “Hist! did you hear that noise, Cabaco?” “Take the bucket, will ye, Archy? what
+neighbor, a Cholo, the words above. “Hist! did you hear that noise, Cabaco?” “Take the bucket, will ye, Archy? what noise
