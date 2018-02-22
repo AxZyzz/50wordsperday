@@ -2,4 +2,4 @@
 
 **2018-02-22**
 
-like two
+like two or
