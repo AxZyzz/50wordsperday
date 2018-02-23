@@ -2,4 +2,4 @@
 
 **2018-02-23**
 
-the hum of the old Quakeress’s
+the hum of the old Quakeress’s knitting-needles
