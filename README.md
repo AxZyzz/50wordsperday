@@ -2,4 +2,4 @@
 
 **2018-02-23**
 
-the hum of the old Quakeress’s knitting-needles fifty miles at sea from Nantucket; you’re the chap.” “Grin away; we’ll see what turns up. Hark ye, Cabaco,
+the hum of the old Quakeress’s knitting-needles fifty miles at sea from Nantucket; you’re the chap.” “Grin away; we’ll see what turns up. Hark ye, Cabaco, there
