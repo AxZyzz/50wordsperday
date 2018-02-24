@@ -2,4 +2,4 @@
 
 **2018-02-24**
 
-it too. I heard Stubb tell Flask, one morning watch, that there
+it too. I heard Stubb tell Flask, one morning watch, that there was
