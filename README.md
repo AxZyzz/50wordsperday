@@ -2,4 +2,4 @@
 
 **2018-02-24**
 
-it too. I heard Stubb tell Flask, one morning watch, that there was something of that sort in the wind.” “Tish! the bucket!” CHAPTER 44. The Chart.
+it too. I heard Stubb tell Flask, one morning watch, that there was something of that sort in the wind.” “Tish! the bucket!” CHAPTER 44. The Chart. Had
