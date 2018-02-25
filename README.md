@@ -2,4 +2,4 @@
 
 **2018-02-25**
 
-his purpose with
+his purpose with his
