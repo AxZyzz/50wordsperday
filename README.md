@@ -2,4 +2,4 @@
 
 **2018-02-25**
 
-his purpose with his crew, you would
+his purpose with his crew, you would have
