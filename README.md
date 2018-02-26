@@ -2,4 +2,4 @@
 
 **2018-02-26**
 
-lines and shadings which there met his
+lines and shadings which there met his eye;
