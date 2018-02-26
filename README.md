@@ -2,4 +2,4 @@
 
 **2018-02-26**
 
-lines and shadings which there met his eye; and with
+lines and shadings which there met his eye; and with slow
