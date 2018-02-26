@@ -2,4 +2,4 @@
 
 **2018-02-26**
 
-lines and shadings which there met his eye; and with slow but steady
+lines and shadings which there met his eye; and with slow but steady pencil
