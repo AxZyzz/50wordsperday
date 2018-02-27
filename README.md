@@ -2,4 +2,4 @@
 
 **2018-02-27**
 
-various ships, sperm
+various ships, sperm whales
