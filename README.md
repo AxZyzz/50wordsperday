@@ -2,4 +2,4 @@
 
 **2018-02-27**
 
-various ships, sperm whales had been captured or seen. While thus employed, the heavy
+various ships, sperm whales had been captured or seen. While thus employed, the heavy pewter
