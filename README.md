@@ -2,4 +2,4 @@
 
 **2018-02-28**
 
-he himself
+he himself was
