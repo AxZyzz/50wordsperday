@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-02-27**
+**2018-02-28**
 
-various ships, sperm whales had been captured or seen. While thus employed, the heavy pewter lamp suspended in chains over his head, continually rocked with the motion of the ship, and for ever threw shifting gleams and shadows of lines upon his wrinkled brow, till it almost seemed that while
+he
