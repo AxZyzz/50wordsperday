@@ -2,4 +2,4 @@
 
 **2018-02-28**
 
-he himself was marking out lines
+he himself was marking out lines and
