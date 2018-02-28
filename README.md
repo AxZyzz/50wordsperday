@@ -2,4 +2,4 @@
 
 **2018-02-28**
 
-he himself was marking out lines and courses on the wrinkled charts, some invisible pencil was
+he himself was marking out lines and courses on the wrinkled charts, some invisible pencil was also
