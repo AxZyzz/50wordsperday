@@ -2,4 +2,4 @@
 
 **2018-02-28**
 
-he himself was marking out lines and courses on
+he himself was marking out lines and courses on the
