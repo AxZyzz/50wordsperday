@@ -2,4 +2,4 @@
 
 **2018-03-01**
 
-Almost every night they were brought out; almost every night some pencil marks were effaced,
+Almost every night they were brought out; almost every night some pencil marks were effaced, and
