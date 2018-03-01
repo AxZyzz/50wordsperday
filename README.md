@@ -2,4 +2,4 @@
 
 **2018-03-01**
 
-Almost every night they were brought
+Almost every night they were brought out;
