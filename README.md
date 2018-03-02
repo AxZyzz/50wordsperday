@@ -2,4 +2,4 @@
 
 **2018-03-02**
 
-of his soul.
+of his soul. Now,
