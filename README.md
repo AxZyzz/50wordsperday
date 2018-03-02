@@ -2,4 +2,4 @@
 
 **2018-03-02**
 
-of his soul. Now, to any one not fully acquainted with the ways of the
+of his soul. Now, to any one not fully acquainted with the ways of the leviathans,
