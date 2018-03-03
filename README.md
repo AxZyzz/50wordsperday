@@ -2,4 +2,4 @@
 
 **2018-03-03**
 
-all tides and currents; and thereby calculating the driftings of the sperm whale’s
+all tides and currents; and thereby calculating the driftings of the sperm whale’s food;
