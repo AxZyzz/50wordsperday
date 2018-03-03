@@ -2,4 +2,4 @@
 
 **2018-03-03**
 
-all tides and
+all tides and currents;
