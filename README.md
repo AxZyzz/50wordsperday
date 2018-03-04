@@ -2,4 +2,4 @@
 
 **2018-03-04**
 
-search of his prey. So assured, indeed, is the fact concerning
+search of his prey. So assured, indeed, is the fact concerning the
