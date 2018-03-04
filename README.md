@@ -2,4 +2,4 @@
 
 **2018-03-04**
 
-search of his prey. So assured, indeed, is the fact concerning the periodicalness of the sperm whale’s resorting to given waters, that many
+search of his prey. So assured, indeed, is the fact concerning the periodicalness of the sperm whale’s resorting to given waters, that many hunters
