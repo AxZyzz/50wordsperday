@@ -2,4 +2,4 @@
 
 **2018-03-05**
 
-the migrations
+the migrations of
