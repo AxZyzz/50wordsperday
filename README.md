@@ -2,4 +2,4 @@
 
 **2018-03-06**
 
-by an official circular, issued by Lieutenant Maury, of the National Observatory, Washington, April 16th, 1851. By that circular, it appears that precisely such a chart is
+by an official circular, issued by Lieutenant Maury, of the National Observatory, Washington, April 16th, 1851. By that circular, it appears that precisely such a chart is in
