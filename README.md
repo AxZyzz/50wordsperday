@@ -2,4 +2,4 @@
 
 **2018-03-06**
 
-by an official circular, issued by Lieutenant Maury, of
+by an official circular, issued by Lieutenant Maury, of the
