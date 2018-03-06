@@ -2,4 +2,4 @@
 
 **2018-03-06**
 
-by an official circular, issued
+by an official circular, issued by
