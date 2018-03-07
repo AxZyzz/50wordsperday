@@ -2,4 +2,4 @@
 
 **2018-03-07**
 
-of latitude by five degrees of
+of latitude by five degrees of longitude;
