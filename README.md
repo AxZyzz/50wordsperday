@@ -2,4 +2,4 @@
 
 **2018-03-08**
 
-others to show the number of days in which whales, sperm
+others to show the number of days in which whales, sperm or
