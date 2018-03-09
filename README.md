@@ -2,4 +2,4 @@
 
 **2018-03-09**
 
-along a given ocean-line with such undeviating exactitude, that
+along a given ocean-line with such undeviating exactitude, that no
