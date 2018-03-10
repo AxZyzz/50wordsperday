@@ -2,4 +2,4 @@
 
 **2018-03-10**
 
-confined to
+confined to its
