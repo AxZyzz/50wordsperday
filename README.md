@@ -2,4 +2,4 @@
 
 **2018-03-10**
 
-confined to its own unavoidable,
+confined to its own unavoidable, straight
