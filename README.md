@@ -2,4 +2,4 @@
 
 **2018-03-10**
 
-confined to its own unavoidable, straight wake, yet the arbitrary
+confined to its own unavoidable, straight wake, yet the arbitrary _vein_
