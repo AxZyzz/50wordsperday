@@ -2,4 +2,4 @@
 
 **2018-03-11**
 
-when circumspectly gliding along this magic zone. The sum is, that at particular seasons within
+when circumspectly gliding along this magic zone. The sum is, that at particular seasons within that
