@@ -2,4 +2,4 @@
 
 **2018-03-11**
 
-when circumspectly gliding along this magic zone. The
+when circumspectly gliding along this magic zone. The sum
