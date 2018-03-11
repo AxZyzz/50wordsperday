@@ -2,4 +2,4 @@
 
 **2018-03-11**
 
-when circumspectly gliding
+when circumspectly gliding along
