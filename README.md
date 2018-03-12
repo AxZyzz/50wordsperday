@@ -2,4 +2,4 @@
 
 **2018-03-12**
 
-in crossing the widest expanses of
+in crossing the widest expanses of water
