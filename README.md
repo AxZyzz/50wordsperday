@@ -2,4 +2,4 @@
 
 **2018-03-12**
 
-in crossing the widest expanses of water between those
+in crossing the widest expanses of water between those grounds
