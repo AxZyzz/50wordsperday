@@ -2,4 +2,4 @@
 
 **2018-03-12**
 
-in crossing the widest expanses of water between those grounds he could, by his art, so place and time himself on his way, as even then not to be wholly without prospect of a meeting. There was a circumstance which at first sight seemed to entangle his delirious but
+in crossing the widest expanses of water between those grounds he could, by his art, so place and time himself on his way, as even then not to be wholly without prospect of a meeting. There was a circumstance which at first sight seemed to entangle his delirious but still
