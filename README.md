@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-03-12**
+**2018-03-13**
 
-in crossing the widest expanses of water between those grounds he could, by his art, so place and time himself on his way, as even then not to be wholly without prospect of a meeting. There was a circumstance which at first sight seemed to entangle his delirious but still
+methodical
