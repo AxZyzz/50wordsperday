@@ -2,4 +2,4 @@
 
 **2018-03-13**
 
-methodical scheme. But not so in the reality, perhaps. Though
+methodical scheme. But not so in the reality, perhaps. Though the
