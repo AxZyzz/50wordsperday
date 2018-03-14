@@ -2,4 +2,4 @@
 
 **2018-03-14**
 
-with those that were found there the preceding season; though there are peculiar and unquestionable instances where the contrary of this
+with those that were found there the preceding season; though there are peculiar and unquestionable instances where the contrary of this has
