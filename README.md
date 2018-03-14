@@ -2,4 +2,4 @@
 
 **2018-03-14**
 
-with those that were found there the
+with those that were found there the preceding
