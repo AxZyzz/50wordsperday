@@ -2,4 +2,4 @@
 
 **2018-03-15**
 
-Moby Dick had in a former year been seen,
+Moby Dick had in a former year been seen, for
