@@ -2,4 +2,4 @@
 
 **2018-03-16**
 
-would infallibly encounter him
+would infallibly encounter him there.
