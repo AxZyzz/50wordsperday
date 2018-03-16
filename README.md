@@ -2,4 +2,4 @@
 
 **2018-03-16**
 
-would infallibly encounter him there. So, too, with some other feeding grounds, where he had at times revealed
+would infallibly encounter him there. So, too, with some other feeding grounds, where he had at times revealed himself.
