@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-03-15**
+**2018-03-16**
 
-Moby Dick had in a former year been seen, for example, on what is called the Seychelle ground in the Indian ocean, or Volcano Bay on the Japanese Coast; yet it did not follow, that were the Pequod to visit either of those spots at any subsequent corresponding season, she
+would
