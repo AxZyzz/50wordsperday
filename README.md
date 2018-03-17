@@ -2,4 +2,4 @@
 
 **2018-03-17**
 
-of, allusion has only been made to whatever way-side, antecedent, extra prospects
+of, allusion has only been made to whatever way-side, antecedent, extra prospects were
