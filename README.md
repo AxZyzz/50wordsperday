@@ -2,4 +2,4 @@
 
 **2018-03-17**
 
-of, allusion has
+of, allusion has only
