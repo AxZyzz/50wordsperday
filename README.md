@@ -2,4 +2,4 @@
 
 **2018-03-18**
 
-in the one technical phrase—the Season-on-the-Line. For there and then, for several
+in the one technical phrase—the Season-on-the-Line. For there and then, for several consecutive
