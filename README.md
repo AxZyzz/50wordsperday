@@ -2,4 +2,4 @@
 
 **2018-03-18**
 
-in the one technical phrase—the Season-on-the-Line. For
+in the one technical phrase—the Season-on-the-Line. For there
