@@ -2,4 +2,4 @@
 
 **2018-03-19**
 
-most of the deadly encounters with the white
+most of the deadly encounters with the white whale
