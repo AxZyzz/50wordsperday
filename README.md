@@ -2,4 +2,4 @@
 
 **2018-03-19**
 
-most of the deadly encounters with
+most of the deadly encounters with the
