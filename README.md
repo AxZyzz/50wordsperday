@@ -2,4 +2,4 @@
 
 **2018-03-19**
 
-most of
+most of the
