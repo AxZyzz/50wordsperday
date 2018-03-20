@@ -2,4 +2,4 @@
 
 **2018-03-20**
 
-threw his brooding soul into this unfaltering
+threw his brooding soul into this unfaltering hunt,
