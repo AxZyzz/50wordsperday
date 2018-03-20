@@ -2,4 +2,4 @@
 
 **2018-03-20**
 
-threw his brooding soul
+threw his brooding soul into
