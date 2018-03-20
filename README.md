@@ -2,4 +2,4 @@
 
 **2018-03-20**
 
-threw his brooding soul into this unfaltering hunt, he would not permit himself to
+threw his brooding soul into this unfaltering hunt, he would not permit himself to rest
