@@ -2,4 +2,4 @@
 
 **2018-03-21**
 
-all intervening quest.
+all intervening quest. Now,
