@@ -2,4 +2,4 @@
 
 **2018-03-21**
 
-all intervening quest. Now, the Pequod had sailed from Nantucket at the very
+all intervening quest. Now, the Pequod had sailed from Nantucket at the very beginning
