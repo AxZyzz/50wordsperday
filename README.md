@@ -2,4 +2,4 @@
 
 **2018-03-22**
 
-cruise there.
+cruise there. Therefore,
