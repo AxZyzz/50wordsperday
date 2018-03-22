@@ -2,4 +2,4 @@
 
 **2018-03-22**
 
-cruise there. Therefore, he must wait
+cruise there. Therefore, he must wait for
