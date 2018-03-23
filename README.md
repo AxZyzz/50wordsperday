@@ -2,4 +2,4 @@
 
 **2018-03-23**
 
-interval which, instead
+interval which, instead of
