@@ -2,4 +2,4 @@
 
 **2018-03-23**
 
-interval which, instead of impatiently enduring ashore, he would
+interval which, instead of impatiently enduring ashore, he would spend
