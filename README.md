@@ -2,4 +2,4 @@
 
 **2018-03-23**
 
-interval which, instead of impatiently enduring ashore, he would spend in a miscellaneous hunt; if
+interval which, instead of impatiently enduring ashore, he would spend in a miscellaneous hunt; if by
