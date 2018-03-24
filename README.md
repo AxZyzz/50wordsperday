@@ -2,4 +2,4 @@
 
 **2018-03-24**
 
-in any other waters haunted by
+in any other waters haunted by his
