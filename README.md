@@ -2,4 +2,4 @@
 
 **2018-03-24**
 
-in any other waters haunted by his race. So that Monsoons, Pampas, Nor’-Westers, Harmattans,
+in any other waters haunted by his race. So that Monsoons, Pampas, Nor’-Westers, Harmattans, Trades;
