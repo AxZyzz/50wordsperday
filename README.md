@@ -2,4 +2,4 @@
 
 **2018-03-25**
 
-mad idea, this; that in the broad boundless ocean, one solitary whale,
+mad idea, this; that in the broad boundless ocean, one solitary whale, even
