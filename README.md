@@ -2,4 +2,4 @@
 
 **2018-03-26**
 
-not but be unmistakable.
+not but be unmistakable. And
