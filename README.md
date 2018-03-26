@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-03-25**
+**2018-03-26**
 
-mad idea, this; that in the broad boundless ocean, one solitary whale, even if encountered, should be thought capable of individual recognition from his hunter, even as a white-bearded Mufti in the thronged thoroughfares of Constantinople? Yes. For the peculiar snow-white brow of Moby Dick, and his snow-white hump, could
+not
