@@ -2,4 +2,4 @@
 
 **2018-03-28**
 
-consumed with one unachieved revengeful desire.
+consumed with one unachieved revengeful desire. He
