@@ -2,4 +2,4 @@
 
 **2018-03-28**
 
-consumed with one unachieved revengeful desire. He sleeps with clenched hands; and wakes
+consumed with one unachieved revengeful desire. He sleeps with clenched hands; and wakes with
