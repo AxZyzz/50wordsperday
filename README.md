@@ -2,4 +2,4 @@
 
 **2018-03-29**
 
-clashing of phrensies, and whirled them
+clashing of phrensies, and whirled them round
