@@ -2,4 +2,4 @@
 
 **2018-03-31**
 
-from a bed that was on fire. Yet these, perhaps, instead of being the unsuppressable symptoms of some
+from a bed that was on fire. Yet these, perhaps, instead of being the unsuppressable symptoms of some latent
