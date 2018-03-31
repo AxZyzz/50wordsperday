@@ -2,4 +2,4 @@
 
 **2018-03-31**
 
-from a bed
+from a bed that
