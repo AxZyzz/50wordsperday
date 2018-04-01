@@ -2,4 +2,4 @@
 
 **2018-04-01**
 
-Ahab that had
+Ahab that had gone
