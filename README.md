@@ -2,4 +2,4 @@
 
 **2018-04-01**
 
-Ahab that had gone to
+Ahab that had gone to his
