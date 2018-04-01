@@ -2,4 +2,4 @@
 
 **2018-04-01**
 
-Ahab that had gone to his hammock, was not the agent that so caused him to burst from it in horror again. The latter
+Ahab that had gone to his hammock, was not the agent that so caused him to burst from it in horror again. The latter was
