@@ -2,4 +2,4 @@
 
 **2018-04-02**
 
-it for its outer vehicle or agent, it spontaneously sought escape
+it for its outer vehicle or agent, it spontaneously sought escape from
