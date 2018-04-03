@@ -2,4 +2,4 @@
 
 **2018-04-03**
 
-case, yielding up all his thoughts and fancies to
+case, yielding up all his thoughts and fancies to his
