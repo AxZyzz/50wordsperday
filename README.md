@@ -2,4 +2,4 @@
 
 **2018-04-03**
 
-case, yielding up
+case, yielding up all
