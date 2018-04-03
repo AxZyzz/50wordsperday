@@ -2,4 +2,4 @@
 
 **2018-04-03**
 
-case, yielding up all his thoughts and fancies to his one supreme purpose; that purpose, by its
+case, yielding up all his thoughts and fancies to his one supreme purpose; that purpose, by its own
