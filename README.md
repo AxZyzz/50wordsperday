@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-04-03**
+**2018-04-04**
 
-case, yielding up all his thoughts and fancies to his one supreme purpose; that purpose, by its own sheer inveteracy of will, forced itself against gods and devils into a kind of self-assumed, independent being of its own. Nay, could grimly live and burn, while the common vitality to which
+it
