@@ -2,4 +2,4 @@
 
 **2018-04-04**
 
-it was conjoined, fled horror-stricken from the unbidden
+it was conjoined, fled horror-stricken from the unbidden and
