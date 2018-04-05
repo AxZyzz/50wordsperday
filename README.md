@@ -2,4 +2,4 @@
 
 **2018-04-05**
 
-without an object to colour, and therefore a blankness in itself. God help thee, old man, thy thoughts have
+without an object to colour, and therefore a blankness in itself. God help thee, old man, thy thoughts have created
