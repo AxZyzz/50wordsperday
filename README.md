@@ -2,4 +2,4 @@
 
 **2018-04-06**
 
-45. The Affidavit. So far as what there may be of a narrative in this book;
+45. The Affidavit. So far as what there may be of a narrative in this book; and,
