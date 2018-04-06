@@ -2,4 +2,4 @@
 
 **2018-04-06**
 
-45. The Affidavit.
+45. The Affidavit. So
