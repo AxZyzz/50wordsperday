@@ -2,4 +2,4 @@
 
 **2018-04-07**
 
-found in this volume; but the leading matter of it requires to be still further and more familiarly enlarged
+found in this volume; but the leading matter of it requires to be still further and more familiarly enlarged upon,
