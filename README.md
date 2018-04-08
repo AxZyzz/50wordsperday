@@ -2,4 +2,4 @@
 
 **2018-04-08**
 
-verity of
+verity of the
