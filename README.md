@@ -2,4 +2,4 @@
 
 **2018-04-08**
 
-verity of the main
+verity of the main points
