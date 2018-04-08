@@ -2,4 +2,4 @@
 
 **2018-04-08**
 
-verity of the main points of this affair. I care not to perform this part of
+verity of the main points of this affair. I care not to perform this part of my
