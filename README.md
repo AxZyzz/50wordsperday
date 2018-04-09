@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-04-08**
+**2018-04-09**
 
-verity of the main points of this affair. I care not to perform this part of my task methodically; but shall be content to produce the desired impression by separate citations of items, practically or reliably known to me as a whaleman; and from these citations, I take it—the conclusion
+aimed
