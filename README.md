@@ -2,4 +2,4 @@
 
 **2018-04-09**
 
-aimed at will naturally follow of itself. First: I have personally known three instances where a whale,
+aimed at will naturally follow of itself. First: I have personally known three instances where a whale, after
