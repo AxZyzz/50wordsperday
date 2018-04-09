@@ -2,4 +2,4 @@
 
 **2018-04-09**
 
-aimed at will naturally follow of itself.
+aimed at will naturally follow of itself. First:
