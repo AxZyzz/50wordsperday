@@ -2,4 +2,4 @@
 
 **2018-04-09**
 
-aimed at will naturally follow of itself. First: I have personally known three instances
+aimed at will naturally follow of itself. First: I have personally known three instances where
