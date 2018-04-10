@@ -2,4 +2,4 @@
 
 **2018-04-10**
 
-both marked by the same private cypher, have been
+both marked by the same private cypher, have been taken
