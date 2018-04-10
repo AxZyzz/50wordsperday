@@ -2,4 +2,4 @@
 
 **2018-04-10**
 
-both marked by the same private cypher, have been taken from the body. In the instance where three years intervened between the flinging of the two harpoons;
+both marked by the same private cypher, have been taken from the body. In the instance where three years intervened between the flinging of the two harpoons; and
