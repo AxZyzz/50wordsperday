@@ -2,4 +2,4 @@
 
 **2018-04-10**
 
-both
+both marked
