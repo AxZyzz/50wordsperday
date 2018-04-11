@@ -2,4 +2,4 @@
 
 **2018-04-11**
 
-a trading ship on a voyage to Africa,
+a trading ship on a voyage to Africa, went
