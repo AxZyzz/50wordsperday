@@ -2,4 +2,4 @@
 
 **2018-04-11**
 
-a trading ship on a voyage to Africa, went ashore there, joined a discovery party, and penetrated far into the interior,
+a trading ship on a voyage to Africa, went ashore there, joined a discovery party, and penetrated far into the interior, where
