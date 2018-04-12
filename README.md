@@ -2,4 +2,4 @@
 
 **2018-04-12**
 
-heart of unknown regions. Meanwhile, the whale he had struck must also have been on its travels;
+heart of unknown regions. Meanwhile, the whale he had struck must also have been on its travels; no
