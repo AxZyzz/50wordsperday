@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-04-12**
+**2018-04-13**
 
-heart of unknown regions. Meanwhile, the whale he had struck must also have been on its travels; no doubt it had thrice circumnavigated the globe, brushing with its flanks all the coasts of Africa; but to no purpose. This man and this whale again came together, and the one vanquished
+the
