@@ -2,4 +2,4 @@
 
 **2018-04-13**
 
-the other. I say I, myself, have
+the other. I say I, myself, have known
