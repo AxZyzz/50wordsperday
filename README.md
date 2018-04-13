@@ -2,4 +2,4 @@
 
 **2018-04-13**
 
-the other. I say I, myself, have known three instances
+the other. I say I, myself, have known three instances similar
