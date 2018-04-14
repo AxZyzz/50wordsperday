@@ -2,4 +2,4 @@
 
 **2018-04-14**
 
-it so fell out that I
+it so fell out that I was
