@@ -2,4 +2,4 @@
 
 **2018-04-14**
 
-it so fell out that I was in the boat both times,
+it so fell out that I was in the boat both times, first
