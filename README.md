@@ -2,4 +2,4 @@
 
 **2018-04-15**
 
-more than that. Here are three instances, then, which I personally know the truth of;
+more than that. Here are three instances, then, which I personally know the truth of; but
