@@ -2,4 +2,4 @@
 
 **2018-04-16**
 
-world ashore may be of it, that there have been several memorable historical instances where a particular whale in the ocean has
+world ashore may be of it, that there have been several memorable historical instances where a particular whale in the ocean has been
