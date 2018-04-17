@@ -2,4 +2,4 @@
 
 **2018-04-17**
 
-other whales; for however peculiar in
+other whales; for however peculiar in that
