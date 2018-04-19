@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-04-18**
+**2018-04-19**
 
-prestige of perilousness about such a whale as there did about Rinaldo Rinaldini, insomuch that most fishermen were content to recognise him by merely touching their tarpaulins when he would be discovered lounging by them on the sea, without seeking to cultivate a more intimate acquaintance. Like some poor devils
+ashore
