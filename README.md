@@ -2,4 +2,4 @@
 
 **2018-04-19**
 
-ashore that happen to know an irascible great man,
+ashore that happen to know an irascible great man, they
