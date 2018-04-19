@@ -2,4 +2,4 @@
 
 **2018-04-19**
 
-ashore that happen to know an irascible great man, they make distant unobtrusive salutations to him in the street, lest if they pursued
+ashore that happen to know an irascible great man, they make distant unobtrusive salutations to him in the street, lest if they pursued the
