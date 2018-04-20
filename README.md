@@ -2,4 +2,4 @@
 
 **2018-04-20**
 
-call it an ocean-wide renown; not only was he famous in
+call it an ocean-wide renown; not only was he famous in life
