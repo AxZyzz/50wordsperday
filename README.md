@@ -2,4 +2,4 @@
 
 **2018-04-21**
 
-Timor Tom! thou famed leviathan, scarred like an iceberg, who so long
+Timor Tom! thou famed leviathan, scarred like an iceberg, who so long did’st
