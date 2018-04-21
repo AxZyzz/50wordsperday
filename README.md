@@ -2,4 +2,4 @@
 
 **2018-04-21**
 
-Timor Tom! thou famed leviathan,
+Timor Tom! thou famed leviathan, scarred
