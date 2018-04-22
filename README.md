@@ -2,4 +2,4 @@
 
 **2018-04-22**
 
-the vicinity of the Tattoo Land? Was it not so, O
+the vicinity of the Tattoo Land? Was it not so, O Morquan!
