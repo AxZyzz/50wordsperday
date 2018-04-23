@@ -2,4 +2,4 @@
 
 **2018-04-23**
 
-upon the back! In plain prose, here are four whales as well known to the
+upon the back! In plain prose, here are four whales as well known to the students
