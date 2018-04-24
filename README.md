@@ -2,4 +2,4 @@
 
 **2018-04-24**
 
-vessels, were finally
+vessels, were finally gone
