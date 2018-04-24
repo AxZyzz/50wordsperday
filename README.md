@@ -2,4 +2,4 @@
 
 **2018-04-24**
 
-vessels, were finally gone in quest of, systematically hunted
+vessels, were finally gone in quest of, systematically hunted out,
