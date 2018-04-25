@@ -2,4 +2,4 @@
 
 **2018-04-25**
 
-notorious murderous savage Annawon,
+notorious murderous savage Annawon, the
