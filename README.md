@@ -2,4 +2,4 @@
 
 **2018-04-26**
 
-of the whole
+of the whole story
