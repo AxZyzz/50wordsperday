@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-04-25**
+**2018-04-26**
 
-notorious murderous savage Annawon, the headmost warrior of the Indian King Philip. I do not know where I can find a better place than just here, to make mention of one or two other things, which to me seem important, as in printed form establishing in all respects the reasonableness
+of
