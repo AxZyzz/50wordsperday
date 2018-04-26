@@ -2,4 +2,4 @@
 
 **2018-04-26**
 
-of the whole story of the White Whale, more especially the catastrophe. For this is one of those disheartening instances where truth
+of the whole story of the White Whale, more especially the catastrophe. For this is one of those disheartening instances where truth requires
