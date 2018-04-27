@@ -2,4 +2,4 @@
 
 **2018-04-27**
 
-touching
+touching the
