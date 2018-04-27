@@ -2,4 +2,4 @@
 
 **2018-04-27**
 
-touching the plain facts, historical
+touching the plain facts, historical and
