@@ -2,4 +2,4 @@
 
 **2018-04-28**
 
-have nothing like
+have nothing like a
