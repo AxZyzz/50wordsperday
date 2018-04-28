@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-04-27**
+**2018-04-28**
 
-touching the plain facts, historical and otherwise, of the fishery, they might scout at Moby Dick as a monstrous fable, or still worse and more detestable, a hideous and intolerable allegory. First: Though most men have some vague flitting ideas of the general perils of the grand fishery, yet they
+have
