@@ -2,4 +2,4 @@
 
 **2018-04-28**
 
-have nothing like a fixed,
+have nothing like a fixed, vivid
