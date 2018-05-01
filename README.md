@@ -2,4 +2,4 @@
 
 **2018-05-01**
 
-the Pacific, among many others we spoke thirty different
+the Pacific, among many others we spoke thirty different ships,
