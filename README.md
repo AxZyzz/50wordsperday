@@ -2,4 +2,4 @@
 
 **2018-05-02**
 
-burn, but at least one drop of man’s blood was spilled for it. Secondly: People ashore have indeed
+burn, but at least one drop of man’s blood was spilled for it. Secondly: People ashore have indeed some
