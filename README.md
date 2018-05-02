@@ -2,4 +2,4 @@
 
 **2018-05-02**
 
-burn, but at least one drop of man’s
+burn, but at least one drop of man’s blood
