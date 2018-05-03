@@ -2,4 +2,4 @@
 
 **2018-05-03**
 
-significantly complimented me upon my facetiousness; when, I
+significantly complimented me upon my facetiousness; when, I declare
