@@ -2,4 +2,4 @@
 
 **2018-05-04**
 
-That point is this:
+That point is this: The
