@@ -2,4 +2,4 @@
 
 **2018-05-04**
 
-That point is
+That point is this:
