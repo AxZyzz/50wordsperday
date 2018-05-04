@@ -2,4 +2,4 @@
 
 **2018-05-04**
 
-That point is this: The Sperm Whale is in some cases sufficiently powerful, knowing, and judiciously malicious, as
+That point is this: The Sperm Whale is in some cases sufficiently powerful, knowing, and judiciously malicious, as with
