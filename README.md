@@ -2,4 +2,4 @@
 
 **2018-05-05**
 
-Pollard, of Nantucket,
+Pollard, of Nantucket, was
