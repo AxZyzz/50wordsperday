@@ -2,4 +2,4 @@
 
 **2018-05-05**
 
-Pollard, of Nantucket, was cruising
+Pollard, of Nantucket, was cruising in
