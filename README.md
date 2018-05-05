@@ -2,4 +2,4 @@
 
 **2018-05-05**
 
-Pollard, of Nantucket, was cruising in the Pacific Ocean. One day she saw spouts, lowered her boats,
+Pollard, of Nantucket, was cruising in the Pacific Ocean. One day she saw spouts, lowered her boats, and
