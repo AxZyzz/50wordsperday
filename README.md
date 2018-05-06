@@ -2,4 +2,4 @@
 
 **2018-05-06**
 
-directly down upon
+directly down upon the
