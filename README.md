@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-05-05**
+**2018-05-06**
 
-Pollard, of Nantucket, was cruising in the Pacific Ocean. One day she saw spouts, lowered her boats, and gave chase to a shoal of sperm whales. Ere long, several of the whales were wounded; when, suddenly, a very large whale escaping from the boats, issued from the shoal, and bore
+directly
