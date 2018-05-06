@@ -2,4 +2,4 @@
 
 **2018-05-06**
 
-directly down upon the
+directly down upon the ship.
