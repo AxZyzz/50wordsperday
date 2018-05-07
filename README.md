@@ -2,4 +2,4 @@
 
 **2018-05-07**
 
-their boats. Being returned home at last, Captain Pollard once more sailed for the Pacific in
+their boats. Being returned home at last, Captain Pollard once more sailed for the Pacific in command
