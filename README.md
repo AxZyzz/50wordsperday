@@ -2,4 +2,4 @@
 
 **2018-05-08**
 
-since. At this day Captain Pollard is a resident of Nantucket. I have seen Owen Chace, who was chief mate of
+since. At this day Captain Pollard is a resident of Nantucket. I have seen Owen Chace, who was chief mate of the
