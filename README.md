@@ -2,4 +2,4 @@
 
 **2018-05-08**
 
-since. At this day Captain Pollard
+since. At this day Captain Pollard is
