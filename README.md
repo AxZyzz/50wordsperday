@@ -2,4 +2,4 @@
 
 **2018-05-09**
 
-of the scene of the catastrophe.* *The following are extracts from Chace’s narrative: “Every fact seemed
+of the scene of the catastrophe.* *The following are extracts from Chace’s narrative: “Every fact seemed to
