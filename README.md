@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-05-08**
+**2018-05-09**
 
-since. At this day Captain Pollard is a resident of Nantucket. I have seen Owen Chace, who was chief mate of the Essex at the time of the tragedy; I have read his plain and faithful narrative; I have conversed with his son; and all this within a few miles
+of
