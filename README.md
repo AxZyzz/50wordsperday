@@ -2,4 +2,4 @@
 
 **2018-05-10**
 
-their direction, were calculated to do us the most injury, by being made ahead, and
+their direction, were calculated to do us the most injury, by being made ahead, and thereby
