@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-05-09**
+**2018-05-10**
 
-of the scene of the catastrophe.* *The following are extracts from Chace’s narrative: “Every fact seemed to warrant me in concluding that it was anything but chance which directed his operations; he made two several attacks upon the ship, at a short interval between them, both of which, according to
+their
