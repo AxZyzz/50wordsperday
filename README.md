@@ -2,4 +2,4 @@
 
 **2018-05-10**
 
-their direction, were calculated to do us the most
+their direction, were calculated to do us the most injury,
