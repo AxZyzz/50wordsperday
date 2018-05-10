@@ -2,4 +2,4 @@
 
 **2018-05-10**
 
-their direction, were
+their direction, were calculated
