@@ -2,4 +2,4 @@
 
 **2018-05-11**
 
-came directly from
+came directly from the
