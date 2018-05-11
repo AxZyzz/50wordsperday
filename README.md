@@ -2,4 +2,4 @@
 
 **2018-05-11**
 
-came directly from the shoal which we had
+came directly from the shoal which we had just
