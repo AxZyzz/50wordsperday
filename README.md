@@ -2,4 +2,4 @@
 
 **2018-05-11**
 
-came directly from the shoal which we had just before entered, and in which we
+came directly from the shoal which we had just before entered, and in which we had
