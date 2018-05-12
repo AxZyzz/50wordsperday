@@ -2,4 +2,4 @@
 
 **2018-05-12**
 
-in my mind
+in my mind of
