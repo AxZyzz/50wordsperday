@@ -2,4 +2,4 @@
 
 **2018-05-12**
 
-in my mind of decided, calculating mischief, on the part of the whale (many of which impressions I cannot now
+in my mind of decided, calculating mischief, on the part of the whale (many of which impressions I cannot now recall),
