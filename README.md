@@ -2,4 +2,4 @@
 
 **2018-05-12**
 
-in my mind of decided, calculating
+in my mind of decided, calculating mischief,
