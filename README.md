@@ -2,4 +2,4 @@
 
 **2018-05-13**
 
-boat, when almost despairing
+boat, when almost despairing of
