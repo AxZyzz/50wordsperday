@@ -2,4 +2,4 @@
 
 **2018-05-14**
 
-looking wreck,
+looking wreck, and
