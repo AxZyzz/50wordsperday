@@ -2,4 +2,4 @@
 
 **2018-05-14**
 
-looking wreck, and _the horrid
+looking wreck, and _the horrid aspect
