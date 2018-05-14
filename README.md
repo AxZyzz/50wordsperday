@@ -2,4 +2,4 @@
 
 **2018-05-14**
 
-looking wreck, and _the horrid aspect and revenge of the whale_, wholly engrossed my reflections, until
+looking wreck, and _the horrid aspect and revenge of the whale_, wholly engrossed my reflections, until day
