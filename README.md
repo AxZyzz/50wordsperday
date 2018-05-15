@@ -2,4 +2,4 @@
 
 **2018-05-15**
 
-the Azores by a similar onset,
+the Azores by a similar onset, but
