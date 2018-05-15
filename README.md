@@ -2,4 +2,4 @@
 
 **2018-05-15**
 
-the Azores by a similar onset, but the authentic particulars
+the Azores by a similar onset, but the authentic particulars of
