@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-05-15**
+**2018-05-16**
 
-the Azores by a similar onset, but the authentic particulars of this catastrophe I have never chanced to encounter, though from the whale hunters I have now and then heard casual allusions to it. Thirdly: Some eighteen or twenty years ago Commodore J——, then commanding an American sloop-of-war of the
+first
