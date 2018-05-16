@@ -2,4 +2,4 @@
 
 **2018-05-16**
 
-first class, happened to be dining with a party
+first class, happened to be dining with a party of
