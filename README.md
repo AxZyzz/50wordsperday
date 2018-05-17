@@ -2,4 +2,4 @@
 
 **2018-05-17**
 
-for example, that any whale could
+for example, that any whale could so
