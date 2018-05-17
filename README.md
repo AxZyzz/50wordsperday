@@ -2,4 +2,4 @@
 
 **2018-05-17**
 
-for example, that any whale could so smite his stout sloop-of-war as to cause her to leak so much as a thimbleful.
+for example, that any whale could so smite his stout sloop-of-war as to cause her to leak so much as a thimbleful. Very
