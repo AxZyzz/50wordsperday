@@ -2,4 +2,4 @@
 
 **2018-05-17**
 
-for example, that any whale could so smite his stout sloop-of-war as to
+for example, that any whale could so smite his stout sloop-of-war as to cause
