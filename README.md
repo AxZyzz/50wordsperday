@@ -2,4 +2,4 @@
 
 **2018-05-17**
 
-for
+for example,
