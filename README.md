@@ -2,4 +2,4 @@
 
 **2018-05-18**
 
-a portly sperm whale, that begged a few moments’ confidential business with him. That business consisted in fetching the
+a portly sperm whale, that begged a few moments’ confidential business with him. That business consisted in fetching the Commodore’s
