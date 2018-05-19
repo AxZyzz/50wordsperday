@@ -2,4 +2,4 @@
 
 **2018-05-19**
 
-Commodore’s interview with that whale as providential.
+Commodore’s interview with that whale as providential. Was
