@@ -2,4 +2,4 @@
 
 **2018-05-19**
 
-Commodore’s interview with that whale as providential. Was not Saul of Tarsus converted from unbelief by a similar fright? I tell you, the sperm whale will stand no nonsense. I will now refer you to
+Commodore’s interview with that whale as providential. Was not Saul of Tarsus converted from unbelief by a similar fright? I tell you, the sperm whale will stand no nonsense. I will now refer you to Langsdorff’s
