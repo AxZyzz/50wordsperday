@@ -2,4 +2,4 @@
 
 **2018-05-19**
 
-Commodore’s interview with that whale as providential. Was not Saul of Tarsus converted from unbelief by a similar fright? I
+Commodore’s interview with that whale as providential. Was not Saul of Tarsus converted from unbelief by a similar fright? I tell
