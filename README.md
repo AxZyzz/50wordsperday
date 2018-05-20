@@ -2,4 +2,4 @@
 
 **2018-05-20**
 
-you must know by the way, was attached to the Russian Admiral Krusenstern’s famous Discovery Expedition in the beginning
+you must know by the way, was attached to the Russian Admiral Krusenstern’s famous Discovery Expedition in the beginning of
