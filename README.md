@@ -2,4 +2,4 @@
 
 **2018-05-20**
 
-you must know by the way,
+you must know by the way, was
