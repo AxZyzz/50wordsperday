@@ -2,4 +2,4 @@
 
 **2018-05-20**
 
-you must know by
+you must know by the
