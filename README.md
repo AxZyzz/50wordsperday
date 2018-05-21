@@ -2,4 +2,4 @@
 
 **2018-05-21**
 
-open sea, on our way to Ochotsh. The weather was very clear
+open sea, on our way to Ochotsh. The weather was very clear and
