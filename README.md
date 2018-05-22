@@ -2,4 +2,4 @@
 
 **2018-05-22**
 
-up. An uncommon large whale, the body of which was larger than the ship itself,
+up. An uncommon large whale, the body of which was larger than the ship itself, lay
