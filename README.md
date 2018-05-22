@@ -2,4 +2,4 @@
 
 **2018-05-22**
 
-up. An uncommon large
+up. An uncommon large whale,
