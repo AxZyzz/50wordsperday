@@ -2,4 +2,4 @@
 
 **2018-05-23**
 
-was impossible to prevent its striking against him. We were thus placed in the most imminent danger, as this gigantic creature, setting up its
+was impossible to prevent its striking against him. We were thus placed in the most imminent danger, as this gigantic creature, setting up its back,
