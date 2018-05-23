@@ -2,4 +2,4 @@
 
 **2018-05-23**
 
-was impossible to
+was impossible to prevent
