@@ -2,4 +2,4 @@
 
 **2018-05-23**
 
-was impossible to prevent its striking against him. We were thus placed
+was impossible to prevent its striking against him. We were thus placed in
