@@ -2,4 +2,4 @@
 
 **2018-05-24**
 
-sprang instantly upon the deck, concluding that we had struck upon some
+sprang instantly upon the deck, concluding that we had struck upon some rock;
