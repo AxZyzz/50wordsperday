@@ -2,4 +2,4 @@
 
 **2018-05-24**
 
-sprang instantly upon the deck, concluding that we had struck upon
+sprang instantly upon the deck, concluding that we had struck upon some
