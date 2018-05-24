@@ -2,4 +2,4 @@
 
 **2018-05-24**
 
-sprang
+sprang instantly
