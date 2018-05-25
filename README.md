@@ -2,4 +2,4 @@
 
 **2018-05-25**
 
-we found that very happily it had escaped entirely uninjured.” Now, the Captain D’Wolf here alluded to
+we found that very happily it had escaped entirely uninjured.” Now, the Captain D’Wolf here alluded to as
