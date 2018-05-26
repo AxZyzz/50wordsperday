@@ -2,4 +2,4 @@
 
 **2018-05-26**
 
-the honor
+the honor of
