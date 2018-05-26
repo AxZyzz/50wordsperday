@@ -2,4 +2,4 @@
 
 **2018-05-26**
 
-the honor of being
+the honor of being a
