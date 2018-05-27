@@ -2,4 +2,4 @@
 
 **2018-05-27**
 
-in which he sailed from
+in which he sailed from home.
