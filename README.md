@@ -2,4 +2,4 @@
 
 **2018-05-27**
 
-in which he sailed from home. In that up and down manly book of old-fashioned adventure, so full, too, of honest wonders—the voyage of Lionel Wafer, one of ancient Dampier’s
+in which he sailed from home. In that up and down manly book of old-fashioned adventure, so full, too, of honest wonders—the voyage of Lionel Wafer, one of ancient Dampier’s old
