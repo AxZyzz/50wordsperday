@@ -2,4 +2,4 @@
 
 **2018-05-27**
 
-in which he
+in which he sailed
