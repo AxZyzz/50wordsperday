@@ -2,4 +2,4 @@
 
 **2018-05-27**
 
-in which he sailed from home. In that up and down manly book of old-fashioned adventure, so full,
+in which he sailed from home. In that up and down manly book of old-fashioned adventure, so full, too,
