@@ -2,4 +2,4 @@
 
 **2018-05-27**
 
-in which he sailed from home. In that up
+in which he sailed from home. In that up and
