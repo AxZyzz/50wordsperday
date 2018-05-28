@@ -2,4 +2,4 @@
 
 **2018-05-28**
 
-it here for a corroborative example, if such be needed. Lionel, it seems, was on his way
+it here for a corroborative example, if such be needed. Lionel, it seems, was on his way to
