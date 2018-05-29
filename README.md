@@ -2,4 +2,4 @@
 
 **2018-05-29**
 
-Main of America, our ship felt a terrible
+Main of America, our ship felt a terrible shock,
