@@ -2,4 +2,4 @@
 
 **2018-05-29**
 
-Main of America, our ship felt a terrible shock, which put our men
+Main of America, our ship felt a terrible shock, which put our men in
