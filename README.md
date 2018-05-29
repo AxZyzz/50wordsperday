@@ -2,4 +2,4 @@
 
 **2018-05-29**
 
-Main of America, our ship felt a terrible shock, which put our men in such consternation that they could hardly tell where they were
+Main of America, our ship felt a terrible shock, which put our men in such consternation that they could hardly tell where they were or
