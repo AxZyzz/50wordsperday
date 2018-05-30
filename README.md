@@ -2,4 +2,4 @@
 
 **2018-05-30**
 
-granted the ship had struck against a rock; but when the amazement was a little over, we cast the
+granted the ship had struck against a rock; but when the amazement was a little over, we cast the lead,
