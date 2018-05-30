@@ -2,4 +2,4 @@
 
 **2018-05-30**
 
-granted the ship had struck against a rock; but
+granted the ship had struck against a rock; but when
