@@ -2,4 +2,4 @@
 
 **2018-05-30**
 
-granted the ship
+granted the ship had
