@@ -2,4 +2,4 @@
 
 **2018-05-31**
 
-out of their hammocks. Captain Davis, who lay with his head on
+out of their hammocks. Captain Davis, who lay with his head on a
