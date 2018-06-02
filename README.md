@@ -2,4 +2,4 @@
 
 **2018-06-02**
 
-known to me, of
+known to me, of the
