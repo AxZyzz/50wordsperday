@@ -2,4 +2,4 @@
 
 **2018-06-02**
 
-known to me, of the great power and malice at times of the sperm
+known to me, of the great power and malice at times of the sperm whale.
