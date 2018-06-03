@@ -2,4 +2,4 @@
 
 **2018-06-03**
 
-from its decks.
+from its decks. The
