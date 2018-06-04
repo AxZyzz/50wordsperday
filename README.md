@@ -2,4 +2,4 @@
 
 **2018-06-04**
 
-whale towing her great hull through the water, as a horse walks off with a cart. Again, it is very often observed that,
+whale towing her great hull through the water, as a horse walks off with a cart. Again, it is very often observed that, if
