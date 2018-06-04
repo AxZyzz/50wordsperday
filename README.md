@@ -2,4 +2,4 @@
 
 **2018-06-04**
 
-whale towing
+whale towing her
