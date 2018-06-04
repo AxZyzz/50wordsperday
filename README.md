@@ -2,4 +2,4 @@
 
 **2018-06-04**
 
-whale towing her great hull through the
+whale towing her great hull through the water,
