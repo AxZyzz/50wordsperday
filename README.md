@@ -2,4 +2,4 @@
 
 **2018-06-04**
 
-whale towing her great hull through the water, as a horse
+whale towing her great hull through the water, as a horse walks
