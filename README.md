@@ -2,4 +2,4 @@
 
 **2018-06-05**
 
-to his
+to his pursuers;
