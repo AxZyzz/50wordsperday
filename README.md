@@ -2,4 +2,4 @@
 
 **2018-06-05**
 
-to his pursuers;
+to his pursuers; nor
