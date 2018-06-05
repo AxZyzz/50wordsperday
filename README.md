@@ -2,4 +2,4 @@
 
 **2018-06-05**
 
-to his pursuers; nor is it without conveying some
+to his pursuers; nor is it without conveying some eloquent
