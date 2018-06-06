@@ -2,4 +2,4 @@
 
 **2018-06-06**
 
-and most significant one, by which
+and most significant one, by which you
