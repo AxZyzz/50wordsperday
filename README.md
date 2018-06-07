@@ -2,4 +2,4 @@
 
 **2018-06-07**
 
-we say
+we say amen
