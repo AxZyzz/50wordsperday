@@ -2,4 +2,4 @@
 
 **2018-06-07**
 
-we say amen with Solomon—Verily there
+we say amen with Solomon—Verily there is
