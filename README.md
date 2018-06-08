@@ -2,4 +2,4 @@
 
 **2018-06-08**
 
-uncommon value. By the best authorities, he has
+uncommon value. By the best authorities, he has always
