@@ -2,4 +2,4 @@
 
 **2018-06-09**
 
-Constantinople, a great sea-monster
+Constantinople, a great sea-monster was
