@@ -2,4 +2,4 @@
 
 **2018-06-09**
 
-Constantinople, a great sea-monster was
+Constantinople, a great sea-monster was captured
