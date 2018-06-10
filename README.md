@@ -2,4 +2,4 @@
 
 **2018-06-10**
 
-be. Of what precise species this sea-monster was, is
+be. Of what precise species this sea-monster was, is not
