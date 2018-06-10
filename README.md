@@ -2,4 +2,4 @@
 
 **2018-06-10**
 
-be. Of what
+be. Of what precise
