@@ -2,4 +2,4 @@
 
 **2018-06-11**
 
-that the sperm whale had been always unknown in the Mediterranean and the deep waters connecting with it. Even now I am certain that those
+that the sperm whale had been always unknown in the Mediterranean and the deep waters connecting with it. Even now I am certain that those seas
