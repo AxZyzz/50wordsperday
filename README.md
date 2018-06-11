@@ -2,4 +2,4 @@
 
 **2018-06-11**
 
-that the sperm whale
+that the sperm whale had
