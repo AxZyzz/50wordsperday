@@ -2,4 +2,4 @@
 
 **2018-06-11**
 
-that the sperm whale had been always unknown in the Mediterranean
+that the sperm whale had been always unknown in the Mediterranean and
