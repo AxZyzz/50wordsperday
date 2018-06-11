@@ -2,4 +2,4 @@
 
 **2018-06-11**
 
-that the sperm whale had been always
+that the sperm whale had been always unknown
