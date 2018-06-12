@@ -2,4 +2,4 @@
 
 **2018-06-12**
 
-recently proved
+recently proved to
