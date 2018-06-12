@@ -2,4 +2,4 @@
 
 **2018-06-12**
 
-recently proved to me, that in modern times there have been isolated instances of the presence of the sperm
+recently proved to me, that in modern times there have been isolated instances of the presence of the sperm whale
