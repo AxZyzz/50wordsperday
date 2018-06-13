@@ -2,4 +2,4 @@
 
 **2018-06-13**
 
-a vessel of war readily passes through the Dardanelles, hence a sperm whale could, by the same route, pass out of the
+a vessel of war readily passes through the Dardanelles, hence a sperm whale could, by the same route, pass out of the Mediterranean
