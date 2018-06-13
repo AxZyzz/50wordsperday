@@ -2,4 +2,4 @@
 
 **2018-06-13**
 
-a vessel of
+a vessel of war
