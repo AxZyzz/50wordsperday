@@ -2,4 +2,4 @@
 
 **2018-06-13**
 
-a vessel of war readily passes
+a vessel of war readily passes through
