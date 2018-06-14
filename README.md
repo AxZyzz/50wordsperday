@@ -2,4 +2,4 @@
 
 **2018-06-14**
 
-right whale.
+right whale. But
