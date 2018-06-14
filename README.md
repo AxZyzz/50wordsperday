@@ -2,4 +2,4 @@
 
 **2018-06-14**
 
-right whale. But I have every reason
+right whale. But I have every reason to
