@@ -2,4 +2,4 @@
 
 **2018-06-14**
 
-right whale. But I have every reason to believe that the food of the sperm whale—squid or cuttle-fish—lurks at the
+right whale. But I have every reason to believe that the food of the sperm whale—squid or cuttle-fish—lurks at the bottom
