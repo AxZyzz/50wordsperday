@@ -2,4 +2,4 @@
 
 **2018-06-15**
 
-and reason upon them a bit, you
+and reason upon them a bit, you will
