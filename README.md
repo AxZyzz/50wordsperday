@@ -2,4 +2,4 @@
 
 **2018-06-15**
 
-and reason upon them a bit, you will clearly perceive that, according to all human reasoning, Procopius’s
+and reason upon them a bit, you will clearly perceive that, according to all human reasoning, Procopius’s sea-monster,
