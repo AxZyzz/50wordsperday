@@ -2,4 +2,4 @@
 
 **2018-06-16**
 
-purpose, Ahab in all his thoughts and actions ever
+purpose, Ahab in all his thoughts and actions ever had
