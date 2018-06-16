@@ -2,4 +2,4 @@
 
 **2018-06-16**
 
-purpose, Ahab in all his thoughts and actions ever had in view the ultimate capture of Moby Dick; though
+purpose, Ahab in all his thoughts and actions ever had in view the ultimate capture of Moby Dick; though he
