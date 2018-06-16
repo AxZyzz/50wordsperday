@@ -2,4 +2,4 @@
 
 **2018-06-16**
 
-purpose, Ahab in all
+purpose, Ahab in all his
