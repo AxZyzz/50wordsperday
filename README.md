@@ -2,4 +2,4 @@
 
 **2018-06-17**
 
-whaleman’s ways, altogether to abandon the collateral prosecution
+whaleman’s ways, altogether to abandon the collateral prosecution of
