@@ -2,4 +2,4 @@
 
 **2018-06-17**
 
-whaleman’s ways, altogether
+whaleman’s ways, altogether to
