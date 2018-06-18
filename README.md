@@ -2,4 +2,4 @@
 
 **2018-06-18**
 
-have possibly extended itself in some degree to all sperm whales,
+have possibly extended itself in some degree to all sperm whales, and
