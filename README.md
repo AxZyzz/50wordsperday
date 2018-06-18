@@ -2,4 +2,4 @@
 
 **2018-06-18**
 
-have possibly extended
+have possibly extended itself
