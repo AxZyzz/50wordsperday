@@ -2,4 +2,4 @@
 
 **2018-06-19**
 
-were still additional considerations
+were still additional considerations which,
