@@ -2,4 +2,4 @@
 
 **2018-06-20**
 
-get out of order. He knew, for example,
+get out of order. He knew, for example, that
