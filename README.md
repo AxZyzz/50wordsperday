@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-06-19**
+**2018-06-20**
 
-were still additional considerations which, though not so strictly according with the wildness of his ruling passion, yet were by no means incapable of swaying him. To accomplish his object Ahab must use tools; and of all tools used in the shadow of the moon, men are most apt to
+get
