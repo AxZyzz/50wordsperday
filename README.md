@@ -2,4 +2,4 @@
 
 **2018-06-20**
 
-get out of order. He
+get out of order. He knew,
