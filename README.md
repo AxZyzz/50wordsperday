@@ -2,4 +2,4 @@
 
 **2018-06-21**
 
-of corporeal relation. Starbuck’s body and
+of corporeal relation. Starbuck’s body and Starbuck’s
