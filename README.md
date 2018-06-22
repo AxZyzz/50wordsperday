@@ -2,4 +2,4 @@
 
 **2018-06-22**
 
-it. It might be that a long
+it. It might be that a long interval
