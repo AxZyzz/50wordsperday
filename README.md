@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-06-21**
+**2018-06-22**
 
-of corporeal relation. Starbuck’s body and Starbuck’s coerced will were Ahab’s, so long as Ahab kept his magnet at Starbuck’s brain; still he knew that for all this the chief mate, in his soul, abhorred his captain’s quest, and could he, would joyfully disintegrate himself from it, or even frustrate
+it.
