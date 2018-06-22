@@ -2,4 +2,4 @@
 
 **2018-06-22**
 
-it. It might be that a long interval would elapse ere the White Whale was seen. During that long interval Starbuck would ever
+it. It might be that a long interval would elapse ere the White Whale was seen. During that long interval Starbuck would ever be
