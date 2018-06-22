@@ -2,4 +2,4 @@
 
 **2018-06-22**
 
-it. It might be that a long interval would elapse ere the
+it. It might be that a long interval would elapse ere the White
