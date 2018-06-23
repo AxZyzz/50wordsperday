@@ -2,4 +2,4 @@
 
 **2018-06-23**
 
-that, but the subtle insanity of
+that, but the subtle insanity of Ahab
