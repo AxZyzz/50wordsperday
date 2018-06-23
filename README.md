@@ -2,4 +2,4 @@
 
 **2018-06-23**
 
-that, but the subtle
+that, but the subtle insanity
