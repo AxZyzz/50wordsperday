@@ -2,4 +2,4 @@
 
 **2018-06-24**
 
-the voyage must be kept withdrawn into the obscure background
+the voyage must be kept withdrawn into the obscure background (for
