@@ -2,4 +2,4 @@
 
 **2018-06-24**
 
-the voyage must be kept withdrawn
+the voyage must be kept withdrawn into
