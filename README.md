@@ -2,4 +2,4 @@
 
 **2018-06-25**
 
-the savage crew
+the savage crew had
