@@ -2,4 +2,4 @@
 
 **2018-06-25**
 
-the savage crew had
+the savage crew had hailed
