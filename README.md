@@ -2,4 +2,4 @@
 
 **2018-06-26**
 
-passion in the end,
+passion in the end, it
