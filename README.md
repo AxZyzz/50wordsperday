@@ -2,4 +2,4 @@
 
 **2018-06-26**
 
-passion in the end, it is above
+passion in the end, it is above all
