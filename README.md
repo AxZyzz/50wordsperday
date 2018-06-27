@@ -2,4 +2,4 @@
 
 **2018-06-27**
 
-constitutional condition of the
+constitutional condition of the manufactured
