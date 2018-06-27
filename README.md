@@ -2,4 +2,4 @@
 
 **2018-06-27**
 
-constitutional condition of the manufactured man, thought Ahab, is sordidness. Granting
+constitutional condition of the manufactured man, thought Ahab, is sordidness. Granting that
