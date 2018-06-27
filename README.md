@@ -2,4 +2,4 @@
 
 **2018-06-27**
 
-constitutional condition of
+constitutional condition of the
