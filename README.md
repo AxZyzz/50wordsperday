@@ -2,4 +2,4 @@
 
 **2018-06-28**
 
-they must also have food for
+they must also have food for their
