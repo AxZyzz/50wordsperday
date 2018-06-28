@@ -2,4 +2,4 @@
 
 **2018-06-28**
 
-they must also
+they must also have
