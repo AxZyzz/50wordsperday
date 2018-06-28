@@ -2,4 +2,4 @@
 
 **2018-06-28**
 
-they must also have food for their more common, daily appetites. For even the high lifted and chivalric Crusaders of old times were not content
+they must also have food for their more common, daily appetites. For even the high lifted and chivalric Crusaders of old times were not content to
