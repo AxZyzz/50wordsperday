@@ -2,4 +2,4 @@
 
 **2018-06-28**
 
-they must also have food for their more common, daily appetites.
+they must also have food for their more common, daily appetites. For
