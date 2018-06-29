@@ -2,4 +2,4 @@
 
 **2018-06-29**
 
-way. Had they been
+way. Had they been strictly
