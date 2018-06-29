@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-06-28**
+**2018-06-29**
 
-they must also have food for their more common, daily appetites. For even the high lifted and chivalric Crusaders of old times were not content to traverse two thousand miles of land to fight for their holy sepulchre, without committing burglaries, picking pockets, and gaining other pious perquisites by the
+way.
