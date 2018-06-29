@@ -2,4 +2,4 @@
 
 **2018-06-29**
 
-way. Had they been strictly held
+way. Had they been strictly held to
