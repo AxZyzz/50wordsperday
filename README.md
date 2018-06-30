@@ -2,4 +2,4 @@
 
 **2018-06-30**
 
-and no perspective promise of it to them, and then this same quiescent cash all
+and no perspective promise of it to them, and then this same quiescent cash all at
