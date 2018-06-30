@@ -2,4 +2,4 @@
 
 **2018-06-30**
 
-and no perspective promise of
+and no perspective promise of it
