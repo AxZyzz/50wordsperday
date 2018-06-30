@@ -2,4 +2,4 @@
 
 **2018-06-30**
 
-and no perspective promise of it to them, and then this same quiescent cash all at once mutinying in them, this same cash would soon cashier Ahab. Nor was there wanting still another precautionary motive more related to Ahab personally. Having impulsively, it
+and no perspective promise of it to them, and then this same quiescent cash all at once mutinying in them, this same cash would soon cashier Ahab. Nor was there wanting still another precautionary motive more related to Ahab personally. Having impulsively, it is
