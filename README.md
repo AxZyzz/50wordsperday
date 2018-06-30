@@ -2,4 +2,4 @@
 
 **2018-06-30**
 
-and no
+and no perspective
