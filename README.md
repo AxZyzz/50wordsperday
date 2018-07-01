@@ -2,4 +2,4 @@
 
 **2018-07-01**
 
-the prime but private purpose of the Pequod’s
+the prime but private purpose of the Pequod’s voyage,
