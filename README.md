@@ -2,4 +2,4 @@
 
 **2018-07-01**
 
-the prime but private purpose of the Pequod’s voyage, Ahab was now entirely
+the prime but private purpose of the Pequod’s voyage, Ahab was now entirely conscious
