@@ -2,4 +2,4 @@
 
 **2018-07-01**
 
-the prime but private
+the prime but private purpose
