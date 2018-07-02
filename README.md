@@ -2,4 +2,4 @@
 
 **2018-07-02**
 
-all further obedience to him,
+all further obedience to him, and
