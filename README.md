@@ -2,4 +2,4 @@
 
 **2018-07-02**
 
-all further obedience to him, and even violently wrest from him the command. From even the barely hinted imputation of usurpation, and the
+all further obedience to him, and even violently wrest from him the command. From even the barely hinted imputation of usurpation, and the possible
