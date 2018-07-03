@@ -2,4 +2,4 @@
 
 **2018-07-03**
 
-own
+own predominating
