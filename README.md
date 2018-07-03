@@ -2,4 +2,4 @@
 
 **2018-07-03**
 
-own predominating brain and heart and hand, backed by a heedful, closely calculating attention to every minute atmospheric influence which
+own predominating brain and heart and hand, backed by a heedful, closely calculating attention to every minute atmospheric influence which it
