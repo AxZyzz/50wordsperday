@@ -2,4 +2,4 @@
 
 **2018-07-03**
 
-own predominating brain and heart and hand, backed by
+own predominating brain and heart and hand, backed by a
