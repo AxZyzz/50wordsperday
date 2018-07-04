@@ -2,4 +2,4 @@
 
 **2018-07-04**
 
-must still in a good degree continue true to
+must still in a good degree continue true to the
