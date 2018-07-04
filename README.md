@@ -2,4 +2,4 @@
 
 **2018-07-04**
 
-must still in a good degree continue true to the natural, nominal purpose of the Pequod’s
+must still in a good degree continue true to the natural, nominal purpose of the Pequod’s voyage;
