@@ -2,4 +2,4 @@
 
 **2018-07-05**
 
-voice was now
+voice was now often
