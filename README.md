@@ -2,4 +2,4 @@
 
 **2018-07-05**
 
-voice was now often heard hailing the three mast-heads and admonishing them to keep a bright look-out, and not omit reporting even a porpoise. This vigilance was not long without reward. CHAPTER 47. The Mat-Maker. It was a cloudy, sultry afternoon; the
+voice was now often heard hailing the three mast-heads and admonishing them to keep a bright look-out, and not omit reporting even a porpoise. This vigilance was not long without reward. CHAPTER 47. The Mat-Maker. It was a cloudy, sultry afternoon; the seamen
