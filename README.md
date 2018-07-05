@@ -2,4 +2,4 @@
 
 **2018-07-05**
 
-voice was now often heard hailing the three mast-heads and admonishing
+voice was now often heard hailing the three mast-heads and admonishing them
