@@ -2,4 +2,4 @@
 
 **2018-07-06**
 
-vacantly gazing over into the lead-coloured
+vacantly gazing over into the lead-coloured waters.
