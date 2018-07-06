@@ -2,4 +2,4 @@
 
 **2018-07-06**
 
-vacantly gazing over into the lead-coloured waters.
+vacantly gazing over into the lead-coloured waters. Queequeg
