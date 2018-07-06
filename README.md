@@ -2,4 +2,4 @@
 
 **2018-07-06**
 
-vacantly gazing over into the lead-coloured waters. Queequeg and I were mildly employed weaving what is
+vacantly gazing over into the lead-coloured waters. Queequeg and I were mildly employed weaving what is called
