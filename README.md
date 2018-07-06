@@ -2,4 +2,4 @@
 
 **2018-07-06**
 
-vacantly gazing
+vacantly gazing over
