@@ -2,4 +2,4 @@
 
 **2018-07-07**
 
-silent sailor seemed resolved into his own invisible self. I
+silent sailor seemed resolved into his own invisible self. I was
