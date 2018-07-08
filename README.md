@@ -2,4 +2,4 @@
 
 **2018-07-08**
 
-Queequeg, standing sideways, ever and anon slid his heavy oaken sword between the
+Queequeg, standing sideways, ever and anon slid his heavy oaken sword between the threads,
