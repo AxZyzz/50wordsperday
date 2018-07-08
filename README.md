@@ -2,4 +2,4 @@
 
 **2018-07-08**
 
-Queequeg, standing
+Queequeg, standing sideways,
