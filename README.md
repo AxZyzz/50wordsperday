@@ -2,4 +2,4 @@
 
 **2018-07-08**
 
-Queequeg, standing sideways, ever and
+Queequeg, standing sideways, ever and anon
