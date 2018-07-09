@@ -2,4 +2,4 @@
 
 **2018-07-09**
 
-the intermitting dull sound of the sword, that it seemed as if this were the Loom of Time, and
+the intermitting dull sound of the sword, that it seemed as if this were the Loom of Time, and I
