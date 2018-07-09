@@ -2,4 +2,4 @@
 
 **2018-07-09**
 
-the intermitting
+the intermitting dull
