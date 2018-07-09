@@ -2,4 +2,4 @@
 
 **2018-07-09**
 
-the intermitting dull sound of the sword, that it
+the intermitting dull sound of the sword, that it seemed
