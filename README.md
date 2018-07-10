@@ -2,4 +2,4 @@
 
 **2018-07-10**
 
-that vibration merely enough to
+that vibration merely enough to admit
