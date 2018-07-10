@@ -2,4 +2,4 @@
 
 **2018-07-10**
 
-that vibration merely enough to admit of the crosswise interblending of
+that vibration merely enough to admit of the crosswise interblending of other
