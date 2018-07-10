@@ -2,4 +2,4 @@
 
 **2018-07-10**
 
-that vibration merely enough to admit of the crosswise interblending of other threads with its own. This warp seemed necessity; and
+that vibration merely enough to admit of the crosswise interblending of other threads with its own. This warp seemed necessity; and here,
