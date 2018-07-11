@@ -2,4 +2,4 @@
 
 **2018-07-11**
 
-woof slantingly, or
+woof slantingly, or crookedly,
