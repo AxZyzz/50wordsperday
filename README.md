@@ -2,4 +2,4 @@
 
 **2018-07-11**
 
-woof slantingly, or crookedly, or strongly, or weakly,
+woof slantingly, or crookedly, or strongly, or weakly, as
