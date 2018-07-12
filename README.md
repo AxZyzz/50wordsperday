@@ -2,4 +2,4 @@
 
 **2018-07-12**
 
-indifferent sword must
+indifferent sword must be
