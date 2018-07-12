@@ -2,4 +2,4 @@
 
 **2018-07-12**
 
-indifferent sword must be chance—aye, chance, free will,
+indifferent sword must be chance—aye, chance, free will, and
