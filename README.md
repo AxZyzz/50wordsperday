@@ -2,4 +2,4 @@
 
 **2018-07-12**
 
-indifferent sword must be chance—aye, chance, free will, and necessity—nowise incompatible—all interweavingly working together.
+indifferent sword must be chance—aye, chance, free will, and necessity—nowise incompatible—all interweavingly working together. The
