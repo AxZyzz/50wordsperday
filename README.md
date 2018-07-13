@@ -2,4 +2,4 @@
 
 **2018-07-13**
 
-in its play within the right lines of
+in its play within the right lines of necessity,
