@@ -2,4 +2,4 @@
 
 **2018-07-14**
 
-so strange, long drawn,
+so strange, long drawn, and
