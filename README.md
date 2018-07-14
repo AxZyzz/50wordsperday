@@ -2,4 +2,4 @@
 
 **2018-07-14**
 
-so strange, long drawn, and musically
+so strange, long drawn, and musically wild
