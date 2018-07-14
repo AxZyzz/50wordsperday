@@ -2,4 +2,4 @@
 
 **2018-07-14**
 
-so strange, long drawn, and musically wild and unearthly, that the ball of free will dropped from
+so strange, long drawn, and musically wild and unearthly, that the ball of free will dropped from my
