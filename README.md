@@ -2,4 +2,4 @@
 
 **2018-07-15**
 
-his hand stretched
+his hand stretched out
