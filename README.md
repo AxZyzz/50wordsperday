@@ -2,4 +2,4 @@
 
 **2018-07-15**
 
-his hand stretched out like a wand,
+his hand stretched out like a wand, and
