@@ -2,4 +2,4 @@
 
 **2018-07-16**
 
-could that accustomed old cry have derived such a marvellous cadence as from Tashtego the Indian’s. As he stood
+could that accustomed old cry have derived such a marvellous cadence as from Tashtego the Indian’s. As he stood hovering
