@@ -2,4 +2,4 @@
 
 **2018-07-17**
 
-those wild cries announcing their coming. “There she blows! there! there! there! she blows! she blows!” “Where-away?” “On the
+those wild cries announcing their coming. “There she blows! there! there! there! she blows! she blows!” “Where-away?” “On the lee-beam,
