@@ -2,4 +2,4 @@
 
 **2018-07-17**
 
-those wild cries announcing their coming. “There she blows! there!
+those wild cries announcing their coming. “There she blows! there! there!
