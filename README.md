@@ -2,4 +2,4 @@
 
 **2018-07-18**
 
-distinguish this fish from other tribes of his genus. “There go flukes!” was now the cry from Tashtego; and the whales
+distinguish this fish from other tribes of his genus. “There go flukes!” was now the cry from Tashtego; and the whales disappeared.
