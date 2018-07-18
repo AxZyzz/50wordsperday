@@ -2,4 +2,4 @@
 
 **2018-07-18**
 
-distinguish this fish from other
+distinguish this fish from other tribes
