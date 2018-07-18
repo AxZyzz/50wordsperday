@@ -2,4 +2,4 @@
 
 **2018-07-18**
 
-distinguish this fish from other tribes of his
+distinguish this fish from other tribes of his genus.
