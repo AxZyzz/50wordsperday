@@ -2,4 +2,4 @@
 
 **2018-07-19**
 
-wind, and she went gently rolling before it. Tashtego reporting
+wind, and she went gently rolling before it. Tashtego reporting that
