@@ -2,4 +2,4 @@
 
 **2018-07-19**
 
-wind, and she went
+wind, and she went gently
