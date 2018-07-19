@@ -2,4 +2,4 @@
 
 **2018-07-19**
 
-wind, and she went gently rolling before it. Tashtego reporting that the whales had gone down heading to leeward, we
+wind, and she went gently rolling before it. Tashtego reporting that the whales had gone down heading to leeward, we confidently
