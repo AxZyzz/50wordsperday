@@ -2,4 +2,4 @@
 
 **2018-07-20**
 
-direction, he nevertheless, while concealed beneath
+direction, he nevertheless, while concealed beneath the
