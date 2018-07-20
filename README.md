@@ -2,4 +2,4 @@
 
 **2018-07-20**
 
-direction, he nevertheless, while concealed beneath the surface, mills round, and swiftly
+direction, he nevertheless, while concealed beneath the surface, mills round, and swiftly swims
