@@ -2,4 +2,4 @@
 
 **2018-07-20**
 
-direction, he
+direction, he nevertheless,
