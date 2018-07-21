@@ -2,4 +2,4 @@
 
 **2018-07-21**
 
-all of our vicinity. One of the men selected for shipkeepers—that is, those not appointed to the boats, by this time
+all of our vicinity. One of the men selected for shipkeepers—that is, those not appointed to the boats, by this time relieved
