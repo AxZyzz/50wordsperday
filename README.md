@@ -2,4 +2,4 @@
 
 **2018-07-21**
 
-all of our vicinity. One of
+all of our vicinity. One of the
