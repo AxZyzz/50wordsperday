@@ -2,4 +2,4 @@
 
 **2018-07-21**
 
-all of our
+all of our vicinity.
