@@ -2,4 +2,4 @@
 
 **2018-07-22**
 
-out; the mainyard
+out; the mainyard was
