@@ -2,4 +2,4 @@
 
 **2018-07-22**
 
-out; the mainyard was backed, and the three
+out; the mainyard was backed, and the three boats
