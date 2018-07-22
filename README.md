@@ -2,4 +2,4 @@
 
 **2018-07-22**
 
-out; the mainyard was backed, and the three boats swung over the sea like three samphire baskets over
+out; the mainyard was backed, and the three boats swung over the sea like three samphire baskets over high
