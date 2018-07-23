@@ -2,4 +2,4 @@
 
 **2018-07-23**
 
-men about to throw themselves on board an enemy’s ship. But at this critical instant a sudden exclamation was heard that
+men about to throw themselves on board an enemy’s ship. But at this critical instant a sudden exclamation was heard that took
