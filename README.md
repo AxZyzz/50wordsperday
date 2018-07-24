@@ -2,4 +2,4 @@
 
 **2018-07-24**
 
-48. The First Lowering. The phantoms, for so they then seemed, were flitting on the other side of the deck, and, with a noiseless
+48. The First Lowering. The phantoms, for so they then seemed, were flitting on the other side of the deck, and, with a noiseless celerity,
