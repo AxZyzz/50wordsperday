@@ -2,4 +2,4 @@
 
 **2018-07-24**
 
-48. The First Lowering. The phantoms, for so
+48. The First Lowering. The phantoms, for so they
