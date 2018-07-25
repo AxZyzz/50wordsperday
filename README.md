@@ -2,4 +2,4 @@
 
 **2018-07-25**
 
-technically called the captain’s, on account of its hanging from the starboard
+technically called the captain’s, on account of its hanging from the starboard quarter.
