@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-07-24**
+**2018-07-25**
 
-48. The First Lowering. The phantoms, for so they then seemed, were flitting on the other side of the deck, and, with a noiseless celerity, were casting loose the tackles and bands of the boat which swung there. This boat had always been deemed one of the spare boats, though
+technically
