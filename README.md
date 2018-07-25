@@ -2,4 +2,4 @@
 
 **2018-07-25**
 
-technically called the captain’s, on account of
+technically called the captain’s, on account of its
