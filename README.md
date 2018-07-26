@@ -2,4 +2,4 @@
 
 **2018-07-26**
 
-the same dark stuff. But strangely crowning this ebonness was a glistening white plaited turban, the living hair braided and
+the same dark stuff. But strangely crowning this ebonness was a glistening white plaited turban, the living hair braided and coiled
