@@ -2,4 +2,4 @@
 
 **2018-07-27**
 
-the Manillas;—a race notorious for a certain diabolism of
+the Manillas;—a race notorious for a certain diabolism of subtilty,
