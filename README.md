@@ -2,4 +2,4 @@
 
 **2018-07-27**
 
-the Manillas;—a
+the Manillas;—a race
