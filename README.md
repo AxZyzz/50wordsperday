@@ -2,4 +2,4 @@
 
 **2018-07-27**
 
-the Manillas;—a race notorious
+the Manillas;—a race notorious for
