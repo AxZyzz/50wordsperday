@@ -2,4 +2,4 @@
 
 **2018-07-28**
 
-these strangers, Ahab cried out to the
+these strangers, Ahab cried out to the white-turbaned
