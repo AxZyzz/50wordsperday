@@ -2,4 +2,4 @@
 
 **2018-07-28**
 
-these strangers, Ahab cried out to the white-turbaned old man at their head, “All ready there, Fedallah?” “Ready,” was
+these strangers, Ahab cried out to the white-turbaned old man at their head, “All ready there, Fedallah?” “Ready,” was the
