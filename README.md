@@ -2,4 +2,4 @@
 
 **2018-07-28**
 
-these strangers, Ahab cried
+these strangers, Ahab cried out
