@@ -2,4 +2,4 @@
 
 **2018-07-29**
 
-sprang over
+sprang over the
