@@ -2,4 +2,4 @@
 
 **2018-07-29**
 
-sprang over the rail; the sheaves whirled round in the blocks; with
+sprang over the rail; the sheaves whirled round in the blocks; with a
