@@ -2,4 +2,4 @@
 
 **2018-07-29**
 
-sprang over the rail; the sheaves whirled round in the blocks; with a wallow, the three boats
+sprang over the rail; the sheaves whirled round in the blocks; with a wallow, the three boats dropped
