@@ -2,4 +2,4 @@
 
 **2018-07-30**
 
-out from under the
+out from under the ship’s
