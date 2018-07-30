@@ -2,4 +2,4 @@
 
 **2018-07-30**
 
-out from under
+out from under the
