@@ -2,4 +2,4 @@
 
 **2018-07-30**
 
-out from under the ship’s lee, when a fourth keel, coming from the
+out from under the ship’s lee, when a fourth keel, coming from the windward
