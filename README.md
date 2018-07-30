@@ -2,4 +2,4 @@
 
 **2018-07-30**
 
-out from under the ship’s lee,
+out from under the ship’s lee, when
