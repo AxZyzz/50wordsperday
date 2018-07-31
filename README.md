@@ -2,4 +2,4 @@
 
 **2018-07-31**
 
-of water. But with all their eyes again riveted upon the swart Fedallah and his crew, the inmates of the other
+of water. But with all their eyes again riveted upon the swart Fedallah and his crew, the inmates of the other boats
