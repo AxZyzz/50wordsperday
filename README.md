@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-07-30**
+**2018-07-31**
 
-out from under the ship’s lee, when a fourth keel, coming from the windward side, pulled round under the stern, and showed the five strangers rowing Ahab, who, standing erect in the stern, loudly hailed Starbuck, Stubb, and Flask, to spread themselves widely, so as to cover a large expanse
+of
