@@ -2,4 +2,4 @@
 
 **2018-07-31**
 
-of water. But with all their eyes again riveted upon the swart Fedallah and
+of water. But with all their eyes again riveted upon the swart Fedallah and his
