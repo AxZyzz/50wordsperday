@@ -2,4 +2,4 @@
 
 **2018-08-01**
 
-cried little King-Post,
+cried little King-Post, sweeping
