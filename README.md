@@ -2,4 +2,4 @@
 
 **2018-08-01**
 
-cried little King-Post, sweeping round his great steering
+cried little King-Post, sweeping round his great steering oar.
