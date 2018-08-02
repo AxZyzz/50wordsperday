@@ -2,4 +2,4 @@
 
 **2018-08-02**
 
-And didn’t I tell Cabaco here of it? What
+And didn’t I tell Cabaco here of it? What say
