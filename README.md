@@ -2,4 +2,4 @@
 
 **2018-08-02**
 
-And didn’t I tell Cabaco here of it? What say ye, Cabaco? They are
+And didn’t I tell Cabaco here of it? What say ye, Cabaco? They are stowaways,
