@@ -2,4 +2,4 @@
 
 **2018-08-04**
 
-the stroke for a thousand pounds; that’s the stroke to sweep the stakes! Hurrah for the gold cup
+the stroke for a thousand pounds; that’s the stroke to sweep the stakes! Hurrah for the gold cup of
