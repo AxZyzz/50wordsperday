@@ -2,4 +2,4 @@
 
 **2018-08-04**
 
-the stroke for
+the stroke for a
