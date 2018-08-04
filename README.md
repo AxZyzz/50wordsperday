@@ -2,4 +2,4 @@
 
 **2018-08-04**
 
-the stroke for a thousand pounds; that’s the stroke to
+the stroke for a thousand pounds; that’s the stroke to sweep
