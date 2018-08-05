@@ -2,4 +2,4 @@
 
 **2018-08-05**
 
-dogs! So, so, so, then:—softly,
+dogs! So, so, so, then:—softly, softly!
