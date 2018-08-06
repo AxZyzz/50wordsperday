@@ -2,4 +2,4 @@
 
 **2018-08-06**
 
-ginger-cakes don’t ye pull?—pull and break something! pull,
+ginger-cakes don’t ye pull?—pull and break something! pull, and
