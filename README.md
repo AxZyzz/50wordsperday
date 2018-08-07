@@ -2,4 +2,4 @@
 
 **2018-08-07**
 
-steel-bits. Start her—start her, my silver-spoons! Start her, marling-spikes!” Stubb’s exordium to his crew is given here at large, because he had rather
+steel-bits. Start her—start her, my silver-spoons! Start her, marling-spikes!” Stubb’s exordium to his crew is given here at large, because he had rather a
