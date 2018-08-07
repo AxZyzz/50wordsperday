@@ -2,4 +2,4 @@
 
 **2018-08-07**
 
-steel-bits. Start her—start her, my silver-spoons!
+steel-bits. Start her—start her, my silver-spoons! Start
