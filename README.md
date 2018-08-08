@@ -2,4 +2,4 @@
 
 **2018-08-08**
 
-sermonizings that he ever flew into downright passions with his congregation. Not
+sermonizings that he ever flew into downright passions with his congregation. Not at
