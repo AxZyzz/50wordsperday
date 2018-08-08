@@ -2,4 +2,4 @@
 
 **2018-08-08**
 
-sermonizings that he
+sermonizings that he ever
