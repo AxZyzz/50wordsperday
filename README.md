@@ -2,4 +2,4 @@
 
 **2018-08-08**
 
-sermonizings that he ever flew into downright passions
+sermonizings that he ever flew into downright passions with
