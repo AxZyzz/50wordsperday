@@ -2,4 +2,4 @@
 
 **2018-08-09**
 
-to the fun, that
+to the fun, that no
