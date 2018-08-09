@@ -2,4 +2,4 @@
 
 **2018-08-09**
 
-to the fun, that no oarsman could hear such queer invocations without pulling for dear life, and yet pulling for
+to the fun, that no oarsman could hear such queer invocations without pulling for dear life, and yet pulling for the
