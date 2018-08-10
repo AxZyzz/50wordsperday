@@ -2,4 +2,4 @@
 
 **2018-08-10**
 
-sight of such a yawning commander, by sheer
+sight of such a yawning commander, by sheer force
