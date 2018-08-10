@@ -2,4 +2,4 @@
 
 **2018-08-10**
 
-sight of such a yawning commander, by sheer force of contrast, acted like a charm upon the crew. Then again, Stubb was one
+sight of such a yawning commander, by sheer force of contrast, acted like a charm upon the crew. Then again, Stubb was one of
