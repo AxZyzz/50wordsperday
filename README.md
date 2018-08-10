@@ -2,4 +2,4 @@
 
 **2018-08-10**
 
-sight of such a yawning commander,
+sight of such a yawning commander, by
