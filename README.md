@@ -2,4 +2,4 @@
 
 **2018-08-11**
 
-In obedience
+In obedience to
