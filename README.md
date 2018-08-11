@@ -2,4 +2,4 @@
 
 **2018-08-11**
 
-In obedience to a sign from
+In obedience to a sign from Ahab,
