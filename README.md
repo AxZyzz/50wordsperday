@@ -2,4 +2,4 @@
 
 **2018-08-12**
 
-returned Starbuck, turning round not a single inch as he spoke;
+returned Starbuck, turning round not a single inch as he spoke; still
