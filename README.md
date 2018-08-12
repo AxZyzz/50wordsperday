@@ -2,4 +2,4 @@
 
 **2018-08-12**
 
-returned Starbuck, turning
+returned Starbuck, turning round
