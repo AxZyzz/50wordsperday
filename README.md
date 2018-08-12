@@ -2,4 +2,4 @@
 
 **2018-08-12**
 
-returned Starbuck, turning round not a single inch as he spoke; still earnestly but whisperingly urging his crew; his face set
+returned Starbuck, turning round not a single inch as he spoke; still earnestly but whisperingly urging his crew; his face set like
