@@ -2,4 +2,4 @@
 
 **2018-08-13**
 
-crew, then speaking
+crew, then speaking out
