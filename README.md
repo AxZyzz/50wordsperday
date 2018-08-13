@@ -2,4 +2,4 @@
 
 **2018-08-13**
 
-crew, then speaking out loud again: “A sad
+crew, then speaking out loud again: “A sad business,
