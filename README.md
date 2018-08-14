@@ -2,4 +2,4 @@
 
 **2018-08-14**
 
-came for. (Pull, my boys!) Sperm, sperm’s the play!
+came for. (Pull, my boys!) Sperm, sperm’s the play! This
