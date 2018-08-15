@@ -2,4 +2,4 @@
 
 **2018-08-15**
 
-the after hold for, so often, as Dough-Boy long suspected. They were hidden down there. The
+the after hold for, so often, as Dough-Boy long suspected. They were hidden down there. The White
