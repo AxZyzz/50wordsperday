@@ -2,4 +2,4 @@
 
 **2018-08-15**
 
-the after hold for, so often, as Dough-Boy long suspected. They were
+the after hold for, so often, as Dough-Boy long suspected. They were hidden
