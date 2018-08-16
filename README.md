@@ -2,4 +2,4 @@
 
 **2018-08-16**
 
-strangers at such a critical instant as the lowering of the boats from the deck, this had not unreasonably awakened
+strangers at such a critical instant as the lowering of the boats from the deck, this had not unreasonably awakened a
