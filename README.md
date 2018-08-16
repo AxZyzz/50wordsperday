@@ -2,4 +2,4 @@
 
 **2018-08-16**
 
-strangers at such
+strangers at such a
