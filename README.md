@@ -2,4 +2,4 @@
 
 **2018-08-17**
 
-in some small measure prepared them for the event. It took off the extreme edge of their wonder; and so what with all this and Stubb’s confident way
+in some small measure prepared them for the event. It took off the extreme edge of their wonder; and so what with all this and Stubb’s confident way of
