@@ -2,4 +2,4 @@
 
 **2018-08-17**
 
-in some small measure prepared them for the event. It took off the
+in some small measure prepared them for the event. It took off the extreme
