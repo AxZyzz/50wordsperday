@@ -2,4 +2,4 @@
 
 **2018-08-17**
 
-in some small
+in some small measure
