@@ -2,4 +2,4 @@
 
 **2018-08-18**
 
-all manner
+all manner of
