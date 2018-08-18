@@ -2,4 +2,4 @@
 
 **2018-08-18**
 
-all manner of wild conjectures as to dark Ahab’s
+all manner of wild conjectures as to dark Ahab’s precise
