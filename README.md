@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-08-17**
+**2018-08-18**
 
-in some small measure prepared them for the event. It took off the extreme edge of their wonder; and so what with all this and Stubb’s confident way of accounting for their appearance, they were for the time freed from superstitious surmisings; though the affair still left abundant room for
+all
