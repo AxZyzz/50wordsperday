@@ -2,4 +2,4 @@
 
 **2018-08-18**
 
-all manner of wild conjectures
+all manner of wild conjectures as
