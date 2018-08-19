@@ -2,4 +2,4 @@
 
 **2018-08-19**
 
-out of hearing of his officers, having sided the furthest to windward, was still ranging ahead of
+out of hearing of his officers, having sided the furthest to windward, was still ranging ahead of the
