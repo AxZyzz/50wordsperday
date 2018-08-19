@@ -2,4 +2,4 @@
 
 **2018-08-19**
 
-out of hearing of his officers, having sided
+out of hearing of his officers, having sided the
