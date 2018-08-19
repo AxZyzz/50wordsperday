@@ -2,4 +2,4 @@
 
 **2018-08-19**
 
-out of hearing of
+out of hearing of his
