@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-08-19**
+**2018-08-20**
 
-out of hearing of his officers, having sided the furthest to windward, was still ranging ahead of the other boats; a circumstance bespeaking how potent a crew was pulling him. Those tiger yellow creatures of his seemed all steel and whalebone; like five trip-hammers they rose and fell with regular
+strokes
