@@ -2,4 +2,4 @@
 
 **2018-08-20**
 
-strokes of strength, which
+strokes of strength, which periodically
