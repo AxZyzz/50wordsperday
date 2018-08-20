@@ -2,4 +2,4 @@
 
 **2018-08-20**
 
-strokes of strength, which periodically started the boat along
+strokes of strength, which periodically started the boat along the
