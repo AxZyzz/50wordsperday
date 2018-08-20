@@ -2,4 +2,4 @@
 
 **2018-08-20**
 
-strokes of strength, which periodically
+strokes of strength, which periodically started
