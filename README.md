@@ -2,4 +2,4 @@
 
 **2018-08-20**
 
-strokes of strength, which periodically started the boat along the water like a horizontal burst boiler out of a Mississippi steamer.
+strokes of strength, which periodically started the boat along the water like a horizontal burst boiler out of a Mississippi steamer. As
