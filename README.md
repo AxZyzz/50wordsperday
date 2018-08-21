@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-08-20**
+**2018-08-21**
 
-strokes of strength, which periodically started the boat along the water like a horizontal burst boiler out of a Mississippi steamer. As for Fedallah, who was seen pulling the harpooneer oar, he had thrown aside his black jacket, and displayed his naked chest with the whole part of his body
+above
