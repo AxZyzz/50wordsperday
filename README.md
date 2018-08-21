@@ -2,4 +2,4 @@
 
 **2018-08-21**
 
-above the gunwale, clearly cut against the alternating depressions of the watery horizon; while at the other end of the boat Ahab, with one
+above the gunwale, clearly cut against the alternating depressions of the watery horizon; while at the other end of the boat Ahab, with one arm,
