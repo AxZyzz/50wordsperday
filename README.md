@@ -2,4 +2,4 @@
 
 **2018-08-21**
 
-above the gunwale,
+above the gunwale, clearly
