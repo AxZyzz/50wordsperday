@@ -2,4 +2,4 @@
 
 **2018-08-21**
 
-above the gunwale, clearly cut against the alternating depressions of the watery
+above the gunwale, clearly cut against the alternating depressions of the watery horizon;
