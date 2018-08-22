@@ -2,4 +2,4 @@
 
 **2018-08-22**
 
-as in a
+as in a thousand
