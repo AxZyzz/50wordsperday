@@ -2,4 +2,4 @@
 
 **2018-08-22**
 
-as in a thousand boat lowerings ere the White Whale had
+as in a thousand boat lowerings ere the White Whale had torn
