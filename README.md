@@ -2,4 +2,4 @@
 
 **2018-08-23**
 
-the rear paused on their way. The whales had irregularly settled bodily down into the blue,
+the rear paused on their way. The whales had irregularly settled bodily down into the blue, thus
