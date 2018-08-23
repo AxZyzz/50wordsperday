@@ -2,4 +2,4 @@
 
 **2018-08-23**
 
-the rear paused on their
+the rear paused on their way.
