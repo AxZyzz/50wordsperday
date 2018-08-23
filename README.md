@@ -2,4 +2,4 @@
 
 **2018-08-23**
 
-the rear paused on
+the rear paused on their
