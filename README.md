@@ -2,4 +2,4 @@
 
 **2018-08-24**
 
-on the triangular
+on the triangular raised
