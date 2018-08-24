@@ -2,4 +2,4 @@
 
 **2018-08-24**
 
-on the triangular raised box in the
+on the triangular raised box in the bow,
