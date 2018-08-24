@@ -2,4 +2,4 @@
 
 **2018-08-24**
 
-on the
+on the triangular
