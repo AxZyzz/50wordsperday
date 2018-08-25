@@ -2,4 +2,4 @@
 
 **2018-08-25**
 
-was seen coolly and adroitly balancing himself to the jerking tossings of
+was seen coolly and adroitly balancing himself to the jerking tossings of his
