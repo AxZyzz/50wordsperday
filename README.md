@@ -2,4 +2,4 @@
 
 **2018-08-25**
 
-was seen coolly
+was seen coolly and
