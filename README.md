@@ -2,4 +2,4 @@
 
 **2018-08-25**
 
-was seen coolly and adroitly balancing himself to the jerking tossings of his chip of a craft, and silently eyeing the vast blue eye of the sea. Not very far distant Flask’s
+was seen coolly and adroitly balancing himself to the jerking tossings of his chip of a craft, and silently eyeing the vast blue eye of the sea. Not very far distant Flask’s boat
