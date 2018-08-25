@@ -2,4 +2,4 @@
 
 **2018-08-25**
 
-was seen coolly and adroitly balancing
+was seen coolly and adroitly balancing himself
