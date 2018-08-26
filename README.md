@@ -2,4 +2,4 @@
 
 **2018-08-26**
 
-sort of post
+sort of post rooted
