@@ -2,4 +2,4 @@
 
 **2018-08-26**
 
-sort of post rooted in the keel, and rising some two feet above the level of the stern platform. It is used for catching turns with the
+sort of post rooted in the keel, and rising some two feet above the level of the stern platform. It is used for catching turns with the whale
