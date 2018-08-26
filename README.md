@@ -2,4 +2,4 @@
 
 **2018-08-26**
 
-sort of post rooted in the keel, and rising
+sort of post rooted in the keel, and rising some
