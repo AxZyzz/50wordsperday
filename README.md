@@ -2,4 +2,4 @@
 
 **2018-08-27**
 
-Flask seemed perched at the mast-head of some ship which had
+Flask seemed perched at the mast-head of some ship which had sunk
