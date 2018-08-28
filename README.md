@@ -2,4 +2,4 @@
 
 **2018-08-28**
 
-satisfy King-Post. “I can’t see three seas off; tip us up an oar there, and let me on
+satisfy King-Post. “I can’t see three seas off; tip us up an oar there, and let me on to
