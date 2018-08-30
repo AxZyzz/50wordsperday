@@ -2,4 +2,4 @@
 
 **2018-08-30**
 
-then putting Flask’s hand on his hearse-plumed head and bidding him spring as he
+then putting Flask’s hand on his hearse-plumed head and bidding him spring as he himself
