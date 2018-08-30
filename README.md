@@ -2,4 +2,4 @@
 
 **2018-08-30**
 
-then putting Flask’s hand
+then putting Flask’s hand on
