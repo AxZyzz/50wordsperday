@@ -2,4 +2,4 @@
 
 **2018-08-31**
 
-and steady himself by. At any time it is a
+and steady himself by. At any time it is a strange
