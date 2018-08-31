@@ -2,4 +2,4 @@
 
 **2018-08-31**
 
-and steady
+and steady himself
