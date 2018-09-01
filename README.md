@@ -2,4 +2,4 @@
 
 **2018-09-01**
 
-see him giddily perched upon the loggerhead itself, under such
+see him giddily perched upon the loggerhead itself, under such circumstances.
