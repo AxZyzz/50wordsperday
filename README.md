@@ -2,4 +2,4 @@
 
 **2018-09-02**
 
-form. On his broad back, flaxen-haired Flask seemed a snow-flake. The bearer looked nobler than
+form. On his broad back, flaxen-haired Flask seemed a snow-flake. The bearer looked nobler than the
