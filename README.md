@@ -2,4 +2,4 @@
 
 **2018-09-02**
 
-form. On his broad back, flaxen-haired Flask
+form. On his broad back, flaxen-haired Flask seemed
