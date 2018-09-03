@@ -2,4 +2,4 @@
 
 **2018-09-03**
 
-and Vanity stamping
+and Vanity stamping the
