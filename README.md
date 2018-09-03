@@ -2,4 +2,4 @@
 
 **2018-09-03**
 
-and Vanity stamping the living magnanimous earth, but the earth did not alter her tides and her seasons for that. Meanwhile Stubb, the third mate, betrayed no
+and Vanity stamping the living magnanimous earth, but the earth did not alter her tides and her seasons for that. Meanwhile Stubb, the third mate, betrayed no such
