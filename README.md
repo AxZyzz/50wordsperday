@@ -2,4 +2,4 @@
 
 **2018-09-04**
 
-were the case, Stubb, as his wont in
+were the case, Stubb, as his wont in such
