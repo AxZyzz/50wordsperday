@@ -2,4 +2,4 @@
 
 **2018-09-04**
 
-were the case,
+were the case, Stubb,
