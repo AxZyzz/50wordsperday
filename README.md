@@ -2,4 +2,4 @@
 
 **2018-09-05**
 
-had he ignited his match across the rough sandpaper of his hand, when Tashtego, his
+had he ignited his match across the rough sandpaper of his hand, when Tashtego, his harpooneer,
