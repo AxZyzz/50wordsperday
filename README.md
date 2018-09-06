@@ -2,4 +2,4 @@
 
 **2018-09-06**
 
-give way!—there they are!” To a landsman, no
+give way!—there they are!” To a landsman, no whale,
