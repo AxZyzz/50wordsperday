@@ -2,4 +2,4 @@
 
 **2018-09-06**
 
-give way!—there they are!” To a landsman, no whale, nor any sign of a herring, would have been visible at that moment; nothing but a troubled bit of greenish
+give way!—there they are!” To a landsman, no whale, nor any sign of a herring, would have been visible at that moment; nothing but a troubled bit of greenish white
