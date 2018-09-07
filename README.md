@@ -2,4 +2,4 @@
 
 **2018-09-07**
 
-from white rolling billows. The air around suddenly vibrated
+from white rolling billows. The air around suddenly vibrated and
