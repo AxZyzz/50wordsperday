@@ -2,4 +2,4 @@
 
 **2018-09-07**
 
-from white rolling billows. The air around suddenly vibrated and tingled, as it
+from white rolling billows. The air around suddenly vibrated and tingled, as it were,
