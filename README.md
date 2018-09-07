@@ -2,4 +2,4 @@
 
 **2018-09-07**
 
-from white rolling billows. The air
+from white rolling billows. The air around
