@@ -2,4 +2,4 @@
 
 **2018-09-08**
 
-the puffs of
+the puffs of vapor
