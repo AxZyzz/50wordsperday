@@ -2,4 +2,4 @@
 
 **2018-09-08**
 
-the puffs of vapor they spouted, seemed their forerunning couriers and detached flying outriders. All four boats were
+the puffs of vapor they spouted, seemed their forerunning couriers and detached flying outriders. All four boats were now
