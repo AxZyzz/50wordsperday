@@ -2,4 +2,4 @@
 
 **2018-09-09**
 
-down a rapid
+down a rapid stream
