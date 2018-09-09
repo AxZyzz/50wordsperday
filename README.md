@@ -2,4 +2,4 @@
 
 **2018-09-09**
 
-down a rapid stream from the hills. “Pull,
+down a rapid stream from the hills. “Pull, pull,
