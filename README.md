@@ -2,4 +2,4 @@
 
 **2018-09-09**
 
-down a rapid stream from the hills. “Pull, pull, my good boys,” said Starbuck, in the lowest possible but intensest concentrated whisper to his men; while the sharp fixed glance from his eyes darted
+down a rapid stream from the hills. “Pull, pull, my good boys,” said Starbuck, in the lowest possible but intensest concentrated whisper to his men; while the sharp fixed glance from his eyes darted straight
