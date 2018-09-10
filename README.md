@@ -2,4 +2,4 @@
 
 **2018-09-10**
 
-He did not
+He did not say
