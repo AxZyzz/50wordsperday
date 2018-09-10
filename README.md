@@ -2,4 +2,4 @@
 
 **2018-09-10**
 
-He did not say much to his
+He did not say much to his crew,
