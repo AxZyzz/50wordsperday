@@ -2,4 +2,4 @@
 
 **2018-09-11**
 
-and say something, my hearties. Roar and pull, my
+and say something, my hearties. Roar and pull, my thunderbolts!
