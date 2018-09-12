@@ -2,4 +2,4 @@
 
 **2018-09-12**
 
-shall go stark, staring mad!
+shall go stark, staring mad! See!
