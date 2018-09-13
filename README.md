@@ -2,4 +2,4 @@
 
 **2018-09-13**
 
-a crazed colt
+a crazed colt from
