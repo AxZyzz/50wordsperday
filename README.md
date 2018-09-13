@@ -2,4 +2,4 @@
 
 **2018-09-13**
 
-a crazed colt from the prairie. “Look at that chap now,” philosophically drawled Stubb, who, with his unlighted short pipe, mechanically retained between his teeth, at a short distance, followed after—“He’s got
+a crazed colt from the prairie. “Look at that chap now,” philosophically drawled Stubb, who, with his unlighted short pipe, mechanically retained between his teeth, at a short distance, followed after—“He’s got fits,
