@@ -2,4 +2,4 @@
 
 **2018-09-13**
 
-a crazed colt from the prairie. “Look at that chap now,” philosophically drawled
+a crazed colt from the prairie. “Look at that chap now,” philosophically drawled Stubb,
