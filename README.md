@@ -2,4 +2,4 @@
 
 **2018-09-13**
 
-a crazed colt from the prairie. “Look at
+a crazed colt from the prairie. “Look at that
