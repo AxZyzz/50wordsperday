@@ -2,4 +2,4 @@
 
 **2018-09-15**
 
-easy, I say, and burst all your livers and lungs!” But what it was that inscrutable Ahab said to that
+easy, I say, and burst all your livers and lungs!” But what it was that inscrutable Ahab said to that tiger-yellow
