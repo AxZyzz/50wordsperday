@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-09-14**
+**2018-09-15**
 
-Pudding for supper, you know;—merry’s the word. Pull, babes—pull, sucklings—pull, all. But what the devil are you hurrying about? Softly, softly, and steadily, my men. Only pull, and keep pulling; nothing more. Crack all your backbones, and bite your knives in two—that’s all. Take it easy—why don’t ye take it
+easy,
