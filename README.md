@@ -2,4 +2,4 @@
 
 **2018-09-15**
 
-easy, I say, and burst
+easy, I say, and burst all
