@@ -2,4 +2,4 @@
 
 **2018-09-16**
 
-ear to such words, when, with tornado brow, and eyes
+ear to such words, when, with tornado brow, and eyes of
