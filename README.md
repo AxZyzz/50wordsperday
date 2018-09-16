@@ -2,4 +2,4 @@
 
 **2018-09-16**
 
-ear to such words,
+ear to such words, when,
