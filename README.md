@@ -2,4 +2,4 @@
 
 **2018-09-17**
 
-boat’s bow with its tail—these allusions of
+boat’s bow with its tail—these allusions of his
