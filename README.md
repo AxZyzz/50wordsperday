@@ -2,4 +2,4 @@
 
 **2018-09-18**
 
-a skewer through their necks; usage pronouncing that they must have no organs but ears, and no limbs but
+a skewer through their necks; usage pronouncing that they must have no organs but ears, and no limbs but arms,
