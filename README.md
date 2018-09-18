@@ -2,4 +2,4 @@
 
 **2018-09-18**
 
-a skewer through their necks; usage pronouncing
+a skewer through their necks; usage pronouncing that
