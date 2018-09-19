@@ -2,4 +2,4 @@
 
 **2018-09-19**
 
-along the eight gunwales, like gigantic bowls in a boundless
+along the eight gunwales, like gigantic bowls in a boundless bowling-green;
