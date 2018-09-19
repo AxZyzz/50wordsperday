@@ -2,4 +2,4 @@
 
 **2018-09-19**
 
-along the eight
+along the eight gunwales,
