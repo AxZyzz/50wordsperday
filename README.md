@@ -2,4 +2,4 @@
 
 **2018-09-19**
 
-along the eight gunwales, like
+along the eight gunwales, like gigantic
