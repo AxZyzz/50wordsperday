@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-09-19**
+**2018-09-20**
 
-along the eight gunwales, like gigantic bowls in a boundless bowling-green; the brief suspended agony of the boat, as it would tip for an instant on the knife-like edge of the sharper waves, that almost seemed threatening to cut it in two; the sudden profound dip into the watery glens
+and
