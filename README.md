@@ -2,4 +2,4 @@
 
 **2018-09-20**
 
-and hollows; the keen spurrings
+and hollows; the keen spurrings and
