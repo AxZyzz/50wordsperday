@@ -2,4 +2,4 @@
 
 **2018-09-20**
 
-and hollows; the keen spurrings and goadings to gain the top of the opposite hill; the headlong, sled-like
+and hollows; the keen spurrings and goadings to gain the top of the opposite hill; the headlong, sled-like slide
