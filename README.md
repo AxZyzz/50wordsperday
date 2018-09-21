@@ -2,4 +2,4 @@
 
 **2018-09-21**
 
-her boats with outstretched
+her boats with outstretched sails,
