@@ -2,4 +2,4 @@
 
 **2018-09-21**
 
-her boats with outstretched sails, like a wild hen after her screaming brood;—all this was
+her boats with outstretched sails, like a wild hen after her screaming brood;—all this was thrilling.
