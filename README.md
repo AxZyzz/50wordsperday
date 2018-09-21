@@ -2,4 +2,4 @@
 
 **2018-09-21**
 
-her boats with
+her boats with outstretched
