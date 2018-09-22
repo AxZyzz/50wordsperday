@@ -2,4 +2,4 @@
 
 **2018-09-22**
 
-these can feel stranger and stronger emotions than that man does, who for the first time finds himself pulling into the charmed,
+these can feel stranger and stronger emotions than that man does, who for the first time finds himself pulling into the charmed, churned
