@@ -2,4 +2,4 @@
 
 **2018-09-22**
 
-these can feel
+these can feel stranger
