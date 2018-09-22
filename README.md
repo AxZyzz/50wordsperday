@@ -2,4 +2,4 @@
 
 **2018-09-22**
 
-these can feel stranger and stronger emotions than that man does, who for
+these can feel stranger and stronger emotions than that man does, who for the
