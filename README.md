@@ -2,4 +2,4 @@
 
 **2018-09-23**
 
-the dun cloud-shadows flung upon the sea. The jets of vapor no longer blended, but tilted everywhere
+the dun cloud-shadows flung upon the sea. The jets of vapor no longer blended, but tilted everywhere to
