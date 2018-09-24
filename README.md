@@ -2,4 +2,4 @@
 
 **2018-09-24**
 
-the still rising wind,
+the still rising wind, we
