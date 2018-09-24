@@ -2,4 +2,4 @@
 
 **2018-09-24**
 
-the still rising wind, we rushed along; the boat going with such madness through
+the still rising wind, we rushed along; the boat going with such madness through the
