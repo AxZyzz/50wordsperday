@@ -2,4 +2,4 @@
 
 **2018-09-24**
 
-the still rising wind, we rushed
+the still rising wind, we rushed along;
