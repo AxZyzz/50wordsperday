@@ -2,4 +2,4 @@
 
 **2018-09-24**
 
-the still rising wind, we rushed along; the boat going with
+the still rising wind, we rushed along; the boat going with such
