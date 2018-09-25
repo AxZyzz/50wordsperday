@@ -2,4 +2,4 @@
 
 **2018-09-25**
 
-seen. “Give way, men,”
+seen. “Give way, men,” whispered
