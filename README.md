@@ -2,4 +2,4 @@
 
 **2018-09-25**
 
-seen. “Give way, men,” whispered Starbuck, drawing still further aft the sheet of his
+seen. “Give way, men,” whispered Starbuck, drawing still further aft the sheet of his sail;
