@@ -2,4 +2,4 @@
 
 **2018-09-26**
 
-had got
+had got fast;
