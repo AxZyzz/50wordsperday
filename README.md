@@ -2,4 +2,4 @@
 
 **2018-09-26**
 
-had got fast; but hardly were they overheard,
+had got fast; but hardly were they overheard, when
