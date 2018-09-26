@@ -2,4 +2,4 @@
 
 **2018-09-26**
 
-had got fast; but hardly were
+had got fast; but hardly were they
