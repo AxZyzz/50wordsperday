@@ -2,4 +2,4 @@
 
 **2018-09-26**
 
-had got fast; but
+had got fast; but hardly
