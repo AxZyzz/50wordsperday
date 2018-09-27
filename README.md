@@ -2,4 +2,4 @@
 
 **2018-09-27**
 
-on the intense countenance of the mate in the
+on the intense countenance of the mate in the stern
