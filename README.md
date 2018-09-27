@@ -2,4 +2,4 @@
 
 **2018-09-27**
 
-on the intense countenance of the mate in the stern of the boat, they knew that the imminent instant had come; they heard,
+on the intense countenance of the mate in the stern of the boat, they knew that the imminent instant had come; they heard, too,
