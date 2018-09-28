@@ -2,4 +2,4 @@
 
 **2018-09-28**
 
-around us like the erected crests
+around us like the erected crests of
