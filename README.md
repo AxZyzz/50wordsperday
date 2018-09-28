@@ -2,4 +2,4 @@
 
 **2018-09-28**
 
-around us like the erected crests of enraged serpents. “That’s his
+around us like the erected crests of enraged serpents. “That’s his hump.
