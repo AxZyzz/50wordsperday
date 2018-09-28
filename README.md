@@ -2,4 +2,4 @@
 
 **2018-09-28**
 
-around us
+around us like
