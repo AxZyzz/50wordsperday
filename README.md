@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-09-27**
+**2018-09-28**
 
-on the intense countenance of the mate in the stern of the boat, they knew that the imminent instant had come; they heard, too, an enormous wallowing sound as of fifty elephants stirring in their litter. Meanwhile the boat was still booming through the mist, the waves curling and hissing
+around
