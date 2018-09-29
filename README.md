@@ -2,4 +2,4 @@
 
 **2018-09-29**
 
-the boat seemed striking on a ledge; the sail collapsed and exploded; a gush
+the boat seemed striking on a ledge; the sail collapsed and exploded; a gush of
