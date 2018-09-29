@@ -2,4 +2,4 @@
 
 **2018-09-29**
 
-the boat seemed striking on a ledge; the
+the boat seemed striking on a ledge; the sail
