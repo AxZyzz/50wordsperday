@@ -2,4 +2,4 @@
 
 **2018-09-29**
 
-the boat seemed
+the boat seemed striking
