@@ -2,4 +2,4 @@
 
 **2018-09-30**
 
-whale, and harpoon had all blended together; and the whale, merely grazed by
+whale, and harpoon had all blended together; and the whale, merely grazed by the
