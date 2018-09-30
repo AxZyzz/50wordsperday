@@ -2,4 +2,4 @@
 
 **2018-09-30**
 
-whale, and harpoon had all blended together;
+whale, and harpoon had all blended together; and
