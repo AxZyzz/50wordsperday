@@ -2,4 +2,4 @@
 
 **2018-09-30**
 
-whale, and harpoon
+whale, and harpoon had
