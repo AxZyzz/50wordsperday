@@ -2,4 +2,4 @@
 
 **2018-10-01**
 
-knees in the sea, the water covering every rib and
+knees in the sea, the water covering every rib and plank,
