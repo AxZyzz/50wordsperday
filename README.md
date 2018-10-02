@@ -2,4 +2,4 @@
 
 **2018-10-02**
 
-roared, forked, and crackled around us
+roared, forked, and crackled around us like
