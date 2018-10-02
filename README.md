@@ -2,4 +2,4 @@
 
 **2018-10-02**
 
-roared, forked, and
+roared, forked, and crackled
