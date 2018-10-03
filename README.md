@@ -2,4 +2,4 @@
 
 **2018-10-03**
 
-in that storm. Meanwhile
+in that storm. Meanwhile the
