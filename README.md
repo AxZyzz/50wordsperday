@@ -2,4 +2,4 @@
 
 **2018-10-03**
 
-in that storm. Meanwhile the driving scud, rack, and mist, grew
+in that storm. Meanwhile the driving scud, rack, and mist, grew darker
