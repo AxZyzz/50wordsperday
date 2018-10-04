@@ -2,4 +2,4 @@
 
 **2018-10-04**
 
-the lashing
+the lashing of
