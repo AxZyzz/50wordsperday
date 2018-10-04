@@ -2,4 +2,4 @@
 
 **2018-10-04**
 
-the lashing of the waterproof match keg, after many failures Starbuck contrived to ignite the lamp in
+the lashing of the waterproof match keg, after many failures Starbuck contrived to ignite the lamp in the
