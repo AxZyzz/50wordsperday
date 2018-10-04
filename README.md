@@ -2,4 +2,4 @@
 
 **2018-10-04**
 
-the lashing of the
+the lashing of the waterproof
