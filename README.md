@@ -2,4 +2,4 @@
 
 **2018-10-05**
 
-that almighty forlornness. There, then, he sat,
+that almighty forlornness. There, then, he sat, the
