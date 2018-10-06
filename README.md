@@ -2,4 +2,4 @@
 
 **2018-10-06**
 
-over the sea, the empty lantern lay
+over the sea, the empty lantern lay crushed
