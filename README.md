@@ -2,4 +2,4 @@
 
 **2018-10-06**
 
-over the sea, the empty lantern lay crushed in the bottom of the boat. Suddenly Queequeg
+over the sea, the empty lantern lay crushed in the bottom of the boat. Suddenly Queequeg started
