@@ -2,4 +2,4 @@
 
 **2018-10-07**
 
-mists were dimly parted by a huge, vague form. Affrighted, we
+mists were dimly parted by a huge, vague form. Affrighted, we all
