@@ -2,4 +2,4 @@
 
 **2018-10-07**
 
-mists were dimly parted by a huge,
+mists were dimly parted by a huge, vague
