@@ -2,4 +2,4 @@
 
 **2018-10-07**
 
-mists were dimly
+mists were dimly parted
