@@ -2,4 +2,4 @@
 
 **2018-10-08**
 
-one instant it tossed and gaped
+one instant it tossed and gaped beneath
