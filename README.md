@@ -2,4 +2,4 @@
 
 **2018-10-08**
 
-one instant it tossed and gaped beneath the ship’s bows like a chip
+one instant it tossed and gaped beneath the ship’s bows like a chip at
