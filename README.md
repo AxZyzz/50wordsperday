@@ -2,4 +2,4 @@
 
 **2018-10-09**
 
-seas, and were at last taken up and safely landed on
+seas, and were at last taken up and safely landed on board.
