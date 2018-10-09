@@ -2,4 +2,4 @@
 
 **2018-10-09**
 
-seas, and
+seas, and were
