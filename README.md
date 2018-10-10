@@ -2,4 +2,4 @@
 
 **2018-10-10**
 
-upon some token of
+upon some token of our
