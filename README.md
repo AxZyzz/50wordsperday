@@ -2,4 +2,4 @@
 
 **2018-10-10**
 
-upon some token of our perishing,—an oar or a
+upon some token of our perishing,—an oar or a lance
