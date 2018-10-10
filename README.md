@@ -2,4 +2,4 @@
 
 **2018-10-10**
 
-upon some token of our perishing,—an oar or a lance pole. CHAPTER 49. The Hyena. There are certain queer times and occasions in this strange mixed affair
+upon some token of our perishing,—an oar or a lance pole. CHAPTER 49. The Hyena. There are certain queer times and occasions in this strange mixed affair we
