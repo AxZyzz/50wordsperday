@@ -2,4 +2,4 @@
 
 **2018-10-11**
 
-and more
+and more than
