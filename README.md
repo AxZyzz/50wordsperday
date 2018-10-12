@@ -2,4 +2,4 @@
 
 **2018-10-12**
 
-gobbles down bullets
+gobbles down bullets and
