@@ -2,4 +2,4 @@
 
 **2018-10-12**
 
-gobbles down bullets and gun flints. And as for small difficulties
+gobbles down bullets and gun flints. And as for small difficulties and
