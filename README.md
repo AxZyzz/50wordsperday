@@ -2,4 +2,4 @@
 
 **2018-10-13**
 
-sort of wayward mood I am speaking
+sort of wayward mood I am speaking of,
