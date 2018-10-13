@@ -2,4 +2,4 @@
 
 **2018-10-13**
 
-sort of wayward mood I am speaking of, comes over a man only in some time of extreme tribulation;
+sort of wayward mood I am speaking of, comes over a man only in some time of extreme tribulation; it
