@@ -2,4 +2,4 @@
 
 **2018-10-14**
 
-joke. There is nothing like the perils of whaling to breed this free and
+joke. There is nothing like the perils of whaling to breed this free and easy
