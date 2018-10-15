@@ -2,4 +2,4 @@
 
 **2018-10-15**
 
-to the deck, and I was still shaking myself in
+to the deck, and I was still shaking myself in my
