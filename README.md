@@ -2,4 +2,4 @@
 
 **2018-10-15**
 
-to the deck, and I
+to the deck, and I was
