@@ -2,4 +2,4 @@
 
 **2018-10-16**
 
-said I, turning to that worthy, who, buttoned up in his oil-jacket,
+said I, turning to that worthy, who, buttoned up in his oil-jacket, was
