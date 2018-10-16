@@ -2,4 +2,4 @@
 
 **2018-10-16**
 
-said I, turning to that
+said I, turning to that worthy,
