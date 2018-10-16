@@ -2,4 +2,4 @@
 
 **2018-10-16**
 
-said I, turning
+said I, turning to
