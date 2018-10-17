@@ -2,4 +2,4 @@
 
 **2018-10-17**
 
-I suppose then,
+I suppose then, that
