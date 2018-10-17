@@ -2,4 +2,4 @@
 
 **2018-10-17**
 
-I suppose then, that going plump on a flying whale with your sail set in
+I suppose then, that going plump on a flying whale with your sail set in a
