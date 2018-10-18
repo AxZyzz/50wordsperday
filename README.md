@@ -2,4 +2,4 @@
 
 **2018-10-18**
 
-standing close by; “you are experienced in these things,
+standing close by; “you are experienced in these things, and
