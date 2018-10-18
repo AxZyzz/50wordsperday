@@ -2,4 +2,4 @@
 
 **2018-10-18**
 
-standing close by; “you are
+standing close by; “you are experienced
