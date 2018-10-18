@@ -2,4 +2,4 @@
 
 **2018-10-18**
 
-standing close by;
+standing close by; “you
