@@ -2,4 +2,4 @@
 
 **2018-10-18**
 
-standing
+standing close
