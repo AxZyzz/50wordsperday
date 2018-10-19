@@ -2,4 +2,4 @@
 
 **2018-10-19**
 
-that’s the
+that’s the law.
