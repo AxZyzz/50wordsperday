@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-10-19**
+**2018-10-20**
 
-that’s the law. I should like to see a boat’s crew backing water up to a whale face foremost. Ha, ha! the whale would give them squint for squint, mind that!” Here then, from three impartial witnesses, I had a deliberate statement of the entire case. Considering, therefore, that squalls
+and
