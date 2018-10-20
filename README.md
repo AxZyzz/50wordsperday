@@ -2,4 +2,4 @@
 
 **2018-10-20**
 
-and capsizings in the water and consequent bivouacks on
+and capsizings in the water and consequent bivouacks on the
