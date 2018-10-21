@@ -2,4 +2,4 @@
 
 **2018-10-21**
 
-who at that very moment is in his impetuousness upon the point
+who at that very moment is in his impetuousness upon the point of
