@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-10-20**
+**2018-10-21**
 
-and capsizings in the water and consequent bivouacks on the deep, were matters of common occurrence in this kind of life; considering that at the superlatively critical instant of going on to the whale I must resign my life into the hands of him who steered the boat—oftentimes a fellow
+who
