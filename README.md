@@ -2,4 +2,4 @@
 
 **2018-10-22**
 
-and
+and considering
