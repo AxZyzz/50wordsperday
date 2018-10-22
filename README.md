@@ -2,4 +2,4 @@
 
 **2018-10-22**
 
-and considering that Starbuck, notwithstanding, was famous for his
+and considering that Starbuck, notwithstanding, was famous for his great
