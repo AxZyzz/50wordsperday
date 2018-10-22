@@ -2,4 +2,4 @@
 
 **2018-10-22**
 
-and considering that Starbuck, notwithstanding,
+and considering that Starbuck, notwithstanding, was
