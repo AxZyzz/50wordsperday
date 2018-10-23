@@ -2,4 +2,4 @@
 
 **2018-10-23**
 
-well go below and make a rough draft
+well go below and make a rough draft of
