@@ -2,4 +2,4 @@
 
 **2018-10-23**
 
-well go below and make a rough draft of my will. “Queequeg,” said I, “come along, you
+well go below and make a rough draft of my will. “Queequeg,” said I, “come along, you shall
