@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-10-22**
+**2018-10-23**
 
-and considering that Starbuck, notwithstanding, was famous for his great heedfulness in the fishery; considering that I belonged to this uncommonly prudent Starbuck’s boat; and finally considering in what a devil’s chase I was implicated, touching the White Whale: taking all things together, I say, I thought I might as
+well
