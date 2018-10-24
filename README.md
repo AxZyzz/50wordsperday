@@ -2,4 +2,4 @@
 
 **2018-10-24**
 
-more fond of that diversion. This was the fourth time in my nautical life that
+more fond of that diversion. This was the fourth time in my nautical life that I
