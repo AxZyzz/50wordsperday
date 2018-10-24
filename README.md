@@ -2,4 +2,4 @@
 
 **2018-10-24**
 
-more fond
+more fond of
