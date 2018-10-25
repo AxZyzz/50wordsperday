@@ -2,4 +2,4 @@
 
 **2018-10-25**
 
-live would be
+live would be as
