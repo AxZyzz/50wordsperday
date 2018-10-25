@@ -2,4 +2,4 @@
 
 **2018-10-25**
 
-live would be as good as the days that Lazarus lived after his resurrection; a supplementary clean gain of
+live would be as good as the days that Lazarus lived after his resurrection; a supplementary clean gain of so
