@@ -2,4 +2,4 @@
 
 **2018-10-25**
 
-live would be as good
+live would be as good as
