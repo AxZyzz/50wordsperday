@@ -2,4 +2,4 @@
 
 **2018-10-25**
 
-live would be as good as the days
+live would be as good as the days that
