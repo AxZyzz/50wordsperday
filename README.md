@@ -2,4 +2,4 @@
 
 **2018-10-26**
 
-a quiet
+a quiet ghost
