@@ -2,4 +2,4 @@
 
 **2018-10-26**
 
-a quiet ghost with a
+a quiet ghost with a clean
