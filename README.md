@@ -2,4 +2,4 @@
 
 **2018-10-26**
 
-a quiet ghost with a clean conscience sitting inside the
+a quiet ghost with a clean conscience sitting inside the bars
