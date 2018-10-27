@@ -2,4 +2,4 @@
 
 **2018-10-27**
 
-Crew. Fedallah. “Who would have thought it, Flask!” cried
+Crew. Fedallah. “Who would have thought it, Flask!” cried Stubb;
