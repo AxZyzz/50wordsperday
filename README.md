@@ -2,4 +2,4 @@
 
 **2018-10-27**
 
-Crew. Fedallah. “Who would have
+Crew. Fedallah. “Who would have thought
