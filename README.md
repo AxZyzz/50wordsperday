@@ -2,4 +2,4 @@
 
 **2018-10-27**
 
-Crew. Fedallah. “Who would have thought it, Flask!” cried Stubb; “if I had but one leg you would not catch me in a boat, unless maybe to stop
+Crew. Fedallah. “Who would have thought it, Flask!” cried Stubb; “if I had but one leg you would not catch me in a boat, unless maybe to stop the
