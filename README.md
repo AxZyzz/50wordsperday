@@ -2,4 +2,4 @@
 
 **2018-10-28**
 
-account,” said Flask. “If his leg were off at the hip, now, it would be a different thing. That would disable him;
+account,” said Flask. “If his leg were off at the hip, now, it would be a different thing. That would disable him; but
