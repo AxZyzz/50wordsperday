@@ -2,4 +2,4 @@
 
 **2018-10-28**
 
-account,”
+account,” said
