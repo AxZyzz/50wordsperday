@@ -2,4 +2,4 @@
 
 **2018-10-29**
 
-whale-wise people it has often been argued whether, considering the paramount importance of his
+whale-wise people it has often been argued whether, considering the paramount importance of his life
