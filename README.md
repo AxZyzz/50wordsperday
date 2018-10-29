@@ -2,4 +2,4 @@
 
 **2018-10-29**
 
-whale-wise
+whale-wise people
