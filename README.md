@@ -2,4 +2,4 @@
 
 **2018-10-30**
 
-that invaluable life of his ought to
+that invaluable life of his ought to be
