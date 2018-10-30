@@ -2,4 +2,4 @@
 
 **2018-10-30**
 
-that invaluable life of his ought to be carried into the thickest of the fight. But with
+that invaluable life of his ought to be carried into the thickest of the fight. But with Ahab
