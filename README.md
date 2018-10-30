@@ -2,4 +2,4 @@
 
 **2018-10-30**
 
-that invaluable life of
+that invaluable life of his
