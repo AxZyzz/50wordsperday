@@ -2,4 +2,4 @@
 
 **2018-10-31**
 
-and extraordinary difficulties; that
+and extraordinary difficulties; that every
