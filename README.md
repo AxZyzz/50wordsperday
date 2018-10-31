@@ -2,4 +2,4 @@
 
 **2018-10-31**
 
-and extraordinary difficulties; that every individual moment, indeed, then comprises a
+and extraordinary difficulties; that every individual moment, indeed, then comprises a peril;
