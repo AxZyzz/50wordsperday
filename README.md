@@ -2,4 +2,4 @@
 
 **2018-10-31**
 
-and extraordinary difficulties; that every individual moment, indeed,
+and extraordinary difficulties; that every individual moment, indeed, then
