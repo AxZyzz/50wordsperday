@@ -2,4 +2,4 @@
 
 **2018-11-01**
 
-at home would think little of his entering a boat in certain comparatively harmless
+at home would think little of his entering a boat in certain comparatively harmless vicissitudes
