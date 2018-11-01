@@ -2,4 +2,4 @@
 
 **2018-11-01**
 
-at home would think little
+at home would think little of
