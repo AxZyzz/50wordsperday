@@ -2,4 +2,4 @@
 
 **2018-11-02**
 
-in the hunt—above all for Captain Ahab to
+in the hunt—above all for Captain Ahab to be
