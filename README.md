@@ -2,4 +2,4 @@
 
 **2018-11-02**
 
-in the hunt—above all for Captain Ahab to be supplied with
+in the hunt—above all for Captain Ahab to be supplied with five
