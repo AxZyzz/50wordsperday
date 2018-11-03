@@ -2,4 +2,4 @@
 
 **2018-11-03**
 
-any way hinted his desires on that head. Nevertheless he had taken private measures of his own touching all that
+any way hinted his desires on that head. Nevertheless he had taken private measures of his own touching all that matter.
