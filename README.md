@@ -2,4 +2,4 @@
 
 **2018-11-04**
 
-business of fitting the whaleboats for service; when some time after this
+business of fitting the whaleboats for service; when some time after this Ahab
