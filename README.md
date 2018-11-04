@@ -2,4 +2,4 @@
 
 **2018-11-04**
 
-business of fitting the whaleboats for service;
+business of fitting the whaleboats for service; when
