@@ -2,4 +2,4 @@
 
 **2018-11-05**
 
-when the line is running out are pinned over the groove in the bow: when all this
+when the line is running out are pinned over the groove in the bow: when all this was
