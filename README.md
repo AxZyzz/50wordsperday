@@ -2,4 +2,4 @@
 
 **2018-11-05**
 
-when the line is running out are pinned
+when the line is running out are pinned over
