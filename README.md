@@ -2,4 +2,4 @@
 
 **2018-11-07**
 
-in that boat with his solitary knee fixed in
+in that boat with his solitary knee fixed in the
