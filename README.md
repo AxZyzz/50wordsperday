@@ -2,4 +2,4 @@
 
 **2018-11-07**
 
-in that boat with his solitary knee fixed in the semi-circular
+in that boat with his solitary knee fixed in the semi-circular depression
