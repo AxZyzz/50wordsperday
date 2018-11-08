@@ -2,4 +2,4 @@
 
 **2018-11-08**
 
-this particular preparative
+this particular preparative heedfulness
