@@ -2,4 +2,4 @@
 
 **2018-11-08**
 
-this particular preparative heedfulness in Ahab
+this particular preparative heedfulness in Ahab must
