@@ -2,4 +2,4 @@
 
 **2018-11-09**
 
-being assigned to that boat. Now, with the subordinate phantoms, what
+being assigned to that boat. Now, with the subordinate phantoms, what wonder
