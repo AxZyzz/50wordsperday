@@ -2,4 +2,4 @@
 
 **2018-11-09**
 
-being assigned to that boat. Now, with
+being assigned to that boat. Now, with the
