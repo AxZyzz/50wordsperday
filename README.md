@@ -2,4 +2,4 @@
 
 **2018-11-09**
 
-being assigned to
+being assigned to that
