@@ -2,4 +2,4 @@
 
 **2018-11-10**
 
-outlaws of whalers;
+outlaws of whalers; and
