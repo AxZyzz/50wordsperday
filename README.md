@@ -2,4 +2,4 @@
 
 **2018-11-11**
 
-with the captain,
+with the captain, and
