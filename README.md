@@ -2,4 +2,4 @@
 
 **2018-11-11**
 
-with the captain, and it would not create any unsubduable excitement in the forecastle. But be all this as it may, certain it is that while the subordinate phantoms soon found their place among the crew, though still as it were somehow distinct from them, yet that
+with the captain, and it would not create any unsubduable excitement in the forecastle. But be all this as it may, certain it is that while the subordinate phantoms soon found their place among the crew, though still as it were somehow distinct from them, yet that hair-turbaned
