@@ -2,4 +2,4 @@
 
 **2018-11-11**
 
-with the captain, and it would
+with the captain, and it would not
