@@ -2,4 +2,4 @@
 
 **2018-11-12**
 
-a muffled mystery to the last. Whence he came in a mannerly world
+a muffled mystery to the last. Whence he came in a mannerly world like
