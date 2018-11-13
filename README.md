@@ -2,4 +2,4 @@
 
 **2018-11-13**
 
-been even authority over him;
+been even authority over him; all
