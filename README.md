@@ -2,4 +2,4 @@
 
 **2018-11-13**
 
-been even authority over him; all this none knew. But one cannot
+been even authority over him; all this none knew. But one cannot sustain
