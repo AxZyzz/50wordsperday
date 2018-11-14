@@ -2,4 +2,4 @@
 
 **2018-11-14**
 
-the unchanging Asiatic communities, especially the Oriental
+the unchanging Asiatic communities, especially the Oriental isles
