@@ -2,4 +2,4 @@
 
 **2018-11-14**
 
-the unchanging Asiatic communities, especially
+the unchanging Asiatic communities, especially the
