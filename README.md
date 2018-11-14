@@ -2,4 +2,4 @@
 
 **2018-11-14**
 
-the unchanging Asiatic communities, especially the Oriental isles to the east of the continent—those insulated, immemorial, unalterable
+the unchanging Asiatic communities, especially the Oriental isles to the east of the continent—those insulated, immemorial, unalterable countries,
