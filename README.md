@@ -2,4 +2,4 @@
 
 **2018-11-15**
 
-descendants, unknowing
+descendants, unknowing whence
