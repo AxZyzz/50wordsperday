@@ -2,4 +2,4 @@
 
 **2018-11-15**
 
-descendants, unknowing whence he came,
+descendants, unknowing whence he came, eyed
