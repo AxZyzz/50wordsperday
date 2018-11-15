@@ -2,4 +2,4 @@
 
 **2018-11-15**
 
-descendants, unknowing whence he came, eyed each other as real phantoms, and asked of the
+descendants, unknowing whence he came, eyed each other as real phantoms, and asked of the sun
