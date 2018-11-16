@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-11-15**
+**2018-11-16**
 
-descendants, unknowing whence he came, eyed each other as real phantoms, and asked of the sun and the moon why they were created and to what end; when though, according to Genesis, the angels indeed consorted with the daughters of men, the devils also, add the uncanonical Rabbins, indulged in
+mundane
