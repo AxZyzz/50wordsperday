@@ -2,4 +2,4 @@
 
 **2018-11-17**
 
-Ground, an unstaked, watery locality, southerly from St. Helena. It was
+Ground, an unstaked, watery locality, southerly from St. Helena. It was while
