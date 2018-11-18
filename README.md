@@ -2,4 +2,4 @@
 
 **2018-11-18**
 
-a silent night a silvery jet
+a silent night a silvery jet was
