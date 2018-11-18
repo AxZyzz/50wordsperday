@@ -2,4 +2,4 @@
 
 **2018-11-18**
 
-a silent night a silvery jet was seen far in advance of the white
+a silent night a silvery jet was seen far in advance of the white bubbles
