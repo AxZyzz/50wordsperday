@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-11-17**
+**2018-11-18**
 
-Ground, an unstaked, watery locality, southerly from St. Helena. It was while gliding through these latter waters that one serene and moonlight night, when all the waves rolled by like scrolls of silver; and, by their soft, suffusing seethings, made what seemed a silvery silence, not a solitude; on such
+a
