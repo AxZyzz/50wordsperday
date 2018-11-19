@@ -2,4 +2,4 @@
 
 **2018-11-19**
 
-to mount to the main-mast head, and stand a look-out there, with the same precision as if it had been day.
+to mount to the main-mast head, and stand a look-out there, with the same precision as if it had been day. And
