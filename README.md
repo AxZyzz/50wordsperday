@@ -2,4 +2,4 @@
 
 **2018-11-19**
 
-to mount to the main-mast
+to mount to the main-mast head,
