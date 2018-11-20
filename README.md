@@ -2,4 +2,4 @@
 
 **2018-11-20**
 
-the seamen beheld this old Oriental perched aloft at
+the seamen beheld this old Oriental perched aloft at such
