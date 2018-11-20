@@ -2,4 +2,4 @@
 
 **2018-11-20**
 
-the seamen beheld this old Oriental perched aloft at such unusual hours; his
+the seamen beheld this old Oriental perched aloft at such unusual hours; his turban
