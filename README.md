@@ -2,4 +2,4 @@
 
 **2018-11-20**
 
-the seamen beheld this old
+the seamen beheld this old Oriental
