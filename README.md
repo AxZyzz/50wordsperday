@@ -2,4 +2,4 @@
 
 **2018-11-21**
 
-silvery, moon-lit jet, every reclining mariner started to his feet
+silvery, moon-lit jet, every reclining mariner started to his feet as
