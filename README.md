@@ -2,4 +2,4 @@
 
 **2018-11-21**
 
-silvery, moon-lit
+silvery, moon-lit jet,
