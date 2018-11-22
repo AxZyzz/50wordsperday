@@ -2,4 +2,4 @@
 
 **2018-11-22**
 
-it was a most unwonted hour, yet so
+it was a most unwonted hour, yet so impressive
