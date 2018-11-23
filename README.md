@@ -2,4 +2,4 @@
 
 **2018-11-23**
 
-in the ship must take the
+in the ship must take the helm.
