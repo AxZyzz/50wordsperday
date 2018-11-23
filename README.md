@@ -2,4 +2,4 @@
 
 **2018-11-23**
 
-in the ship must take the helm. Then, with every mast-head
+in the ship must take the helm. Then, with every mast-head manned,
