@@ -2,4 +2,4 @@
 
 **2018-11-24**
 
-she rushed along, as if two antagonistic influences were
+she rushed along, as if two antagonistic influences were struggling
