@@ -2,4 +2,4 @@
 
 **2018-11-24**
 
-she rushed
+she rushed along,
