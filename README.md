@@ -2,4 +2,4 @@
 
 **2018-11-25**
 
-live leg made lively echoes along the deck, every
+live leg made lively echoes along the deck, every stroke
