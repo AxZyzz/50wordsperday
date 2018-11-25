@@ -2,4 +2,4 @@
 
 **2018-11-25**
 
-live leg made
+live leg made lively
