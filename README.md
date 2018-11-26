@@ -2,4 +2,4 @@
 
 **2018-11-26**
 
-more seen that night. Every sailor swore
+more seen that night. Every sailor swore he
