@@ -2,4 +2,4 @@
 
 **2018-11-26**
 
-more seen that night. Every sailor swore he saw it once, but not a second time. This midnight-spout had almost grown a forgotten thing, when, some
+more seen that night. Every sailor swore he saw it once, but not a second time. This midnight-spout had almost grown a forgotten thing, when, some days
