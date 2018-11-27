@@ -2,4 +2,4 @@
 
 **2018-11-27**
 
-it, once more it disappeared as if it had
+it, once more it disappeared as if it had never
