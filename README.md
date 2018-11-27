@@ -2,4 +2,4 @@
 
 **2018-11-27**
 
-it, once more it disappeared as if it had never been. And so it served
+it, once more it disappeared as if it had never been. And so it served us
