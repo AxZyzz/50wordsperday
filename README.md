@@ -2,4 +2,4 @@
 
 **2018-11-28**
 
-days, or
+days, or three;
