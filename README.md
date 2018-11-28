@@ -2,4 +2,4 @@
 
 **2018-11-28**
 
-days, or three; and somehow seeming
+days, or three; and somehow seeming at
