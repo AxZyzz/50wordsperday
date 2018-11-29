@@ -2,4 +2,4 @@
 
 **2018-11-29**
 
-invested the Pequod, were there wanting some of the seamen who swore that whenever and wherever descried; at
+invested the Pequod, were there wanting some of the seamen who swore that whenever and wherever descried; at however
