@@ -2,4 +2,4 @@
 
 **2018-11-29**
 
-invested the Pequod,
+invested the Pequod, were
