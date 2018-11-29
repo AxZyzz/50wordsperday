@@ -2,4 +2,4 @@
 
 **2018-11-29**
 
-invested
+invested the
