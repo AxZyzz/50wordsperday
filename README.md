@@ -2,4 +2,4 @@
 
 **2018-11-29**
 
-invested the Pequod, were there wanting some of
+invested the Pequod, were there wanting some of the
