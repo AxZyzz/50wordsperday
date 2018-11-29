@@ -2,4 +2,4 @@
 
 **2018-11-29**
 
-invested the Pequod, were there wanting some of the seamen who swore
+invested the Pequod, were there wanting some of the seamen who swore that
