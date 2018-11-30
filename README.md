@@ -2,4 +2,4 @@
 
 **2018-11-30**
 
-sense of peculiar dread at this flitting apparition, as if it were treacherously beckoning us on and on, in order
+sense of peculiar dread at this flitting apparition, as if it were treacherously beckoning us on and on, in order that
