@@ -2,4 +2,4 @@
 
 **2018-11-30**
 
-sense of peculiar dread at this flitting
+sense of peculiar dread at this flitting apparition,
