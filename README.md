@@ -2,4 +2,4 @@
 
 **2018-11-30**
 
-sense of
+sense of peculiar
