@@ -2,4 +2,4 @@
 
 **2018-12-01**
 
-wondrous potency from the contrasting serenity of the weather, in which, beneath all its blue blandness, some thought there lurked
+wondrous potency from the contrasting serenity of the weather, in which, beneath all its blue blandness, some thought there lurked a
