@@ -2,4 +2,4 @@
 
 **2018-12-01**
 
-wondrous potency from the
+wondrous potency from the contrasting
