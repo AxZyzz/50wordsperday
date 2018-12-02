@@ -2,4 +2,4 @@
 
 **2018-12-02**
 
-life before our urn-like
+life before our urn-like prow.
