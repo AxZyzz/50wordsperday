@@ -2,4 +2,4 @@
 
 **2018-12-02**
 
-life before
+life before our
