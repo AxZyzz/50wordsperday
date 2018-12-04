@@ -2,4 +2,4 @@
 
 **2018-12-04**
 
-flew the inscrutable sea-ravens.
+flew the inscrutable sea-ravens. And
