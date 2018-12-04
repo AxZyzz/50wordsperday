@@ -2,4 +2,4 @@
 
 **2018-12-04**
 
-flew the inscrutable sea-ravens. And every morning, perched on our stays, rows
+flew the inscrutable sea-ravens. And every morning, perched on our stays, rows of
