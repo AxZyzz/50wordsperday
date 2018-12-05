@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-12-04**
+**2018-12-05**
 
-flew the inscrutable sea-ravens. And every morning, perched on our stays, rows of these birds were seen; and spite of our hootings, for a long time obstinately clung to the hemp, as though they deemed our ship some drifting, uninhabited craft; a thing appointed to desolation, and therefore fit roosting-place
+for
