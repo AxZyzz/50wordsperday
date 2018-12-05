@@ -2,4 +2,4 @@
 
 **2018-12-05**
 
-for their homeless
+for their homeless selves.
