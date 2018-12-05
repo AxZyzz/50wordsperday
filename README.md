@@ -2,4 +2,4 @@
 
 **2018-12-05**
 
-for their homeless selves. And heaved and heaved, still unrestingly heaved the black sea, as if its vast tides
+for their homeless selves. And heaved and heaved, still unrestingly heaved the black sea, as if its vast tides were
