@@ -2,4 +2,4 @@
 
 **2018-12-05**
 
-for their
+for their homeless
