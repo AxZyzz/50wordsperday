@@ -2,4 +2,4 @@
 
 **2018-12-06**
 
-Cape Tormentoso, as called of
+Cape Tormentoso, as called of yore;
