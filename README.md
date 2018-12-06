@@ -2,4 +2,4 @@
 
 **2018-12-06**
 
-Cape Tormentoso, as called of yore; for long allured by the perfidious silences that before had attended
+Cape Tormentoso, as called of yore; for long allured by the perfidious silences that before had attended us,
