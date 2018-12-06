@@ -2,4 +2,4 @@
 
 **2018-12-06**
 
-Cape Tormentoso, as called of yore; for long allured by the perfidious silences that before had attended us, we found ourselves launched into this tormented sea, where guilty beings transformed into those fowls and these
+Cape Tormentoso, as called of yore; for long allured by the perfidious silences that before had attended us, we found ourselves launched into this tormented sea, where guilty beings transformed into those fowls and these fish,
