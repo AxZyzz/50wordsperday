@@ -2,4 +2,4 @@
 
 **2018-12-06**
 
-Cape Tormentoso, as
+Cape Tormentoso, as called
