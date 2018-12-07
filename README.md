@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-12-06**
+**2018-12-07**
 
-Cape Tormentoso, as called of yore; for long allured by the perfidious silences that before had attended us, we found ourselves launched into this tormented sea, where guilty beings transformed into those fowls and these fish, seemed condemned to swim on everlastingly without any haven in store, or beat that
+black
