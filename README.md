@@ -2,4 +2,4 @@
 
 **2018-12-07**
 
-black air without any horizon. But
+black air without any horizon. But calm,
