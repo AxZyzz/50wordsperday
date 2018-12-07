@@ -2,4 +2,4 @@
 
 **2018-12-07**
 
-black air without any horizon. But calm, snow-white, and unvarying; still
+black air without any horizon. But calm, snow-white, and unvarying; still directing
