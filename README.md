@@ -2,4 +2,4 @@
 
 **2018-12-08**
 
-of the drenched and dangerous deck, manifested the gloomiest
+of the drenched and dangerous deck, manifested the gloomiest reserve;
