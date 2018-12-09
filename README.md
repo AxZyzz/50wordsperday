@@ -2,4 +2,4 @@
 
 **2018-12-09**
 
-practical fatalists. So, with his ivory leg inserted into its accustomed hole, and with one hand firmly
+practical fatalists. So, with his ivory leg inserted into its accustomed hole, and with one hand firmly grasping
