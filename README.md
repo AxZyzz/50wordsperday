@@ -2,4 +2,4 @@
 
 **2018-12-09**
 
-practical fatalists. So, with his
+practical fatalists. So, with his ivory
