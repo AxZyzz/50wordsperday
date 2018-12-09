@@ -2,4 +2,4 @@
 
 **2018-12-09**
 
-practical fatalists.
+practical fatalists. So,
