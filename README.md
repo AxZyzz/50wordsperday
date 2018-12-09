@@ -2,4 +2,4 @@
 
 **2018-12-09**
 
-practical fatalists. So, with his ivory leg inserted into
+practical fatalists. So, with his ivory leg inserted into its
