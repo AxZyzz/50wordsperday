@@ -2,4 +2,4 @@
 
 **2018-12-10**
 
-driven from the forward part of the ship by the perilous seas that burstingly
+driven from the forward part of the ship by the perilous seas that burstingly broke
