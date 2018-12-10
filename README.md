@@ -2,4 +2,4 @@
 
 **2018-12-10**
 
-driven from the forward part of the ship by the perilous seas that burstingly broke over its bows, stood in a line along the
+driven from the forward part of the ship by the perilous seas that burstingly broke over its bows, stood in a line along the bulwarks
