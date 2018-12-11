@@ -2,4 +2,4 @@
 
 **2018-12-11**
 
-rail, in which he swung as in a loosened
+rail, in which he swung as in a loosened belt.
