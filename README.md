@@ -2,4 +2,4 @@
 
 **2018-12-12**
 
-humanity before the shrieks of the ocean
+humanity before the shrieks of the ocean prevailed;
