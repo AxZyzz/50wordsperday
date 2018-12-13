@@ -2,4 +2,4 @@
 
 **2018-12-13**
 
-one night going down into the cabin to mark how the barometer stood, he
+one night going down into the cabin to mark how the barometer stood, he saw
