@@ -2,4 +2,4 @@
 
 **2018-12-14**
 
-On the table beside him lay unrolled one of those charts of tides and
+On the table beside him lay unrolled one of those charts of tides and currents
