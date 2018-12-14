@@ -2,4 +2,4 @@
 
 **2018-12-14**
 
-On the table beside
+On the table beside him
