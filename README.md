@@ -2,4 +2,4 @@
 
 **2018-12-14**
 
-On the table beside him lay
+On the table beside him lay unrolled
