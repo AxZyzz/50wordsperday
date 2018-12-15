@@ -2,4 +2,4 @@
 
 **2018-12-15**
 
-the tell-tale that swung
+the tell-tale that swung from
