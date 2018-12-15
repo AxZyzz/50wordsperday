@@ -2,4 +2,4 @@
 
 **2018-12-15**
 
-the tell-tale that swung from a beam in the ceiling.* *The cabin-compass is
+the tell-tale that swung from a beam in the ceiling.* *The cabin-compass is called
