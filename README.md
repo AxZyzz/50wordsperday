@@ -2,4 +2,4 @@
 
 **2018-12-16**
 
-still thou
+still thou steadfastly
