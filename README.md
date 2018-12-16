@@ -2,4 +2,4 @@
 
 **2018-12-16**
 
-still thou steadfastly eyest thy purpose. CHAPTER 52. The Albatross. South-eastward from the Cape, off the
+still thou steadfastly eyest thy purpose. CHAPTER 52. The Albatross. South-eastward from the Cape, off the distant
