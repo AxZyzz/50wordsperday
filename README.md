@@ -2,4 +2,4 @@
 
 **2018-12-16**
 
-still thou steadfastly eyest thy
+still thou steadfastly eyest thy purpose.
