@@ -2,4 +2,4 @@
 
 **2018-12-17**
 
-view of
+view of that
