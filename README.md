@@ -2,4 +2,4 @@
 
 **2018-12-17**
 
-view of that sight so remarkable to a tyro in the far ocean fisheries—a whaler at sea, and long absent from home. As
+view of that sight so remarkable to a tyro in the far ocean fisheries—a whaler at sea, and long absent from home. As if
