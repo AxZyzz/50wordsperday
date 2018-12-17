@@ -2,4 +2,4 @@
 
 **2018-12-17**
 
-view of that sight so remarkable to a tyro
+view of that sight so remarkable to a tyro in
