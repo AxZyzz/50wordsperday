@@ -2,4 +2,4 @@
 
 **2018-12-17**
 
-view of that sight
+view of that sight so
