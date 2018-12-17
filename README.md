@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-12-16**
+**2018-12-17**
 
-still thou steadfastly eyest thy purpose. CHAPTER 52. The Albatross. South-eastward from the Cape, off the distant Crozetts, a good cruising ground for Right Whalemen, a sail loomed ahead, the Goney (Albatross) by name. As she slowly drew nigh, from my lofty perch at the fore-mast-head, I had a good
+view
