@@ -2,4 +2,4 @@
 
 **2018-12-18**
 
-long channels
+long channels of
