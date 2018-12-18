@@ -2,4 +2,4 @@
 
 **2018-12-18**
 
-long channels of
+long channels of reddened
