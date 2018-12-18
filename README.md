@@ -2,4 +2,4 @@
 
 **2018-12-18**
 
-long channels of reddened rust, while all her spars
+long channels of reddened rust, while all her spars and
