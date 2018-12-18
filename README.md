@@ -2,4 +2,4 @@
 
 **2018-12-18**
 
-long channels of reddened rust, while all her spars and her rigging were like the thick
+long channels of reddened rust, while all her spars and her rigging were like the thick branches
