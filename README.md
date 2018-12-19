@@ -2,4 +2,4 @@
 
 **2018-12-19**
 
-beasts,
+beasts, so
