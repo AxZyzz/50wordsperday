@@ -2,4 +2,4 @@
 
 **2018-12-19**
 
-beasts, so torn and bepatched the raiment that had survived
+beasts, so torn and bepatched the raiment that had survived nearly
