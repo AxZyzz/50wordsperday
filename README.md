@@ -2,4 +2,4 @@
 
 **2018-12-20**
 
-nigh to each other that we might almost have leaped from
+nigh to each other that we might almost have leaped from the
