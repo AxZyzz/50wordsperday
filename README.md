@@ -2,4 +2,4 @@
 
 **2018-12-20**
 
-nigh to each other that we
+nigh to each other that we might
