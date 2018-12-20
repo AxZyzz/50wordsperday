@@ -2,4 +2,4 @@
 
 **2018-12-20**
 
-nigh to
+nigh to each
