@@ -2,4 +2,4 @@
 
 **2018-12-20**
 
-nigh to each other that we might almost have leaped from the mast-heads of one ship to those of
+nigh to each other that we might almost have leaped from the mast-heads of one ship to those of the
