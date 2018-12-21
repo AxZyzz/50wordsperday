@@ -2,4 +2,4 @@
 
 **2018-12-21**
 
-Have ye seen the White Whale?”
+Have ye seen the White Whale?” But
