@@ -2,4 +2,4 @@
 
 **2018-12-21**
 
-Have ye seen the White Whale?” But as the strange captain, leaning over the pallid bulwarks, was in the act of putting his trumpet to his mouth, it somehow fell from his hand into the sea; and the wind now rising amain, he
+Have ye seen the White Whale?” But as the strange captain, leaning over the pallid bulwarks, was in the act of putting his trumpet to his mouth, it somehow fell from his hand into the sea; and the wind now rising amain, he in
