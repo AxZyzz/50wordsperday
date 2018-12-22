@@ -2,4 +2,4 @@
 
 **2018-12-22**
 
-without it. Meantime his ship
+without it. Meantime his ship was
