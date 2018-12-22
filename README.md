@@ -2,4 +2,4 @@
 
 **2018-12-22**
 
-without it. Meantime his ship was still increasing the
+without it. Meantime his ship was still increasing the distance
