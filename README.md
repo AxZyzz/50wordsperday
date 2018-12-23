@@ -2,4 +2,4 @@
 
 **2018-12-23**
 
-as though he would have
+as though he would have lowered
