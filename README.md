@@ -2,4 +2,4 @@
 
 **2018-12-23**
 
-as though
+as though he
