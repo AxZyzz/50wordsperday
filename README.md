@@ -2,4 +2,4 @@
 
 **2018-12-23**
 
-as though he would have lowered a boat to board the
+as though he would have lowered a boat to board the stranger,
