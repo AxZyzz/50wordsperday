@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-12-23**
+**2018-12-24**
 
-as though he would have lowered a boat to board the stranger, had not the threatening wind forbade. But taking advantage of his windward position, he again seized his trumpet, and knowing by her aspect that the stranger vessel was a Nantucketer and shortly bound home, he loudly hailed—“Ahoy there!
+This
