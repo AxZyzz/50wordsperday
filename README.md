@@ -2,4 +2,4 @@
 
 **2018-12-24**
 
-This is the Pequod, bound round the world! Tell them
+This is the Pequod, bound round the world! Tell them to
