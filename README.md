@@ -2,4 +2,4 @@
 
 **2018-12-25**
 
-accordance with
+accordance with their
