@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-12-24**
+**2018-12-25**
 
-This is the Pequod, bound round the world! Tell them to address all future letters to the Pacific ocean! and this time three years, if I am not at home, tell them to address them to ——” At that moment the two wakes were fairly crossed, and instantly, then, in
+accordance
