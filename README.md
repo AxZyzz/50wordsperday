@@ -2,4 +2,4 @@
 
 **2018-12-25**
 
-accordance with their singular ways, shoals of
+accordance with their singular ways, shoals of small
