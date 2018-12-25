@@ -2,4 +2,4 @@
 
 **2018-12-25**
 
-accordance with their singular ways, shoals of small harmless fish, that for some days before had been
+accordance with their singular ways, shoals of small harmless fish, that for some days before had been placidly
