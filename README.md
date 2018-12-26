@@ -2,4 +2,4 @@
 
 **2018-12-26**
 
-before have noticed a similar sight, yet, to any monomaniac man, the veriest trifles
+before have noticed a similar sight, yet, to any monomaniac man, the veriest trifles capriciously
