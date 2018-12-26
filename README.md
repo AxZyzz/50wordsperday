@@ -2,4 +2,4 @@
 
 **2018-12-26**
 
-before have noticed a similar sight, yet,
+before have noticed a similar sight, yet, to
