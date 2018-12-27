@@ -2,4 +2,4 @@
 
 **2018-12-27**
 
-man had ever before evinced. But turning to
+man had ever before evinced. But turning to the
