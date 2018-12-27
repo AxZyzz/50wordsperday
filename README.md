@@ -2,4 +2,4 @@
 
 **2018-12-27**
 
-man had ever before evinced.
+man had ever before evinced. But
