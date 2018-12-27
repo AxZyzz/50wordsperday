@@ -2,4 +2,4 @@
 
 **2018-12-27**
 
-man had ever before evinced. But turning to the steersman, who thus far had been holding the ship in
+man had ever before evinced. But turning to the steersman, who thus far had been holding the ship in the
