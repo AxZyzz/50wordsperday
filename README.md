@@ -2,4 +2,4 @@
 
 **2018-12-28**
 
-inspire proud feelings; but whereto does all that circumnavigation conduct? Only through
+inspire proud feelings; but whereto does all that circumnavigation conduct? Only through numberless
