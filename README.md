@@ -2,4 +2,4 @@
 
 **2018-12-28**
 
-inspire proud feelings; but whereto does all that circumnavigation conduct? Only through numberless perils to the very point whence we started, where
+inspire proud feelings; but whereto does all that circumnavigation conduct? Only through numberless perils to the very point whence we started, where those
