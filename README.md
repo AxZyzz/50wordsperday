@@ -2,4 +2,4 @@
 
 **2018-12-28**
 
-inspire proud
+inspire proud feelings;
