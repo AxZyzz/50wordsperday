@@ -2,4 +2,4 @@
 
 **2018-12-29**
 
-distances, and discover sights more sweet and strange than any Cyclades
+distances, and discover sights more sweet and strange than any Cyclades or
