@@ -2,4 +2,4 @@
 
 **2018-12-29**
 
-distances, and discover
+distances, and discover sights
