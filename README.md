@@ -2,4 +2,4 @@
 
 **2018-12-30**
 
-hearts; while chasing such over this round globe, they either lead us on in barren mazes or midway leave
+hearts; while chasing such over this round globe, they either lead us on in barren mazes or midway leave us
