@@ -2,4 +2,4 @@
 
 **2018-12-31**
 
-even had this not been the case, he would not after all, perhaps, have boarded
+even had this not been the case, he would not after all, perhaps, have boarded her—judging
