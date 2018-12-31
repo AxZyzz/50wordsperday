@@ -2,4 +2,4 @@
 
 **2018-12-31**
 
-even had this not been the
+even had this not been the case,
