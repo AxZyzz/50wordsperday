@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2018-12-31**
+**2019-01-01**
 
-even had this not been the case, he would not after all, perhaps, have boarded her—judging by his subsequent conduct on similar occasions—if so it had been that, by the process of hailing, he had obtained a negative answer to the question he put. For, as it eventually turned out,
+he
