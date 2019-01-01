@@ -2,4 +2,4 @@
 
 **2019-01-01**
 
-he cared not to consort, even for
+he cared not to consort, even for five
