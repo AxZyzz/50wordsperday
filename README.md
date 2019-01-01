@@ -2,4 +2,4 @@
 
 **2019-01-01**
 
-he cared not to consort, even for five minutes, with any stranger captain, except he could contribute some of that information he so absorbingly
+he cared not to consort, even for five minutes, with any stranger captain, except he could contribute some of that information he so absorbingly sought.
