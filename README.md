@@ -2,4 +2,4 @@
 
 **2019-01-02**
 
-and especially on a common cruising-ground. If two strangers crossing the
+and especially on a common cruising-ground. If two strangers crossing the Pine
