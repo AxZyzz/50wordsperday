@@ -2,4 +2,4 @@
 
 **2019-01-02**
 
-and especially on a common cruising-ground. If two strangers crossing
+and especially on a common cruising-ground. If two strangers crossing the
