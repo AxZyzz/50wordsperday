@@ -2,4 +2,4 @@
 
 **2019-01-03**
 
-a moment to interchange the news; and, perhaps, sitting down for a while and resting in concert: then, how much
+a moment to interchange the news; and, perhaps, sitting down for a while and resting in concert: then, how much more
