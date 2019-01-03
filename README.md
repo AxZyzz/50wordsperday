@@ -2,4 +2,4 @@
 
 **2019-01-03**
 
-a moment to interchange the news; and,
+a moment to interchange the news; and, perhaps,
