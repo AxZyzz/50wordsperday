@@ -2,4 +2,4 @@
 
 **2019-01-04**
 
-the far away King’s Mills; how much more natural, I say,
+the far away King’s Mills; how much more natural, I say, that
