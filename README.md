@@ -2,4 +2,4 @@
 
 **2019-01-05**
 
-one seaport,
+one seaport, and
