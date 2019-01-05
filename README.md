@@ -2,4 +2,4 @@
 
 **2019-01-05**
 
-one seaport, and whose captains, officers, and not a few of the men are personally known to each other; and consequently, have all sorts
+one seaport, and whose captains, officers, and not a few of the men are personally known to each other; and consequently, have all sorts of
