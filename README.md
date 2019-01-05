@@ -2,4 +2,4 @@
 
 **2019-01-05**
 
-one seaport, and whose captains, officers, and not a few
+one seaport, and whose captains, officers, and not a few of
