@@ -2,4 +2,4 @@
 
 **2019-01-06**
 
-to let her have some papers of a date a year or two later than the last one on her blurred and thumb-worn files. And in return for that
+to let her have some papers of a date a year or two later than the last one on her blurred and thumb-worn files. And in return for that courtesy,
