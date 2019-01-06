@@ -2,4 +2,4 @@
 
 **2019-01-06**
 
-to let her have some papers of a date a year or two later
+to let her have some papers of a date a year or two later than
