@@ -2,4 +2,4 @@
 
 **2019-01-07**
 
-of the utmost importance to her. And in degree, all this will hold true concerning whaling
+of the utmost importance to her. And in degree, all this will hold true concerning whaling vessels
