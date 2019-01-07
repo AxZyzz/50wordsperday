@@ -2,4 +2,4 @@
 
 **2019-01-07**
 
-of the utmost importance to her.
+of the utmost importance to her. And
