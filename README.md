@@ -2,4 +2,4 @@
 
 **2019-01-08**
 
-far remote vessel; and some of those letters may be for the people of the ship she now meets. Besides, they
+far remote vessel; and some of those letters may be for the people of the ship she now meets. Besides, they would
