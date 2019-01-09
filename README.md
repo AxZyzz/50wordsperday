@@ -2,4 +2,4 @@
 
 **2019-01-09**
 
-arising from a common pursuit and mutually shared privations and perils. Nor would
+arising from a common pursuit and mutually shared privations and perils. Nor would difference
