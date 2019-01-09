@@ -2,4 +2,4 @@
 
 **2019-01-09**
 
-arising from a common pursuit and
+arising from a common pursuit and mutually
