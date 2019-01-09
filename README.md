@@ -2,4 +2,4 @@
 
 **2019-01-09**
 
-arising from
+arising from a
