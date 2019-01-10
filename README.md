@@ -2,4 +2,4 @@
 
 **2019-01-10**
 
-such meetings do not very often occur, and when they do occur there
+such meetings do not very often occur, and when they do occur there is
