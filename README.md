@@ -2,4 +2,4 @@
 
 **2019-01-10**
 
-such meetings do
+such meetings do not
