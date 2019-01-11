@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-01-10**
+**2019-01-11**
 
-such meetings do not very often occur, and when they do occur there is too apt to be a sort of shyness between them; for your Englishman is rather reserved, and your Yankee, he does not fancy that sort of thing in anybody but himself. Besides, the English whalers sometimes
+affect
