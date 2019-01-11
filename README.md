@@ -2,4 +2,4 @@
 
 **2019-01-11**
 
-affect a kind of metropolitan superiority over the
+affect a kind of metropolitan superiority over the American
