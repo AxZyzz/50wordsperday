@@ -2,4 +2,4 @@
 
 **2019-01-11**
 
-affect a kind of metropolitan
+affect a kind of metropolitan superiority
