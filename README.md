@@ -2,4 +2,4 @@
 
 **2019-01-12**
 
-more whales than all the English, collectively, in ten years. But this
+more whales than all the English, collectively, in ten years. But this is
