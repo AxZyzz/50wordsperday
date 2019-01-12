@@ -2,4 +2,4 @@
 
 **2019-01-12**
 
-more whales than all the English, collectively, in ten years. But this is a harmless little foible in the English whale-hunters,
+more whales than all the English, collectively, in ten years. But this is a harmless little foible in the English whale-hunters, which
