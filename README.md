@@ -2,4 +2,4 @@
 
 **2019-01-12**
 
-more whales than all
+more whales than all the
