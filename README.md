@@ -2,4 +2,4 @@
 
 **2019-01-13**
 
-sailing the sea, the whalers have most reason to
+sailing the sea, the whalers have most reason to be
