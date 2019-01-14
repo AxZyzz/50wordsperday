@@ -2,4 +2,4 @@
 
 **2019-01-14**
 
-dandies in Broadway; and all the time indulging, perhaps,
+dandies in Broadway; and all the time indulging, perhaps, in
