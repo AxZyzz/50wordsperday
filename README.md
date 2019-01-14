@@ -2,4 +2,4 @@
 
 **2019-01-14**
 
-dandies in Broadway; and all the time indulging, perhaps, in finical criticism upon each other’s
+dandies in Broadway; and all the time indulging, perhaps, in finical criticism upon each other’s rig.
