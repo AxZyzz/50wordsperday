@@ -2,4 +2,4 @@
 
 **2019-01-14**
 
-dandies in Broadway; and
+dandies in Broadway; and all
