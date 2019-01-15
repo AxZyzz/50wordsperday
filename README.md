@@ -2,4 +2,4 @@
 
 **2019-01-15**
 
-much right-down hearty good-will and
+much right-down hearty good-will and brotherly
