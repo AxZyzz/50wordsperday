@@ -2,4 +2,4 @@
 
 **2019-01-16**
 
-skulls?”—the same way that whalers hail—“How many
+skulls?”—the same way that whalers hail—“How many barrels?”
