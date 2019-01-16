@@ -2,4 +2,4 @@
 
 **2019-01-16**
 
-skulls?”—the same
+skulls?”—the same way
