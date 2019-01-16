@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-01-15**
+**2019-01-16**
 
-much right-down hearty good-will and brotherly love about it at all. As touching Slave-ships meeting, why, they are in such a prodigious hurry, they run away from each other as soon as possible. And as for Pirates, when they chance to cross each other’s cross-bones, the first hail is—“How many
+skulls?”—the
