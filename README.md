@@ -2,4 +2,4 @@
 
 **2019-01-17**
 
-whaler do when she meets
+whaler do when she meets another
