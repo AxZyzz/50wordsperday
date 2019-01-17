@@ -2,4 +2,4 @@
 
 **2019-01-17**
 
-whaler do when she meets another whaler in any sort of decent weather? She has a “_Gam_,” a thing so utterly unknown to all other ships that they never heard
+whaler do when she meets another whaler in any sort of decent weather? She has a “_Gam_,” a thing so utterly unknown to all other ships that they never heard of
