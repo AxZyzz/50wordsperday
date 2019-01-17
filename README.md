@@ -2,4 +2,4 @@
 
 **2019-01-17**
 
-whaler do
+whaler do when
