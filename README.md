@@ -2,4 +2,4 @@
 
 **2019-01-18**
 
-gamesome stuff about “spouters” and “blubber-boilers,”
+gamesome stuff about “spouters” and “blubber-boilers,” and
