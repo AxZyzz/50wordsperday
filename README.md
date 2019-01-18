@@ -2,4 +2,4 @@
 
 **2019-01-18**
 
-gamesome stuff about
+gamesome stuff about “spouters”
