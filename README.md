@@ -2,4 +2,4 @@
 
 **2019-01-18**
 
-gamesome stuff about “spouters” and “blubber-boilers,” and such like pretty
+gamesome stuff about “spouters” and “blubber-boilers,” and such like pretty exclamations.
