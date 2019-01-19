@@ -2,4 +2,4 @@
 
 **2019-01-19**
 
-say, I should like to know whether
+say, I should like to know whether that
