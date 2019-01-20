@@ -2,4 +2,4 @@
 
 **2019-01-20**
 
-I conclude,
+I conclude, that
