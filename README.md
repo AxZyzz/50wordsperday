@@ -2,4 +2,4 @@
 
 **2019-01-20**
 
-I conclude, that in boasting
+I conclude, that in boasting himself
