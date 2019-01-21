@@ -2,4 +2,4 @@
 
 **2019-01-21**
 
-Johnson never attained to that erudition; Noah Webster’s ark does not hold it. Nevertheless, this same expressive word has now
+Johnson never attained to that erudition; Noah Webster’s ark does not hold it. Nevertheless, this same expressive word has now for
