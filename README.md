@@ -2,4 +2,4 @@
 
 **2019-01-21**
 
-Johnson never
+Johnson never attained
