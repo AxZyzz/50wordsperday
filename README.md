@@ -2,4 +2,4 @@
 
 **2019-01-21**
 
-Johnson never attained to that erudition; Noah
+Johnson never attained to that erudition; Noah Webster’s
