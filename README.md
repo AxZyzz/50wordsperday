@@ -2,4 +2,4 @@
 
 **2019-01-21**
 
-Johnson never attained to that
+Johnson never attained to that erudition;
