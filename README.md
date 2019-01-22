@@ -2,4 +2,4 @@
 
 **2019-01-22**
 
-me learnedly define it. GAM. NOUN—_A
+me learnedly define it. GAM. NOUN—_A social
