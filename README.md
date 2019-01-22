@@ -2,4 +2,4 @@
 
 **2019-01-22**
 
-me learnedly define it. GAM. NOUN—_A social meeting of two_ (_or
+me learnedly define it. GAM. NOUN—_A social meeting of two_ (_or more_)
