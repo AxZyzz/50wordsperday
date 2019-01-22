@@ -2,4 +2,4 @@
 
 **2019-01-22**
 
-me learnedly define it. GAM. NOUN—_A social meeting of two_ (_or more_) _Whaleships, generally on a cruising-ground; when, after exchanging hails, they exchange visits by
+me learnedly define it. GAM. NOUN—_A social meeting of two_ (_or more_) _Whaleships, generally on a cruising-ground; when, after exchanging hails, they exchange visits by boats’
