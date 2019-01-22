@@ -2,4 +2,4 @@
 
 **2019-01-22**
 
-me learnedly define
+me learnedly define it.
