@@ -2,4 +2,4 @@
 
 **2019-01-23**
 
-little item about Gamming which must
+little item about Gamming which must not
