@@ -2,4 +2,4 @@
 
 **2019-01-24**
 
-sometimes cushioned seat there, and often steers himself with a pretty little milliner’s
+sometimes cushioned seat there, and often steers himself with a pretty little milliner’s tiller
