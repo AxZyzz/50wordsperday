@@ -2,4 +2,4 @@
 
 **2019-01-24**
 
-sometimes cushioned seat
+sometimes cushioned seat there,
