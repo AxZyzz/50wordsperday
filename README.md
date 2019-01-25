@@ -2,4 +2,4 @@
 
 **2019-01-25**
 
-castors like gouty old aldermen in patent chairs. And
+castors like gouty old aldermen in patent chairs. And as
