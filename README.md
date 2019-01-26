@@ -2,4 +2,4 @@
 
 **2019-01-26**
 
-steersman upon the occasion, and the captain, having no place to sit
+steersman upon the occasion, and the captain, having no place to sit in,
