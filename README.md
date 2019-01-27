@@ -2,4 +2,4 @@
 
 **2019-01-27**
 
-ships, this standing captain
+ships, this standing captain is
