@@ -2,4 +2,4 @@
 
 **2019-01-27**
 
-ships, this
+ships, this standing
