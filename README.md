@@ -2,4 +2,4 @@
 
 **2019-01-28**
 
-rapping his knees in front. He is thus completely wedged before and behind, and can only expand himself sideways by
+rapping his knees in front. He is thus completely wedged before and behind, and can only expand himself sideways by settling
