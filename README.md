@@ -2,4 +2,4 @@
 
 **2019-01-28**
 
-rapping his knees in front. He is thus
+rapping his knees in front. He is thus completely
