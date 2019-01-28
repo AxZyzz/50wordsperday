@@ -2,4 +2,4 @@
 
 **2019-01-28**
 
-rapping his knees in
+rapping his knees in front.
