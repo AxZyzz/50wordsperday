@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-01-28**
+**2019-01-29**
 
-rapping his knees in front. He is thus completely wedged before and behind, and can only expand himself sideways by settling down on his stretched legs; but a sudden, violent pitch of the boat will often go far to topple him, because length of foundation is nothing without corresponding breadth.
+Merely
