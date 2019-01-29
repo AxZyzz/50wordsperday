@@ -2,4 +2,4 @@
 
 **2019-01-29**
 
-Merely make a spread angle of two poles, and you cannot stand them up. Then, again, it would never do in plain sight of the world’s riveted eyes,
+Merely make a spread angle of two poles, and you cannot stand them up. Then, again, it would never do in plain sight of the world’s riveted eyes, it
