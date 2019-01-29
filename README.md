@@ -2,4 +2,4 @@
 
 **2019-01-29**
 
-Merely make a spread
+Merely make a spread angle
