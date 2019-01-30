@@ -2,4 +2,4 @@
 
 **2019-01-30**
 
-anything with his hands; indeed, as token
+anything with his hands; indeed, as token of
