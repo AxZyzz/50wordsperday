@@ -2,4 +2,4 @@
 
 **2019-01-30**
 
-anything with his hands;
+anything with his hands; indeed,
