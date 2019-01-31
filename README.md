@@ -2,4 +2,4 @@
 
 **2019-01-31**
 
-for an uncommonly critical moment or two,
+for an uncommonly critical moment or two, in
