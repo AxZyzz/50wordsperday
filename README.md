@@ -2,4 +2,4 @@
 
 **2019-01-31**
 
-for an uncommonly critical moment or two, in a sudden squall say—to seize hold of the nearest oarsman’s hair, and hold on there like grim
+for an uncommonly critical moment or two, in a sudden squall say—to seize hold of the nearest oarsman’s hair, and hold on there like grim death.
