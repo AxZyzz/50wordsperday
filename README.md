@@ -2,4 +2,4 @@
 
 **2019-01-31**
 
-for an uncommonly
+for an uncommonly critical
