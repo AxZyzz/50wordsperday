@@ -2,4 +2,4 @@
 
 **2019-02-01**
 
-is much like some noted four corners of a great highway, where you meet more travellers than in any other
+is much like some noted four corners of a great highway, where you meet more travellers than in any other part.
