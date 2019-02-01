@@ -2,4 +2,4 @@
 
 **2019-02-01**
 
-is much like some
+is much like some noted
