@@ -2,4 +2,4 @@
 
 **2019-02-01**
 
-is much like some noted four corners of a great highway, where you meet
+is much like some noted four corners of a great highway, where you meet more
