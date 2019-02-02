@@ -2,4 +2,4 @@
 
 **2019-02-02**
 
-ensued she gave us strong news of Moby
+ensued she gave us strong news of Moby Dick.
