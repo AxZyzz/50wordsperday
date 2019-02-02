@@ -2,4 +2,4 @@
 
 **2019-02-02**
 
-ensued she gave us strong news
+ensued she gave us strong news of
