@@ -2,4 +2,4 @@
 
 **2019-02-02**
 
-ensued she gave us strong news of Moby Dick. To some the general interest in the White Whale was now wildly heightened by a circumstance
+ensued she gave us strong news of Moby Dick. To some the general interest in the White Whale was now wildly heightened by a circumstance of
