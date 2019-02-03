@@ -2,4 +2,4 @@
 
 **2019-02-03**
 
-God which at times are said to overtake some men.
+God which at times are said to overtake some men. This
