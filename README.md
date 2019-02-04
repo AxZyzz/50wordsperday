@@ -2,4 +2,4 @@
 
 **2019-02-04**
 
-was unknown to
+was unknown to the
