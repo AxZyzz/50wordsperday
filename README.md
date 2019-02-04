@@ -2,4 +2,4 @@
 
 **2019-02-04**
 
-was unknown to the captain of
+was unknown to the captain of the
