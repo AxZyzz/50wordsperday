@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-02-03**
+**2019-02-04**
 
-God which at times are said to overtake some men. This latter circumstance, with its own particular accompaniments, forming what may be called the secret part of the tragedy about to be narrated, never reached the ears of Captain Ahab or his mates. For that secret part of the story
+was
