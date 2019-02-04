@@ -2,4 +2,4 @@
 
 **2019-02-04**
 
-was unknown to the captain of the Town-Ho
+was unknown to the captain of the Town-Ho himself.
