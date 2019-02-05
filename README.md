@@ -2,4 +2,4 @@
 
 **2019-02-05**
 
-it in that way, that when he was wakened he could not well withhold the rest. Nevertheless, so potent an influence did this thing
+it in that way, that when he was wakened he could not well withhold the rest. Nevertheless, so potent an influence did this thing have
