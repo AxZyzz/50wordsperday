@@ -2,4 +2,4 @@
 
 **2019-02-05**
 
-it in that way, that when he was
+it in that way, that when he was wakened
