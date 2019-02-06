@@ -2,4 +2,4 @@
 
 **2019-02-06**
 
-they governed in this matter, that they kept the secret among
+they governed in this matter, that they kept the secret among themselves
