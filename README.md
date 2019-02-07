@@ -2,4 +2,4 @@
 
 **2019-02-07**
 
-lasting record. *The ancient
+lasting record. *The ancient whale-cry
