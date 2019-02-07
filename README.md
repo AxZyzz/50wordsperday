@@ -2,4 +2,4 @@
 
 **2019-02-07**
 
-lasting record. *The ancient whale-cry upon first sighting a whale from the mast-head, still used by whalemen in hunting the famous Gallipagos
+lasting record. *The ancient whale-cry upon first sighting a whale from the mast-head, still used by whalemen in hunting the famous Gallipagos terrapin.
