@@ -2,4 +2,4 @@
 
 **2019-02-09**
 
-first learning the events which I am about
+first learning the events which I am about rehearsing
