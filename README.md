@@ -2,4 +2,4 @@
 
 **2019-02-09**
 
-first learning
+first learning the
