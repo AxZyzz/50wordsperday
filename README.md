@@ -2,4 +2,4 @@
 
 **2019-02-09**
 
-first learning the events which I am
+first learning the events which I am about
