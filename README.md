@@ -2,4 +2,4 @@
 
 **2019-02-10**
 
-handling the pumps, according to daily
+handling the pumps, according to daily usage,
