@@ -2,4 +2,4 @@
 
 **2019-02-11**
 
-averse to quit them,
+averse to quit them, and
