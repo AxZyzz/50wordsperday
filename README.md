@@ -2,4 +2,4 @@
 
 **2019-02-11**
 
-averse
+averse to
