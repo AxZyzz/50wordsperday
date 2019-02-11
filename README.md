@@ -2,4 +2,4 @@
 
 **2019-02-11**
 
-averse to quit them, and the leak not being then
+averse to quit them, and the leak not being then considered
