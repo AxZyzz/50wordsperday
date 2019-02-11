@@ -2,4 +2,4 @@
 
 **2019-02-11**
 
-averse to quit them, and the leak not being then considered at all dangerous, though, indeed, they could not find it after searching the
+averse to quit them, and the leak not being then considered at all dangerous, though, indeed, they could not find it after searching the hold
