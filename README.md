@@ -2,4 +2,4 @@
 
 **2019-02-12**
 
-easy intervals; but no good luck came; more days went by, and not only was the leak
+easy intervals; but no good luck came; more days went by, and not only was the leak yet
