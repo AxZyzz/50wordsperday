@@ -2,4 +2,4 @@
 
 **2019-02-12**
 
-easy intervals; but no good luck came; more days went by,
+easy intervals; but no good luck came; more days went by, and
