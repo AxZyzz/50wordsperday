@@ -2,4 +2,4 @@
 
 **2019-02-12**
 
-easy intervals;
+easy intervals; but
