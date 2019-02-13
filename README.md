@@ -2,4 +2,4 @@
 
 **2019-02-13**
 
-hove out and repaired. “Though no small passage was before her, yet, if
+hove out and repaired. “Though no small passage was before her, yet, if the
