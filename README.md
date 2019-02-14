@@ -2,4 +2,4 @@
 
 **2019-02-14**
 
-easily keep the ship free; never mind if the leak should double on her. In truth, well nigh the whole
+easily keep the ship free; never mind if the leak should double on her. In truth, well nigh the whole of
