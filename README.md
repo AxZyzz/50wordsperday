@@ -2,4 +2,4 @@
 
 **2019-02-15**
 
-it not been for the brutal overbearing of Radney, the mate, a Vineyarder, and
+it not been for the brutal overbearing of Radney, the mate, a Vineyarder, and the
