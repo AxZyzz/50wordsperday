@@ -2,4 +2,4 @@
 
 **2019-02-16**
 
-of our Lake Erie, Don; but—I crave your courtesy—may be, you shall soon hear
+of our Lake Erie, Don; but—I crave your courtesy—may be, you shall soon hear further
