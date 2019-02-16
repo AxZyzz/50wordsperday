@@ -2,4 +2,4 @@
 
 **2019-02-16**
 
-of our Lake Erie, Don;
+of our Lake Erie, Don; but—I
