@@ -2,4 +2,4 @@
 
 **2019-02-17**
 
-of our America,
+of our America, had
