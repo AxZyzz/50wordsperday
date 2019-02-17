@@ -2,4 +2,4 @@
 
 **2019-02-17**
 
-of our America, had yet been nurtured
+of our America, had yet been nurtured by
