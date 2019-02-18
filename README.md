@@ -2,4 +2,4 @@
 
 **2019-02-18**
 
-of its rimmed varieties of races and of climes.
+of its rimmed varieties of races and of climes. They
