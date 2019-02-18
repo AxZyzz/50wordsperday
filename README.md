@@ -2,4 +2,4 @@
 
 **2019-02-18**
 
-of its rimmed varieties of races
+of its rimmed varieties of races and
