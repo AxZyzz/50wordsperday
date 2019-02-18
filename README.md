@@ -2,4 +2,4 @@
 
 **2019-02-18**
 
-of its
+of its rimmed
