@@ -2,4 +2,4 @@
 
 **2019-02-18**
 
-of its rimmed varieties of races and of climes. They contain round archipelagoes of romantic isles, even as the Polynesian waters
+of its rimmed varieties of races and of climes. They contain round archipelagoes of romantic isles, even as the Polynesian waters do;
