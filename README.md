@@ -2,4 +2,4 @@
 
 **2019-02-19**
 
-all round their
+all round their banks;
