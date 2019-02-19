@@ -2,4 +2,4 @@
 
 **2019-02-19**
 
-all round their banks; here and there are frowned upon by batteries, and by the goat-like craggy guns of lofty Mackinaw;
+all round their banks; here and there are frowned upon by batteries, and by the goat-like craggy guns of lofty Mackinaw; they
