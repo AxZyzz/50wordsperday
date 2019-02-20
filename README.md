@@ -2,4 +2,4 @@
 
 **2019-02-20**
 
-leagues and leagues are flanked by ancient and
+leagues and leagues are flanked by ancient and unentered
