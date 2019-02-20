@@ -2,4 +2,4 @@
 
 **2019-02-20**
 
-leagues and leagues are flanked by ancient and unentered forests, where the gaunt pines
+leagues and leagues are flanked by ancient and unentered forests, where the gaunt pines stand
