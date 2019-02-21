@@ -2,4 +2,4 @@
 
 **2019-02-21**
 
-and Cleveland, as well as Winnebago
+and Cleveland, as well as Winnebago villages;
