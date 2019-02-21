@@ -2,4 +2,4 @@
 
 **2019-02-21**
 
-and Cleveland, as
+and Cleveland, as well
