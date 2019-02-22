@@ -2,4 +2,4 @@
 
 **2019-02-22**
 
-of sight
+of sight of
