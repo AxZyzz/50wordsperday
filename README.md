@@ -2,4 +2,4 @@
 
 **2019-02-22**
 
-of sight of land, however inland,
+of sight of land, however inland, they
