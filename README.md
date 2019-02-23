@@ -2,4 +2,4 @@
 
 **2019-02-23**
 
-him down on the lone Nantucket beach, to nurse
+him down on the lone Nantucket beach, to nurse at
