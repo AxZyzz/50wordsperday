@@ -2,4 +2,4 @@
 
 **2019-02-24**
 
-Bowie-knives. Yet
+Bowie-knives. Yet was
