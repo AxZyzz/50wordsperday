@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-02-23**
+**2019-02-24**
 
-him down on the lone Nantucket beach, to nurse at his maternal sea; though in after life he had long followed our austere Atlantic and your contemplative Pacific; yet was he quite as vengeful and full of social quarrel as the backwoods seaman, fresh from the latitudes of buck-horn handled
+Bowie-knives.
