@@ -2,4 +2,4 @@
 
 **2019-02-24**
 
-Bowie-knives. Yet was this Nantucketer a man with some
+Bowie-knives. Yet was this Nantucketer a man with some good-hearted
