@@ -2,4 +2,4 @@
 
 **2019-02-24**
 
-Bowie-knives. Yet was this Nantucketer a man with some good-hearted traits; and this Lakeman, a mariner,
+Bowie-knives. Yet was this Nantucketer a man with some good-hearted traits; and this Lakeman, a mariner, who
