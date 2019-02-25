@@ -2,4 +2,4 @@
 
 **2019-02-25**
 
-retained harmless and docile. At all events, he had
+retained harmless and docile. At all events, he had proved
