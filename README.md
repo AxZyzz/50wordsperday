@@ -2,4 +2,4 @@
 
 **2019-02-25**
 
-retained harmless and
+retained harmless and docile.
