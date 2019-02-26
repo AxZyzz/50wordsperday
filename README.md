@@ -2,4 +2,4 @@
 
 **2019-02-26**
 
-seemed again increasing, but only so
+seemed again increasing, but only so as
