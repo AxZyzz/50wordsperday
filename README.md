@@ -2,4 +2,4 @@
 
 **2019-02-26**
 
-seemed again increasing, but only so as to require an hour or more at the pumps every day. You must
+seemed again increasing, but only so as to require an hour or more at the pumps every day. You must know
