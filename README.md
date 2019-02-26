@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-02-25**
+**2019-02-26**
 
-retained harmless and docile. At all events, he had proved so thus far; but Radney was doomed and made mad, and Steelkilt—but, gentlemen, you shall hear. “It was not more than a day or two at the furthest after pointing her prow for her island haven, that the Town-Ho’s leak
+seemed
