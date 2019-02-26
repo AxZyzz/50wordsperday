@@ -2,4 +2,4 @@
 
 **2019-02-26**
 
-seemed again increasing, but only so as to require an hour or more at the pumps
+seemed again increasing, but only so as to require an hour or more at the pumps every
