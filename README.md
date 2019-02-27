@@ -2,4 +2,4 @@
 
 **2019-02-27**
 
-should the officer of the deck happen
+should the officer of the deck happen to
