@@ -2,4 +2,4 @@
 
 **2019-02-27**
 
-should the officer of the deck happen to forget his duty in that respect, the probability would be that he and his shipmates would never
+should the officer of the deck happen to forget his duty in that respect, the probability would be that he and his shipmates would never again
