@@ -2,4 +2,4 @@
 
 **2019-02-28**
 
-westward, gentlemen, is it altogether unusual for ships to keep clanging at their pump-handles in
+westward, gentlemen, is it altogether unusual for ships to keep clanging at their pump-handles in full
