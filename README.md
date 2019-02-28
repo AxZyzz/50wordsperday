@@ -2,4 +2,4 @@
 
 **2019-02-28**
 
-westward, gentlemen, is it altogether unusual
+westward, gentlemen, is it altogether unusual for
