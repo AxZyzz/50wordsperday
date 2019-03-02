@@ -2,4 +2,4 @@
 
 **2019-03-02**
 
-manifested by several of her company; especially by Radney the mate. He commanded
+manifested by several of her company; especially by Radney the mate. He commanded the
