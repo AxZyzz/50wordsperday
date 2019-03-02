@@ -2,4 +2,4 @@
 
 **2019-03-02**
 
-manifested by several
+manifested by several of
