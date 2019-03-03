@@ -2,4 +2,4 @@
 
 **2019-03-03**
 
-apprehensiveness touching his own person as any
+apprehensiveness touching his own person as any fearless,
