@@ -2,4 +2,4 @@
 
 **2019-03-05**
 
-the deck, and poured itself out in steady spouts at the lee scupper-holes.
+the deck, and poured itself out in steady spouts at the lee scupper-holes. “Now,
