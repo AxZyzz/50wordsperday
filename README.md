@@ -2,4 +2,4 @@
 
 **2019-03-05**
 
-the deck, and poured
+the deck, and poured itself
