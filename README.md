@@ -2,4 +2,4 @@
 
 **2019-03-06**
 
-his superior in general pride
+his superior in general pride of
