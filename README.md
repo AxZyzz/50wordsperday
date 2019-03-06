@@ -2,4 +2,4 @@
 
 **2019-03-06**
 
-his superior in general pride of manhood, straightway against that man he conceives an unconquerable dislike and bitterness; and if
+his superior in general pride of manhood, straightway against that man he conceives an unconquerable dislike and bitterness; and if he
