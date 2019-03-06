@@ -2,4 +2,4 @@
 
 **2019-03-06**
 
-his superior in general pride of manhood,
+his superior in general pride of manhood, straightway
