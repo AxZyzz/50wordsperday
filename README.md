@@ -2,4 +2,4 @@
 
 **2019-03-07**
 
-gentlemen, at all events Steelkilt was a tall and noble animal with a head like a Roman, and
+gentlemen, at all events Steelkilt was a tall and noble animal with a head like a Roman, and a
