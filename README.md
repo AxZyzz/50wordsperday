@@ -2,4 +2,4 @@
 
 **2019-03-08**
 
-he been born son to Charlemagne’s father. But Radney, the mate, was
+he been born son to Charlemagne’s father. But Radney, the mate, was ugly
