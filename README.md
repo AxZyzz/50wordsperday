@@ -2,4 +2,4 @@
 
 **2019-03-09**
 
-not to notice him, but
+not to notice him, but unawed,
