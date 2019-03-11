@@ -2,4 +2,4 @@
 
 **2019-03-11**
 
-work cutting and
+work cutting and slashing
