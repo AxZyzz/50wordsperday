@@ -2,4 +2,4 @@
 
 **2019-03-11**
 
-work cutting and slashing at the bottom;
+work cutting and slashing at the bottom; making
