@@ -2,4 +2,4 @@
 
 **2019-03-11**
 
-work cutting and slashing at the bottom; making improvements, I suppose. If old Rad were here now,
+work cutting and slashing at the bottom; making improvements, I suppose. If old Rad were here now, I’d
