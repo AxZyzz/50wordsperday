@@ -2,4 +2,4 @@
 
 **2019-03-12**
 
-the rest of his property is invested
+the rest of his property is invested in
