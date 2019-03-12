@@ -2,4 +2,4 @@
 
 **2019-03-12**
 
-the rest of his
+the rest of his property
