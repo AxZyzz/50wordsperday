@@ -2,4 +2,4 @@
 
 **2019-03-12**
 
-the rest of his property is invested in looking-glasses. I wonder if he’d give a poor devil
+the rest of his property is invested in looking-glasses. I wonder if he’d give a poor devil like
