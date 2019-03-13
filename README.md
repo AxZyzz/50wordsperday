@@ -2,4 +2,4 @@
 
 **2019-03-13**
 
-Steelkilt, merry as a cricket.
+Steelkilt, merry as a cricket. ‘Lively,
