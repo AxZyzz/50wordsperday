@@ -2,4 +2,4 @@
 
 **2019-03-13**
 
-Steelkilt, merry as a cricket. ‘Lively, boys, lively, now!’
+Steelkilt, merry as a cricket. ‘Lively, boys, lively, now!’ And
