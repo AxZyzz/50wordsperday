@@ -2,4 +2,4 @@
 
 **2019-03-14**
 
-last, with the rest of his band, the Lakeman went forward all panting, and sat himself down on the windlass; his face fiery
+last, with the rest of his band, the Lakeman went forward all panting, and sat himself down on the windlass; his face fiery red,
