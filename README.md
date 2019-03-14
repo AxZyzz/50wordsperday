@@ -2,4 +2,4 @@
 
 **2019-03-14**
 
-last, with the rest of his band,
+last, with the rest of his band, the
