@@ -2,4 +2,4 @@
 
 **2019-03-15**
 
-man in that corporeally exasperated state, I know not; but so it happened. Intolerably striding along the deck, the mate
+man in that corporeally exasperated state, I know not; but so it happened. Intolerably striding along the deck, the mate commanded
