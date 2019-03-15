@@ -2,4 +2,4 @@
 
 **2019-03-15**
 
-man in that corporeally exasperated state,
+man in that corporeally exasperated state, I
