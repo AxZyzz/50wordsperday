@@ -2,4 +2,4 @@
 
 **2019-03-16**
 
-gentlemen, sweeping a ship’s deck at
+gentlemen, sweeping a ship’s deck at sea
