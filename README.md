@@ -2,4 +2,4 @@
 
 **2019-03-16**
 
-gentlemen, sweeping a ship’s deck at sea is a piece of
+gentlemen, sweeping a ship’s deck at sea is a piece of household
