@@ -2,4 +2,4 @@
 
 **2019-03-17**
 
-and the instinctive love of neatness in seamen; some
+and the instinctive love of neatness in seamen; some of
