@@ -2,4 +2,4 @@
 
 **2019-03-18**
 
-been divided into gangs,
+been divided into gangs, taking
