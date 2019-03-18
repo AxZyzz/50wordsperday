@@ -2,4 +2,4 @@
 
 **2019-03-18**
 
-been divided
+been divided into
