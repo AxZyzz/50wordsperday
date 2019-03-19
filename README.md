@@ -2,4 +2,4 @@
 
 **2019-03-19**
 
-his comrades. I mention
+his comrades. I mention all
