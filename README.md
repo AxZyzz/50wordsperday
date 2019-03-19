@@ -2,4 +2,4 @@
 
 **2019-03-19**
 
-his comrades. I mention all these particulars so that you may
+his comrades. I mention all these particulars so that you may understand
