@@ -2,4 +2,4 @@
 
 **2019-03-20**
 
-Any man who has gone sailor in a whale-ship will understand this;
+Any man who has gone sailor in a whale-ship will understand this; and
