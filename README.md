@@ -2,4 +2,4 @@
 
 **2019-03-20**
 
-Any man who has
+Any man who has gone
