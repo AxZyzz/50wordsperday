@@ -2,4 +2,4 @@
 
 **2019-03-21**
 
-stacks of powder-casks heaped
+stacks of powder-casks heaped up
