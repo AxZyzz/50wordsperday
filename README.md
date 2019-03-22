@@ -2,4 +2,4 @@
 
 **2019-03-22**
 
-aggrieved—this nameless phantom feeling, gentlemen, stole over Steelkilt. “Therefore, in his
+aggrieved—this nameless phantom feeling, gentlemen, stole over Steelkilt. “Therefore, in his ordinary
