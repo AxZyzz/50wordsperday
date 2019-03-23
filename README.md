@@ -2,4 +2,4 @@
 
 **2019-03-23**
 
-the shovel, he pointed
+the shovel, he pointed to
