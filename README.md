@@ -2,4 +2,4 @@
 
 **2019-03-23**
 
-the shovel, he pointed to three lads as the customary sweepers; who, not being billeted at the pumps, had done little
+the shovel, he pointed to three lads as the customary sweepers; who, not being billeted at the pumps, had done little or
