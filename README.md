@@ -2,4 +2,4 @@
 
 **2019-03-24**
 
-with an uplifted cooper’s
+with an uplifted cooper’s club
