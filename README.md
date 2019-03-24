@@ -2,4 +2,4 @@
 
 **2019-03-24**
 
-with an uplifted cooper’s club hammer which he had snatched from a cask near by.
+with an uplifted cooper’s club hammer which he had snatched from a cask near by. “Heated
