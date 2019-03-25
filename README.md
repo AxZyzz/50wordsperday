@@ -2,4 +2,4 @@
 
 **2019-03-25**
 
-still smothering the conflagration within him, without speaking he remained doggedly rooted to his
+still smothering the conflagration within him, without speaking he remained doggedly rooted to his seat,
