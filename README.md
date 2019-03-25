@@ -2,4 +2,4 @@
 
 **2019-03-25**
 
-still smothering the conflagration
+still smothering the conflagration within
