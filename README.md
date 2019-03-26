@@ -2,4 +2,4 @@
 
 **2019-03-26**
 
-mate with his menacing hammer, deliberately repeated his intention not to obey. Seeing, however,
+mate with his menacing hammer, deliberately repeated his intention not to obey. Seeing, however, that
