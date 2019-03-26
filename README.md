@@ -2,4 +2,4 @@
 
 **2019-03-26**
 
-mate with his menacing
+mate with his menacing hammer,
