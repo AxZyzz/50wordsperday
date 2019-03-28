@@ -2,4 +2,4 @@
 
 **2019-03-28**
 
-that hammer away, or look to yourself.’ But the predestinated
+that hammer away, or look to yourself.’ But the predestinated mate
