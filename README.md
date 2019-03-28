@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-03-27**
+**2019-03-28**
 
-the two went once slowly round the windlass; when, resolved at last no longer to retreat, bethinking him that he had now forborne as much as comported with his humor, the Lakeman paused on the hatches and thus spoke to the officer: “‘Mr. Radney, I will not obey you. Take
+that
