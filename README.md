@@ -2,4 +2,4 @@
 
 **2019-03-29**
 
-the eye with the unflinching poniard of his glance, Steelkilt, clenching
+the eye with the unflinching poniard of his glance, Steelkilt, clenching his
