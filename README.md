@@ -2,4 +2,4 @@
 
 **2019-03-30**
 
-Immediately the hammer touched the cheek; the next instant the lower jaw of the mate was stove
+Immediately the hammer touched the cheek; the next instant the lower jaw of the mate was stove in
