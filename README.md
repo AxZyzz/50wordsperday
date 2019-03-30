@@ -2,4 +2,4 @@
 
 **2019-03-30**
 
-Immediately the hammer touched the cheek; the next instant
+Immediately the hammer touched the cheek; the next instant the
