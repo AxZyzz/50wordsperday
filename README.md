@@ -2,4 +2,4 @@
 
 **2019-03-30**
 
-Immediately the hammer touched the cheek; the next instant the lower jaw of the mate was stove in his head; he fell on the hatch spouting blood like a whale. “Ere the cry could go aft Steelkilt was shaking one of the
+Immediately the hammer touched the cheek; the next instant the lower jaw of the mate was stove in his head; he fell on the hatch spouting blood like a whale. “Ere the cry could go aft Steelkilt was shaking one of the backstays
