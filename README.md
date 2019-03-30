@@ -2,4 +2,4 @@
 
 **2019-03-30**
 
-Immediately the hammer
+Immediately the hammer touched
