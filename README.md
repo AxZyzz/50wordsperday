@@ -2,4 +2,4 @@
 
 **2019-03-31**
 
-his comrades were standing
+his comrades were standing their
