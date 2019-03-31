@@ -2,4 +2,4 @@
 
 **2019-03-31**
 
-his comrades
+his comrades were
