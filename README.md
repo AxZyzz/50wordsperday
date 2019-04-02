@@ -2,4 +2,4 @@
 
 **2019-04-02**
 
-upon my story.’ “For three hundred and sixty miles, gentlemen, through the
+upon my story.’ “For three hundred and sixty miles, gentlemen, through the entire
