@@ -2,4 +2,4 @@
 
 **2019-04-03**
 
-on Roman arches over Indian rivers; through sun and shade; by happy hearts
+on Roman arches over Indian rivers; through sun and shade; by happy hearts or
