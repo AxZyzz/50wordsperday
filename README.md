@@ -2,4 +2,4 @@
 
 **2019-04-05**
 
-of justice,
+of justice, so
