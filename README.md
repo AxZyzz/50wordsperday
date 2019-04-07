@@ -2,4 +2,4 @@
 
 **2019-04-07**
 
-along this coast—“Corrupt as Lima.” It but bears out your saying, too; churches more plentiful than billiard-tables, and for
+along this coast—“Corrupt as Lima.” It but bears out your saying, too; churches more plentiful than billiard-tables, and for ever
