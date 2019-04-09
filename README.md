@@ -2,4 +2,4 @@
 
 **2019-04-09**
 
-thigh upon the sunny deck. But
+thigh upon the sunny deck. But ashore,
