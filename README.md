@@ -2,4 +2,4 @@
 
 **2019-04-10**
 
-not unshunned in cities. Once a vagabond
+not unshunned in cities. Once a vagabond on
