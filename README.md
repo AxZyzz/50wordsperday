@@ -2,4 +2,4 @@
 
 **2019-04-11**
 
-as stiff an arm to back a poor stranger in a strait, as to plunder a wealthy
+as stiff an arm to back a poor stranger in a strait, as to plunder a wealthy one.
