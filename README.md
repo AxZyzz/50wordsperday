@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-04-11**
+**2019-04-12**
 
-as stiff an arm to back a poor stranger in a strait, as to plunder a wealthy one. In sum, gentlemen, what the wildness of this canal life is, is emphatically evinced by this; that our wild whale-fishery contains so many of its most finished graduates, and that scarce any
+race
