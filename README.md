@@ -2,4 +2,4 @@
 
 **2019-04-12**
 
-race of mankind, except Sydney men, are so much distrusted by our whaling captains. Nor does it at all diminish
+race of mankind, except Sydney men, are so much distrusted by our whaling captains. Nor does it at all diminish the
