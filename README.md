@@ -2,4 +2,4 @@
 
 **2019-04-13**
 
-transition between quietly reaping in a Christian corn-field, and recklessly ploughing the waters of the most barbaric seas. “‘I see! I see!’ impetuously exclaimed
+transition between quietly reaping in a Christian corn-field, and recklessly ploughing the waters of the most barbaric seas. “‘I see! I see!’ impetuously exclaimed Don
