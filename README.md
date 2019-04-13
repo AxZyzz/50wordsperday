@@ -2,4 +2,4 @@
 
 **2019-04-13**
 
-transition between quietly reaping in a Christian corn-field, and recklessly ploughing the
+transition between quietly reaping in a Christian corn-field, and recklessly ploughing the waters
