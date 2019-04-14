@@ -2,4 +2,4 @@
 
 **2019-04-14**
 
-the generations were cold and holy
+the generations were cold and holy as
