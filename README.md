@@ -2,4 +2,4 @@
 
 **2019-04-15**
 
-ropes like baleful comets, the two Canallers rushed into the uproar,
+ropes like baleful comets, the two Canallers rushed into the uproar, and
