@@ -2,4 +2,4 @@
 
 **2019-04-15**
 
-ropes like baleful comets, the two Canallers rushed into the uproar, and sought to drag their man out of it towards the
+ropes like baleful comets, the two Canallers rushed into the uproar, and sought to drag their man out of it towards the forecastle.
