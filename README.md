@@ -2,4 +2,4 @@
 
 **2019-04-16**
 
-down with a whale-pike, calling upon his officers to manhandle that atrocious scoundrel, and
+down with a whale-pike, calling upon his officers to manhandle that atrocious scoundrel, and smoke
