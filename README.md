@@ -2,4 +2,4 @@
 
 **2019-04-16**
 
-down with a whale-pike, calling
+down with a whale-pike, calling upon
