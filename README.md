@@ -2,4 +2,4 @@
 
 **2019-04-17**
 
-his resentment. But Steelkilt
+his resentment. But Steelkilt and
