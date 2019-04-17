@@ -2,4 +2,4 @@
 
 **2019-04-17**
 
-his resentment. But Steelkilt and his desperadoes were too much for them all; they succeeded in gaining
+his resentment. But Steelkilt and his desperadoes were too much for them all; they succeeded in gaining the
