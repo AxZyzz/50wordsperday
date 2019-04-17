@@ -2,4 +2,4 @@
 
 **2019-04-17**
 
-his resentment. But Steelkilt and his desperadoes
+his resentment. But Steelkilt and his desperadoes were
