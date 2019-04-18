@@ -2,4 +2,4 @@
 
 **2019-04-18**
 
-captain, now menacing them
+captain, now menacing them with
