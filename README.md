@@ -2,4 +2,4 @@
 
 **2019-04-18**
 
-captain, now menacing them with a pistol in each hand, just
+captain, now menacing them with a pistol in each hand, just brought
