@@ -2,4 +2,4 @@
 
 **2019-04-18**
 
-captain, now menacing them with a pistol in each hand, just brought to him by the steward. ‘Come out of
+captain, now menacing them with a pistol in each hand, just brought to him by the steward. ‘Come out of that,
