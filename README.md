@@ -2,4 +2,4 @@
 
 **2019-04-19**
 
-(Steelkilt’s) death would be the signal for a murderous mutiny on the part of all
+(Steelkilt’s) death would be the signal for a murderous mutiny on the part of all hands.
