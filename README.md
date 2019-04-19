@@ -2,4 +2,4 @@
 
 **2019-04-19**
 
-(Steelkilt’s)
+(Steelkilt’s) death
