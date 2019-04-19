@@ -2,4 +2,4 @@
 
 **2019-04-19**
 
-(Steelkilt’s) death would be the
+(Steelkilt’s) death would be the signal
