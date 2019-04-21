@@ -2,4 +2,4 @@
 
 **2019-04-21**
 
-man of us
+man of us turns
