@@ -2,4 +2,4 @@
 
 **2019-04-21**
 
-man of us turns to, unless you swear not to raise a rope-yarn against us. What say ye, men?’ turning to his comrades. A fierce cheer was their response. “The Lakeman now patrolled the barricade, all
+man of us turns to, unless you swear not to raise a rope-yarn against us. What say ye, men?’ turning to his comrades. A fierce cheer was their response. “The Lakeman now patrolled the barricade, all the
