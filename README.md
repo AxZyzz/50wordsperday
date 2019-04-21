@@ -2,4 +2,4 @@
 
 **2019-04-21**
 
-man of us turns to, unless you swear not to
+man of us turns to, unless you swear not to raise
