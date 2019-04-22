@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-04-21**
+**2019-04-22**
 
-man of us turns to, unless you swear not to raise a rope-yarn against us. What say ye, men?’ turning to his comrades. A fierce cheer was their response. “The Lakeman now patrolled the barricade, all the while keeping his eye on the Captain, and jerking out such sentences as
+these:—‘It’s
