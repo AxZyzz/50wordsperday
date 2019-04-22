@@ -2,4 +2,4 @@
 
 **2019-04-22**
 
-these:—‘It’s not our fault;
+these:—‘It’s not our fault; we
