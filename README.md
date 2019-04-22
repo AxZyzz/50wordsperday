@@ -2,4 +2,4 @@
 
 **2019-04-22**
 
-these:—‘It’s not our fault; we didn’t want it; I told him to take his
+these:—‘It’s not our fault; we didn’t want it; I told him to take his hammer
