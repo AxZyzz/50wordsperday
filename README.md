@@ -2,4 +2,4 @@
 
 **2019-04-24**
 
-make no promises, turn to, I say!’ “‘Look ye,
+make no promises, turn to, I say!’ “‘Look ye, now,’
