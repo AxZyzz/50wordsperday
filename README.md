@@ -2,4 +2,4 @@
 
 **2019-04-25**
 
-discharge as soon as the anchor
+discharge as soon as the anchor is
