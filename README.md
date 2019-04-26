@@ -2,4 +2,4 @@
 
 **2019-04-26**
 
-it is now, Captain, rather than kill ye, and be hung for such a shabby
+it is now, Captain, rather than kill ye, and be hung for such a shabby rascal,
