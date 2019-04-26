@@ -2,4 +2,4 @@
 
 **2019-04-26**
 
-it is now, Captain, rather
+it is now, Captain, rather than
