@@ -2,4 +2,4 @@
 
 **2019-04-26**
 
-it is now, Captain, rather than kill ye,
+it is now, Captain, rather than kill ye, and
