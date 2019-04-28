@@ -2,4 +2,4 @@
 
 **2019-04-28**
 
-the Lakeman’s bare head was just level with the planks, the Captain and his posse leaped the
+the Lakeman’s bare head was just level with the planks, the Captain and his posse leaped the barricade,
