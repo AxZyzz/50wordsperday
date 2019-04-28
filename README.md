@@ -2,4 +2,4 @@
 
 **2019-04-28**
 
-the Lakeman’s bare
+the Lakeman’s bare head
