@@ -2,4 +2,4 @@
 
 **2019-04-28**
 
-the Lakeman’s bare head was
+the Lakeman’s bare head was just
