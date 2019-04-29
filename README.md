@@ -2,4 +2,4 @@
 
 **2019-04-29**
 
-Then opening the slide a little, the Captain whispered something down the crack,
+Then opening the slide a little, the Captain whispered something down the crack, closed
