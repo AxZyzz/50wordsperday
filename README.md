@@ -2,4 +2,4 @@
 
 **2019-04-30**
 
-about the forecastle scuttle and fore hatchway; at which last place it was feared the insurgents might emerge, after
+about the forecastle scuttle and fore hatchway; at which last place it was feared the insurgents might emerge, after breaking
