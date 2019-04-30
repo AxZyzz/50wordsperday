@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-04-29**
+**2019-04-30**
 
-Then opening the slide a little, the Captain whispered something down the crack, closed it, and turned the key upon them—ten in number—leaving on deck some twenty or more, who thus far had remained neutral. “All night a wide-awake watch was kept by all the officers, forward and aft, especially
+about
