@@ -2,4 +2,4 @@
 
 **2019-05-01**
 
-intervals
+intervals through
