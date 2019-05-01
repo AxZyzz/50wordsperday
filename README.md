@@ -2,4 +2,4 @@
 
 **2019-05-01**
 
-intervals through the dreary night
+intervals through the dreary night dismally
