@@ -2,4 +2,4 @@
 
 **2019-05-01**
 
-intervals through the dreary night dismally resounded through the ship. “At sunrise the Captain went forward, and knocking on the deck, summoned the
+intervals through the dreary night dismally resounded through the ship. “At sunrise the Captain went forward, and knocking on the deck, summoned the prisoners
