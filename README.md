@@ -2,4 +2,4 @@
 
 **2019-05-02**
 
-when again turning the key upon them and pocketing it, the Captain returned to
+when again turning the key upon them and pocketing it, the Captain returned to the
