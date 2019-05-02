@@ -2,4 +2,4 @@
 
 **2019-05-02**
 
-when again turning the key upon them and pocketing it, the Captain returned to the quarter-deck. Twice every day for three days this
+when again turning the key upon them and pocketing it, the Captain returned to the quarter-deck. Twice every day for three days this was
