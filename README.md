@@ -2,4 +2,4 @@
 
 **2019-05-03**
 
-up from the forecastle, saying they
+up from the forecastle, saying they were
