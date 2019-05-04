@@ -2,4 +2,4 @@
 
 **2019-05-04**
 
-up to him a terrific hint to stop his babbling and
+up to him a terrific hint to stop his babbling and betake
