@@ -2,4 +2,4 @@
 
 **2019-05-05**
 
-Captain with a heartless jeer. “‘Shut us up again, will ye!’ cried Steelkilt. “‘Oh certainly,’ said the Captain, and the key clicked. “It
+Captain with a heartless jeer. “‘Shut us up again, will ye!’ cried Steelkilt. “‘Oh certainly,’ said the Captain, and the key clicked. “It was
