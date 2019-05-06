@@ -2,4 +2,4 @@
 
 **2019-05-06**
 
-and maddened by his long entombment in a
+and maddened by his long entombment in a place
