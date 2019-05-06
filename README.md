@@ -2,4 +2,4 @@
 
 **2019-05-06**
 
-and maddened by his long entombment in a place as black as the bowels of despair; it was then that Steelkilt
+and maddened by his long entombment in a place as black as the bowels of despair; it was then that Steelkilt proposed
