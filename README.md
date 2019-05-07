@@ -2,4 +2,4 @@
 
 **2019-05-07**
 
-their keen mincing knives (long, crescentic, heavy implements
+their keen mincing knives (long, crescentic, heavy implements with
