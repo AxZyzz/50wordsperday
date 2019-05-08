@@ -2,4 +2,4 @@
 
 **2019-05-08**
 
-last night he should spend in that den. But the scheme met with no opposition on the part of the other two; they swore they were ready for
+last night he should spend in that den. But the scheme met with no opposition on the part of the other two; they swore they were ready for that,
