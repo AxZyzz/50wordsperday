@@ -2,4 +2,4 @@
 
 **2019-05-08**
 
-last night he should spend in that den.
+last night he should spend in that den. But
