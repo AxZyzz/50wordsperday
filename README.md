@@ -2,4 +2,4 @@
 
 **2019-05-09**
 
-being the first man on deck, when the time to make the rush should come. But to this their leader as
+being the first man on deck, when the time to make the rush should come. But to this their leader as fiercely
