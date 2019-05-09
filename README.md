@@ -2,4 +2,4 @@
 
 **2019-05-09**
 
-being the first man on deck, when the time to
+being the first man on deck, when the time to make
