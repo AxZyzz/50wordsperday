@@ -2,4 +2,4 @@
 
 **2019-05-10**
 
-be first, for
+be first, for the
