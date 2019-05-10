@@ -2,4 +2,4 @@
 
 **2019-05-10**
 
-be first, for the ladder would but admit one man at a time. And here,
+be first, for the ladder would but admit one man at a time. And here, gentlemen,
