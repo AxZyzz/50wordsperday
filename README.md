@@ -2,4 +2,4 @@
 
 **2019-05-10**
 
-be first, for the ladder would but admit one
+be first, for the ladder would but admit one man
