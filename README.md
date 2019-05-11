@@ -2,4 +2,4 @@
 
 **2019-05-11**
 
-treachery, namely: to be foremost in breaking
+treachery, namely: to be foremost in breaking out,
