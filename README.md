@@ -2,4 +2,4 @@
 
 **2019-05-11**
 
-treachery, namely:
+treachery, namely: to
