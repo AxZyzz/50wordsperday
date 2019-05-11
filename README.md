@@ -2,4 +2,4 @@
 
 **2019-05-11**
 
-treachery, namely: to be foremost in breaking out, in order to be the first of the three, though the
+treachery, namely: to be foremost in breaking out, in order to be the first of the three, though the last
