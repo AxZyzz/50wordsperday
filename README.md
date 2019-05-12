@@ -2,4 +2,4 @@
 
 **2019-05-12**
 
-last, they in some way, by some
+last, they in some way, by some subtle
