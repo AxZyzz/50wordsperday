@@ -2,4 +2,4 @@
 
 **2019-05-13**
 
-the Captain at midnight. “Thinking murder at hand,
+the Captain at midnight. “Thinking murder at hand, and
