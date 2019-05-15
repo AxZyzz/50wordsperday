@@ -2,4 +2,4 @@
 
 **2019-05-15**
 
-meat, and there they hung till morning. ‘Damn ye,’ cried the Captain, pacing to and fro
+meat, and there they hung till morning. ‘Damn ye,’ cried the Captain, pacing to and fro before
