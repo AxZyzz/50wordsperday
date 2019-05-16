@@ -2,4 +2,4 @@
 
 **2019-05-16**
 
-the former that he had a good mind to flog them all round—thought, upon the whole, he would do so—he ought to—justice demanded
+the former that he had a good mind to flog them all round—thought, upon the whole, he would do so—he ought to—justice demanded it;
