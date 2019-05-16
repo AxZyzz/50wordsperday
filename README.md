@@ -2,4 +2,4 @@
 
 **2019-05-16**
 
-the former that he
+the former that he had
