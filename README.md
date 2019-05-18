@@ -2,4 +2,4 @@
 
 **2019-05-18**
 
-sideways, as the two crucified thieves are drawn. “‘My wrist is
+sideways, as the two crucified thieves are drawn. “‘My wrist is sprained
