@@ -2,4 +2,4 @@
 
 **2019-05-18**
 
-sideways, as the two crucified thieves are drawn. “‘My wrist is sprained with ye!’ he cried, at last; ‘but there is still rope enough left for you, my fine bantam, that wouldn’t give up. Take that gag
+sideways, as the two crucified thieves are drawn. “‘My wrist is sprained with ye!’ he cried, at last; ‘but there is still rope enough left for you, my fine bantam, that wouldn’t give up. Take that gag from
