@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-05-17**
+**2019-05-18**
 
-you, ye carrion rogues,’ turning to the three men in the rigging—‘for you, I mean to mince ye up for the try-pots;’ and, seizing a rope, he applied it with all his might to the backs of the two traitors, till they yelled no more, but lifelessly hung their heads
+sideways,
