@@ -2,4 +2,4 @@
 
 **2019-05-19**
 
-“For a moment the exhausted mutineer made a tremulous motion of his cramped jaws, and then
+“For a moment the exhausted mutineer made a tremulous motion of his cramped jaws, and then painfully
