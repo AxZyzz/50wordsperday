@@ -2,4 +2,4 @@
 
 **2019-05-19**
 
-“For a moment
+“For a moment the
