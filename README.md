@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-05-19**
+**2019-05-20**
 
-“For a moment the exhausted mutineer made a tremulous motion of his cramped jaws, and then painfully twisting round his head, said in a sort of hiss, ‘What I say is this—and mind it well—if you flog me, I murder you!’ “‘Say ye so? then see how ye frighten me’—and
+the
