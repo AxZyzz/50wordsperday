@@ -2,4 +2,4 @@
 
 **2019-05-20**
 
-the Captain drew off with the rope to strike. “‘Best
+the Captain drew off with the rope to strike. “‘Best not,’
