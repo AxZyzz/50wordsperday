@@ -2,4 +2,4 @@
 
 **2019-05-20**
 
-the Captain drew
+the Captain drew off
