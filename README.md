@@ -2,4 +2,4 @@
 
 **2019-05-21**
 
-rapidly two or three times, and then suddenly throwing down his rope,
+rapidly two or three times, and then suddenly throwing down his rope, said,
