@@ -2,4 +2,4 @@
 
 **2019-05-21**
 
-rapidly two or three times, and then suddenly throwing down his rope, said, ‘I won’t do it—let
+rapidly two or three times, and then suddenly throwing down his rope, said, ‘I won’t do it—let him
