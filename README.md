@@ -2,4 +2,4 @@
 
 **2019-05-21**
 
-rapidly two or three times,
+rapidly two or three times, and
