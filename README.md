@@ -2,4 +2,4 @@
 
 **2019-05-21**
 
-rapidly two or three times, and then suddenly throwing
+rapidly two or three times, and then suddenly throwing down
