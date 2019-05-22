@@ -2,4 +2,4 @@
 
 **2019-05-22**
 
-he had lain in his berth; but that morning, hearing the tumult on the deck, he had crept out, and thus far had watched the whole scene.
+he had lain in his berth; but that morning, hearing the tumult on the deck, he had crept out, and thus far had watched the whole scene. Such
