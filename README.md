@@ -2,4 +2,4 @@
 
 **2019-05-22**
 
-he had lain in his berth; but that morning, hearing
+he had lain in his berth; but that morning, hearing the
