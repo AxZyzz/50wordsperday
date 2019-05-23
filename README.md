@@ -2,4 +2,4 @@
 
 **2019-05-23**
 
-what the captain dared not attempt, he snatched the rope and advanced to his pinioned foe. “‘You are a coward!’ hissed
+what the captain dared not attempt, he snatched the rope and advanced to his pinioned foe. “‘You are a coward!’ hissed the
