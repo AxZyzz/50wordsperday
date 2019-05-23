@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-05-22**
+**2019-05-23**
 
-he had lain in his berth; but that morning, hearing the tumult on the deck, he had crept out, and thus far had watched the whole scene. Such was the state of his mouth, that he could hardly speak; but mumbling something about _his_ being willing and able to do
+what
