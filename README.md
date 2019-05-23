@@ -2,4 +2,4 @@
 
 **2019-05-23**
 
-what the captain dared not attempt,
+what the captain dared not attempt, he
