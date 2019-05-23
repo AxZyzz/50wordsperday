@@ -2,4 +2,4 @@
 
 **2019-05-23**
 
-what the captain
+what the captain dared
