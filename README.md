@@ -2,4 +2,4 @@
 
 **2019-05-24**
 
-no more, made good his word, spite of Steelkilt’s threat, whatever that might
+no more, made good his word, spite of Steelkilt’s threat, whatever that might have
