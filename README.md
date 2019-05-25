@@ -2,4 +2,4 @@
 
 **2019-05-25**
 
-below, a clamor
+below, a clamor was
