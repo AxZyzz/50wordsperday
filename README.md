@@ -2,4 +2,4 @@
 
 **2019-05-25**
 
-below, a clamor was heard in the forecastle; and
+below, a clamor was heard in the forecastle; and the
