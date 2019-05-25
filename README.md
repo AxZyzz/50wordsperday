@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-05-24**
+**2019-05-25**
 
-no more, made good his word, spite of Steelkilt’s threat, whatever that might have been. The three men were then cut down, all hands were turned to, and, sullenly worked by the moody seamen, the iron pumps clanged as before. “Just after dark that day, when one watch had retired
+below,
