@@ -2,4 +2,4 @@
 
 **2019-05-26**
 
-salvation. Still, no sign of mutiny reappeared among the rest. On
+salvation. Still, no sign of mutiny reappeared among the rest. On the
