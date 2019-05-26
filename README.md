@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-05-25**
+**2019-05-26**
 
-below, a clamor was heard in the forecastle; and the two trembling traitors running up, besieged the cabin door, saying they durst not consort with the crew. Entreaties, cuffs, and kicks could not drive them back, so at their own instance they were put down in the ship’s run for
+salvation.
