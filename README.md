@@ -2,4 +2,4 @@
 
 **2019-05-27**
 
-the speediest end to
+the speediest end to the
