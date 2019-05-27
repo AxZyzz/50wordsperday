@@ -2,4 +2,4 @@
 
 **2019-05-27**
 
-the speediest end to the voyage, they all agreed to another thing—namely, not to sing
+the speediest end to the voyage, they all agreed to another thing—namely, not to sing out
