@@ -2,4 +2,4 @@
 
 **2019-05-28**
 
-lower for a fish that moment, as on the day his craft first struck the
+lower for a fish that moment, as on the day his craft first struck the cruising
