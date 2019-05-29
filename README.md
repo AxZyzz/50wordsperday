@@ -2,4 +2,4 @@
 
 **2019-05-29**
 
-the Lakeman had induced the seamen to adopt this sort of passiveness in their
+the Lakeman had induced the seamen to adopt this sort of passiveness in their conduct,
