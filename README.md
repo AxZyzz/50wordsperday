@@ -2,4 +2,4 @@
 
 **2019-05-29**
 
-the Lakeman had induced
+the Lakeman had induced the
