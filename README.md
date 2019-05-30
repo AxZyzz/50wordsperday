@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-05-29**
+**2019-05-30**
 
-the Lakeman had induced the seamen to adopt this sort of passiveness in their conduct, he kept his own counsel (at least till all was over) concerning his own proper and private revenge upon the man who had stung him in the ventricles of his heart. He was in Radney
+the
