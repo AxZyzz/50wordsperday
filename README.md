@@ -2,4 +2,4 @@
 
 **2019-05-30**
 
-the chief mate’s watch; and as if the infatuated man sought to run
+the chief mate’s watch; and as if the infatuated man sought to run more
