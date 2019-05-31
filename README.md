@@ -2,4 +2,4 @@
 
 **2019-05-31**
 
-two other circumstances, Steelkilt systematically built the plan of his revenge. “During the night,
+two other circumstances, Steelkilt systematically built the plan of his revenge. “During the night, Radney
