@@ -2,4 +2,4 @@
 
 **2019-05-31**
 
-two other circumstances, Steelkilt systematically built the plan of his revenge. “During the night, Radney had an unseamanlike way of sitting on the bulwarks of the quarter-deck, and leaning
+two other circumstances, Steelkilt systematically built the plan of his revenge. “During the night, Radney had an unseamanlike way of sitting on the bulwarks of the quarter-deck, and leaning his
