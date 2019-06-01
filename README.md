@@ -2,4 +2,4 @@
 
 **2019-06-01**
 
-attitude, it was well known, he sometimes dozed. There was a
+attitude, it was well known, he sometimes dozed. There was a considerable
