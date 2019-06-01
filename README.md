@@ -2,4 +2,4 @@
 
 **2019-06-01**
 
-attitude, it was well known, he
+attitude, it was well known, he sometimes
