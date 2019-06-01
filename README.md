@@ -2,4 +2,4 @@
 
 **2019-06-01**
 
-attitude,
+attitude, it
