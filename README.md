@@ -2,4 +2,4 @@
 
 **2019-06-01**
 
-attitude, it was well known, he sometimes dozed. There was a considerable
+attitude, it was well known, he sometimes dozed. There was a considerable vacancy
