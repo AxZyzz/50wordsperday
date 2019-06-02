@@ -2,4 +2,4 @@
 
 **2019-06-02**
 
-third day from that in which he
+third day from that in which he had
