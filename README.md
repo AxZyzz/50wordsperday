@@ -2,4 +2,4 @@
 
 **2019-06-03**
 
-it’s an odd one, seems to
+it’s an odd one, seems to me.’
