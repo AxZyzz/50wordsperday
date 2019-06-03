@@ -2,4 +2,4 @@
 
 **2019-06-03**
 
-it’s an odd one, seems to me.’ “‘Yes, rather oddish,’ said the Lakeman, holding it at arm’s length before him; ‘but I think
+it’s an odd one, seems to me.’ “‘Yes, rather oddish,’ said the Lakeman, holding it at arm’s length before him; ‘but I think it
