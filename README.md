@@ -2,4 +2,4 @@
 
 **2019-06-05**
 
-some twine to mend his hammock. It was given him—neither twine nor lanyard were seen
+some twine to mend his hammock. It was given him—neither twine nor lanyard were seen again;
