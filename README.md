@@ -2,4 +2,4 @@
 
 **2019-06-06**
 
-his trick at the silent helm—nigh to the man who was apt to doze over
+his trick at the silent helm—nigh to the man who was apt to doze over the
