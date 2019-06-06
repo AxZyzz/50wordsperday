@@ -2,4 +2,4 @@
 
 **2019-06-06**
 
-his trick at the silent
+his trick at the silent helm—nigh
