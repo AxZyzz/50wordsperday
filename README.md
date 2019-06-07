@@ -2,4 +2,4 @@
 
 **2019-06-07**
 
-crushed in.
+crushed in. “But,
