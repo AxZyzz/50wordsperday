@@ -2,4 +2,4 @@
 
 **2019-06-07**
 
-crushed in. “But, gentlemen, a fool
+crushed in. “But, gentlemen, a fool saved
