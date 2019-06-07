@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-06-06**
+**2019-06-07**
 
-his trick at the silent helm—nigh to the man who was apt to doze over the grave always ready dug to the seaman’s hand—that fatal hour was then to come; and in the fore-ordaining soul of Steelkilt, the mate was already stark and stretched as a corpse, with his forehead
+crushed
