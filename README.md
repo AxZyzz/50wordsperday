@@ -2,4 +2,4 @@
 
 **2019-06-08**
 
-he would have done. “It was just between daybreak and sunrise of the
+he would have done. “It was just between daybreak and sunrise of the morning
