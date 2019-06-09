@@ -2,4 +2,4 @@
 
 **2019-06-09**
 
-It was Moby Dick.
+It was Moby Dick. “‘Moby
