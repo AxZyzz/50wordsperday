@@ -2,4 +2,4 @@
 
 **2019-06-09**
 
-It was Moby Dick. “‘Moby Dick!’ cried Don Sebastian; ‘St. Dominic! Sir sailor, but do whales have christenings? Whom call you Moby Dick?’ “‘A very white, and famous, and most deadly immortal monster, Don;—but that would be too long
+It was Moby Dick. “‘Moby Dick!’ cried Don Sebastian; ‘St. Dominic! Sir sailor, but do whales have christenings? Whom call you Moby Dick?’ “‘A very white, and famous, and most deadly immortal monster, Don;—but that would be too long a
