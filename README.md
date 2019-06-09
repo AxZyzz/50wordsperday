@@ -2,4 +2,4 @@
 
 **2019-06-09**
 
-It was Moby Dick. “‘Moby Dick!’ cried Don Sebastian; ‘St. Dominic!
+It was Moby Dick. “‘Moby Dick!’ cried Don Sebastian; ‘St. Dominic! Sir
