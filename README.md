@@ -2,4 +2,4 @@
 
 **2019-06-11**
 
-of the ship—forgetful of the
+of the ship—forgetful of the compact
