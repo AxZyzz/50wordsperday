@@ -2,4 +2,4 @@
 
 **2019-06-11**
 
-of the ship—forgetful of the compact among the crew—in the excitement of the moment,
+of the ship—forgetful of the compact among the crew—in the excitement of the moment, the
