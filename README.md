@@ -2,4 +2,4 @@
 
 **2019-06-12**
 
-Whale—the White Whale!’ was
+Whale—the White Whale!’ was the
