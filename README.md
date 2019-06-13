@@ -2,4 +2,4 @@
 
 **2019-06-13**
 
-spangling sun, shifted and
+spangling sun, shifted and glistened
