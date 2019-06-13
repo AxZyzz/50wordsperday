@@ -2,4 +2,4 @@
 
 **2019-06-13**
 
-spangling sun, shifted and glistened like a living opal in the blue morning sea. Gentlemen, a
+spangling sun, shifted and glistened like a living opal in the blue morning sea. Gentlemen, a strange
