@@ -2,4 +2,4 @@
 
 **2019-06-14**
 
-it was his duty
+it was his duty to
