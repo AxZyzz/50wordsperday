@@ -2,4 +2,4 @@
 
 **2019-06-15**
 
-did Steelkilt,
+did Steelkilt, as
