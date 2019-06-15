@@ -2,4 +2,4 @@
 
 **2019-06-15**
 
-did Steelkilt, as he strained at
+did Steelkilt, as he strained at his
