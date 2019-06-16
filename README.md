@@ -2,4 +2,4 @@
 
 **2019-06-16**
 
-Nothing loath, his bowsman hauled him up and up, through a blinding foam
+Nothing loath, his bowsman hauled him up and up, through a blinding foam that
