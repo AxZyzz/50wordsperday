@@ -2,4 +2,4 @@
 
 **2019-06-16**
 
-Nothing loath, his bowsman hauled him up
+Nothing loath, his bowsman hauled him up and
