@@ -2,4 +2,4 @@
 
 **2019-06-16**
 
-Nothing loath, his bowsman hauled him up and up, through a blinding foam that blent two whitenesses together; till
+Nothing loath, his bowsman hauled him up and up, through a blinding foam that blent two whitenesses together; till of
