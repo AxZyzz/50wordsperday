@@ -2,4 +2,4 @@
 
 **2019-06-16**
 
-Nothing loath, his
+Nothing loath, his bowsman
