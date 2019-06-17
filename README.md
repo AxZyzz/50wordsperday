@@ -2,4 +2,4 @@
 
 **2019-06-17**
 
-righted, and was dashed aside by the swell, while Radney was tossed over
+righted, and was dashed aside by the swell, while Radney was tossed over into
