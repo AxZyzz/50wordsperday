@@ -2,4 +2,4 @@
 
 **2019-06-17**
 
-righted, and was dashed aside by the swell, while Radney was tossed over into the sea, on the other flank of
+righted, and was dashed aside by the swell, while Radney was tossed over into the sea, on the other flank of the
