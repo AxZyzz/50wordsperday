@@ -2,4 +2,4 @@
 
 **2019-06-17**
 
-righted, and was
+righted, and was dashed
