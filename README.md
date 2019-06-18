@@ -2,4 +2,4 @@
 
 **2019-06-18**
 
-But the whale
+But the whale rushed
