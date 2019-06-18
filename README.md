@@ -2,4 +2,4 @@
 
 **2019-06-18**
 
-But the whale rushed round in a sudden maelstrom; seized the swimmer between his jaws; and rearing
+But the whale rushed round in a sudden maelstrom; seized the swimmer between his jaws; and rearing high
