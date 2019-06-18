@@ -2,4 +2,4 @@
 
 **2019-06-18**
 
-But the whale rushed round in a sudden maelstrom;
+But the whale rushed round in a sudden maelstrom; seized
