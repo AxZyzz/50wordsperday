@@ -2,4 +2,4 @@
 
 **2019-06-19**
 
-calmly looking on,
+calmly looking on, he
