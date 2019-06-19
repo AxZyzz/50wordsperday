@@ -2,4 +2,4 @@
 
 **2019-06-19**
 
-calmly looking on, he thought his own thoughts. But a sudden, terrific, downward jerking of the
+calmly looking on, he thought his own thoughts. But a sudden, terrific, downward jerking of the boat,
