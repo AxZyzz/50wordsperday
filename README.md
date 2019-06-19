@@ -2,4 +2,4 @@
 
 **2019-06-19**
 
-calmly looking on, he thought his own thoughts. But a
+calmly looking on, he thought his own thoughts. But a sudden,
