@@ -2,4 +2,4 @@
 
 **2019-06-20**
 
-the teeth that had destroyed him. All four boats gave
+the teeth that had destroyed him. All four boats gave chase
