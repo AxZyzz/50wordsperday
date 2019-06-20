@@ -2,4 +2,4 @@
 
 **2019-06-20**
 
-the teeth that had destroyed him. All four boats gave chase again; but the whale eluded them, and finally wholly disappeared. “In good time, the Town-Ho reached her port—a savage,
+the teeth that had destroyed him. All four boats gave chase again; but the whale eluded them, and finally wholly disappeared. “In good time, the Town-Ho reached her port—a savage, solitary
