@@ -2,4 +2,4 @@
 
 **2019-06-20**
 
-the teeth that had destroyed
+the teeth that had destroyed him.
