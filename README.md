@@ -2,4 +2,4 @@
 
 **2019-06-20**
 
-the teeth that had destroyed him. All four boats gave chase again; but the
+the teeth that had destroyed him. All four boats gave chase again; but the whale
