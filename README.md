@@ -2,4 +2,4 @@
 
 **2019-06-21**
 
-deserted among the palms; eventually, as it turned out, seizing a large double
+deserted among the palms; eventually, as it turned out, seizing a large double war-canoe
