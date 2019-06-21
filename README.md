@@ -2,4 +2,4 @@
 
 **2019-06-21**
 
-deserted among the palms;
+deserted among the palms; eventually,
