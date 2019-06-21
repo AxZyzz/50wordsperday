@@ -2,4 +2,4 @@
 
 **2019-06-21**
 
-deserted among the palms; eventually, as it turned out, seizing a large double war-canoe of the savages, and setting sail for some other harbor. “The ship’s company being reduced to
+deserted among the palms; eventually, as it turned out, seizing a large double war-canoe of the savages, and setting sail for some other harbor. “The ship’s company being reduced to but
