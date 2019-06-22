@@ -2,4 +2,4 @@
 
 **2019-06-22**
 
-ship to
+ship to stop
