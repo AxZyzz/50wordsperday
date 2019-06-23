@@ -2,4 +2,4 @@
 
 **2019-06-23**
 
-weakened
+weakened condition
