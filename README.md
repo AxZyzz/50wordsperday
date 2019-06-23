@@ -2,4 +2,4 @@
 
 **2019-06-23**
 
-weakened condition that the captain durst not put off with them in
+weakened condition that the captain durst not put off with them in so
