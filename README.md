@@ -2,4 +2,4 @@
 
 **2019-06-23**
 
-weakened condition that the captain
+weakened condition that the captain durst
