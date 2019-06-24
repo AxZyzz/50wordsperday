@@ -2,4 +2,4 @@
 
 **2019-06-24**
 
-the Islanders not to approach the
+the Islanders not to approach the ship
