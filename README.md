@@ -2,4 +2,4 @@
 
 **2019-06-24**
 
-the Islanders not to approach the ship at their peril, took one man with him, and setting the
+the Islanders not to approach the ship at their peril, took one man with him, and setting the sail
