@@ -2,4 +2,4 @@
 
 **2019-06-24**
 
-the Islanders not
+the Islanders not to
