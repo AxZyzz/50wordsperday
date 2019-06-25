@@ -2,4 +2,4 @@
 
 **2019-06-25**
 
-canoe was descried, which seemed to have touched at a low isle
+canoe was descried, which seemed to have touched at a low isle of
