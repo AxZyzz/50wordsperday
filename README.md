@@ -2,4 +2,4 @@
 
 **2019-06-25**
 
-canoe was descried, which
+canoe was descried, which seemed
