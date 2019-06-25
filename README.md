@@ -2,4 +2,4 @@
 
 **2019-06-25**
 
-canoe was
+canoe was descried,
