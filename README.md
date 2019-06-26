@@ -2,4 +2,4 @@
 
 **2019-06-26**
 
-With one foot on each prow of the yoked war-canoes, the Lakeman laughed him to scorn; assuring him
+With one foot on each prow of the yoked war-canoes, the Lakeman laughed him to scorn; assuring him that
