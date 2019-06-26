@@ -2,4 +2,4 @@
 
 **2019-06-26**
 
-With one foot on each prow of the yoked
+With one foot on each prow of the yoked war-canoes,
