@@ -2,4 +2,4 @@
 
 **2019-06-27**
 
-and for what are you bound?’ demanded Steelkilt; ‘no lies.’ “‘I am bound
+and for what are you bound?’ demanded Steelkilt; ‘no lies.’ “‘I am bound to
