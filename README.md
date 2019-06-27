@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-06-26**
+**2019-06-27**
 
-With one foot on each prow of the yoked war-canoes, the Lakeman laughed him to scorn; assuring him that if the pistol so much as clicked in the lock, he would bury him in bubbles and foam. “‘What do you want of me?’ cried the captain. “‘Where are you bound?
+and
