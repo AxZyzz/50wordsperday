@@ -2,4 +2,4 @@
 
 **2019-06-27**
 
-and for what are you bound?’ demanded Steelkilt; ‘no
+and for what are you bound?’ demanded Steelkilt; ‘no lies.’
