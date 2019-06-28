@@ -2,4 +2,4 @@
 
 **2019-06-28**
 
-captain. “‘Cross your arms, sir; throw back your head. Now, repeat after me. As soon as Steelkilt
+captain. “‘Cross your arms, sir; throw back your head. Now, repeat after me. As soon as Steelkilt leaves
