@@ -2,4 +2,4 @@
 
 **2019-06-29**
 
-leaping into
+leaping into the
