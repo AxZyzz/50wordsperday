@@ -2,4 +2,4 @@
 
 **2019-06-29**
 
-leaping into the sea, he swam back to his
+leaping into the sea, he swam back to his comrades.
