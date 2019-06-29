@@ -2,4 +2,4 @@
 
 **2019-06-29**
 
-leaping into the sea, he swam back to his comrades. “Watching the boat till it
+leaping into the sea, he swam back to his comrades. “Watching the boat till it was
