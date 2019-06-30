@@ -2,4 +2,4 @@
 
 **2019-06-30**
 
-were about to sail
+were about to sail for
