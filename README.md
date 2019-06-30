@@ -2,4 +2,4 @@
 
 **2019-06-30**
 
-were about
+were about to
