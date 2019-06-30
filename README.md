@@ -2,4 +2,4 @@
 
 **2019-06-30**
 
-were about to sail for France, and were providentially
+were about to sail for France, and were providentially in
