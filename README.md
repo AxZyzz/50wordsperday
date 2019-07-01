@@ -2,4 +2,4 @@
 
 **2019-07-01**
 
-French ships sailed, the
+French ships sailed, the whale-boat
