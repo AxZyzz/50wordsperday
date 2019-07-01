@@ -2,4 +2,4 @@
 
 **2019-07-01**
 
-French ships sailed, the whale-boat arrived, and the captain was forced to enlist some of
+French ships sailed, the whale-boat arrived, and the captain was forced to enlist some of the
