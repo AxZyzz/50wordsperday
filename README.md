@@ -2,4 +2,4 @@
 
 **2019-07-02**
 
-now is, gentlemen, none know;
+now is, gentlemen, none know; but
