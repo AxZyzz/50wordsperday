@@ -2,4 +2,4 @@
 
 **2019-07-04**
 
-us, sir sailor; for we all
+us, sir sailor; for we all join
