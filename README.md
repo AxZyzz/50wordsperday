@@ -2,4 +2,4 @@
 
 **2019-07-05**
 
-go for it;
+go for it; but
