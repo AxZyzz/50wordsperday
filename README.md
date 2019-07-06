@@ -2,4 +2,4 @@
 
 **2019-07-06**
 
-Let us withdraw more out of the moonlight. I see no need of
+Let us withdraw more out of the moonlight. I see no need of this.’
