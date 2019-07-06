@@ -2,4 +2,4 @@
 
 **2019-07-06**
 
-Let us
+Let us withdraw
