@@ -2,4 +2,4 @@
 
 **2019-07-06**
 
-Let us withdraw more out
+Let us withdraw more out of
