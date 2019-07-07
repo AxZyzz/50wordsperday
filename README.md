@@ -2,4 +2,4 @@
 
 **2019-07-07**
 
-he brings you
+he brings you the
