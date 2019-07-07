@@ -2,4 +2,4 @@
 
 **2019-07-07**
 
-he brings you the Evangelists,’ said Don Sebastian, gravely, returning
+he brings you the Evangelists,’ said Don Sebastian, gravely, returning with
