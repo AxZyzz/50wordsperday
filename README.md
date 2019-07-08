@@ -2,4 +2,4 @@
 
 **2019-07-08**
 
-I have told ye, gentlemen, is in substance and
+I have told ye, gentlemen, is in substance and its
