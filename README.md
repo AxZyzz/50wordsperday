@@ -2,4 +2,4 @@
 
 **2019-07-08**
 
-I have told ye, gentlemen, is in substance and its great items, true. I
+I have told ye, gentlemen, is in substance and its great items, true. I know
