@@ -2,4 +2,4 @@
 
 **2019-07-09**
 
-of Whales. I shall ere long paint to you as well as one can without
+of Whales. I shall ere long paint to you as well as one can without canvas,
