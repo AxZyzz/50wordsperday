@@ -2,4 +2,4 @@
 
 **2019-07-09**
 
-of Whales. I
+of Whales. I shall
