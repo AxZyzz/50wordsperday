@@ -2,4 +2,4 @@
 
 **2019-07-09**
 
-of Whales. I shall ere long paint to
+of Whales. I shall ere long paint to you
