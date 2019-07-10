@@ -2,4 +2,4 @@
 
 **2019-07-10**
 
-can be
+can be fairly
