@@ -2,4 +2,4 @@
 
 **2019-07-10**
 
-can be fairly stepped upon
+can be fairly stepped upon there.
