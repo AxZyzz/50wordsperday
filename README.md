@@ -2,4 +2,4 @@
 
 **2019-07-11**
 
-pictures of the whale all wrong. It may be that the primal source of all those pictorial delusions
+pictures of the whale all wrong. It may be that the primal source of all those pictorial delusions will
