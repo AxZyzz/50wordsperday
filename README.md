@@ -2,4 +2,4 @@
 
 **2019-07-11**
 
-pictures of the whale all wrong. It may be that the primal source of all those pictorial delusions will be found among the oldest Hindoo, Egyptian, and Grecian sculptures. For ever since those inventive but unscrupulous times when
+pictures of the whale all wrong. It may be that the primal source of all those pictorial delusions will be found among the oldest Hindoo, Egyptian, and Grecian sculptures. For ever since those inventive but unscrupulous times when on
