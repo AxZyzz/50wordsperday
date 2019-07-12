@@ -2,4 +2,4 @@
 
 **2019-07-12**
 
-shields, medallions, cups, and
+shields, medallions, cups, and coins,
