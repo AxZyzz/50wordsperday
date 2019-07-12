@@ -2,4 +2,4 @@
 
 **2019-07-12**
 
-shields, medallions, cups, and coins, the dolphin was drawn in scales of chain-armor like Saladin’s,
+shields, medallions, cups, and coins, the dolphin was drawn in scales of chain-armor like Saladin’s, and
