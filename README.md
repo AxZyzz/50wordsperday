@@ -2,4 +2,4 @@
 
 **2019-07-13**
 
-Now, by all odds, the most ancient extant portrait anyways
+Now, by all odds, the most ancient extant portrait anyways purporting
