@@ -2,4 +2,4 @@
 
 **2019-07-13**
 
-Now, by all odds,
+Now, by all odds, the
