@@ -2,4 +2,4 @@
 
 **2019-07-13**
 
-Now, by all odds, the most ancient extant portrait anyways purporting to be the whale’s,
+Now, by all odds, the most ancient extant portrait anyways purporting to be the whale’s, is
