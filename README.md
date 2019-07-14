@@ -2,4 +2,4 @@
 
 **2019-07-14**
 
-were prefigured ages before
+were prefigured ages before any
