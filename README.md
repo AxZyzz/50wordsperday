@@ -2,4 +2,4 @@
 
 **2019-07-14**
 
-were prefigured ages before any of them actually came into being. No wonder then, that in some sort our noble profession of whaling should have been there
+were prefigured ages before any of them actually came into being. No wonder then, that in some sort our noble profession of whaling should have been there shadowed
