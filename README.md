@@ -2,4 +2,4 @@
 
 **2019-07-14**
 
-were prefigured ages before any of them actually came into being. No
+were prefigured ages before any of them actually came into being. No wonder
