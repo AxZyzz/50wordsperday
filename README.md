@@ -2,4 +2,4 @@
 
 **2019-07-15**
 
-of leviathan, learnedly known as the Matse Avatar. But though this sculpture is half
+of leviathan, learnedly known as the Matse Avatar. But though this sculpture is half man
