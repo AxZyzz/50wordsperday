@@ -2,4 +2,4 @@
 
 **2019-07-15**
 
-of leviathan, learnedly known
+of leviathan, learnedly known as
