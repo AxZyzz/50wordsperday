@@ -2,4 +2,4 @@
 
 **2019-07-15**
 
-of leviathan, learnedly known as the Matse Avatar. But though
+of leviathan, learnedly known as the Matse Avatar. But though this
