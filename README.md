@@ -2,4 +2,4 @@
 
 **2019-07-16**
 
-palms of the true whale’s majestic flukes. But go to the old Galleries, and look now at a great Christian painter’s portrait of this fish; for he succeeds no better than the antediluvian Hindoo. It is Guido’s
+palms of the true whale’s majestic flukes. But go to the old Galleries, and look now at a great Christian painter’s portrait of this fish; for he succeeds no better than the antediluvian Hindoo. It is Guido’s picture
