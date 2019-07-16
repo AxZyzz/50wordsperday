@@ -2,4 +2,4 @@
 
 **2019-07-16**
 
-palms of the true
+palms of the true whale’s
