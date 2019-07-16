@@ -2,4 +2,4 @@
 
 **2019-07-16**
 
-palms of the true whale’s majestic flukes. But go to the old Galleries, and look now at a great Christian painter’s portrait
+palms of the true whale’s majestic flukes. But go to the old Galleries, and look now at a great Christian painter’s portrait of
