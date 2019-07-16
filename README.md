@@ -2,4 +2,4 @@
 
 **2019-07-16**
 
-palms of the true whale’s majestic flukes. But go to
+palms of the true whale’s majestic flukes. But go to the
