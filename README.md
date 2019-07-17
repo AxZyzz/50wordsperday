@@ -2,4 +2,4 @@
 
 **2019-07-17**
 
-get the model of
+get the model of such
