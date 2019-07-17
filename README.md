@@ -2,4 +2,4 @@
 
 **2019-07-17**
 
-get the model of such a strange creature as that? Nor does Hogarth, in painting the same scene in his
+get the model of such a strange creature as that? Nor does Hogarth, in painting the same scene in his own
