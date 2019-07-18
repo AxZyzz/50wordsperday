@@ -2,4 +2,4 @@
 
 **2019-07-18**
 
-howdah on its back, and its distended tusked mouth into which the billows are rolling, might be taken for the Traitors’ Gate leading from the Thames by water into the Tower. Then, there are the Prodromus whales of old Scotch
+howdah on its back, and its distended tusked mouth into which the billows are rolling, might be taken for the Traitors’ Gate leading from the Thames by water into the Tower. Then, there are the Prodromus whales of old Scotch Sibbald,
