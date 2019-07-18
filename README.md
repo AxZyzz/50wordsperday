@@ -2,4 +2,4 @@
 
 **2019-07-18**
 
-howdah on its back, and its distended tusked mouth into
+howdah on its back, and its distended tusked mouth into which
