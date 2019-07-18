@@ -2,4 +2,4 @@
 
 **2019-07-18**
 
-howdah on its back,
+howdah on its back, and
