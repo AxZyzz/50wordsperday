@@ -2,4 +2,4 @@
 
 **2019-07-19**
 
-old Bibles and the cuts of old primers. What shall be said of these? As for the book-binder’s whale winding like a vine-stalk round the stock of a
+old Bibles and the cuts of old primers. What shall be said of these? As for the book-binder’s whale winding like a vine-stalk round the stock of a descending
