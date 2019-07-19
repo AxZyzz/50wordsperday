@@ -2,4 +2,4 @@
 
 **2019-07-19**
 
-old Bibles and the cuts of old primers. What shall be said of these? As
+old Bibles and the cuts of old primers. What shall be said of these? As for
