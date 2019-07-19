@@ -2,4 +2,4 @@
 
 **2019-07-19**
 
-old Bibles and
+old Bibles and the
