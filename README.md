@@ -2,4 +2,4 @@
 
 **2019-07-20**
 
-purely fabulous creature, imitated, I take it, from the like figures on antique vases. Though universally denominated a dolphin, I nevertheless call this book-binder’s fish an attempt at a whale; because
+purely fabulous creature, imitated, I take it, from the like figures on antique vases. Though universally denominated a dolphin, I nevertheless call this book-binder’s fish an attempt at a whale; because it
