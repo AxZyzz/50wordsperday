@@ -2,4 +2,4 @@
 
 **2019-07-20**
 
-purely fabulous creature, imitated, I
+purely fabulous creature, imitated, I take
