@@ -2,4 +2,4 @@
 
 **2019-07-21**
 
-about the 15th century, during the Revival of Learning;
+about the 15th century, during the Revival of Learning; and
