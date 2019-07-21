@@ -2,4 +2,4 @@
 
 **2019-07-21**
 
-about the 15th century, during the
+about the 15th century, during the Revival
