@@ -2,4 +2,4 @@
 
 **2019-07-22**
 
-touches at the whale, where all
+touches at the whale, where all manner
