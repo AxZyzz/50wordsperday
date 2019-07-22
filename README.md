@@ -2,4 +2,4 @@
 
 **2019-07-22**
 
-touches at the whale, where all manner of spouts, jets d’eau, hot springs and cold, Saratoga and
+touches at the whale, where all manner of spouts, jets d’eau, hot springs and cold, Saratoga and Baden-Baden,
