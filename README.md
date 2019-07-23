@@ -2,4 +2,4 @@
 
 **2019-07-23**
 
-us glance at those pictures of leviathan purporting to be sober, scientific delineations, by those who know. In old
+us glance at those pictures of leviathan purporting to be sober, scientific delineations, by those who know. In old Harris’s
