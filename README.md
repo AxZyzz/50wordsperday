@@ -2,4 +2,4 @@
 
 **2019-07-23**
 
-us glance at those pictures
+us glance at those pictures of
