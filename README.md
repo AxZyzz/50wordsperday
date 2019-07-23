@@ -2,4 +2,4 @@
 
 **2019-07-23**
 
-us glance
+us glance at
