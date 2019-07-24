@@ -2,4 +2,4 @@
 
 **2019-07-24**
 
-Whale, Peter Peterson of Friesland, master.” In one
+Whale, Peter Peterson of Friesland, master.” In one of
