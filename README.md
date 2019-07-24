@@ -2,4 +2,4 @@
 
 **2019-07-24**
 
-Whale, Peter Peterson of Friesland, master.” In one of those plates the whales, like great rafts of logs, are represented lying among ice-isles, with
+Whale, Peter Peterson of Friesland, master.” In one of those plates the whales, like great rafts of logs, are represented lying among ice-isles, with white
