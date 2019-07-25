@@ -2,4 +2,4 @@
 
 **2019-07-25**
 
-an imposing quarto,
+an imposing quarto, written
