@@ -2,4 +2,4 @@
 
 **2019-07-25**
 
-an imposing quarto, written by one Captain Colnett,
+an imposing quarto, written by one Captain Colnett, a
