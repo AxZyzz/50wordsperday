@@ -2,4 +2,4 @@
 
 **2019-07-26**
 
-whale, drawn by scale from one killed on the coast of Mexico, August, 1793, and hoisted
+whale, drawn by scale from one killed on the coast of Mexico, August, 1793, and hoisted on
