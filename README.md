@@ -2,4 +2,4 @@
 
 **2019-07-26**
 
-whale, drawn by
+whale, drawn by scale
