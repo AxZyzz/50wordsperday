@@ -2,4 +2,4 @@
 
 **2019-07-26**
 
-whale,
+whale, drawn
