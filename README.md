@@ -2,4 +2,4 @@
 
 **2019-07-27**
 
-applied, according to the accompanying scale, to
+applied, according to the accompanying scale, to a
