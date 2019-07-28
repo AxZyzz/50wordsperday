@@ -2,4 +2,4 @@
 
 **2019-07-28**
 
-for the benefit of the young and tender, free from the same heinousness
+for the benefit of the young and tender, free from the same heinousness of
