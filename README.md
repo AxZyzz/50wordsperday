@@ -2,4 +2,4 @@
 
 **2019-07-28**
 
-for the benefit of
+for the benefit of the
