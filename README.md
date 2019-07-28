@@ -2,4 +2,4 @@
 
 **2019-07-28**
 
-for the benefit of the young and
+for the benefit of the young and tender,
