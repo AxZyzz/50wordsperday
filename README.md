@@ -2,4 +2,4 @@
 
 **2019-07-29**
 
-whale looks much like an amputated sow; and, as for
+whale looks much like an amputated sow; and, as for the
