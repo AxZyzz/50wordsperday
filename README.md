@@ -2,4 +2,4 @@
 
 **2019-07-30**
 
-great naturalist, published a scientific systemized whale book, wherein
+great naturalist, published a scientific systemized whale book, wherein are
