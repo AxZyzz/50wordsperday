@@ -2,4 +2,4 @@
 
 **2019-07-30**
 
-great naturalist, published
+great naturalist, published a
