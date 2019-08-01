@@ -2,4 +2,4 @@
 
 **2019-08-01**
 
-of the Sperm Whale. Before showing
+of the Sperm Whale. Before showing that
