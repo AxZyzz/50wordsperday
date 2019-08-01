@@ -2,4 +2,4 @@
 
 **2019-08-01**
 
-of the Sperm Whale. Before showing that picture to any Nantucketer,
+of the Sperm Whale. Before showing that picture to any Nantucketer, you
