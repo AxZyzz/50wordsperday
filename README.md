@@ -2,4 +2,4 @@
 
 **2019-08-02**
 
-have), but whence he derived that picture,
+have), but whence he derived that picture, who
