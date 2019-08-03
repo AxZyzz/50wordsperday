@@ -2,4 +2,4 @@
 
 **2019-08-03**
 
-and saucers inform us. As for the sign-painters’ whales seen in the streets hanging
+and saucers inform us. As for the sign-painters’ whales seen in the streets hanging over
