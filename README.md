@@ -2,4 +2,4 @@
 
 **2019-08-03**
 
-and saucers inform us. As for
+and saucers inform us. As for the
