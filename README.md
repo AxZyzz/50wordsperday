@@ -2,4 +2,4 @@
 
 **2019-08-03**
 
-and saucers inform us. As for the sign-painters’ whales seen in the streets hanging over the shops of oil-dealers, what shall be said of them? They are generally Richard III.
+and saucers inform us. As for the sign-painters’ whales seen in the streets hanging over the shops of oil-dealers, what shall be said of them? They are generally Richard III. whales,
