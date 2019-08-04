@@ -2,4 +2,4 @@
 
 **2019-08-04**
 
-their deformities floundering in seas of
+their deformities floundering in seas of blood
