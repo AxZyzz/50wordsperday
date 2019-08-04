@@ -2,4 +2,4 @@
 
 **2019-08-04**
 
-their deformities floundering in seas of blood and blue paint. But these manifold mistakes in depicting the
+their deformities floundering in seas of blood and blue paint. But these manifold mistakes in depicting the whale
