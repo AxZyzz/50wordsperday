@@ -2,4 +2,4 @@
 
 **2019-08-05**
 
-ship, with broken back, would correctly represent the noble animal itself
+ship, with broken back, would correctly represent the noble animal itself in
