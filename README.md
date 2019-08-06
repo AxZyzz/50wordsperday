@@ -2,4 +2,4 @@
 
 **2019-08-06**
 
-to be seen at sea in unfathomable waters; and afloat the vast bulk of him is out of sight, like
+to be seen at sea in unfathomable waters; and afloat the vast bulk of him is out of sight, like a
