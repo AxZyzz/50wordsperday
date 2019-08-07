@@ -2,4 +2,4 @@
 
 **2019-08-07**
 
-his mighty swells and undulations. And, not to speak of the highly presumable difference of contour between a young sucking whale and a
+his mighty swells and undulations. And, not to speak of the highly presumable difference of contour between a young sucking whale and a full-grown
