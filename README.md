@@ -2,4 +2,4 @@
 
 **2019-08-07**
 
-his mighty swells
+his mighty swells and
