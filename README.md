@@ -2,4 +2,4 @@
 
 **2019-08-07**
 
-his mighty swells and undulations.
+his mighty swells and undulations. And,
