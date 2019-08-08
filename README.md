@@ -2,4 +2,4 @@
 
 **2019-08-08**
 
-varying shape of him, that his precise expression the devil himself could not catch. But it may be fancied, that from the naked skeleton of the
+varying shape of him, that his precise expression the devil himself could not catch. But it may be fancied, that from the naked skeleton of the stranded
