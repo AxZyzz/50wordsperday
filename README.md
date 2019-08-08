@@ -2,4 +2,4 @@
 
 **2019-08-08**
 
-varying shape of him, that his precise
+varying shape of him, that his precise expression
