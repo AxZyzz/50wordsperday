@@ -2,4 +2,4 @@
 
 **2019-08-09**
 
-this Leviathan, that his skeleton gives very little idea of his
+this Leviathan, that his skeleton gives very little idea of his general
