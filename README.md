@@ -2,4 +2,4 @@
 
 **2019-08-09**
 
-this Leviathan, that his skeleton
+this Leviathan, that his skeleton gives
