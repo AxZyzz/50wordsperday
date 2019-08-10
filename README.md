@@ -2,4 +2,4 @@
 
 **2019-08-10**
 
-kind could be inferred from any leviathan’s articulated
+kind could be inferred from any leviathan’s articulated bones.
