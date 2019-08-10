@@ -2,4 +2,4 @@
 
 **2019-08-10**
 
-kind could be
+kind could be inferred
