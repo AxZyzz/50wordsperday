@@ -2,4 +2,4 @@
 
 **2019-08-10**
 
-kind could be inferred from any leviathan’s articulated bones. In fact, as the great Hunter says, the mere skeleton of the whale bears the same relation to the fully invested and
+kind could be inferred from any leviathan’s articulated bones. In fact, as the great Hunter says, the mere skeleton of the whale bears the same relation to the fully invested and padded
