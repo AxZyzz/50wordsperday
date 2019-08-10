@@ -2,4 +2,4 @@
 
 **2019-08-10**
 
-kind
+kind could
