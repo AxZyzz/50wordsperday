@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-08-09**
+**2019-08-10**
 
-this Leviathan, that his skeleton gives very little idea of his general shape. Though Jeremy Bentham’s skeleton, which hangs for candelabra in the library of one of his executors, correctly conveys the idea of a burly-browed utilitarian old gentleman, with all Jeremy’s other leading personal characteristics; yet nothing of this
+kind
