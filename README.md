@@ -2,4 +2,4 @@
 
 **2019-08-11**
 
-in the head,
+in the head, as
