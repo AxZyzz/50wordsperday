@@ -2,4 +2,4 @@
 
 **2019-08-11**
 
-in the head, as in some part of this
+in the head, as in some part of this book
