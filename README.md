@@ -2,4 +2,4 @@
 
 **2019-08-11**
 
-in the head, as in some part of this book will be incidentally shown. It is also very
+in the head, as in some part of this book will be incidentally shown. It is also very curiously
