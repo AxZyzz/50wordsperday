@@ -2,4 +2,4 @@
 
 **2019-08-12**
 
-middle, ring, and little finger. But all these are permanently lodged in
+middle, ring, and little finger. But all these are permanently lodged in their
