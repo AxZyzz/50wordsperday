@@ -2,4 +2,4 @@
 
 **2019-08-12**
 
-middle, ring, and
+middle, ring, and little
