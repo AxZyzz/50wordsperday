@@ -2,4 +2,4 @@
 
 **2019-08-12**
 
-middle, ring, and little finger. But all
+middle, ring, and little finger. But all these
