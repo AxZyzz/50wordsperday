@@ -2,4 +2,4 @@
 
 **2019-08-12**
 
-middle, ring, and little finger. But all these are permanently lodged in their fleshy covering, as the human fingers in an
+middle, ring, and little finger. But all these are permanently lodged in their fleshy covering, as the human fingers in an artificial
