@@ -2,4 +2,4 @@
 
 **2019-08-13**
 
-reasons, then, any way you may look at it, you must needs conclude
+reasons, then, any way you may look at it, you must needs conclude that
