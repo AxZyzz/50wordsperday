@@ -2,4 +2,4 @@
 
 **2019-08-13**
 
-reasons, then, any way you may look at
+reasons, then, any way you may look at it,
