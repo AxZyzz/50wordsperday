@@ -2,4 +2,4 @@
 
 **2019-08-14**
 
-considerable degree of exactness. So there is no earthly way of finding out precisely what the whale really looks like. And the
+considerable degree of exactness. So there is no earthly way of finding out precisely what the whale really looks like. And the only
