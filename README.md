@@ -2,4 +2,4 @@
 
 **2019-08-14**
 
-considerable degree of exactness. So there is no earthly way of
+considerable degree of exactness. So there is no earthly way of finding
