@@ -2,4 +2,4 @@
 
 **2019-08-14**
 
-considerable degree of exactness.
+considerable degree of exactness. So
