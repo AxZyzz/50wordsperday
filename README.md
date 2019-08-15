@@ -2,4 +2,4 @@
 
 **2019-08-15**
 
-small risk of being eternally stove and sunk by him. Wherefore, it seems to me you had best not be too
+small risk of being eternally stove and sunk by him. Wherefore, it seems to me you had best not be too fastidious
