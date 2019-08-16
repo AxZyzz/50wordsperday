@@ -2,4 +2,4 @@
 
 **2019-08-16**
 
-of whales, I am strongly
+of whales, I am strongly tempted
