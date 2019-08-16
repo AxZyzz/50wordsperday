@@ -2,4 +2,4 @@
 
 **2019-08-16**
 
-of whales, I am strongly tempted here to enter upon those still more monstrous stories of them which
+of whales, I am strongly tempted here to enter upon those still more monstrous stories of them which are
