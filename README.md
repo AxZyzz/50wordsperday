@@ -2,4 +2,4 @@
 
 **2019-08-17**
 
-of the
+of the great
