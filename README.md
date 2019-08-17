@@ -2,4 +2,4 @@
 
 **2019-08-17**
 
-of the great Sperm Whale; Colnett’s, Huggins’s, Frederick Cuvier’s, and Beale’s. In the previous chapter Colnett
+of the great Sperm Whale; Colnett’s, Huggins’s, Frederick Cuvier’s, and Beale’s. In the previous chapter Colnett and
