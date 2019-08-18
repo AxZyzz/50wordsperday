@@ -2,4 +2,4 @@
 
 **2019-08-18**
 
-picture of three whales in various attitudes, capping his second chapter. His frontispiece, boats
+picture of three whales in various attitudes, capping his second chapter. His frontispiece, boats attacking
