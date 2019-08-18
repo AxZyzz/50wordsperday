@@ -2,4 +2,4 @@
 
 **2019-08-18**
 
-picture of three whales in
+picture of three whales in various
