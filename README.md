@@ -2,4 +2,4 @@
 
 **2019-08-19**
 
-pretty correct in contour; but they
+pretty correct in contour; but they are
