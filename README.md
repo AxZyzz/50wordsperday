@@ -2,4 +2,4 @@
 
 **2019-08-19**
 
-pretty correct in contour; but they are
+pretty correct in contour; but they are wretchedly
