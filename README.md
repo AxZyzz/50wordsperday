@@ -2,4 +2,4 @@
 
 **2019-08-19**
 
-pretty correct in contour; but they are wretchedly engraved. That is not his fault though. Of
+pretty correct in contour; but they are wretchedly engraved. That is not his fault though. Of the
