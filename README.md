@@ -2,4 +2,4 @@
 
 **2019-08-20**
 
-is a sad deficiency, because it is by such
+is a sad deficiency, because it is by such pictures
