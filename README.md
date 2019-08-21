@@ -2,4 +2,4 @@
 
 **2019-08-21**
 
-the most correct, presentations of whales
+the most correct, presentations of whales and
