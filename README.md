@@ -2,4 +2,4 @@
 
 **2019-08-21**
 
-the most correct, presentations of whales and whaling scenes to be anywhere found, are two large French engravings,
+the most correct, presentations of whales and whaling scenes to be anywhere found, are two large French engravings, well
