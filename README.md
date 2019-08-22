@@ -2,4 +2,4 @@
 
 **2019-08-22**
 
-of might, just risen beneath
+of might, just risen beneath the
