@@ -2,4 +2,4 @@
 
 **2019-08-22**
 
-of might,
+of might, just
