@@ -2,4 +2,4 @@
 
 **2019-08-22**
 
-of might, just risen beneath the boat from the profundities of
+of might, just risen beneath the boat from the profundities of the
