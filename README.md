@@ -2,4 +2,4 @@
 
 **2019-08-23**
 
-prow, for that one
+prow, for that one single
