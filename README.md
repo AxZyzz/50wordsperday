@@ -2,4 +2,4 @@
 
 **2019-08-23**
 
-prow, for that one single incomputable flash of time, you behold an oarsman, half shrouded by the incensed boiling spout of the
+prow, for that one single incomputable flash of time, you behold an oarsman, half shrouded by the incensed boiling spout of the whale,
