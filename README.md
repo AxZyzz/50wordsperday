@@ -2,4 +2,4 @@
 
 **2019-08-24**
 
-the whitened sea; the wooden poles of the spilled
+the whitened sea; the wooden poles of the spilled harpoons
