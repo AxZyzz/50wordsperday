@@ -2,4 +2,4 @@
 
 **2019-08-24**
 
-the whitened sea; the wooden poles of
+the whitened sea; the wooden poles of the
