@@ -2,4 +2,4 @@
 
 **2019-08-25**
 
-the anatomical details of this whale, but let that pass; since, for the life of me, I could not draw so good a
+the anatomical details of this whale, but let that pass; since, for the life of me, I could not draw so good a one.
