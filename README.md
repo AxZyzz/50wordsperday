@@ -2,4 +2,4 @@
 
 **2019-08-25**
 
-the anatomical
+the anatomical details
