@@ -2,4 +2,4 @@
 
 **2019-08-25**
 
-the anatomical details of this whale, but let
+the anatomical details of this whale, but let that
