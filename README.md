@@ -2,4 +2,4 @@
 
 **2019-08-26**
 
-weedy bulk in the sea like some mossy rock-slide from the Patagonian cliffs. His jets
+weedy bulk in the sea like some mossy rock-slide from the Patagonian cliffs. His jets are
