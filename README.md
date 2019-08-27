@@ -2,4 +2,4 @@
 
 **2019-08-27**
 
-pecking at the small crabs, shell-fish, and other
+pecking at the small crabs, shell-fish, and other sea
