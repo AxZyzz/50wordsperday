@@ -2,4 +2,4 @@
 
 **2019-08-29**
 
-whale, a conquered fortress,
+whale, a conquered fortress, with
