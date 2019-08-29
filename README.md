@@ -2,4 +2,4 @@
 
 **2019-08-29**
 
-whale, a conquered fortress, with the flag of capture
+whale, a conquered fortress, with the flag of capture lazily
