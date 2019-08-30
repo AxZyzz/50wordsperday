@@ -2,4 +2,4 @@
 
 **2019-08-30**
 
-French are the lads for painting action. Go and gaze upon all the paintings of Europe, and where will you find
+French are the lads for painting action. Go and gaze upon all the paintings of Europe, and where will you find such
