@@ -2,4 +2,4 @@
 
 **2019-08-30**
 
-French are the lads for painting
+French are the lads for painting action.
