@@ -2,4 +2,4 @@
 
 **2019-08-30**
 
-French are the lads for painting action. Go and gaze
+French are the lads for painting action. Go and gaze upon
