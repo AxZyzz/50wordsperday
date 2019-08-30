@@ -2,4 +2,4 @@
 
 **2019-08-30**
 
-French are
+French are the
