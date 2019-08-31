@@ -2,4 +2,4 @@
 
 **2019-08-31**
 
-of France; where every sword seems a flash of the Northern
+of France; where every sword seems a flash of the Northern Lights,
