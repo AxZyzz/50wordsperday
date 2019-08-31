@@ -2,4 +2,4 @@
 
 **2019-08-31**
 
-of France; where
+of France; where every
