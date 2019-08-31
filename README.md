@@ -2,4 +2,4 @@
 
 **2019-08-31**
 
-of France; where every sword
+of France; where every sword seems
