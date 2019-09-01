@@ -2,4 +2,4 @@
 
 **2019-09-01**
 
-the picturesqueness of things seems to be peculiarly evinced in what paintings and engravings they have of their whaling scenes.
+the picturesqueness of things seems to be peculiarly evinced in what paintings and engravings they have of their whaling scenes. With
