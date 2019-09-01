@@ -2,4 +2,4 @@
 
 **2019-09-01**
 
-the picturesqueness of things seems to be
+the picturesqueness of things seems to be peculiarly
