@@ -2,4 +2,4 @@
 
 **2019-09-02**
 
-sketches at all capable of conveying
+sketches at all capable of conveying the
