@@ -2,4 +2,4 @@
 
 **2019-09-03**
 
-is about tantamount to sketching the profile
+is about tantamount to sketching the profile of
