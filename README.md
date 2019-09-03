@@ -2,4 +2,4 @@
 
 **2019-09-03**
 
-is about tantamount
+is about tantamount to
