@@ -2,4 +2,4 @@
 
 **2019-09-03**
 
-is about tantamount to sketching the profile of a
+is about tantamount to sketching the profile of a pyramid.
