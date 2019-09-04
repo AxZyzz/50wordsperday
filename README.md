@@ -2,4 +2,4 @@
 
 **2019-09-04**
 
-knives, and grapnels;
+knives, and grapnels; and
