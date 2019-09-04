@@ -2,4 +2,4 @@
 
 **2019-09-04**
 
-knives, and grapnels; and with the microscopic diligence
+knives, and grapnels; and with the microscopic diligence of
