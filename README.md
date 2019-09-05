@@ -2,4 +2,4 @@
 
 **2019-09-05**
 
-oversight not to have procured for every crystal a sworn
+oversight not to have procured for every crystal a sworn affidavit
