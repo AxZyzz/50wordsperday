@@ -2,4 +2,4 @@
 
 **2019-09-05**
 
-oversight not to have
+oversight not to have procured
