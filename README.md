@@ -2,4 +2,4 @@
 
 **2019-09-06**
 
-adapted to our present purpose,
+adapted to our present purpose, nevertheless
