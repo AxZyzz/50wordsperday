@@ -2,4 +2,4 @@
 
 **2019-09-06**
 
-adapted
+adapted to
