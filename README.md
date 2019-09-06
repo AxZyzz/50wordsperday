@@ -2,4 +2,4 @@
 
 **2019-09-06**
 
-adapted to our present purpose, nevertheless deserves
+adapted to our present purpose, nevertheless deserves mention
