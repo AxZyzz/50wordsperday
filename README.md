@@ -2,4 +2,4 @@
 
 **2019-09-06**
 
-adapted to our present purpose, nevertheless deserves mention on other accounts. It is a quiet noon-scene among the isles
+adapted to our present purpose, nevertheless deserves mention on other accounts. It is a quiet noon-scene among the isles of
