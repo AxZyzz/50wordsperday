@@ -2,4 +2,4 @@
 
 **2019-09-07**
 
-the background, both drooping together in the breezeless air. The effect is
+the background, both drooping together in the breezeless air. The effect is very
