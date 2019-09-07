@@ -2,4 +2,4 @@
 
 **2019-09-07**
 
-the background, both drooping together in the breezeless
+the background, both drooping together in the breezeless air.
