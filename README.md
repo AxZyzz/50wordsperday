@@ -2,4 +2,4 @@
 
 **2019-09-07**
 
-the background, both drooping
+the background, both drooping together
