@@ -2,4 +2,4 @@
 
 **2019-09-08**
 
-the very heart of the Leviathanic
+the very heart of the Leviathanic life,
