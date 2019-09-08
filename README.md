@@ -2,4 +2,4 @@
 
 **2019-09-08**
 
-the very heart of the Leviathanic life, with a Right Whale alongside; the
+the very heart of the Leviathanic life, with a Right Whale alongside; the vessel
