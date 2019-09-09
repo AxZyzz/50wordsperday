@@ -2,4 +2,4 @@
 
 **2019-09-09**
 
-harpoons and lances lie levelled
+harpoons and lances lie levelled for
