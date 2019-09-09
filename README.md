@@ -2,4 +2,4 @@
 
 **2019-09-09**
 
-harpoons and lances
+harpoons and lances lie
