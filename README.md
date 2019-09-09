@@ -2,4 +2,4 @@
 
 **2019-09-09**
 
-harpoons and lances lie levelled for use; three oarsmen are just setting the mast in its hole; while from a
+harpoons and lances lie levelled for use; three oarsmen are just setting the mast in its hole; while from a sudden
