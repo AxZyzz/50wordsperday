@@ -2,4 +2,4 @@
 
 **2019-09-09**
 
-harpoons and lances lie levelled for use;
+harpoons and lances lie levelled for use; three
