@@ -2,4 +2,4 @@
 
 **2019-09-09**
 
-harpoons and lances lie levelled for use; three oarsmen are
+harpoons and lances lie levelled for use; three oarsmen are just
