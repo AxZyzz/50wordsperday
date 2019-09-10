@@ -2,4 +2,4 @@
 
 **2019-09-10**
 
-is going up like the
+is going up like the smoke
