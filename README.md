@@ -2,4 +2,4 @@
 
 **2019-09-10**
 
-is going up
+is going up like
