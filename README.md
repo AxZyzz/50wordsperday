@@ -2,4 +2,4 @@
 
 **2019-09-11**
 
-in Stars. On Tower-hill, as you go down to the London docks, you may have seen
+in Stars. On Tower-hill, as you go down to the London docks, you may have seen a
