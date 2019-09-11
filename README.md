@@ -2,4 +2,4 @@
 
 **2019-09-11**
 
-in Stars. On Tower-hill, as
+in Stars. On Tower-hill, as you
