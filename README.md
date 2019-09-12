@@ -2,4 +2,4 @@
 
 **2019-09-12**
 
-of the boats (presumed
+of the boats (presumed to
