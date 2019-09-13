@@ -2,4 +2,4 @@
 
 **2019-09-13**
 
-of his justification has now come.
+of his justification has now come. His
