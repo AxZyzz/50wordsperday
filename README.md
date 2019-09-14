@@ -2,4 +2,4 @@
 
 **2019-09-14**
 
-the poor whaleman make; but, with downcast eyes, stands ruefully contemplating his own amputation.
+the poor whaleman make; but, with downcast eyes, stands ruefully contemplating his own amputation. Throughout
