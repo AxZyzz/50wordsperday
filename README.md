@@ -2,4 +2,4 @@
 
 **2019-09-14**
 
-the poor whaleman make; but, with
+the poor whaleman make; but, with downcast
