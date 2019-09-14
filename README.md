@@ -2,4 +2,4 @@
 
 **2019-09-14**
 
-the poor whaleman make; but,
+the poor whaleman make; but, with
