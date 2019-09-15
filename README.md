@@ -2,4 +2,4 @@
 
 **2019-09-15**
 
-of the Right Whale-bone, and other like
+of the Right Whale-bone, and other like skrimshander
