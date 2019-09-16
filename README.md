@@ -2,4 +2,4 @@
 
 **2019-09-16**
 
-they toil with their jack-knives alone; and, with that almost omnipotent tool of
+they toil with their jack-knives alone; and, with that almost omnipotent tool of the
