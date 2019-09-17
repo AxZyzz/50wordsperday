@@ -2,4 +2,4 @@
 
 **2019-09-17**
 
-is called savagery. Your true whale-hunter is as much a savage as an Iroquois. I
+is called savagery. Your true whale-hunter is as much a savage as an Iroquois. I myself
