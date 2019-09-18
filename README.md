@@ -2,4 +2,4 @@
 
 **2019-09-18**
 
-hours, is his wonderful
+hours, is his wonderful patience
