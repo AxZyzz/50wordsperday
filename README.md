@@ -2,4 +2,4 @@
 
 **2019-09-19**
 
-net-work has been achieved; and it has
+net-work has been achieved; and it has cost
