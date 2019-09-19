@@ -2,4 +2,4 @@
 
 **2019-09-19**
 
-net-work has been achieved; and it has cost steady years of steady application. As with the Hawaiian savage, so
+net-work has been achieved; and it has cost steady years of steady application. As with the Hawaiian savage, so with
