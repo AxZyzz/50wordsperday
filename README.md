@@ -2,4 +2,4 @@
 
 **2019-09-20**
 
-quite as workmanlike, but as close packed in its maziness of design, as the
+quite as workmanlike, but as close packed in its maziness of design, as the Greek
