@@ -2,4 +2,4 @@
 
 **2019-09-20**
 
-quite as workmanlike, but as
+quite as workmanlike, but as close
