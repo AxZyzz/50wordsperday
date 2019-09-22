@@ -2,4 +2,4 @@
 
 **2019-09-22**
 
-anvil-headed whale would be best. But these knocking whales are seldom
+anvil-headed whale would be best. But these knocking whales are seldom remarkable
