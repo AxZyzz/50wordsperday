@@ -2,4 +2,4 @@
 
 **2019-09-22**
 
-anvil-headed whale would be
+anvil-headed whale would be best.
