@@ -2,4 +2,4 @@
 
 **2019-09-23**
 
-you cannot examine them closely enough to decide
+you cannot examine them closely enough to decide upon
