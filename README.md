@@ -2,4 +2,4 @@
 
 **2019-09-24**
 
-partly merged in grass, which of a windy day breaks against them in
+partly merged in grass, which of a windy day breaks against them in a
