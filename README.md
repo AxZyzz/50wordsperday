@@ -2,4 +2,4 @@
 
 **2019-09-25**
 
-whales defined along
+whales defined along the
