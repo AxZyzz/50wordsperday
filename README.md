@@ -2,4 +2,4 @@
 
 **2019-09-25**
 
-whales defined along the undulating
+whales defined along the undulating ridges.
