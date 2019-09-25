@@ -2,4 +2,4 @@
 
 **2019-09-25**
 
-whales
+whales defined
