@@ -2,4 +2,4 @@
 
 **2019-09-25**
 
-whales defined along the undulating ridges. But you must be a thorough whaleman, to
+whales defined along the undulating ridges. But you must be a thorough whaleman, to see
