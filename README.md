@@ -2,4 +2,4 @@
 
 **2019-09-26**
 
-chance-like are
+chance-like are such
