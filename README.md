@@ -2,4 +2,4 @@
 
 **2019-09-26**
 
-chance-like are such observations of the hills, that your precise, previous stand-point would require a laborious re-discovery; like the
+chance-like are such observations of the hills, that your precise, previous stand-point would require a laborious re-discovery; like the Soloma
