@@ -2,4 +2,4 @@
 
 **2019-09-26**
 
-chance-like are such observations of
+chance-like are such observations of the
