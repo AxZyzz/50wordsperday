@@ -2,4 +2,4 @@
 
 **2019-09-27**
 
-whales in the starry heavens, and boats in pursuit
+whales in the starry heavens, and boats in pursuit of
