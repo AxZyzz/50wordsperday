@@ -2,4 +2,4 @@
 
 **2019-09-28**
 
-that first defined him to me. And beneath the effulgent Antarctic skies I have boarded the
+that first defined him to me. And beneath the effulgent Antarctic skies I have boarded the Argo-Navis,
