@@ -2,4 +2,4 @@
 
 **2019-09-28**
 
-that first defined him
+that first defined him to
