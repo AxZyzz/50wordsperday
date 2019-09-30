@@ -2,4 +2,4 @@
 
 **2019-09-30**
 
-the Right Whale largely feeds.
+the Right Whale largely feeds. For
