@@ -2,4 +2,4 @@
 
 **2019-09-30**
 
-the Right Whale largely feeds. For leagues and leagues
+the Right Whale largely feeds. For leagues and leagues it
