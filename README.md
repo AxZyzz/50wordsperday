@@ -2,4 +2,4 @@
 
 **2019-09-30**
 
-the Right Whale largely feeds. For leagues and leagues it undulated round us, so that we
+the Right Whale largely feeds. For leagues and leagues it undulated round us, so that we seemed
