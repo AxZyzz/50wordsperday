@@ -2,4 +2,4 @@
 
 **2019-10-01**
 
-with open jaws sluggishly swam through the brit, which, adhering
+with open jaws sluggishly swam through the brit, which, adhering to
