@@ -2,4 +2,4 @@
 
 **2019-10-01**
 
-with open jaws
+with open jaws sluggishly
