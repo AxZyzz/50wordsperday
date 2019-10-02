@@ -2,4 +2,4 @@
 
 **2019-10-02**
 
-long wet grass of marshy meads; even so these monsters swam, making a
+long wet grass of marshy meads; even so these monsters swam, making a strange,
