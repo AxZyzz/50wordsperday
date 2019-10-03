@@ -2,4 +2,4 @@
 
 **2019-10-03**
 
-Newfoundland do, because of there being shallows
+Newfoundland do, because of there being shallows and
