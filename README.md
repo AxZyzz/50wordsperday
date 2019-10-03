@@ -2,4 +2,4 @@
 
 **2019-10-03**
 
-Newfoundland do, because of there
+Newfoundland do, because of there being
