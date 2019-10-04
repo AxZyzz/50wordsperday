@@ -2,4 +2,4 @@
 
 **2019-10-04**
 
-at all reminded one of mowers. Seen from
+at all reminded one of mowers. Seen from the
