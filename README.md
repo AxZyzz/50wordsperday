@@ -2,4 +2,4 @@
 
 **2019-10-04**
 
-at all reminded one of mowers. Seen from the mast-heads, especially when
+at all reminded one of mowers. Seen from the mast-heads, especially when they
