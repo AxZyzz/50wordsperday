@@ -2,4 +2,4 @@
 
 **2019-10-05**
 
-pass on the plains recumbent elephants without knowing them to be such, taking them for bare, blackened elevations of the soil; even so, often,
+pass on the plains recumbent elephants without knowing them to be such, taking them for bare, blackened elevations of the soil; even so, often, with
