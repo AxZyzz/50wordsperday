@@ -2,4 +2,4 @@
 
 **2019-10-05**
 
-pass on the plains recumbent elephants without
+pass on the plains recumbent elephants without knowing
