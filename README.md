@@ -2,4 +2,4 @@
 
 **2019-10-06**
 
-it very hard really to believe that such bulky
+it very hard really to believe that such bulky masses
