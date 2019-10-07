@@ -2,4 +2,4 @@
 
 **2019-10-07**
 
-that you do those of the shore. For though some old
+that you do those of the shore. For though some old naturalists
