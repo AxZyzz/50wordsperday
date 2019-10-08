@@ -2,4 +2,4 @@
 
 **2019-10-08**
 
-the ocean furnish any fish that in disposition answers to the sagacious kindness
+the ocean furnish any fish that in disposition answers to the sagacious kindness of
