@@ -2,4 +2,4 @@
 
 **2019-10-09**
 
-emotions unspeakably unsocial
+emotions unspeakably unsocial and
