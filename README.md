@@ -2,4 +2,4 @@
 
 **2019-10-09**
 
-emotions unspeakably unsocial and repelling; though we know the
+emotions unspeakably unsocial and repelling; though we know the sea
