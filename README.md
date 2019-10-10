@@ -2,4 +2,4 @@
 
 **2019-10-10**
 
-of thousands of those
+of thousands of those who
