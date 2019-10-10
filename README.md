@@ -2,4 +2,4 @@
 
 **2019-10-10**
 
-of thousands of those who have gone upon the waters; though but a
+of thousands of those who have gone upon the waters; though but a moment’s
