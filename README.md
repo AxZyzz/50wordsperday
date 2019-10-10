@@ -2,4 +2,4 @@
 
 **2019-10-10**
 
-of thousands of
+of thousands of those
