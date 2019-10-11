@@ -2,4 +2,4 @@
 
 **2019-10-11**
 
-of doom, the sea will insult and
+of doom, the sea will insult and murder
