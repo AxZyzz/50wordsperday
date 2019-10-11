@@ -2,4 +2,4 @@
 
 **2019-10-11**
 
-of doom, the sea will insult and murder him, and pulverize the stateliest, stiffest
+of doom, the sea will insult and murder him, and pulverize the stateliest, stiffest frigate
