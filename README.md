@@ -2,4 +2,4 @@
 
 **2019-10-13**
 
-it yet covers. Wherein differ the sea and the land, that a miracle upon one is not a miracle upon the other? Preternatural terrors rested upon the Hebrews, when
+it yet covers. Wherein differ the sea and the land, that a miracle upon one is not a miracle upon the other? Preternatural terrors rested upon the Hebrews, when under
