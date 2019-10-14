@@ -2,4 +2,4 @@
 
 **2019-10-14**
 
-modern sun ever sets, but in precisely the same manner the live sea swallows up ships and crews. But not
+modern sun ever sets, but in precisely the same manner the live sea swallows up ships and crews. But not only
