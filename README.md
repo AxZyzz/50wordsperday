@@ -2,4 +2,4 @@
 
 **2019-10-14**
 
-modern sun ever sets, but in precisely the
+modern sun ever sets, but in precisely the same
