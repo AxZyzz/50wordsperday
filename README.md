@@ -2,4 +2,4 @@
 
 **2019-10-15**
 
-who murdered his own guests; sparing not the
+who murdered his own guests; sparing not the creatures
