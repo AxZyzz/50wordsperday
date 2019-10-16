@@ -2,4 +2,4 @@
 
 **2019-10-16**
 
-No mercy, no power but its own controls it. Panting and snorting like a mad battle steed
+No mercy, no power but its own controls it. Panting and snorting like a mad battle steed that
