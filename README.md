@@ -2,4 +2,4 @@
 
 **2019-10-16**
 
-No mercy,
+No mercy, no
