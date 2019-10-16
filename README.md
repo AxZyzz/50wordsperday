@@ -2,4 +2,4 @@
 
 **2019-10-16**
 
-No mercy, no power but its own
+No mercy, no power but its own controls
