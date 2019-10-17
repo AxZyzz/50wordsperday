@@ -2,4 +2,4 @@
 
 **2019-10-17**
 
-beneath the loveliest tints of azure. Consider also
+beneath the loveliest tints of azure. Consider also the
