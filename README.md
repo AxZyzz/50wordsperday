@@ -2,4 +2,4 @@
 
 **2019-10-17**
 
-beneath the loveliest tints of azure. Consider also the devilish brilliance and
+beneath the loveliest tints of azure. Consider also the devilish brilliance and beauty
