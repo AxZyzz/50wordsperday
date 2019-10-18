@@ -2,4 +2,4 @@
 
 **2019-10-18**
 
-since the world began. Consider all this; and then turn to this green, gentle, and most docile earth; consider them both, the sea and the land; and
+since the world began. Consider all this; and then turn to this green, gentle, and most docile earth; consider them both, the sea and the land; and do
