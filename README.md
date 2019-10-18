@@ -2,4 +2,4 @@
 
 **2019-10-18**
 
-since the world began. Consider
+since the world began. Consider all
