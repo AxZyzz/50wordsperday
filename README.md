@@ -2,4 +2,4 @@
 
 **2019-10-19**
 
-soul of man there
+soul of man there lies
