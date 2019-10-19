@@ -2,4 +2,4 @@
 
 **2019-10-19**
 
-soul of man there lies one insular Tahiti, full of peace
+soul of man there lies one insular Tahiti, full of peace and
