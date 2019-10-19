@@ -2,4 +2,4 @@
 
 **2019-10-19**
 
-soul of man there lies one
+soul of man there lies one insular
