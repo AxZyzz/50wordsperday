@@ -2,4 +2,4 @@
 
 **2019-10-20**
 
-held on her way north-eastward towards
+held on her way north-eastward towards the
