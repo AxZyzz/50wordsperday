@@ -2,4 +2,4 @@
 
 **2019-10-20**
 
-held on her way north-eastward towards the island of Java; a gentle air impelling her
+held on her way north-eastward towards the island of Java; a gentle air impelling her keel,
