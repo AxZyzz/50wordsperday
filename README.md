@@ -2,4 +2,4 @@
 
 **2019-10-20**
 
-held on her
+held on her way
