@@ -2,4 +2,4 @@
 
 **2019-10-21**
 
-lonely, alluring jet would be seen. But one transparent blue morning, when a stillness almost preternatural spread over the sea, however unattended with any stagnant calm; when the long burnished sun-glade on the
+lonely, alluring jet would be seen. But one transparent blue morning, when a stillness almost preternatural spread over the sea, however unattended with any stagnant calm; when the long burnished sun-glade on the waters
