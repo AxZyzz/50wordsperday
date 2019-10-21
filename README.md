@@ -2,4 +2,4 @@
 
 **2019-10-21**
 
-lonely,
+lonely, alluring
