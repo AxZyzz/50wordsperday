@@ -2,4 +2,4 @@
 
 **2019-10-22**
 
-as they softly ran on; in this profound hush of the visible
+as they softly ran on; in this profound hush of the visible sphere
