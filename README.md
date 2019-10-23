@@ -2,4 +2,4 @@
 
 **2019-10-23**
 
-a snow-slide, new slid
+a snow-slide, new slid from
