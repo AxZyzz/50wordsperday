@@ -2,4 +2,4 @@
 
 **2019-10-23**
 
-a snow-slide, new slid from the hills. Thus glistening for a moment, as slowly it
+a snow-slide, new slid from the hills. Thus glistening for a moment, as slowly it subsided,
