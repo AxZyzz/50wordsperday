@@ -2,4 +2,4 @@
 
 **2019-10-24**
 
-stiletto-like cry that startled every man from his nod, the negro yelled out—“There! there again! there she breaches! right ahead!
+stiletto-like cry that startled every man from his nod, the negro yelled out—“There! there again! there she breaches! right ahead! The
