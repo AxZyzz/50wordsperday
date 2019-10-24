@@ -2,4 +2,4 @@
 
 **2019-10-24**
 
-stiletto-like cry that startled every man from
+stiletto-like cry that startled every man from his
