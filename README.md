@@ -2,4 +2,4 @@
 
 **2019-10-25**
 
-on the bowsprit, and with one hand pushed far behind in readiness
+on the bowsprit, and with one hand pushed far behind in readiness to
