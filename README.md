@@ -2,4 +2,4 @@
 
 **2019-10-26**
 
-Ahab, so
+Ahab, so that
