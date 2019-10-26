@@ -2,4 +2,4 @@
 
 **2019-10-26**
 
-Ahab, so that he was now prepared to connect the ideas of mildness
+Ahab, so that he was now prepared to connect the ideas of mildness and
