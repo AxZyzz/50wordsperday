@@ -2,4 +2,4 @@
 
 **2019-10-27**
 
-with a quick intensity he instantly gave orders for lowering. The four boats
+with a quick intensity he instantly gave orders for lowering. The four boats were
