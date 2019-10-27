@@ -2,4 +2,4 @@
 
 **2019-10-27**
 
-with a quick intensity he
+with a quick intensity he instantly
