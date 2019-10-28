@@ -2,4 +2,4 @@
 
 **2019-10-28**
 
-once more it slowly rose. Almost forgetting for the moment all thoughts of Moby Dick, we
+once more it slowly rose. Almost forgetting for the moment all thoughts of Moby Dick, we now
