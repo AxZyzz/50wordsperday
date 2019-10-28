@@ -2,4 +2,4 @@
 
 **2019-10-28**
 
-once more it slowly rose. Almost
+once more it slowly rose. Almost forgetting
