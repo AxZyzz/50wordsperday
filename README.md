@@ -2,4 +2,4 @@
 
 **2019-10-28**
 
-once more it slowly
+once more it slowly rose.
