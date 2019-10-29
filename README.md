@@ -2,4 +2,4 @@
 
 **2019-10-29**
 
-innumerable long arms radiating from its
+innumerable long arms radiating from its centre,
