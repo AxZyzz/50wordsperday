@@ -2,4 +2,4 @@
 
 **2019-10-30**
 
-unearthly, formless, chance-like apparition of
+unearthly, formless, chance-like apparition of life.
