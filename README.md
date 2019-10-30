@@ -2,4 +2,4 @@
 
 **2019-10-30**
 
-unearthly, formless, chance-like apparition of life. As with a low sucking sound it slowly disappeared again, Starbuck still gazing at the agitated waters where it had sunk, with a wild voice exclaimed—“Almost rather had I seen
+unearthly, formless, chance-like apparition of life. As with a low sucking sound it slowly disappeared again, Starbuck still gazing at the agitated waters where it had sunk, with a wild voice exclaimed—“Almost rather had I seen Moby
