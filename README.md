@@ -2,4 +2,4 @@
 
 **2019-10-30**
 
-unearthly, formless, chance-like
+unearthly, formless, chance-like apparition
