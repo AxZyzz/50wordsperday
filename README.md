@@ -2,4 +2,4 @@
 
 **2019-10-30**
 
-unearthly, formless, chance-like apparition of life. As with a low sucking sound it slowly disappeared again,
+unearthly, formless, chance-like apparition of life. As with a low sucking sound it slowly disappeared again, Starbuck
