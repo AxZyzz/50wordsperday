@@ -2,4 +2,4 @@
 
 **2019-10-31**
 
-was it, Sir?” said Flask. “The great live squid, which, they say, few whale-ships ever beheld, and returned to their ports to tell of
+was it, Sir?” said Flask. “The great live squid, which, they say, few whale-ships ever beheld, and returned to their ports to tell of it.”
