@@ -2,4 +2,4 @@
 
 **2019-10-31**
 
-was it, Sir?” said Flask. “The great live squid, which, they say, few whale-ships ever beheld, and returned to their ports to tell of it.” But Ahab said nothing; turning his boat, he sailed back to the vessel; the rest as silently following. Whatever superstitions the sperm whalemen in
+was it, Sir?” said Flask. “The great live squid, which, they say, few whale-ships ever beheld, and returned to their ports to tell of it.” But Ahab said nothing; turning his boat, he sailed back to the vessel; the rest as silently following. Whatever superstitions the sperm whalemen in general
