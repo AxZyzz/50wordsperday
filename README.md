@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-10-31**
+**2019-11-01**
 
-was it, Sir?” said Flask. “The great live squid, which, they say, few whale-ships ever beheld, and returned to their ports to tell of it.” But Ahab said nothing; turning his boat, he sailed back to the vessel; the rest as silently following. Whatever superstitions the sperm whalemen in general
+have
