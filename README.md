@@ -2,4 +2,4 @@
 
 **2019-11-01**
 
-have connected
+have connected with
