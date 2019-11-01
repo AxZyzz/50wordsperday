@@ -2,4 +2,4 @@
 
 **2019-11-01**
 
-have connected with the sight
+have connected with the sight of
