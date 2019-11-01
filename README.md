@@ -2,4 +2,4 @@
 
 **2019-11-01**
 
-have connected with the sight of this object, certain it is, that a glimpse of it being
+have connected with the sight of this object, certain it is, that a glimpse of it being so
