@@ -2,4 +2,4 @@
 
 **2019-11-02**
 
-in the ocean, yet very few of them have any but the most vague ideas concerning its true nature and
+in the ocean, yet very few of them have any but the most vague ideas concerning its true nature and form;
