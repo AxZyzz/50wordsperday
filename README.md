@@ -2,4 +2,4 @@
 
 **2019-11-02**
 
-in the ocean, yet very few of them have any but the most
+in the ocean, yet very few of them have any but the most vague
