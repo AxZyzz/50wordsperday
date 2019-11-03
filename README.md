@@ -2,4 +2,4 @@
 
 **2019-11-03**
 
-man in
+man in the
