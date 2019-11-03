@@ -2,4 +2,4 @@
 
 **2019-11-03**
 
-man in the act of feeding, the spermaceti
+man in the act of feeding, the spermaceti whale
