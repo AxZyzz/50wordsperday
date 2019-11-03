@@ -2,4 +2,4 @@
 
 **2019-11-03**
 
-man in the act of feeding, the spermaceti whale obtains his whole food
+man in the act of feeding, the spermaceti whale obtains his whole food in
