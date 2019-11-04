@@ -2,4 +2,4 @@
 
 **2019-11-04**
 
-detached arms of the
+detached arms of the squid;
