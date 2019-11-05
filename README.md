@@ -2,4 +2,4 @@
 
 **2019-11-05**
 
-order to attack and tear it. There seems some ground
+order to attack and tear it. There seems some ground to
