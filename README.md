@@ -2,4 +2,4 @@
 
 **2019-11-05**
 
-order to attack and tear it. There seems some ground to imagine that the
+order to attack and tear it. There seems some ground to imagine that the great
