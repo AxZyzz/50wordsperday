@@ -2,4 +2,4 @@
 
 **2019-11-05**
 
-order to attack and tear it. There seems some ground to imagine that the great Kraken of Bishop Pontoppodan may ultimately resolve itself into Squid. The manner in which the Bishop describes it,
+order to attack and tear it. There seems some ground to imagine that the great Kraken of Bishop Pontoppodan may ultimately resolve itself into Squid. The manner in which the Bishop describes it, as
