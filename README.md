@@ -2,4 +2,4 @@
 
 **2019-11-05**
 
-order to attack and
+order to attack and tear
