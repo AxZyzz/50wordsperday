@@ -2,4 +2,4 @@
 
 **2019-11-06**
 
-But much abatement is necessary with respect to the
+But much abatement is necessary with respect to the incredible
