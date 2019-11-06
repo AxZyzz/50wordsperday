@@ -2,4 +2,4 @@
 
 **2019-11-06**
 
-But much abatement is necessary with respect to the incredible bulk he
+But much abatement is necessary with respect to the incredible bulk he assigns
