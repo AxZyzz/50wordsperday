@@ -2,4 +2,4 @@
 
 **2019-11-07**
 
-only as the Anak of the tribe. CHAPTER 60. The Line. With reference to the whaling scene shortly to be described, as well as for the better
+only as the Anak of the tribe. CHAPTER 60. The Line. With reference to the whaling scene shortly to be described, as well as for the better understanding
