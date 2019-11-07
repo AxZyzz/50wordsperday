@@ -2,4 +2,4 @@
 
 **2019-11-07**
 
-only as the Anak of the tribe. CHAPTER 60. The
+only as the Anak of the tribe. CHAPTER 60. The Line.
