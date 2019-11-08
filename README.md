@@ -2,4 +2,4 @@
 
 **2019-11-08**
 
-the fishery was
+the fishery was of
