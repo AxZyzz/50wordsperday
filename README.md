@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-11-07**
+**2019-11-08**
 
-only as the Anak of the tribe. CHAPTER 60. The Line. With reference to the whaling scene shortly to be described, as well as for the better understanding of all similar scenes elsewhere presented, I have here to speak of the magical, sometimes horrible whale-line. The line originally used in
+the
