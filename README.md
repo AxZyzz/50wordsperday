@@ -2,4 +2,4 @@
 
 **2019-11-08**
 
-the fishery was of the best hemp, slightly vapored
+the fishery was of the best hemp, slightly vapored with
