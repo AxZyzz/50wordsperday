@@ -2,4 +2,4 @@
 
 **2019-11-09**
 
-use; yet, not only would the
+use; yet, not only would the ordinary
