@@ -2,4 +2,4 @@
 
 **2019-11-10**
 
-compactness and gloss. Of
+compactness and gloss. Of late
