@@ -2,4 +2,4 @@
 
 **2019-11-10**
 
-compactness and gloss. Of late years the Manilla rope has in the American fishery almost entirely superseded hemp as a material for
+compactness and gloss. Of late years the Manilla rope has in the American fishery almost entirely superseded hemp as a material for whale-lines;
