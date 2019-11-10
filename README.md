@@ -2,4 +2,4 @@
 
 **2019-11-10**
 
-compactness and gloss. Of late years the Manilla rope
+compactness and gloss. Of late years the Manilla rope has
