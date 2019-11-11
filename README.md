@@ -2,4 +2,4 @@
 
 **2019-11-11**
 
-things), is much more handsome and becoming to
+things), is much more handsome and becoming to the
