@@ -2,4 +2,4 @@
 
 **2019-11-12**
 
-strong as it really is. By experiment
+strong as it really is. By experiment its
