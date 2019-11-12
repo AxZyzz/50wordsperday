@@ -2,4 +2,4 @@
 
 **2019-11-12**
 
-strong
+strong as
