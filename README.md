@@ -2,4 +2,4 @@
 
 **2019-11-12**
 
-strong as it really is. By experiment its one and fifty yarns will each suspend a weight of
+strong as it really is. By experiment its one and fifty yarns will each suspend a weight of one
