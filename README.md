@@ -2,4 +2,4 @@
 
 **2019-11-12**
 
-strong as it really is. By experiment its one
+strong as it really is. By experiment its one and
