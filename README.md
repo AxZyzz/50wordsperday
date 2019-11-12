@@ -2,4 +2,4 @@
 
 **2019-11-12**
 
-strong as it
+strong as it really
