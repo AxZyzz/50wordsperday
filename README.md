@@ -2,4 +2,4 @@
 
 **2019-11-13**
 
-the stern of the boat it
+the stern of the boat it is
