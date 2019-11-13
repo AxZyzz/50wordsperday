@@ -2,4 +2,4 @@
 
 **2019-11-13**
 
-the stern
+the stern of
