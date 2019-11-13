@@ -2,4 +2,4 @@
 
 **2019-11-13**
 
-the stern of the boat it is spirally coiled away in the tub, not like the worm-pipe of a
+the stern of the boat it is spirally coiled away in the tub, not like the worm-pipe of a still
