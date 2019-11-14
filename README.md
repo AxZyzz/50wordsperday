@@ -2,4 +2,4 @@
 
 **2019-11-14**
 
-at the axis
+at the axis of
