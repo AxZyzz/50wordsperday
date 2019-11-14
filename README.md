@@ -2,4 +2,4 @@
 
 **2019-11-14**
 
-at the axis of the cheese. As the least tangle or kink in the coiling would, in
+at the axis of the cheese. As the least tangle or kink in the coiling would, in running
