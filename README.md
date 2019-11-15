@@ -2,4 +2,4 @@
 
 **2019-11-15**
 
-business, carrying the line high aloft and then reeving it downwards through a block towards the tub, so as
+business, carrying the line high aloft and then reeving it downwards through a block towards the tub, so as in
