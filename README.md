@@ -2,4 +2,4 @@
 
 **2019-11-15**
 
-business, carrying the line high aloft and
+business, carrying the line high aloft and then
