@@ -2,4 +2,4 @@
 
 **2019-11-15**
 
-business, carrying
+business, carrying the
