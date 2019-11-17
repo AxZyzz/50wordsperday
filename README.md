@@ -2,4 +2,4 @@
 
 **2019-11-17**
 
-whose planks are but one half-inch in thickness; for the bottom
+whose planks are but one half-inch in thickness; for the bottom of
