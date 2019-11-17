@@ -2,4 +2,4 @@
 
 **2019-11-17**
 
-whose planks are but
+whose planks are but one
