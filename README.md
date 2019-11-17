@@ -2,4 +2,4 @@
 
 **2019-11-17**
 
-whose planks are but one half-inch in thickness; for the bottom of the whale-boat is like critical ice, which
+whose planks are but one half-inch in thickness; for the bottom of the whale-boat is like critical ice, which will
