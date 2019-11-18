@@ -2,4 +2,4 @@
 
 **2019-11-18**
 
-it were pulling off with a
+it were pulling off with a prodigious
