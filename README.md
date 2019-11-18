@@ -2,4 +2,4 @@
 
 **2019-11-18**
 
-it were pulling off with a prodigious great wedding-cake to present
+it were pulling off with a prodigious great wedding-cake to present to
