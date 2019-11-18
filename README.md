@@ -2,4 +2,4 @@
 
 **2019-11-18**
 
-it were pulling
+it were pulling off
