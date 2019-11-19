@@ -2,4 +2,4 @@
 
 **2019-11-19**
 
-This arrangement of the lower end is necessary on two accounts. First: In
+This arrangement of the lower end is necessary on two accounts. First: In order
