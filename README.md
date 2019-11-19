@@ -2,4 +2,4 @@
 
 **2019-11-19**
 
-This arrangement of
+This arrangement of the
