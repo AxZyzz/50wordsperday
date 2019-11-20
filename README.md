@@ -2,4 +2,4 @@
 
 **2019-11-20**
 
-harpoon. In these instances, the whale of course is shifted like a
+harpoon. In these instances, the whale of course is shifted like a mug
