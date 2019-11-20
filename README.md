@@ -2,4 +2,4 @@
 
 **2019-11-20**
 
-harpoon. In these instances, the whale
+harpoon. In these instances, the whale of
