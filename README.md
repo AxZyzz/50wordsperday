@@ -2,4 +2,4 @@
 
 **2019-11-21**
 
-end of the line in any way attached to the boat, and were the whale then to run the line out to the end almost in a single, smoking minute as
+end of the line in any way attached to the boat, and were the whale then to run the line out to the end almost in a single, smoking minute as he
