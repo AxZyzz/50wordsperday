@@ -2,4 +2,4 @@
 
 **2019-11-21**
 
-end of the line in any way attached to the boat, and were
+end of the line in any way attached to the boat, and were the
