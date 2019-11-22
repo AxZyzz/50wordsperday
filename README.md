@@ -2,4 +2,4 @@
 
 **2019-11-22**
 
-into the profundity of the sea; and in that case
+into the profundity of the sea; and in that case no
