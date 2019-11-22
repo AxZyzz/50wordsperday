@@ -2,4 +2,4 @@
 
 **2019-11-22**
 
-into the profundity
+into the profundity of
