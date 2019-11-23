@@ -2,4 +2,4 @@
 
 **2019-11-23**
 
-the boat, resting crosswise upon the loom or handle of every man’s oar, so that it jogs against his wrist in
+the boat, resting crosswise upon the loom or handle of every man’s oar, so that it jogs against his wrist in rowing;
