@@ -2,4 +2,4 @@
 
 **2019-11-23**
 
-the boat, resting crosswise
+the boat, resting crosswise upon
