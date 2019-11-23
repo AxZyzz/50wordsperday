@@ -2,4 +2,4 @@
 
 **2019-11-23**
 
-the boat, resting crosswise upon the loom or handle of every
+the boat, resting crosswise upon the loom or handle of every man’s
