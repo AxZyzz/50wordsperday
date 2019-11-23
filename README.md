@@ -2,4 +2,4 @@
 
 **2019-11-23**
 
-the boat, resting crosswise upon the loom or
+the boat, resting crosswise upon the loom or handle
