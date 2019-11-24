@@ -2,4 +2,4 @@
 
 **2019-11-24**
 
-where a wooden pin or skewer the size of
+where a wooden pin or skewer the size of a
