@@ -2,4 +2,4 @@
 
 **2019-11-24**
 
-where a wooden pin or skewer the size of a common quill, prevents it from
+where a wooden pin or skewer the size of a common quill, prevents it from slipping
