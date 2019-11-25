@@ -2,4 +2,4 @@
 
 **2019-11-25**
 
-in the bows, it continues its way to the gunwale still a little further aft, and
+in the bows, it continues its way to the gunwale still a little further aft, and is
