@@ -2,4 +2,4 @@
 
 **2019-11-25**
 
-in the bows, it continues its way to the gunwale still a little further aft, and is then attached to the short-warp—the
+in the bows, it continues its way to the gunwale still a little further aft, and is then attached to the short-warp—the rope
