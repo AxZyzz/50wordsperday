@@ -2,4 +2,4 @@
 
 **2019-11-26**
 
-whole boat in its complicated coils, twisting and
+whole boat in its complicated coils, twisting and writhing
