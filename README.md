@@ -2,4 +2,4 @@
 
 **2019-11-27**
 
-of mortal woman, for the first time, seat himself amid those hempen intricacies, and while straining
+of mortal woman, for the first time, seat himself amid those hempen intricacies, and while straining his
