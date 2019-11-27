@@ -2,4 +2,4 @@
 
 **2019-11-27**
 
-of mortal woman,
+of mortal woman, for
