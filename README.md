@@ -2,4 +2,4 @@
 
 **2019-11-28**
 
-without a shudder
+without a shudder that
