@@ -2,4 +2,4 @@
 
 **2019-11-29**
 
-of the whale-boat, when
+of the whale-boat, when thus
