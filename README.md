@@ -2,4 +2,4 @@
 
 **2019-11-30**
 
-to account for those repeated whaling disasters—some few of which are casually
+to account for those repeated whaling disasters—some few of which are casually chronicled—of
