@@ -2,4 +2,4 @@
 
 **2019-11-30**
 
-to account for those repeated
+to account for those repeated whaling
