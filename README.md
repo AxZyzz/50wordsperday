@@ -2,4 +2,4 @@
 
 **2019-11-30**
 
-to account for those repeated whaling disasters—some few of which are casually chronicled—of this man or that man being taken out
+to account for those repeated whaling disasters—some few of which are casually chronicled—of this man or that man being taken out of
