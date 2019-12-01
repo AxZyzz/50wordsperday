@@ -2,4 +2,4 @@
 
 **2019-12-01**
 
-of the
+of the manifold
