@@ -2,4 +2,4 @@
 
 **2019-12-01**
 
-of the manifold whizzings of a steam-engine in full play, when every flying beam, and shaft, and wheel, is
+of the manifold whizzings of a steam-engine in full play, when every flying beam, and shaft, and wheel, is grazing
