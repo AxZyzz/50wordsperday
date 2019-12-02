@@ -2,4 +2,4 @@
 
 **2019-12-02**
 
-the other, without the slightest warning; and only by a certain self-adjusting buoyancy
+the other, without the slightest warning; and only by a certain self-adjusting buoyancy and
