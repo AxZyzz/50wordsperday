@@ -2,4 +2,4 @@
 
 **2019-12-02**
 
-the other, without
+the other, without the
