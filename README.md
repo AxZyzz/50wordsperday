@@ -2,4 +2,4 @@
 
 **2019-12-03**
 
-and prophesies of the storm, is perhaps more
+and prophesies of the storm, is perhaps more awful
