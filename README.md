@@ -2,4 +2,4 @@
 
 **2019-12-03**
 
-and prophesies
+and prophesies of
