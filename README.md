@@ -2,4 +2,4 @@
 
 **2019-12-03**
 
-and prophesies of the storm, is perhaps more awful than the storm itself; for, indeed, the calm
+and prophesies of the storm, is perhaps more awful than the storm itself; for, indeed, the calm is
