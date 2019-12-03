@@ -2,4 +2,4 @@
 
 **2019-12-03**
 
-and prophesies of the storm,
+and prophesies of the storm, is
