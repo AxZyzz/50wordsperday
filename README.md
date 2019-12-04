@@ -2,4 +2,4 @@
 
 **2019-12-04**
 
-of the line, as it silently serpentines about the oarsmen before being brought into actual
+of the line, as it silently serpentines about the oarsmen before being brought into actual play—this
