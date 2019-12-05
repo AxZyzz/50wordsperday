@@ -2,4 +2,4 @@
 
 **2019-12-05**
 
-necks; but it is only when caught in the swift, sudden turn of death, that mortals realize the
+necks; but it is only when caught in the swift, sudden turn of death, that mortals realize the silent,
