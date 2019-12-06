@@ -2,4 +2,4 @@
 
 **2019-12-06**
 
-your evening fire with a poker, and not a harpoon, by your side. CHAPTER 61. Stubb Kills
+your evening fire with a poker, and not a harpoon, by your side. CHAPTER 61. Stubb Kills a
