@@ -2,4 +2,4 @@
 
 **2019-12-07**
 
-harpoon in the bow of his hoisted boat, “then you quick see him ’parm
+harpoon in the bow of his hoisted boat, “then you quick see him ’parm whale.”
