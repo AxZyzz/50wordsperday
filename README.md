@@ -2,4 +2,4 @@
 
 **2019-12-07**
 
-harpoon in the bow of his hoisted
+harpoon in the bow of his hoisted boat,
