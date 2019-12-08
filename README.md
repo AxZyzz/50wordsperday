@@ -2,4 +2,4 @@
 
 **2019-12-08**
 
-the Indian Ocean through which we then were voyaging is not what
+the Indian Ocean through which we then were voyaging is not what whalemen
