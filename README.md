@@ -2,4 +2,4 @@
 
 **2019-12-08**
 
-the Indian Ocean through which we then
+the Indian Ocean through which we then were
