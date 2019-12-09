@@ -2,4 +2,4 @@
 
 **2019-12-09**
 
-was my turn to
+was my turn to stand
