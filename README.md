@@ -2,4 +2,4 @@
 
 **2019-12-10**
 
-body; though my body still continued to sway as a pendulum will, long
+body; though my body still continued to sway as a pendulum will, long after
