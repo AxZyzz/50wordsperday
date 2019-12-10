@@ -2,4 +2,4 @@
 
 **2019-12-10**
 
-body; though my body still continued to sway as
+body; though my body still continued to sway as a
