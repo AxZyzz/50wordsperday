@@ -2,4 +2,4 @@
 
 **2019-12-11**
 
-lifelessly swung from the spars, and for every swing that we made there was
+lifelessly swung from the spars, and for every swing that we made there was a
