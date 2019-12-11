@@ -2,4 +2,4 @@
 
 **2019-12-11**
 
-lifelessly swung from the spars,
+lifelessly swung from the spars, and
