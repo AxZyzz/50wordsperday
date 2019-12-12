@@ -2,4 +2,4 @@
 
 **2019-12-12**
 
-beneath my closed eyes; like vices my hands grasped the shrouds;
+beneath my closed eyes; like vices my hands grasped the shrouds; some
