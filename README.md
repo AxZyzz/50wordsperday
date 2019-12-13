@@ -2,4 +2,4 @@
 
 **2019-12-13**
 
-frigate, his broad, glossy back, of an Ethiopian hue, glistening in the sun’s rays
+frigate, his broad, glossy back, of an Ethiopian hue, glistening in the sun’s rays like
