@@ -2,4 +2,4 @@
 
 **2019-12-13**
 
-frigate, his broad, glossy back, of an Ethiopian
+frigate, his broad, glossy back, of an Ethiopian hue,
