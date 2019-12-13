@@ -2,4 +2,4 @@
 
 **2019-12-13**
 
-frigate, his broad,
+frigate, his broad, glossy
