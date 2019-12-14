@@ -2,4 +2,4 @@
 
 **2019-12-14**
 
-that pipe, poor whale, was thy last. As if struck by some
+that pipe, poor whale, was thy last. As if struck by some enchanter’s
