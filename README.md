@@ -2,4 +2,4 @@
 
 **2019-12-15**
 
-the accustomed cry, as the great fish slowly and regularly spouted the sparkling brine into the air. “Clear away
+the accustomed cry, as the great fish slowly and regularly spouted the sparkling brine into the air. “Clear away the
