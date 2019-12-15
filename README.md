@@ -2,4 +2,4 @@
 
 **2019-12-15**
 
-the accustomed cry, as the great fish slowly and regularly spouted the
+the accustomed cry, as the great fish slowly and regularly spouted the sparkling
