@@ -2,4 +2,4 @@
 
 **2019-12-15**
 
-the accustomed cry, as the
+the accustomed cry, as the great
