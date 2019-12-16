@@ -2,4 +2,4 @@
 
 **2019-12-16**
 
-the whale;
+the whale; and
