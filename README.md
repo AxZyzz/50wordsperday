@@ -2,4 +2,4 @@
 
 **2019-12-16**
 
-the whale; and ere
+the whale; and ere the
