@@ -2,4 +2,4 @@
 
 **2019-12-17**
 
-used, and no man must speak
+used, and no man must speak but
