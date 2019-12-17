@@ -2,4 +2,4 @@
 
 **2019-12-17**
 
-used, and no man must speak but in whispers. So seated like Ontario Indians
+used, and no man must speak but in whispers. So seated like Ontario Indians on
