@@ -2,4 +2,4 @@
 
 **2019-12-18**
 
-feet into the air, and then
+feet into the air, and then sank
