@@ -2,4 +2,4 @@
 
 **2019-12-18**
 
-feet into the air, and then sank out of sight like a tower swallowed up. “There go flukes!” was the cry, an announcement immediately followed by Stubb’s producing his match and igniting his pipe, for now a respite was granted. After the full
+feet into the air, and then sank out of sight like a tower swallowed up. “There go flukes!” was the cry, an announcement immediately followed by Stubb’s producing his match and igniting his pipe, for now a respite was granted. After the full interval
