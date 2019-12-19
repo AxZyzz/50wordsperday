@@ -2,4 +2,4 @@
 
 **2019-12-19**
 
-whale rose again, and
+whale rose again, and being
