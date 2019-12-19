@@ -2,4 +2,4 @@
 
 **2019-12-19**
 
-whale rose again, and being now in advance of the
+whale rose again, and being now in advance of the smoker’s
