@@ -2,4 +2,4 @@
 
 **2019-12-20**
 
-was therefore
+was therefore no
