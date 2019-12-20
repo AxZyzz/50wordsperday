@@ -2,4 +2,4 @@
 
 **2019-12-20**
 
-was therefore no longer of use. Paddles were dropped, and oars came
+was therefore no longer of use. Paddles were dropped, and oars came loudly
