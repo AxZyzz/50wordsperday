@@ -2,4 +2,4 @@
 
 **2019-12-20**
 
-was therefore no longer
+was therefore no longer of
