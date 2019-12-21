@@ -2,4 +2,4 @@
 
 **2019-12-21**
 
-obliquely projecting from the mad yeast which
+obliquely projecting from the mad yeast which he
