@@ -2,4 +2,4 @@
 
 **2019-12-21**
 
-obliquely projecting from the
+obliquely projecting from the mad
