@@ -2,4 +2,4 @@
 
 **2019-12-21**
 
-obliquely projecting from the mad yeast which he brewed.* *It will be seen in some other place of what a very light substance the entire interior of the sperm
+obliquely projecting from the mad yeast which he brewed.* *It will be seen in some other place of what a very light substance the entire interior of the sperm whale’s
