@@ -2,4 +2,4 @@
 
 **2019-12-21**
 
-obliquely projecting from the mad yeast which he brewed.* *It will be seen
+obliquely projecting from the mad yeast which he brewed.* *It will be seen in
