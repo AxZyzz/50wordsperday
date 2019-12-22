@@ -2,4 +2,4 @@
 
 **2019-12-22**
 
-with ease he elevates
+with ease he elevates it
