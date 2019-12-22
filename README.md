@@ -2,4 +2,4 @@
 
 **2019-12-22**
 
-with ease he elevates it in the air, and
+with ease he elevates it in the air, and invariably
