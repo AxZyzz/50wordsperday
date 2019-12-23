@@ -2,4 +2,4 @@
 
 **2019-12-23**
 
-thereby may be said to transform himself from a bluff-bowed sluggish galliot into a sharppointed New York pilot-boat. “Start her, start her, my men! Don’t hurry yourselves; take plenty
+thereby may be said to transform himself from a bluff-bowed sluggish galliot into a sharppointed New York pilot-boat. “Start her, start her, my men! Don’t hurry yourselves; take plenty of
