@@ -2,4 +2,4 @@
 
 **2019-12-23**
 
-thereby may be said to
+thereby may be said to transform
