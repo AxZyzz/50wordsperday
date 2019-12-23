@@ -2,4 +2,4 @@
 
 **2019-12-23**
 
-thereby may be
+thereby may be said
