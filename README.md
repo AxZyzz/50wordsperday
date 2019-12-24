@@ -2,4 +2,4 @@
 
 **2019-12-24**
 
-now; give ’em the long and
+now; give ’em the long and strong
