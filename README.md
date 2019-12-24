@@ -2,4 +2,4 @@
 
 **2019-12-24**
 
-now; give ’em the long and strong stroke, Tashtego. Start her, Tash, my boy—start her, all; but
+now; give ’em the long and strong stroke, Tashtego. Start her, Tash, my boy—start her, all; but keep
