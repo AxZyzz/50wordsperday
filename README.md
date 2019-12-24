@@ -2,4 +2,4 @@
 
 **2019-12-24**
 
-now; give ’em the
+now; give ’em the long
