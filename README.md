@@ -2,4 +2,4 @@
 
 **2019-12-25**
 
-the Gay-Header in reply, raising some old war-whoop to the skies; as every oarsman in the strained boat
+the Gay-Header in reply, raising some old war-whoop to the skies; as every oarsman in the strained boat involuntarily
