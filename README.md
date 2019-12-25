@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-12-24**
+**2019-12-25**
 
-now; give ’em the long and strong stroke, Tashtego. Start her, Tash, my boy—start her, all; but keep cool, keep cool—cucumbers is the word—easy, easy—only start her like grim death and grinning devils, and raise the buried dead perpendicular out of their graves, boys—that’s all. Start her!” “Woo-hoo! Wa-hee!” screamed
+the
