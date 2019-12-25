@@ -2,4 +2,4 @@
 
 **2019-12-25**
 
-the Gay-Header in reply, raising
+the Gay-Header in reply, raising some
