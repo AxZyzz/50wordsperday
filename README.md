@@ -2,4 +2,4 @@
 
 **2019-12-26**
 
-backwards on his seat, like a pacing tiger in his cage. “Ka-la!
+backwards on his seat, like a pacing tiger in his cage. “Ka-la! Koo-loo!”
