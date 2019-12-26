@@ -2,4 +2,4 @@
 
 **2019-12-26**
 
-backwards on his seat, like a pacing
+backwards on his seat, like a pacing tiger
