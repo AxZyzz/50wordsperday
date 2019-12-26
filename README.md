@@ -2,4 +2,4 @@
 
 **2019-12-26**
 
-backwards on his seat, like a pacing tiger in his cage. “Ka-la! Koo-loo!” howled
+backwards on his seat, like a pacing tiger in his cage. “Ka-la! Koo-loo!” howled Queequeg,
