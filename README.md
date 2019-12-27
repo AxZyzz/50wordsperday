@@ -2,4 +2,4 @@
 
 **2019-12-27**
 
-the onset, all the while puffing the smoke from his mouth. Like desperadoes they tugged and they strained, till the welcome cry was heard—“Stand up, Tashtego!—give it to him!” The harpoon was hurled.
+the onset, all the while puffing the smoke from his mouth. Like desperadoes they tugged and they strained, till the welcome cry was heard—“Stand up, Tashtego!—give it to him!” The harpoon was hurled. “Stern
