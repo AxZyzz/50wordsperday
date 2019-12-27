@@ -2,4 +2,4 @@
 
 **2019-12-27**
 
-the onset, all the while
+the onset, all the while puffing
