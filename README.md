@@ -2,4 +2,4 @@
 
 **2019-12-28**
 
-of their wrists. It
+of their wrists. It was
