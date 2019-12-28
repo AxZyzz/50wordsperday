@@ -2,4 +2,4 @@
 
 **2019-12-28**
 
-of their wrists. It was the magical line. An instant before, Stubb had swiftly caught two additional turns with it round
+of their wrists. It was the magical line. An instant before, Stubb had swiftly caught two additional turns with it round the
