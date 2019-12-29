@@ -2,4 +2,4 @@
 
 **2019-12-29**
 
-passed round and round the loggerhead; so also, just before reaching that point, it blisteringly passed through and through both of Stubb’s
+passed round and round the loggerhead; so also, just before reaching that point, it blisteringly passed through and through both of Stubb’s hands,
