@@ -2,4 +2,4 @@
 
 **2019-12-29**
 
-passed round and round the loggerhead; so
+passed round and round the loggerhead; so also,
