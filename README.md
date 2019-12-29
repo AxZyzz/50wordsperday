@@ -2,4 +2,4 @@
 
 **2019-12-29**
 
-passed round and round the loggerhead; so also, just before reaching that point, it blisteringly passed through and
+passed round and round the loggerhead; so also, just before reaching that point, it blisteringly passed through and through
