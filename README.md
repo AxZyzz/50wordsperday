@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2019-12-29**
+**2019-12-30**
 
-passed round and round the loggerhead; so also, just before reaching that point, it blisteringly passed through and through both of Stubb’s hands, from which the hand-cloths, or squares of quilted canvas sometimes worn at these times, had accidentally dropped. It was like holding an enemy’s sharp two-edged sword by
+the
