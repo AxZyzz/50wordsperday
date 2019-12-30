@@ -2,4 +2,4 @@
 
 **2019-12-30**
 
-the blade, and that enemy all
+the blade, and that enemy all the
