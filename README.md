@@ -2,4 +2,4 @@
 
 **2019-12-30**
 
-the blade,
+the blade, and
