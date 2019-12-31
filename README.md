@@ -2,4 +2,4 @@
 
 **2019-12-31**
 
-began
+began holding
