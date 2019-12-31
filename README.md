@@ -2,4 +2,4 @@
 
 **2019-12-31**
 
-began holding its
+began holding its place.
