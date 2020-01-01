@@ -2,4 +2,4 @@
 
 **2020-01-01**
 
-fishery, a mop was used to dash
+fishery, a mop was used to dash the
