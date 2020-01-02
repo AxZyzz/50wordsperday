@@ -2,4 +2,4 @@
 
 **2020-01-02**
 
-from its now being more tight than
+from its now being more tight than a
