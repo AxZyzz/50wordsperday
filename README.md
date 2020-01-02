@@ -2,4 +2,4 @@
 
 **2020-01-02**
 
-from its now being more tight than a harpstring, you would have thought the craft had two keels—one cleaving the water, the other
+from its now being more tight than a harpstring, you would have thought the craft had two keels—one cleaving the water, the other the
