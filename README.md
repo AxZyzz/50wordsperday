@@ -2,4 +2,4 @@
 
 **2020-01-02**
 
-from its now being more tight than a harpstring, you would
+from its now being more tight than a harpstring, you would have
