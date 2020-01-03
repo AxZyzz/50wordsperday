@@ -2,4 +2,4 @@
 
 **2020-01-03**
 
-at the slightest motion from within, even but of
+at the slightest motion from within, even but of a
