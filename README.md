@@ -2,4 +2,4 @@
 
 **2020-01-03**
 
-at the slightest motion from within, even but of a little finger, the vibrating, cracking craft canted
+at the slightest motion from within, even but of a little finger, the vibrating, cracking craft canted over
