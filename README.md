@@ -2,4 +2,4 @@
 
 **2020-01-04**
 
-at the steering oar crouching almost double, in order to bring down his centre
+at the steering oar crouching almost double, in order to bring down his centre of
