@@ -2,4 +2,4 @@
 
 **2020-01-04**
 
-at the steering oar crouching almost double, in order
+at the steering oar crouching almost double, in order to
