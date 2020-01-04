@@ -2,4 +2,4 @@
 
 **2020-01-04**
 
-at the steering oar crouching
+at the steering oar crouching almost
