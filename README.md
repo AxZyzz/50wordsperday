@@ -2,4 +2,4 @@
 
 **2020-01-04**
 
-at the steering
+at the steering oar
