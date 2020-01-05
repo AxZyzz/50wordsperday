@@ -2,4 +2,4 @@
 
 **2020-01-05**
 
-whale, all hands began pulling the boat up to him, while yet the boat was being towed on. Soon
+whale, all hands began pulling the boat up to him, while yet the boat was being towed on. Soon ranging
