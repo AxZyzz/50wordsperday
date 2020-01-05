@@ -2,4 +2,4 @@
 
 **2020-01-05**
 
-whale, all hands began
+whale, all hands began pulling
