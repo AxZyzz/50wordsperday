@@ -2,4 +2,4 @@
 
 **2020-01-05**
 
-whale, all hands began pulling the boat up to him,
+whale, all hands began pulling the boat up to him, while
