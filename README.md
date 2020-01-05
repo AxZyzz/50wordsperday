@@ -2,4 +2,4 @@
 
 **2020-01-05**
 
-whale, all
+whale, all hands
