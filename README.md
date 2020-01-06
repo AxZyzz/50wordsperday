@@ -2,4 +2,4 @@
 
 **2020-01-06**
 
-out of
+out of the
