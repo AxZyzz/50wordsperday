@@ -2,4 +2,4 @@
 
 **2020-01-06**
 
-out of the way of the whale’s horrible wallow, and then
+out of the way of the whale’s horrible wallow, and then ranging
