@@ -2,4 +2,4 @@
 
 **2020-01-07**
 
-their wake. The slanting sun playing
+their wake. The slanting sun playing upon
