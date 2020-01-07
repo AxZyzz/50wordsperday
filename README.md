@@ -2,4 +2,4 @@
 
 **2020-01-07**
 
-their wake. The slanting
+their wake. The slanting sun
