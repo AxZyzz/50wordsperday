@@ -2,4 +2,4 @@
 
 **2020-01-07**
 
-their wake. The slanting sun playing upon this crimson pond in the sea, sent back its reflection into every face, so
+their wake. The slanting sun playing upon this crimson pond in the sea, sent back its reflection into every face, so that
