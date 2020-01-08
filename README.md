@@ -2,4 +2,4 @@
 
 **2020-01-08**
 
-and vehement puff after puff from the
+and vehement puff after puff from the mouth
