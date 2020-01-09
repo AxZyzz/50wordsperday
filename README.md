@@ -2,4 +2,4 @@
 
 **2020-01-09**
 
-whale. “Pull up—pull up!” he now cried to the bowsman, as the waning whale relaxed in his
+whale. “Pull up—pull up!” he now cried to the bowsman, as the waning whale relaxed in his wrath.
