@@ -2,4 +2,4 @@
 
 **2020-01-09**
 
-whale. “Pull up—pull
+whale. “Pull up—pull up!”
