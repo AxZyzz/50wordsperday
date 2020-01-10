@@ -2,4 +2,4 @@
 
 **2020-01-10**
 
-churning and churning, as if cautiously
+churning and churning, as if cautiously seeking
