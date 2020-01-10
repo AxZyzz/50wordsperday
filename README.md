@@ -2,4 +2,4 @@
 
 **2020-01-10**
 
-churning and churning, as if cautiously seeking to feel after some gold watch that the whale might have swallowed, and
+churning and churning, as if cautiously seeking to feel after some gold watch that the whale might have swallowed, and which
