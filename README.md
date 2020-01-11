@@ -2,4 +2,4 @@
 
 **2020-01-11**
 
-for, starting from his trance into that unspeakable thing called his “flurry,” the monster
+for, starting from his trance into that unspeakable thing called his “flurry,” the monster horribly
