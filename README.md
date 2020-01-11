@@ -2,4 +2,4 @@
 
 **2020-01-11**
 
-for, starting
+for, starting from
