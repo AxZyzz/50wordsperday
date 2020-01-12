@@ -2,4 +2,4 @@
 
 **2020-01-12**
 
-the day. And now abating in his flurry, the whale once
+the day. And now abating in his flurry, the whale once more
