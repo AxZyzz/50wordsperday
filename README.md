@@ -2,4 +2,4 @@
 
 **2020-01-12**
 
-the day.
+the day. And
