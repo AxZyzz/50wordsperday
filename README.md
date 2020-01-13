@@ -2,4 +2,4 @@
 
 **2020-01-13**
 
-red wine, shot into the frighted air; and falling back again, ran dripping down
+red wine, shot into the frighted air; and falling back again, ran dripping down his
