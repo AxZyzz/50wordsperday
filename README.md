@@ -2,4 +2,4 @@
 
 **2020-01-14**
 
-and, for a
+and, for a moment,
