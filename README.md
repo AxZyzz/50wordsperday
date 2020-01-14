@@ -2,4 +2,4 @@
 
 **2020-01-14**
 
-and, for a moment, stood thoughtfully eyeing the vast
+and, for a moment, stood thoughtfully eyeing the vast corpse
