@@ -2,4 +2,4 @@
 
 **2020-01-15**
 
-the harpooneer or whale-fastener
+the harpooneer or whale-fastener pulling
