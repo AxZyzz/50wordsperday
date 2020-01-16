@@ -2,4 +2,4 @@
 
 **2020-01-16**
 
-or thirty feet. But however prolonged and exhausting the chase, the harpooneer is expected
+or thirty feet. But however prolonged and exhausting the chase, the harpooneer is expected to
