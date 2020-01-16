@@ -2,4 +2,4 @@
 
 **2020-01-16**
 
-or thirty feet. But however
+or thirty feet. But however prolonged
