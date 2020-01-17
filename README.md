@@ -2,4 +2,4 @@
 
 **2020-01-17**
 
-it is to keep shouting at the top of one’s compass, while
+it is to keep shouting at the top of one’s compass, while all
