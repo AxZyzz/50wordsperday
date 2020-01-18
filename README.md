@@ -2,4 +2,4 @@
 
 **2020-01-18**
 
-straining, bawling state, then, with his back to
+straining, bawling state, then, with his back to the
