@@ -2,4 +2,4 @@
 
 **2020-01-18**
 
-straining, bawling state,
+straining, bawling state, then,
