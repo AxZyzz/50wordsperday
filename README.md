@@ -2,4 +2,4 @@
 
 **2020-01-19**
 
-what little strength may remain, he
+what little strength may remain, he essays
