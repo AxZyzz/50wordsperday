@@ -2,4 +2,4 @@
 
 **2020-01-19**
 
-what little strength may remain, he essays to pitch it somehow into
+what little strength may remain, he essays to pitch it somehow into the
