@@ -2,4 +2,4 @@
 
 **2020-01-20**
 
-no wonder that some
+no wonder that some of
