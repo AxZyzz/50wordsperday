@@ -2,4 +2,4 @@
 
 **2020-01-20**
 
-no wonder that some of them actually burst their blood-vessels in
+no wonder that some of them actually burst their blood-vessels in the
