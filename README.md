@@ -2,4 +2,4 @@
 
 **2020-01-21**
 
-you take the breath
+you take the breath out
