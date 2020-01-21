@@ -2,4 +2,4 @@
 
 **2020-01-21**
 
-you take
+you take the
