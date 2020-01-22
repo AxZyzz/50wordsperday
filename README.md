@@ -2,4 +2,4 @@
 
 **2020-01-22**
 
-to the imminent jeopardy of themselves and every one else. It is
+to the imminent jeopardy of themselves and every one else. It is then
