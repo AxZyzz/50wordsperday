@@ -2,4 +2,4 @@
 
 **2020-01-23**
 
-and unnecessary. The headsman should stay in the bows from first to last; he should both dart the harpoon and the lance,
+and unnecessary. The headsman should stay in the bows from first to last; he should both dart the harpoon and the lance, and
