@@ -2,4 +2,4 @@
 
 **2020-01-24**
 
-in the chase; but long
+in the chase; but long experience
