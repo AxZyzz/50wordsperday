@@ -2,4 +2,4 @@
 
 **2020-01-24**
 
-in the chase; but long experience in various whalemen of more than one nation has convinced
+in the chase; but long experience in various whalemen of more than one nation has convinced me
