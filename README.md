@@ -2,4 +2,4 @@
 
 **2020-01-25**
 
-has caused them. To insure
+has caused them. To insure the
