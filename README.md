@@ -2,4 +2,4 @@
 
 **2020-01-25**
 
-has caused them. To insure the greatest efficiency in the dart, the harpooneers of this world must start to their feet from out of idleness, and not from
+has caused them. To insure the greatest efficiency in the dart, the harpooneers of this world must start to their feet from out of idleness, and not from out
