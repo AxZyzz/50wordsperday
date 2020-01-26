@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-01-25**
+**2020-01-26**
 
-has caused them. To insure the greatest efficiency in the dart, the harpooneers of this world must start to their feet from out of idleness, and not from out of toil. CHAPTER 63. The Crotch. Out of the trunk, the branches grow; out of them, the twigs. So, in productive
+subjects,
