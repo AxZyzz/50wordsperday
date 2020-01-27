@@ -2,4 +2,4 @@
 
 **2020-01-27**
 
-extremity of the harpoon, whose other naked, barbed end slopingly
+extremity of the harpoon, whose other naked, barbed end slopingly projects
