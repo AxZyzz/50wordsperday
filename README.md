@@ -2,4 +2,4 @@
 
 **2020-01-27**
 
-extremity of the harpoon, whose other
+extremity of the harpoon, whose other naked,
