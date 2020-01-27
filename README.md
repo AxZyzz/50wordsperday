@@ -2,4 +2,4 @@
 
 **2020-01-27**
 
-extremity of the
+extremity of the harpoon,
