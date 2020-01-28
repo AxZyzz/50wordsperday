@@ -2,4 +2,4 @@
 
 **2020-01-28**
 
-in the crotch, respectively called the first and second irons. But these two harpoons, each by its own cord, are
+in the crotch, respectively called the first and second irons. But these two harpoons, each by its own cord, are both
