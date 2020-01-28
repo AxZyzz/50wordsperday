@@ -2,4 +2,4 @@
 
 **2020-01-28**
 
-in the crotch, respectively called the first and second irons. But these two harpoons, each by its own cord, are both connected with the line; the object being this: to dart them both, if possible, one instantly
+in the crotch, respectively called the first and second irons. But these two harpoons, each by its own cord, are both connected with the line; the object being this: to dart them both, if possible, one instantly after
