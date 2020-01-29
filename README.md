@@ -2,4 +2,4 @@
 
 **2020-01-29**
 
-drag, one should
+drag, one should draw
