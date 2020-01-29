@@ -2,4 +2,4 @@
 
 **2020-01-29**
 
-drag, one should draw out, the other may still retain a hold. It is a
+drag, one should draw out, the other may still retain a hold. It is a doubling
