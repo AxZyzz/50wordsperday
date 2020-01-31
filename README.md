@@ -2,4 +2,4 @@
 
 **2020-01-31**
 
-Tumbled into the water, it
+Tumbled into the water, it accordingly
