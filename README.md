@@ -2,4 +2,4 @@
 
 **2020-02-01**
 
-the second iron is thrown overboard, it thenceforth becomes a dangling, sharp-edged terror, skittishly curvetting
+the second iron is thrown overboard, it thenceforth becomes a dangling, sharp-edged terror, skittishly curvetting about
