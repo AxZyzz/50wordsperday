@@ -2,4 +2,4 @@
 
 **2020-02-02**
 
-and a corpse. Consider, now, how it
+and a corpse. Consider, now, how it must
