@@ -2,4 +2,4 @@
 
 **2020-02-03**
 
-may be simultaneously dangling about him. For, of
+may be simultaneously dangling about him. For, of course,
