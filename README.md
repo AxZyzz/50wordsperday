@@ -2,4 +2,4 @@
 
 **2020-02-03**
 
-may be simultaneously dangling about him. For, of course, each boat is supplied with several
+may be simultaneously dangling about him. For, of course, each boat is supplied with several harpoons
