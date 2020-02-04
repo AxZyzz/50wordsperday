@@ -2,4 +2,4 @@
 
 **2020-02-04**
 
-passages, in scenes hereafter to be painted.
+passages, in scenes hereafter to be painted. CHAPTER
