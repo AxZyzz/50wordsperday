@@ -2,4 +2,4 @@
 
 **2020-02-04**
 
-passages, in scenes hereafter to be painted. CHAPTER 64. Stubb’s Supper. Stubb’s whale had been killed some distance
+passages, in scenes hereafter to be painted. CHAPTER 64. Stubb’s Supper. Stubb’s whale had been killed some distance from
