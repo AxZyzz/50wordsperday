@@ -2,4 +2,4 @@
 
 **2020-02-05**
 
-with our thirty-six arms,
+with our thirty-six arms, and
