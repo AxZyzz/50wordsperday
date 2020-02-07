@@ -2,4 +2,4 @@
 
 **2020-02-07**
 
-bulk. Darkness came on; but three lights up and down
+bulk. Darkness came on; but three lights up and down in
