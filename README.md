@@ -2,4 +2,4 @@
 
 **2020-02-07**
 
-bulk. Darkness came on;
+bulk. Darkness came on; but
