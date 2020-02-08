@@ -2,4 +2,4 @@
 
 **2020-02-08**
 
-the night, and then handing his
+the night, and then handing his lantern
