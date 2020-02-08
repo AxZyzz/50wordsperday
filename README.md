@@ -2,4 +2,4 @@
 
 **2020-02-08**
 
-the night, and then handing his lantern to a seaman, went his way
+the night, and then handing his lantern to a seaman, went his way into
