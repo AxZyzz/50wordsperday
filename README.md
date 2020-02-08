@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-02-07**
+**2020-02-08**
 
-bulk. Darkness came on; but three lights up and down in the Pequod’s main-rigging dimly guided our way; till drawing nearer we saw Ahab dropping one of several more lanterns over the bulwarks. Vacantly eyeing the heaving whale for a moment, he issued the usual orders for securing it for
+the
