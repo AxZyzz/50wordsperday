@@ -2,4 +2,4 @@
 
 **2020-02-08**
 
-the night, and
+the night, and then
