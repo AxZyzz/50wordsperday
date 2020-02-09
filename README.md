@@ -2,4 +2,4 @@
 
 **2020-02-09**
 
-some vague dissatisfaction, or impatience, or despair, seemed working in him;
+some vague dissatisfaction, or impatience, or despair, seemed working in him; as
