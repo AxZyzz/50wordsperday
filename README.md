@@ -2,4 +2,4 @@
 
 **2020-02-09**
 
-some vague dissatisfaction,
+some vague dissatisfaction, or
