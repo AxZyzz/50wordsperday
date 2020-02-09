@@ -2,4 +2,4 @@
 
 **2020-02-09**
 
-some vague dissatisfaction, or impatience,
+some vague dissatisfaction, or impatience, or
