@@ -2,4 +2,4 @@
 
 **2020-02-10**
 
-object. Very soon you would have thought from the sound on the Pequod’s decks, that
+object. Very soon you would have thought from the sound on the Pequod’s decks, that all
