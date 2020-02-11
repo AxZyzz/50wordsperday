@@ -2,4 +2,4 @@
 
 **2020-02-11**
 
-not the ship, is to be moored. Tied by the head to
+not the ship, is to be moored. Tied by the head to the
