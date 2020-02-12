@@ -2,4 +2,4 @@
 
 **2020-02-12**
 
-and whale, seemed yoked together like colossal bullocks, whereof one reclines while the other remains standing.* *A little item
+and whale, seemed yoked together like colossal bullocks, whereof one reclines while the other remains standing.* *A little item may
