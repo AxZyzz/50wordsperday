@@ -2,4 +2,4 @@
 
 **2020-02-12**
 
-and whale, seemed yoked together like
+and whale, seemed yoked together like colossal
