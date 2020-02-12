@@ -2,4 +2,4 @@
 
 **2020-02-12**
 
-and whale,
+and whale, seemed
