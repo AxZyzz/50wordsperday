@@ -2,4 +2,4 @@
 
 **2020-02-13**
 
-its greater density that part is relatively heavier than any
+its greater density that part is relatively heavier than any other
