@@ -2,4 +2,4 @@
 
 **2020-02-13**
 
-its greater density that part is
+its greater density that part is relatively
