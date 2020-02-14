@@ -2,4 +2,4 @@
 
 **2020-02-14**
 
-difficulty is ingeniously overcome: a small, strong line is
+difficulty is ingeniously overcome: a small, strong line is prepared
