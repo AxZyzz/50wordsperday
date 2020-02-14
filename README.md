@@ -2,4 +2,4 @@
 
 **2020-02-14**
 
-difficulty is ingeniously
+difficulty is ingeniously overcome:
