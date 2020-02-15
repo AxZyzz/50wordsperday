@@ -2,4 +2,4 @@
 
 **2020-02-15**
 
-so that now having girdled the whale, the chain is readily made to follow suit; and being slipped along
+so that now having girdled the whale, the chain is readily made to follow suit; and being slipped along the
