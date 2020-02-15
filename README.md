@@ -2,4 +2,4 @@
 
 **2020-02-15**
 
-so that now having girdled the whale, the chain is readily
+so that now having girdled the whale, the chain is readily made
