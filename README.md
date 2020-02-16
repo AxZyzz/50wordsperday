@@ -2,4 +2,4 @@
 
 **2020-02-16**
 
-quiescence, at least so far
+quiescence, at least so far as
