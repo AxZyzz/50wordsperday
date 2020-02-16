@@ -2,4 +2,4 @@
 
 **2020-02-16**
 
-quiescence, at least so far as could be known on deck, Stubb, his second mate, flushed with conquest, betrayed an
+quiescence, at least so far as could be known on deck, Stubb, his second mate, flushed with conquest, betrayed an unusual
