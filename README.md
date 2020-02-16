@@ -2,4 +2,4 @@
 
 **2020-02-16**
 
-quiescence, at least so far as could be known on deck,
+quiescence, at least so far as could be known on deck, Stubb,
