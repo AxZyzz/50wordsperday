@@ -2,4 +2,4 @@
 
 **2020-02-17**
 
-affairs. One small, helping cause of
+affairs. One small, helping cause of all
