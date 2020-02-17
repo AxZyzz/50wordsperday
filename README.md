@@ -2,4 +2,4 @@
 
 **2020-02-17**
 
-affairs. One small, helping cause of all this liveliness in Stubb, was soon made strangely manifest. Stubb was a high liver;
+affairs. One small, helping cause of all this liveliness in Stubb, was soon made strangely manifest. Stubb was a high liver; he
