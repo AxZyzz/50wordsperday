@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-02-16**
+**2020-02-17**
 
-quiescence, at least so far as could be known on deck, Stubb, his second mate, flushed with conquest, betrayed an unusual but still good-natured excitement. Such an unwonted bustle was he in that the staid Starbuck, his official superior, quietly resigned to him for the time the sole management of
+affairs.
