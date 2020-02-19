@@ -2,4 +2,4 @@
 
 **2020-02-19**
 
-you find some of these Nantucketers who have a genuine relish for that particular part
+you find some of these Nantucketers who have a genuine relish for that particular part of
