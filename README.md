@@ -2,4 +2,4 @@
 
 **2020-02-19**
 
-you find some of these Nantucketers who have a
+you find some of these Nantucketers who have a genuine
