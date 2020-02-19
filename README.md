@@ -2,4 +2,4 @@
 
 **2020-02-19**
 
-you find some of
+you find some of these
