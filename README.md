@@ -2,4 +2,4 @@
 
 **2020-02-19**
 
-you find some of these Nantucketers who have a genuine relish for that particular part of the Sperm Whale designated by Stubb; comprising the tapering extremity of the body. About midnight that steak was cut and cooked; and lighted
+you find some of these Nantucketers who have a genuine relish for that particular part of the Sperm Whale designated by Stubb; comprising the tapering extremity of the body. About midnight that steak was cut and cooked; and lighted by
