@@ -2,4 +2,4 @@
 
 **2020-02-20**
 
-his spermaceti supper at the
+his spermaceti supper at the capstan-head,
