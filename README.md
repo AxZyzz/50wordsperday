@@ -2,4 +2,4 @@
 
 **2020-02-20**
 
-his spermaceti supper at the capstan-head, as if that capstan were a
+his spermaceti supper at the capstan-head, as if that capstan were a sideboard.
