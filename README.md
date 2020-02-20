@@ -2,4 +2,4 @@
 
 **2020-02-20**
 
-his spermaceti supper at the capstan-head, as if that capstan were a sideboard. Nor was Stubb the only banqueter
+his spermaceti supper at the capstan-head, as if that capstan were a sideboard. Nor was Stubb the only banqueter on
