@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-02-19**
+**2020-02-20**
 
-you find some of these Nantucketers who have a genuine relish for that particular part of the Sperm Whale designated by Stubb; comprising the tapering extremity of the body. About midnight that steak was cut and cooked; and lighted by two lanterns of sperm oil, Stubb stoutly stood up to
+his
