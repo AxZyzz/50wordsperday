@@ -2,4 +2,4 @@
 
 **2020-02-21**
 
-in their bunks were often startled
+in their bunks were often startled by
