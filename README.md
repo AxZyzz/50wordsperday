@@ -2,4 +2,4 @@
 
 **2020-02-21**
 
-in their bunks were often startled by the sharp slapping of their tails against the hull, within a few
+in their bunks were often startled by the sharp slapping of their tails against the hull, within a few inches
