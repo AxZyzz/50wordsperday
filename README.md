@@ -2,4 +2,4 @@
 
 **2020-02-21**
 
-in their bunks
+in their bunks were
