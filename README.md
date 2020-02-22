@@ -2,4 +2,4 @@
 
 **2020-02-22**
 
-as they scooped out huge globular pieces of the whale of the bigness of a human head. This
+as they scooped out huge globular pieces of the whale of the bigness of a human head. This particular
