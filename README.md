@@ -2,4 +2,4 @@
 
 **2020-02-22**
 
-as they scooped out huge
+as they scooped out huge globular
