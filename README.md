@@ -2,4 +2,4 @@
 
 **2020-02-22**
 
-as they
+as they scooped
