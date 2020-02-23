@@ -2,4 +2,4 @@
 
 **2020-02-23**
 
-all things. The mark they thus leave
+all things. The mark they thus leave on
