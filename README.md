@@ -2,4 +2,4 @@
 
 **2020-02-23**
 
-all things. The mark they thus leave on the whale, may best be likened
+all things. The mark they thus leave on the whale, may best be likened to
