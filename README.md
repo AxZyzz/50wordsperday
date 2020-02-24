@@ -2,4 +2,4 @@
 
 **2020-02-24**
 
-dogs round a table where red meat is being carved, ready to bolt down every killed man that
+dogs round a table where red meat is being carved, ready to bolt down every killed man that is
