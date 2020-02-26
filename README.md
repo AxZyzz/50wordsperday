@@ -2,4 +2,4 @@
 
 **2020-02-26**
 
-the invariable outriders of all slave ships crossing
+the invariable outriders of all slave ships crossing the
