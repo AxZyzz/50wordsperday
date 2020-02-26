@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-02-25**
+**2020-02-26**
 
-jewel-hilted mouths, are quarrelsomely carving away under the table at the dead meat; and though, were you to turn the whole affair upside down, it would still be pretty much the same thing, that is to say, a shocking sharkish business enough for all parties; and though sharks also are
+the
