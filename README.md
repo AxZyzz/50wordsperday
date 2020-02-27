@@ -2,4 +2,4 @@
 
 **2020-02-27**
 
-and occasions, when sharks
+and occasions, when sharks do
