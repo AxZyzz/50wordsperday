@@ -2,4 +2,4 @@
 
 **2020-02-28**
 
-If you have never seen that sight, then suspend
+If you have never seen that sight, then suspend your
