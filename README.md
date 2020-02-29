@@ -2,4 +2,4 @@
 
 **2020-02-29**
 
-his own epicurean lips. “Cook, cook!—where’s that old Fleece?” he cried at length, widening his
+his own epicurean lips. “Cook, cook!—where’s that old Fleece?” he cried at length, widening his legs
