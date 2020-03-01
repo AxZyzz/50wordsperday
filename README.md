@@ -2,4 +2,4 @@
 
 **2020-03-01**
 
-way, cook!” The old black, not in any very high glee at having been previously roused from his warm hammock at a most unseasonable hour, came shambling along from his galley, for, like many old
+way, cook!” The old black, not in any very high glee at having been previously roused from his warm hammock at a most unseasonable hour, came shambling along from his galley, for, like many old blacks,
