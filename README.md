@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-02-29**
+**2020-03-01**
 
-his own epicurean lips. “Cook, cook!—where’s that old Fleece?” he cried at length, widening his legs still further, as if to form a more secure base for his supper; and, at the same time darting his fork into the dish, as if stabbing with his lance; “cook, you cook!—sail this
+way,
