@@ -2,4 +2,4 @@
 
 **2020-03-01**
 
-way, cook!” The old black, not in any very high glee at having been previously
+way, cook!” The old black, not in any very high glee at having been previously roused
