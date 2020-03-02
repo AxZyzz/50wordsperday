@@ -2,4 +2,4 @@
 
 **2020-03-02**
 
-scoured like his other
+scoured like his other pans;
