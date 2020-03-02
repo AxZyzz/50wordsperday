@@ -2,4 +2,4 @@
 
 **2020-03-02**
 
-scoured like his other pans; this old Fleece,
+scoured like his other pans; this old Fleece, as
