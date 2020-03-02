@@ -2,4 +2,4 @@
 
 **2020-03-02**
 
-scoured like
+scoured like his
