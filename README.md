@@ -2,4 +2,4 @@
 
 **2020-03-03**
 
-dead stop on the opposite side of Stubb’s
+dead stop on the opposite side of Stubb’s sideboard;
