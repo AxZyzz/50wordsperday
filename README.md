@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-03-02**
+**2020-03-03**
 
-scoured like his other pans; this old Fleece, as they called him, came shuffling and limping along, assisting his step with his tongs, which, after a clumsy fashion, were made of straightened iron hoops; this old Ebony floundered along, and in obedience to the word of command, came to a
+dead
