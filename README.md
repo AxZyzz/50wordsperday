@@ -2,4 +2,4 @@
 
 **2020-03-04**
 
-rapidly lifting a rather reddish morsel to his mouth, “don’t you think this steak is
+rapidly lifting a rather reddish morsel to his mouth, “don’t you think this steak is rather
