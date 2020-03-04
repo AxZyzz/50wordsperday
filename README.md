@@ -2,4 +2,4 @@
 
 **2020-03-04**
 
-rapidly lifting
+rapidly lifting a
