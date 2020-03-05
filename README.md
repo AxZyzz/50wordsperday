@@ -2,4 +2,4 @@
 
 **2020-03-05**
 
-you see they prefer it tough and rare? What a shindy they are kicking up! Cook, go and talk to ’em; tell ’em they are welcome
+you see they prefer it tough and rare? What a shindy they are kicking up! Cook, go and talk to ’em; tell ’em they are welcome to
