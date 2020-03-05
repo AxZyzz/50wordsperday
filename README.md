@@ -2,4 +2,4 @@
 
 **2020-03-05**
 
-you see they prefer it tough and rare? What a shindy they are kicking up!
+you see they prefer it tough and rare? What a shindy they are kicking up! Cook,
