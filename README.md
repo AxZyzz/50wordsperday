@@ -2,4 +2,4 @@
 
 **2020-03-06**
 
-deliver my message. Here, take this lantern,” snatching one
+deliver my message. Here, take this lantern,” snatching one from
