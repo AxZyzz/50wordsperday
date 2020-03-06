@@ -2,4 +2,4 @@
 
 **2020-03-06**
 
-deliver my message. Here, take this
+deliver my message. Here, take this lantern,”
