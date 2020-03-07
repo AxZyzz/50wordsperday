@@ -2,4 +2,4 @@
 
 **2020-03-07**
 
-good view of his congregation, with the other hand he solemnly
+good view of his congregation, with the other hand he solemnly flourished
