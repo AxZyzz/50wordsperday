@@ -2,4 +2,4 @@
 
 **2020-03-08**
 
-noise dare. You hear? Stop dat dam smackin’ ob de lip! Massa
+noise dare. You hear? Stop dat dam smackin’ ob de lip! Massa Stubb
