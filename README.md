@@ -2,4 +2,4 @@
 
 **2020-03-09**
 
-your eyes, you mustn’t swear that way when you’re preaching. That’s no way to convert sinners,
+your eyes, you mustn’t swear that way when you’re preaching. That’s no way to convert sinners, cook!”
