@@ -2,4 +2,4 @@
 
 **2020-03-09**
 
-your eyes, you mustn’t swear that
+your eyes, you mustn’t swear that way
