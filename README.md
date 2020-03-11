@@ -2,4 +2,4 @@
 
 **2020-03-11**
 
-that swearing. Talk
+that swearing. Talk to
