@@ -2,4 +2,4 @@
 
 **2020-03-11**
 
-that swearing. Talk to ’em gentlemanly.” Once more the sermon proceeded. “Your woraciousness, fellow-critters, I don’t blame ye
+that swearing. Talk to ’em gentlemanly.” Once more the sermon proceeded. “Your woraciousness, fellow-critters, I don’t blame ye so
