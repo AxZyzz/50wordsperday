@@ -2,4 +2,4 @@
 
 **2020-03-11**
 
-that swearing. Talk to ’em
+that swearing. Talk to ’em gentlemanly.”
