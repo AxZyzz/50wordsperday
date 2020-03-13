@@ -2,4 +2,4 @@
 
 **2020-03-13**
 
-toder to dat whale? And, by Gor, none on you has de right to dat whale; dat whale belong to some one else. I
+toder to dat whale? And, by Gor, none on you has de right to dat whale; dat whale belong to some one else. I know
