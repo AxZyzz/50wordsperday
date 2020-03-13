@@ -2,4 +2,4 @@
 
 **2020-03-13**
 
-toder to dat whale? And, by
+toder to dat whale? And, by Gor,
