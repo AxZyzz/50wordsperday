@@ -2,4 +2,4 @@
 
 **2020-03-14**
 
-de mout is not to swaller wid,
+de mout is not to swaller wid, but
