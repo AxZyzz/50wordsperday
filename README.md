@@ -2,4 +2,4 @@
 
 **2020-03-15**
 
-slappin’ each oder, Massa Stubb; dey don’t hear one
+slappin’ each oder, Massa Stubb; dey don’t hear one word;
