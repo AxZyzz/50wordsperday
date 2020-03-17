@@ -2,4 +2,4 @@
 
 **2020-03-17**
 
-raised his shrill voice, and cried— “Cussed fellow-critters! Kick up de
+raised his shrill voice, and cried— “Cussed fellow-critters! Kick up de damndest
