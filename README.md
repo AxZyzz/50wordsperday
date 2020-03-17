@@ -2,4 +2,4 @@
 
 **2020-03-17**
 
-raised his shrill voice, and
+raised his shrill voice, and cried—
