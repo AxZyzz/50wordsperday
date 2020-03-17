@@ -2,4 +2,4 @@
 
 **2020-03-17**
 
-raised his shrill voice, and cried— “Cussed fellow-critters! Kick up de damndest row as ever you can; fill your
+raised his shrill voice, and cried— “Cussed fellow-critters! Kick up de damndest row as ever you can; fill your dam’
