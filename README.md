@@ -2,4 +2,4 @@
 
 **2020-03-18**
 
-“All dention,” said Fleece, again stooping over upon his tongs in the desired
+“All dention,” said Fleece, again stooping over upon his tongs in the desired position.
