@@ -2,4 +2,4 @@
 
 **2020-03-20**
 
-continuation of the question. “Where were you born, cook?” “’Hind de hatchway, in ferry-boat, goin’ ober de
+continuation of the question. “Where were you born, cook?” “’Hind de hatchway, in ferry-boat, goin’ ober de Roanoke.”
