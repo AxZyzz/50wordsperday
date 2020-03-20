@@ -2,4 +2,4 @@
 
 **2020-03-20**
 
-continuation of the question.
+continuation of the question. “Where
