@@ -2,4 +2,4 @@
 
 **2020-03-21**
 
-but I’ll tell you what I’m coming to, cook. You must
+but I’ll tell you what I’m coming to, cook. You must go
