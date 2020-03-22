@@ -2,4 +2,4 @@
 
 **2020-03-22**
 
-that bit of steak there, and tell me if you think that steak cooked as it should be? Take
+that bit of steak there, and tell me if you think that steak cooked as it should be? Take it,
