@@ -2,4 +2,4 @@
 
 **2020-03-22**
 
-that bit of steak there, and tell me
+that bit of steak there, and tell me if
