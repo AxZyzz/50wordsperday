@@ -2,4 +2,4 @@
 
 **2020-03-22**
 
-that bit of steak there,
+that bit of steak there, and
