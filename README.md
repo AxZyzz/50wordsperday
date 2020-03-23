@@ -2,4 +2,4 @@
 
 **2020-03-23**
 
-joosy, berry joosy.” “Cook,” said Stubb, squaring himself once
+joosy, berry joosy.” “Cook,” said Stubb, squaring himself once more;
