@@ -2,4 +2,4 @@
 
 **2020-03-24**
 
-his beloved
+his beloved fellow-creatures,
