@@ -2,4 +2,4 @@
 
 **2020-03-24**
 
-his beloved fellow-creatures, have you,
+his beloved fellow-creatures, have you, cook!
