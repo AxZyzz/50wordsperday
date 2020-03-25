@@ -2,4 +2,4 @@
 
 **2020-03-25**
 
-when you die, cook. It’s an awful
+when you die, cook. It’s an awful question.
