@@ -2,4 +2,4 @@
 
 **2020-03-25**
 
-when you die, cook. It’s an awful question. Now what’s your answer?” “When dis old brack man dies,” said the negro slowly, changing his whole
+when you die, cook. It’s an awful question. Now what’s your answer?” “When dis old brack man dies,” said the negro slowly, changing his whole air
