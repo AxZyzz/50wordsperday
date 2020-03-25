@@ -2,4 +2,4 @@
 
 **2020-03-25**
 
-when you die,
+when you die, cook.
