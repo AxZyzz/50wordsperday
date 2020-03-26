@@ -2,4 +2,4 @@
 
 **2020-03-26**
 
-as they fetched Elijah?
+as they fetched Elijah? And
