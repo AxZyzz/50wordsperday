@@ -2,4 +2,4 @@
 
 **2020-03-27**
 
-the colder it gets? Main-top, eh?” “Didn’t say dat t’all,”
+the colder it gets? Main-top, eh?” “Didn’t say dat t’all,” said
