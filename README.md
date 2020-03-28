@@ -2,4 +2,4 @@
 
 **2020-03-28**
 
-no, cook, you don’t get there,
+no, cook, you don’t get there, except
