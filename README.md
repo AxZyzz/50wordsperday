@@ -2,4 +2,4 @@
 
 **2020-03-28**
 
-no, cook, you don’t get there, except you go the regular way, round
+no, cook, you don’t get there, except you go the regular way, round by
