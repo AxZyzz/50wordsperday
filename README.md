@@ -2,4 +2,4 @@
 
 **2020-03-29**
 
-hat in one hand, and clap t’other a’top of your heart, when I’m giving my
+hat in one hand, and clap t’other a’top of your heart, when I’m giving my orders,
