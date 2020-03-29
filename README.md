@@ -2,4 +2,4 @@
 
 **2020-03-29**
 
-hat in one hand,
+hat in one hand, and
