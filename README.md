@@ -2,4 +2,4 @@
 
 **2020-03-30**
 
-wriggling his grizzled head, as
+wriggling his grizzled head, as if
