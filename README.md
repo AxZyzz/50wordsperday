@@ -2,4 +2,4 @@
 
 **2020-03-30**
 
-wriggling his grizzled head, as if to get both ears in
+wriggling his grizzled head, as if to get both ears in front
