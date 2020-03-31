@@ -2,4 +2,4 @@
 
 **2020-03-31**
 
-the future, when you cook another whale-steak for my private table here, the capstan, I’ll
+the future, when you cook another whale-steak for my private table here, the capstan, I’ll tell
