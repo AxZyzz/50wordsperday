@@ -2,4 +2,4 @@
 
 **2020-04-01**
 
-And now to-morrow, cook, when we are cutting in the fish, be sure you
+And now to-morrow, cook, when we are cutting in the fish, be sure you stand
