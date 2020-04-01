@@ -2,4 +2,4 @@
 
 **2020-04-01**
 
-And now to-morrow, cook, when we are cutting in the fish, be sure you stand by to get the tips of
+And now to-morrow, cook, when we are cutting in the fish, be sure you stand by to get the tips of his
