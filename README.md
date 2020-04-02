@@ -2,4 +2,4 @@
 
 **2020-04-02**
 
-paces off, when he was recalled. “Cook, give me cutlets for
+paces off, when he was recalled. “Cook, give me cutlets for supper
