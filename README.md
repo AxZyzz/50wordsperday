@@ -2,4 +2,4 @@
 
 **2020-04-04**
 
-own light, as you may say; this seems so outlandish a thing that one must needs go a little into the history and philosophy of it.
+own light, as you may say; this seems so outlandish a thing that one must needs go a little into the history and philosophy of it. It
