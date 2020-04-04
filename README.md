@@ -2,4 +2,4 @@
 
 **2020-04-04**
 
-own light, as you may
+own light, as you may say;
