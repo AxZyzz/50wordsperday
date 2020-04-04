@@ -2,4 +2,4 @@
 
 **2020-04-04**
 
-own light, as
+own light, as you
