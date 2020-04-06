@@ -2,4 +2,4 @@
 
 **2020-04-06**
 
-into balls about the size of
+into balls about the size of billiard
