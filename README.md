@@ -2,4 +2,4 @@
 
 **2020-04-07**
 
-the whale would by all
+the whale would by all hands
