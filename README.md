@@ -2,4 +2,4 @@
 
 **2020-04-08**
 
-whales; but the Esquimaux are not so fastidious. We all know how they live upon whales, and have rare old vintages
+whales; but the Esquimaux are not so fastidious. We all know how they live upon whales, and have rare old vintages of
