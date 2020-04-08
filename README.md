@@ -2,4 +2,4 @@
 
 **2020-04-08**
 
-whales; but the Esquimaux are not so
+whales; but the Esquimaux are not so fastidious.
