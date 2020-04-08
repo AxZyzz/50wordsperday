@@ -2,4 +2,4 @@
 
 **2020-04-08**
 
-whales; but the Esquimaux
+whales; but the Esquimaux are
