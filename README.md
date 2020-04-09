@@ -2,4 +2,4 @@
 
 **2020-04-09**
 
-certain Englishmen, who long ago were accidentally left in Greenland by a whaling vessel—that
+certain Englishmen, who long ago were accidentally left in Greenland by a whaling vessel—that these
