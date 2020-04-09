@@ -2,4 +2,4 @@
 
 **2020-04-09**
 
-certain Englishmen, who long ago
+certain Englishmen, who long ago were
