@@ -2,4 +2,4 @@
 
 **2020-04-10**
 
-resemble, being brown and crisp, and smelling something like old Amsterdam housewives’ dough-nuts or oly-cooks, when fresh. They have such an eatable look that the most self-denying stranger can hardly keep his hands off. But what further depreciates the whale as a civilized dish, is his exceeding
+resemble, being brown and crisp, and smelling something like old Amsterdam housewives’ dough-nuts or oly-cooks, when fresh. They have such an eatable look that the most self-denying stranger can hardly keep his hands off. But what further depreciates the whale as a civilized dish, is his exceeding richness.
