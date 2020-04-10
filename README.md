@@ -2,4 +2,4 @@
 
 **2020-04-10**
 
-resemble,
+resemble, being
