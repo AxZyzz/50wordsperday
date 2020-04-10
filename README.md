@@ -2,4 +2,4 @@
 
 **2020-04-10**
 
-resemble, being brown and crisp, and smelling something
+resemble, being brown and crisp, and smelling something like
