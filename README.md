@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-04-09**
+**2020-04-10**
 
-certain Englishmen, who long ago were accidentally left in Greenland by a whaling vessel—that these men actually lived for several months on the mouldy scraps of whales which had been left ashore after trying out the blubber. Among the Dutch whalemen these scraps are called “fritters”; which, indeed, they greatly
+resemble,
