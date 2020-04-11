@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-04-10**
+**2020-04-11**
 
-resemble, being brown and crisp, and smelling something like old Amsterdam housewives’ dough-nuts or oly-cooks, when fresh. They have such an eatable look that the most self-denying stranger can hardly keep his hands off. But what further depreciates the whale as a civilized dish, is his exceeding richness. He is
+the
