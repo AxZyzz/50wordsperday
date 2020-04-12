@@ -2,4 +2,4 @@
 
 **2020-04-12**
 
-is; like the transparent, half-jellied, white meat
+is; like the transparent, half-jellied, white meat of
