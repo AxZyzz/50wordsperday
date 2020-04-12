@@ -2,4 +2,4 @@
 
 **2020-04-12**
 
-is; like the transparent, half-jellied, white meat of a cocoanut in the third month
+is; like the transparent, half-jellied, white meat of a cocoanut in the third month of
