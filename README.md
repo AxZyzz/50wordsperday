@@ -2,4 +2,4 @@
 
 **2020-04-12**
 
-is; like the transparent, half-jellied, white meat of a cocoanut in the third month of its growth, yet far too rich to
+is; like the transparent, half-jellied, white meat of a cocoanut in the third month of its growth, yet far too rich to supply
