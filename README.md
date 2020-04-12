@@ -2,4 +2,4 @@
 
 **2020-04-12**
 
-is; like
+is; like the
