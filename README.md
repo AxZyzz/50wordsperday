@@ -2,4 +2,4 @@
 
 **2020-04-13**
 
-of the night it is a common thing for the seamen to dip
+of the night it is a common thing for the seamen to dip their
