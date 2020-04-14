@@ -2,4 +2,4 @@
 
 **2020-04-14**
 
-of the skull
+of the skull is
