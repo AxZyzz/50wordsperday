@@ -2,4 +2,4 @@
 
 **2020-04-15**
 
-every one knows that some young bucks among the epicures, by continually dining upon calves’ brains, by and by get to have a little brains of their own, so as
+every one knows that some young bucks among the epicures, by continually dining upon calves’ brains, by and by get to have a little brains of their own, so as to
