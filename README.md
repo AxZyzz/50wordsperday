@@ -2,4 +2,4 @@
 
 **2020-04-16**
 
-the reason why a young buck with an intelligent looking calf’s head before
+the reason why a young buck with an intelligent looking calf’s head before him,
