@@ -2,4 +2,4 @@
 
 **2020-04-17**
 
-unctuous that landsmen seem to regard the eating of him with abhorrence; that appears to result, in some
+unctuous that landsmen seem to regard the eating of him with abhorrence; that appears to result, in some way,
