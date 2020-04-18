@@ -2,4 +2,4 @@
 
 **2020-04-18**
 
-man that ever murdered an ox was regarded as a murderer;
+man that ever murdered an ox was regarded as a murderer; perhaps
