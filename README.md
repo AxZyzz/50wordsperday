@@ -2,4 +2,4 @@
 
 **2020-04-19**
 
-the crowds of live bipeds staring up at the long rows
+the crowds of live bipeds staring up at the long rows of
