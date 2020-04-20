@@ -2,4 +2,4 @@
 
 **2020-04-20**
 
-his cellar against a coming famine; it will be more tolerable for
+his cellar against a coming famine; it will be more tolerable for that
