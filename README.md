@@ -2,4 +2,4 @@
 
 **2020-04-20**
 
-his cellar against a coming famine; it will be more tolerable for that provident
+his cellar against a coming famine; it will be more tolerable for that provident Fejee,
