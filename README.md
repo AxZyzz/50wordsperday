@@ -2,4 +2,4 @@
 
 **2020-04-21**
 
-by its own
+by its own light,
