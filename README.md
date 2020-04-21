@@ -2,4 +2,4 @@
 
 **2020-04-21**
 
-by its own light, does he?
+by its own light, does he? and
