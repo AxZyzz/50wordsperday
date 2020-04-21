@@ -2,4 +2,4 @@
 
 **2020-04-21**
 
-by its
+by its own
