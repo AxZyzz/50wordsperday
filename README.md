@@ -2,4 +2,4 @@
 
 **2020-04-22**
 
-what do you pick your teeth with, after devouring that
+what do you pick your teeth with, after devouring that fat
