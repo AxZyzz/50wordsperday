@@ -2,4 +2,4 @@
 
 **2020-04-23**
 
-that society passed a
+that society passed a resolution
