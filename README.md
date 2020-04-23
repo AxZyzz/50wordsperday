@@ -2,4 +2,4 @@
 
 **2020-04-23**
 
-that society passed a resolution to patronize nothing but steel
+that society passed a resolution to patronize nothing but steel pens.
