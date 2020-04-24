@@ -2,4 +2,4 @@
 
 **2020-04-24**
 
-to the business of cutting him in. For that business is
+to the business of cutting him in. For that business is an
