@@ -2,4 +2,4 @@
 
 **2020-04-24**
 
-to the business
+to the business of
