@@ -2,4 +2,4 @@
 
 **2020-04-25**
 
-hammock till daylight, with the reservation that, until that time, anchor-watches shall
+hammock till daylight, with the reservation that, until that time, anchor-watches shall be
