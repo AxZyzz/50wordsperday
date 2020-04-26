@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-04-25**
+**2020-04-26**
 
-hammock till daylight, with the reservation that, until that time, anchor-watches shall be kept; that is, two and two for an hour, each couple, the crew in rotation shall mount the deck to see that all goes well. But sometimes, especially upon the Line in the Pacific, this plan will
+not
