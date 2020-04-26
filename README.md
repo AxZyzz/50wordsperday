@@ -2,4 +2,4 @@
 
 **2020-04-26**
 
-not answer at all; because such incalculable hosts of sharks gather round the moored carcase, that were he left so for six
+not answer at all; because such incalculable hosts of sharks gather round the moored carcase, that were he left so for six hours,
