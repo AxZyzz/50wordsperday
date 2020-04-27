@@ -2,4 +2,4 @@
 
 **2020-04-27**
 
-so largely abound, their wondrous
+so largely abound, their wondrous voracity
