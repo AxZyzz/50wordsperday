@@ -2,4 +2,4 @@
 
 **2020-04-27**
 
-so largely abound, their wondrous voracity can be at times considerably
+so largely abound, their wondrous voracity can be at times considerably diminished,
