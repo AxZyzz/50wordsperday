@@ -2,4 +2,4 @@
 
 **2020-04-28**
 
-to be sure, any man unaccustomed to such sights, to have looked over her side that night, would have almost thought the whole round sea
+to be sure, any man unaccustomed to such sights, to have looked over her side that night, would have almost thought the whole round sea was
