@@ -2,4 +2,4 @@
 
 **2020-04-28**
 
-to be sure, any man unaccustomed to such
+to be sure, any man unaccustomed to such sights,
