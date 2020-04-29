@@ -2,4 +2,4 @@
 
 **2020-04-29**
 
-Queequeg and a forecastle seaman came on deck, no small excitement was created among the sharks; for immediately suspending
+Queequeg and a forecastle seaman came on deck, no small excitement was created among the sharks; for immediately suspending the
