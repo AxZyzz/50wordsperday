@@ -2,4 +2,4 @@
 
 **2020-04-29**
 
-Queequeg and a forecastle seaman came on deck, no small
+Queequeg and a forecastle seaman came on deck, no small excitement
