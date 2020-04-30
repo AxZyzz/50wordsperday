@@ -2,4 +2,4 @@
 
 **2020-04-30**
 
-an incessant murdering of the sharks,* by striking
+an incessant murdering of the sharks,* by striking the
