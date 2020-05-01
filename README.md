@@ -2,4 +2,4 @@
 
 **2020-05-01**
 
-the foe. They viciously snapped, not
+the foe. They viciously snapped, not only
