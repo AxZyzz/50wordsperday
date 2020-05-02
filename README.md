@@ -2,4 +2,4 @@
 
 **2020-05-02**
 
-meddle with the corpses and ghosts of these creatures. A sort
+meddle with the corpses and ghosts of these creatures. A sort of
