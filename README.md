@@ -2,4 +2,4 @@
 
 **2020-05-02**
 
-meddle with the corpses and
+meddle with the corpses and ghosts
