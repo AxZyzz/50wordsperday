@@ -2,4 +2,4 @@
 
 **2020-05-03**
 
-almost took
+almost took poor
