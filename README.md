@@ -2,4 +2,4 @@
 
 **2020-05-03**
 
-almost took poor Queequeg’s hand off, when he tried
+almost took poor Queequeg’s hand off, when he tried to
