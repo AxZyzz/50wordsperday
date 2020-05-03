@@ -2,4 +2,4 @@
 
 **2020-05-03**
 
-almost took poor Queequeg’s hand off, when he tried to shut down the dead lid of his murderous jaw. *The whaling-spade used for cutting-in is made of
+almost took poor Queequeg’s hand off, when he tried to shut down the dead lid of his murderous jaw. *The whaling-spade used for cutting-in is made of the
