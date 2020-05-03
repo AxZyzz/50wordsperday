@@ -2,4 +2,4 @@
 
 **2020-05-03**
 
-almost took poor Queequeg’s hand off, when he tried to shut down the dead lid of his murderous jaw. *The whaling-spade used for cutting-in is made of the very best steel; is about the bigness
+almost took poor Queequeg’s hand off, when he tried to shut down the dead lid of his murderous jaw. *The whaling-spade used for cutting-in is made of the very best steel; is about the bigness of
