@@ -2,4 +2,4 @@
 
 **2020-05-04**
 
-which it is named; only its sides are perfectly flat,
+which it is named; only its sides are perfectly flat, and
