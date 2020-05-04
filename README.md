@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-03**
+**2020-05-04**
 
-almost took poor Queequeg’s hand off, when he tried to shut down the dead lid of his murderous jaw. *The whaling-spade used for cutting-in is made of the very best steel; is about the bigness of a man’s spread hand; and in general shape, corresponds to the garden implement after
+which
