@@ -2,4 +2,4 @@
 
 **2020-05-05**
 
-long, is inserted for a handle. “Queequeg no care what god made him shark,” said the savage, agonizingly lifting his
+long, is inserted for a handle. “Queequeg no care what god made him shark,” said the savage, agonizingly lifting his hand
