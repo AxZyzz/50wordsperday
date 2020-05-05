@@ -2,4 +2,4 @@
 
 **2020-05-05**
 
-long, is inserted for a
+long, is inserted for a handle.
