@@ -2,4 +2,4 @@
 
 **2020-05-05**
 
-long, is inserted for a handle. “Queequeg no care what god made him shark,” said the savage, agonizingly lifting his hand up and down; “wedder Fejee god or Nantucket god; but de
+long, is inserted for a handle. “Queequeg no care what god made him shark,” said the savage, agonizingly lifting his hand up and down; “wedder Fejee god or Nantucket god; but de god
