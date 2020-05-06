@@ -2,4 +2,4 @@
 
 **2020-05-06**
 
-and such a Sabbath as
+and such a Sabbath as followed!
