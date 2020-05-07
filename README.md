@@ -2,4 +2,4 @@
 
 **2020-05-07**
 
-enormous cutting tackles, among other ponderous things comprising a cluster of blocks generally painted green,
+enormous cutting tackles, among other ponderous things comprising a cluster of blocks generally painted green, and
