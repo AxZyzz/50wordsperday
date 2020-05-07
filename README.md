@@ -2,4 +2,4 @@
 
 **2020-05-07**
 
-enormous cutting tackles, among other ponderous things comprising a
+enormous cutting tackles, among other ponderous things comprising a cluster
