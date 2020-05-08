@@ -2,4 +2,4 @@
 
 **2020-05-08**
 
-of the hawser-like rope winding through these intricacies,
+of the hawser-like rope winding through these intricacies, was
