@@ -2,4 +2,4 @@
 
 **2020-05-08**
 
-of the hawser-like rope winding through
+of the hawser-like rope winding through these
