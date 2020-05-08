@@ -2,4 +2,4 @@
 
 **2020-05-08**
 
-of the
+of the hawser-like
