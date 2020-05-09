@@ -2,4 +2,4 @@
 
 **2020-05-09**
 
-and Stubb, the mates, armed with their
+and Stubb, the mates, armed with their long
