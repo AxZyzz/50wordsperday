@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-08**
+**2020-05-09**
 
-of the hawser-like rope winding through these intricacies, was then conducted to the windlass, and the huge lower block of the tackles was swung over the whale; to this block the great blubber hook, weighing some one hundred pounds, was attached. And now suspended in stages over the side, Starbuck
+and
