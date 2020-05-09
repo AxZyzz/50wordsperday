@@ -2,4 +2,4 @@
 
 **2020-05-09**
 
-and Stubb, the mates, armed with their long spades, began cutting a
+and Stubb, the mates, armed with their long spades, began cutting a hole
