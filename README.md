@@ -2,4 +2,4 @@
 
 **2020-05-10**
 
-the crew striking up a wild chorus, now
+the crew striking up a wild chorus, now commence
