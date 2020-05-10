@@ -2,4 +2,4 @@
 
 **2020-05-10**
 
-the crew striking up a
+the crew striking up a wild
