@@ -2,4 +2,4 @@
 
 **2020-05-10**
 
-the crew striking up a wild chorus, now commence heaving in one dense crowd at the windlass. When instantly,
+the crew striking up a wild chorus, now commence heaving in one dense crowd at the windlass. When instantly, the
