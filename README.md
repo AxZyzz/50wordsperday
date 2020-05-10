@@ -2,4 +2,4 @@
 
 **2020-05-10**
 
-the crew striking
+the crew striking up
