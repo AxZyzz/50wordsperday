@@ -2,4 +2,4 @@
 
 **2020-05-11**
 
-to the sky. More and more she leans over to the
+to the sky. More and more she leans over to the whale,
