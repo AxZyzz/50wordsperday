@@ -2,4 +2,4 @@
 
 **2020-05-12**
 
-and the triumphant tackle rises into sight dragging after it the disengaged semicircular end of the
+and the triumphant tackle rises into sight dragging after it the disengaged semicircular end of the first
