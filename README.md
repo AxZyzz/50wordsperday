@@ -2,4 +2,4 @@
 
 **2020-05-12**
 
-and the triumphant tackle rises into
+and the triumphant tackle rises into sight
