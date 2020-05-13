@@ -2,4 +2,4 @@
 
 **2020-05-13**
 
-spiralizing it. For the strain constantly kept up by the windlass continually keeps the whale rolling over and over in
+spiralizing it. For the strain constantly kept up by the windlass continually keeps the whale rolling over and over in the
