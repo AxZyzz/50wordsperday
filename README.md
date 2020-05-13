@@ -2,4 +2,4 @@
 
 **2020-05-13**
 
-spiralizing it. For the strain constantly
+spiralizing it. For the strain constantly kept
