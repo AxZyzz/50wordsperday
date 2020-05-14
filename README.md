@@ -2,4 +2,4 @@
 
 **2020-05-14**
 
-just as fast as it is thus peeled off, and indeed by that very act itself, it is all the time being hoisted
+just as fast as it is thus peeled off, and indeed by that very act itself, it is all the time being hoisted higher
