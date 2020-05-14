@@ -2,4 +2,4 @@
 
 **2020-05-14**
 
-just as
+just as fast
