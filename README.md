@@ -2,4 +2,4 @@
 
 **2020-05-15**
 
-blood-dripping mass sways to and fro as if let down from the sky, and
+blood-dripping mass sways to and fro as if let down from the sky, and every
