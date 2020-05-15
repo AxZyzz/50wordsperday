@@ -2,4 +2,4 @@
 
 **2020-05-15**
 
-blood-dripping mass
+blood-dripping mass sways
