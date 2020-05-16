@@ -2,4 +2,4 @@
 
 **2020-05-16**
 
-called a boarding-sword, and watching his chance he dexterously slices out a considerable hole
+called a boarding-sword, and watching his chance he dexterously slices out a considerable hole in
