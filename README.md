@@ -2,4 +2,4 @@
 
 **2020-05-17**
 
-what follows.
+what follows. Whereupon,
