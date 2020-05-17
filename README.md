@@ -2,4 +2,4 @@
 
 **2020-05-17**
 
-what follows. Whereupon, this accomplished swordsman, warning all hands to
+what follows. Whereupon, this accomplished swordsman, warning all hands to stand
