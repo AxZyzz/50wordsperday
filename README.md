@@ -2,4 +2,4 @@
 
 **2020-05-17**
 
-what follows. Whereupon, this
+what follows. Whereupon, this accomplished
