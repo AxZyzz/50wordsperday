@@ -2,4 +2,4 @@
 
 **2020-05-18**
 
-blanket-piece, swings clear, and is all ready for lowering. The heavers forward now resume their song, and while the one
+blanket-piece, swings clear, and is all ready for lowering. The heavers forward now resume their song, and while the one tackle
