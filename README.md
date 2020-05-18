@@ -2,4 +2,4 @@
 
 **2020-05-18**
 
-blanket-piece, swings clear, and
+blanket-piece, swings clear, and is
