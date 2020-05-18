@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-17**
+**2020-05-18**
 
-what follows. Whereupon, this accomplished swordsman, warning all hands to stand off, once more makes a scientific dash at the mass, and with a few sidelong, desperate, lunging slicings, severs it completely in twain; so that while the short lower part is still fast, the long upper strip, called a
+blanket-piece,
