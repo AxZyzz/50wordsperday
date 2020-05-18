@@ -2,4 +2,4 @@
 
 **2020-05-18**
 
-blanket-piece, swings clear, and is all ready for lowering. The
+blanket-piece, swings clear, and is all ready for lowering. The heavers
