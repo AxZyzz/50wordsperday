@@ -2,4 +2,4 @@
 
 **2020-05-19**
 
-an unfurnished parlor called the
+an unfurnished parlor called the blubber-room.
