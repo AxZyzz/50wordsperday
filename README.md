@@ -2,4 +2,4 @@
 
 **2020-05-19**
 
-an unfurnished parlor
+an unfurnished parlor called
