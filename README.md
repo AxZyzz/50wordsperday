@@ -2,4 +2,4 @@
 
 **2020-05-19**
 
-an unfurnished parlor called the blubber-room. Into this twilight apartment sundry nimble hands keep coiling away the
+an unfurnished parlor called the blubber-room. Into this twilight apartment sundry nimble hands keep coiling away the long
