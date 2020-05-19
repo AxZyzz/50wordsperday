@@ -2,4 +2,4 @@
 
 **2020-05-19**
 
-an unfurnished parlor called the blubber-room. Into this
+an unfurnished parlor called the blubber-room. Into this twilight
