@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-18**
+**2020-05-19**
 
-blanket-piece, swings clear, and is all ready for lowering. The heavers forward now resume their song, and while the one tackle is peeling and hoisting a second strip from the whale, the other is slowly slackened away, and down goes the first strip through the main hatchway right beneath, into
+an
