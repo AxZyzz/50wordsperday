@@ -2,4 +2,4 @@
 
 **2020-05-20**
 
-the blubber-room gentlemen coiling, the mates scarfing, the ship
+the blubber-room gentlemen coiling, the mates scarfing, the ship straining,
