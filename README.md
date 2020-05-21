@@ -2,4 +2,4 @@
 
 **2020-05-21**
 
-whalemen afloat, and learned naturalists ashore. My original opinion
+whalemen afloat, and learned naturalists ashore. My original opinion remains
