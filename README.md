@@ -2,4 +2,4 @@
 
 **2020-05-21**
 
-whalemen afloat, and
+whalemen afloat, and learned
