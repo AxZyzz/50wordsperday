@@ -2,4 +2,4 @@
 
 **2020-05-21**
 
-whalemen afloat,
+whalemen afloat, and
