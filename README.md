@@ -2,4 +2,4 @@
 
 **2020-05-22**
 
-elastic and compact, and ranges from eight or ten to twelve and fifteen inches in thickness. Now, however preposterous it may at first seem to talk of any creature’s skin as being of
+elastic and compact, and ranges from eight or ten to twelve and fifteen inches in thickness. Now, however preposterous it may at first seem to talk of any creature’s skin as being of that
