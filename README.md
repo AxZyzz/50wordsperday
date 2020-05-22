@@ -2,4 +2,4 @@
 
 **2020-05-22**
 
-elastic and compact, and ranges from eight or ten
+elastic and compact, and ranges from eight or ten to
