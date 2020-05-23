@@ -2,4 +2,4 @@
 
 **2020-05-23**
 
-a presumption; because you cannot raise any other dense enveloping layer from the whale’s body but that same blubber; and the outermost
+a presumption; because you cannot raise any other dense enveloping layer from the whale’s body but that same blubber; and the outermost enveloping
