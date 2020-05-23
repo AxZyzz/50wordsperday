@@ -2,4 +2,4 @@
 
 **2020-05-23**
 
-a presumption; because you cannot raise any other dense enveloping
+a presumption; because you cannot raise any other dense enveloping layer
