@@ -2,4 +2,4 @@
 
 **2020-05-23**
 
-a presumption; because you cannot
+a presumption; because you cannot raise
