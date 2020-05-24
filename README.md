@@ -2,4 +2,4 @@
 
 **2020-05-24**
 
-with your hand an infinitely thin, transparent substance, somewhat resembling
+with your hand an infinitely thin, transparent substance, somewhat resembling the
