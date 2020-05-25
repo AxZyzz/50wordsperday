@@ -2,4 +2,4 @@
 
 **2020-05-25**
 
-which I use for marks in my whale-books. It is transparent, as I said before; and being laid upon the printed page, I
+which I use for marks in my whale-books. It is transparent, as I said before; and being laid upon the printed page, I have
