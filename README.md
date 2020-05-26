@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-25**
+**2020-05-26**
 
-which I use for marks in my whale-books. It is transparent, as I said before; and being laid upon the printed page, I have sometimes pleased myself with fancying it exerted a magnifying influence. At any rate, it is pleasant to read about whales through their own spectacles, as you
+may
