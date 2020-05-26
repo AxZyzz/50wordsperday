@@ -2,4 +2,4 @@
 
 **2020-05-26**
 
-may say. But what I am driving at here is this. That same infinitely thin, isinglass substance, which, I admit, invests the entire body of the
+may say. But what I am driving at here is this. That same infinitely thin, isinglass substance, which, I admit, invests the entire body of the whale,
