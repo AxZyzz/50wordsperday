@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-26**
+**2020-05-27**
 
-may say. But what I am driving at here is this. That same infinitely thin, isinglass substance, which, I admit, invests the entire body of the whale, is not so much to be regarded as the skin of the creature, as the skin of the skin, so to speak; for
+it
