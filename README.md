@@ -2,4 +2,4 @@
 
 **2020-05-27**
 
-it were
+it were simply
