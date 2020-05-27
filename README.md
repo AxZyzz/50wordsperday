@@ -2,4 +2,4 @@
 
 **2020-05-27**
 
-it were simply ridiculous to say, that the proper skin of the tremendous whale is thinner
+it were simply ridiculous to say, that the proper skin of the tremendous whale is thinner and
