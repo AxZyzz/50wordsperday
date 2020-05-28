@@ -2,4 +2,4 @@
 
 **2020-05-28**
 
-a very large Sperm Whale, will yield the bulk of one hundred barrels of oil; and,
+a very large Sperm Whale, will yield the bulk of one hundred barrels of oil; and, when
