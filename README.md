@@ -2,4 +2,4 @@
 
 **2020-05-28**
 
-a very large Sperm Whale, will yield the bulk
+a very large Sperm Whale, will yield the bulk of
