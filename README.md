@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-05-28**
+**2020-05-29**
 
-a very large Sperm Whale, will yield the bulk of one hundred barrels of oil; and, when it is considered that, in quantity, or rather weight, that oil, in its expressed state, is only three fourths, and not the entire substance of the coat; some idea may hence be had
+of
