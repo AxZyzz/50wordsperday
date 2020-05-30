@@ -2,4 +2,4 @@
 
 **2020-05-30**
 
-visible surface of the Sperm Whale is not the least among the many marvels he presents. Almost invariably it is
+visible surface of the Sperm Whale is not the least among the many marvels he presents. Almost invariably it is all
