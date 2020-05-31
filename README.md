@@ -2,4 +2,4 @@
 
 **2020-05-31**
 
-impressed upon the isinglass substance above mentioned, but
+impressed upon the isinglass substance above mentioned, but seem
