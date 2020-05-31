@@ -2,4 +2,4 @@
 
 **2020-05-31**
 
-impressed upon the isinglass substance above mentioned, but seem to be seen through it, as if they were engraved upon the body
+impressed upon the isinglass substance above mentioned, but seem to be seen through it, as if they were engraved upon the body itself.
