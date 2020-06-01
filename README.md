@@ -2,4 +2,4 @@
 
 **2020-06-01**
 
-delineations. These are hieroglyphical; that is,
+delineations. These are hieroglyphical; that is, if
