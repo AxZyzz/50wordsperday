@@ -2,4 +2,4 @@
 
 **2020-06-02**
 
-representing the old Indian characters chiselled on
+representing the old Indian characters chiselled on the
