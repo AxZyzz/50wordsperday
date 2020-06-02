@@ -2,4 +2,4 @@
 
 **2020-06-02**
 
-representing the old Indian
+representing the old Indian characters
