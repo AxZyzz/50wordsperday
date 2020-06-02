@@ -2,4 +2,4 @@
 
 **2020-06-02**
 
-representing the old Indian characters chiselled on the famous hieroglyphic palisades on the banks of the Upper Mississippi.
+representing the old Indian characters chiselled on the famous hieroglyphic palisades on the banks of the Upper Mississippi. Like
