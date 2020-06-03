@@ -2,4 +2,4 @@
 
 **2020-06-03**
 
-Whale presents, he not seldom displays the back, and more especially his flanks, effaced
+Whale presents, he not seldom displays the back, and more especially his flanks, effaced in
