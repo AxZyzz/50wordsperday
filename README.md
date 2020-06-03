@@ -2,4 +2,4 @@
 
 **2020-06-03**
 
-Whale presents, he not seldom displays
+Whale presents, he not seldom displays the
