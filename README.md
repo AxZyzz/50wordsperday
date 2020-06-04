@@ -2,4 +2,4 @@
 
 **2020-06-04**
 
-the marks of violent scraping
+the marks of violent scraping contact
