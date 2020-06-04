@@ -2,4 +2,4 @@
 
 **2020-06-04**
 
-the marks of violent scraping contact with vast floating icebergs—I should say, that
+the marks of violent scraping contact with vast floating icebergs—I should say, that those
