@@ -2,4 +2,4 @@
 
 **2020-06-05**
 
-remarked them in the large, full-grown bulls of the species. A word or two more concerning this matter of the skin or blubber of
+remarked them in the large, full-grown bulls of the species. A word or two more concerning this matter of the skin or blubber of the
