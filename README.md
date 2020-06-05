@@ -2,4 +2,4 @@
 
 **2020-06-05**
 
-remarked them in the large,
+remarked them in the large, full-grown
