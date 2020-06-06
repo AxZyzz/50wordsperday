@@ -2,4 +2,4 @@
 
 **2020-06-06**
 
-and significant. For the whale is indeed wrapt up in his blubber as in a
+and significant. For the whale is indeed wrapt up in his blubber as in a real
