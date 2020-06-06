@@ -2,4 +2,4 @@
 
 **2020-06-06**
 
-and significant. For
+and significant. For the
