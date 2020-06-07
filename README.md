@@ -2,4 +2,4 @@
 
 **2020-06-07**
 
-keep himself comfortable in all weathers, in all seas, times, and tides. What would become of a Greenland
+keep himself comfortable in all weathers, in all seas, times, and tides. What would become of a Greenland whale,
