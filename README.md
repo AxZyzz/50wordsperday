@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-06-06**
+**2020-06-07**
 
-and significant. For the whale is indeed wrapt up in his blubber as in a real blanket or counterpane; or, still better, an Indian poncho slipt over his head, and skirting his extremity. It is by reason of this cosy blanketing of his body, that the whale is enabled to
+keep
