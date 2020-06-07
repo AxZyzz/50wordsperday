@@ -2,4 +2,4 @@
 
 **2020-06-07**
 
-keep himself comfortable
+keep himself comfortable in
