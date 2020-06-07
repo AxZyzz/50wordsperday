@@ -2,4 +2,4 @@
 
 **2020-06-07**
 
-keep himself comfortable in all weathers, in all seas,
+keep himself comfortable in all weathers, in all seas, times,
