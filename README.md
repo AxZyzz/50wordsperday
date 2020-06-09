@@ -2,4 +2,4 @@
 
 **2020-06-09**
 
-it then—except after explanation—that this great monster,
+it then—except after explanation—that this great monster, to
