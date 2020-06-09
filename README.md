@@ -2,4 +2,4 @@
 
 **2020-06-09**
 
-it then—except after explanation—that this great monster, to whom corporeal warmth is as indispensable as it is to
+it then—except after explanation—that this great monster, to whom corporeal warmth is as indispensable as it is to man;
