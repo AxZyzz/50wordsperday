@@ -2,4 +2,4 @@
 
 **2020-06-10**
 
-frozen into the hearts of fields of ice, as a fly is found glued in amber. But more surprising is it to know,
+frozen into the hearts of fields of ice, as a fly is found glued in amber. But more surprising is it to know, as
