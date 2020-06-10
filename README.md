@@ -2,4 +2,4 @@
 
 **2020-06-10**
 
-frozen into the hearts of fields of ice, as a fly is found
+frozen into the hearts of fields of ice, as a fly is found glued
