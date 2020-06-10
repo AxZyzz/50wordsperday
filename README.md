@@ -2,4 +2,4 @@
 
 **2020-06-10**
 
-frozen into the hearts
+frozen into the hearts of
