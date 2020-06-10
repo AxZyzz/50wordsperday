@@ -2,4 +2,4 @@
 
 **2020-06-10**
 
-frozen into
+frozen into the
