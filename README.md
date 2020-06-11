@@ -2,4 +2,4 @@
 
 **2020-06-11**
 
-me, that herein we see the
+me, that herein we see the rare
