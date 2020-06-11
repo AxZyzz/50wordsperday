@@ -2,4 +2,4 @@
 
 **2020-06-11**
 
-me, that herein we see the rare
+me, that herein we see the rare virtue
