@@ -2,4 +2,4 @@
 
 **2020-06-11**
 
-me, that herein we see the rare virtue of a strong individual vitality, and
+me, that herein we see the rare virtue of a strong individual vitality, and the
