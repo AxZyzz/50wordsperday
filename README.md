@@ -2,4 +2,4 @@
 
 **2020-06-12**
 
-without being of it. Be cool
+without being of it. Be cool at
