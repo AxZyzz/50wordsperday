@@ -2,4 +2,4 @@
 
 **2020-06-12**
 
-without being of it. Be cool at the equator; keep thy blood fluid at the Pole.
+without being of it. Be cool at the equator; keep thy blood fluid at the Pole. Like
