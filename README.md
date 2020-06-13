@@ -2,4 +2,4 @@
 
 **2020-06-13**
 
-Of erections, how few are domed like St. Peter’s! of creatures, how few vast as the whale! CHAPTER 69. The Funeral. “Haul in the chains! Let the carcase go astern!”
+Of erections, how few are domed like St. Peter’s! of creatures, how few vast as the whale! CHAPTER 69. The Funeral. “Haul in the chains! Let the carcase go astern!” The
