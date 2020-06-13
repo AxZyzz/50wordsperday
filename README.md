@@ -2,4 +2,4 @@
 
 **2020-06-13**
 
-Of erections, how few are domed like St. Peter’s!
+Of erections, how few are domed like St. Peter’s! of
