@@ -2,4 +2,4 @@
 
 **2020-06-14**
 
-sepulchre; though changed in hue,
+sepulchre; though changed in hue, it
