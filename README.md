@@ -2,4 +2,4 @@
 
 **2020-06-14**
 
-sepulchre; though changed in hue, it has not perceptibly lost anything in bulk. It is
+sepulchre; though changed in hue, it has not perceptibly lost anything in bulk. It is still
