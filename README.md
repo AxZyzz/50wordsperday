@@ -2,4 +2,4 @@
 
 **2020-06-14**
 
-sepulchre; though changed in hue, it has not
+sepulchre; though changed in hue, it has not perceptibly
