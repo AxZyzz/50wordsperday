@@ -2,4 +2,4 @@
 
 **2020-06-15**
 
-so many insulting poniards in the whale. The vast white headless phantom floats further and further from the ship, and every rod that it so floats, what
+so many insulting poniards in the whale. The vast white headless phantom floats further and further from the ship, and every rod that it so floats, what seem
