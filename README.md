@@ -2,4 +2,4 @@
 
 **2020-06-15**
 
-so many insulting poniards in the whale. The vast white headless
+so many insulting poniards in the whale. The vast white headless phantom
