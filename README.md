@@ -2,4 +2,4 @@
 
 **2020-06-16**
 
-that hideous sight is seen. Beneath the unclouded and mild
+that hideous sight is seen. Beneath the unclouded and mild azure
