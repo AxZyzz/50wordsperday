@@ -2,4 +2,4 @@
 
 **2020-06-16**
 
-that hideous sight is
+that hideous sight is seen.
