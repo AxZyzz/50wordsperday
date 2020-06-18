@@ -2,4 +2,4 @@
 
 **2020-06-18**
 
-the mightiest whale
+the mightiest whale is
