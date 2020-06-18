@@ -2,4 +2,4 @@
 
 **2020-06-18**
 
-the mightiest whale is
+the mightiest whale is free.
