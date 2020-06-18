@@ -2,4 +2,4 @@
 
 **2020-06-18**
 
-the mightiest whale is free. Nor is this the end.
+the mightiest whale is free. Nor is this the end. Desecrated
