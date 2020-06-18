@@ -2,4 +2,4 @@
 
 **2020-06-18**
 
-the mightiest whale is free. Nor is
+the mightiest whale is free. Nor is this
