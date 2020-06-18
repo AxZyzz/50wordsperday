@@ -2,4 +2,4 @@
 
 **2020-06-18**
 
-the mightiest whale is free. Nor is this the end. Desecrated as the body is, a vengeful ghost survives and
+the mightiest whale is free. Nor is this the end. Desecrated as the body is, a vengeful ghost survives and hovers
