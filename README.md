@@ -2,4 +2,4 @@
 
 **2020-06-19**
 
-the sun, and the white spray heaving high against
+the sun, and the white spray heaving high against it;
