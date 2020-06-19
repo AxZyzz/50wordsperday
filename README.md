@@ -2,4 +2,4 @@
 
 **2020-06-19**
 
-the sun, and the
+the sun, and the white
