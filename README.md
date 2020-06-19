@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-06-18**
+**2020-06-19**
 
-the mightiest whale is free. Nor is this the end. Desecrated as the body is, a vengeful ghost survives and hovers over it to scare. Espied by some timid man-of-war or blundering discovery-vessel from afar, when the distance obscuring the swarming fowls, nevertheless still shows the white mass floating in
+the
