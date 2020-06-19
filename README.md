@@ -2,4 +2,4 @@
 
 **2020-06-19**
 
-the sun, and the white spray heaving high against it; straightway the whale’s unharming corpse, with trembling fingers is set down in the log—_shoals, rocks, and breakers hereabouts: beware!_ And for years afterwards, perhaps,
+the sun, and the white spray heaving high against it; straightway the whale’s unharming corpse, with trembling fingers is set down in the log—_shoals, rocks, and breakers hereabouts: beware!_ And for years afterwards, perhaps, ships
