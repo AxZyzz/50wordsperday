@@ -2,4 +2,4 @@
 
 **2020-06-19**
 
-the sun, and the white spray heaving high against it; straightway the
+the sun, and the white spray heaving high against it; straightway the whale’s
