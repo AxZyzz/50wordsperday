@@ -2,4 +2,4 @@
 
 **2020-06-19**
 
-the sun,
+the sun, and
