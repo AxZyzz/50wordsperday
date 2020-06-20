@@ -2,4 +2,4 @@
 
 **2020-06-20**
 
-leader originally leaped there when a stick was held. There’s your law of precedents; there’s your utility of traditions; there’s the story of
+leader originally leaped there when a stick was held. There’s your law of precedents; there’s your utility of traditions; there’s the story of your
