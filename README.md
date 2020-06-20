@@ -2,4 +2,4 @@
 
 **2020-06-20**
 
-leader originally leaped there when a
+leader originally leaped there when a stick
