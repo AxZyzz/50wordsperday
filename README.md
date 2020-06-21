@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-06-20**
+**2020-06-21**
 
-leader originally leaped there when a stick was held. There’s your law of precedents; there’s your utility of traditions; there’s the story of your obstinate survival of old beliefs never bottomed on the earth, and now not even hovering in the air! There’s orthodoxy! Thus, while in life the great
+whale’s
