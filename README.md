@@ -2,4 +2,4 @@
 
 **2020-06-21**
 
-whale’s body may have been a real terror to his foes, in his death his ghost becomes a powerless panic to a world. Are you a believer in ghosts, my friend? There are other ghosts
+whale’s body may have been a real terror to his foes, in his death his ghost becomes a powerless panic to a world. Are you a believer in ghosts, my friend? There are other ghosts than
