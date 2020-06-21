@@ -2,4 +2,4 @@
 
 **2020-06-21**
 
-whale’s body may have been a real terror to
+whale’s body may have been a real terror to his
