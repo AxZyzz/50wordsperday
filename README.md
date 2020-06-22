@@ -2,4 +2,4 @@
 
 **2020-06-22**
 
-CHAPTER 70. The Sphynx. It should not have been omitted that previous to completely stripping the body of the leviathan, he was beheaded. Now, the beheading of
+CHAPTER 70. The Sphynx. It should not have been omitted that previous to completely stripping the body of the leviathan, he was beheaded. Now, the beheading of the
