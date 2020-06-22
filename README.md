@@ -2,4 +2,4 @@
 
 **2020-06-22**
 
-CHAPTER 70. The
+CHAPTER 70. The Sphynx.
