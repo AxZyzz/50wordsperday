@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-06-21**
+**2020-06-22**
 
-whale’s body may have been a real terror to his foes, in his death his ghost becomes a powerless panic to a world. Are you a believer in ghosts, my friend? There are other ghosts than the Cock-Lane one, and far deeper men than Doctor Johnson who believe in them.
+CHAPTER
