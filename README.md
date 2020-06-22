@@ -2,4 +2,4 @@
 
 **2020-06-22**
 
-CHAPTER 70. The Sphynx. It should not have been omitted that previous to completely stripping the body
+CHAPTER 70. The Sphynx. It should not have been omitted that previous to completely stripping the body of
