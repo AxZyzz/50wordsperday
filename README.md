@@ -2,4 +2,4 @@
 
 **2020-06-22**
 
-CHAPTER 70. The Sphynx. It should not have been omitted
+CHAPTER 70. The Sphynx. It should not have been omitted that
