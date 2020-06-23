@@ -2,4 +2,4 @@
 
 **2020-06-23**
 
-the whale has nothing that can
+the whale has nothing that can properly
