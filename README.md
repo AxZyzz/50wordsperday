@@ -2,4 +2,4 @@
 
 **2020-06-23**
 
-the whale has nothing that can properly be called a neck; on the
+the whale has nothing that can properly be called a neck; on the contrary,
