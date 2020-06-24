@@ -2,4 +2,4 @@
 
 **2020-06-24**
 
-and his subject, and that subject almost hidden in a
+and his subject, and that subject almost hidden in a discoloured,
