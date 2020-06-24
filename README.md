@@ -2,4 +2,4 @@
 
 **2020-06-24**
 
-and his subject, and that subject almost hidden
+and his subject, and that subject almost hidden in
