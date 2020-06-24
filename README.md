@@ -2,4 +2,4 @@
 
 **2020-06-24**
 
-and his subject, and that
+and his subject, and that subject
