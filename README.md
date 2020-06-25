@@ -2,4 +2,4 @@
 
 **2020-06-25**
 
-into the ever-contracting gash
+into the ever-contracting gash thus
