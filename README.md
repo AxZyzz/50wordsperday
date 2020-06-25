@@ -2,4 +2,4 @@
 
 **2020-06-25**
 
-into the
+into the ever-contracting
