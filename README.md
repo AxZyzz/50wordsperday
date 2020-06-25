@@ -2,4 +2,4 @@
 
 **2020-06-25**
 
-into the ever-contracting gash thus made, he
+into the ever-contracting gash thus made, he must
