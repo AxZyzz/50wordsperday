@@ -2,4 +2,4 @@
 
 **2020-06-26**
 
-whale? When first severed, the head is dropped astern and
+whale? When first severed, the head is dropped astern and held
