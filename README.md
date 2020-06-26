@@ -2,4 +2,4 @@
 
 **2020-06-26**
 
-whale? When first severed, the head
+whale? When first severed, the head is
