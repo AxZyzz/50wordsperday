@@ -2,4 +2,4 @@
 
 **2020-06-26**
 
-whale? When first
+whale? When first severed,
