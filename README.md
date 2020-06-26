@@ -2,4 +2,4 @@
 
 **2020-06-26**
 
-whale? When first severed, the head is dropped astern and held there by a cable till the body is stripped. That done, if it belong to a small whale it is
+whale? When first severed, the head is dropped astern and held there by a cable till the body is stripped. That done, if it belong to a small whale it is hoisted
