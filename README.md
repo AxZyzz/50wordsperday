@@ -2,4 +2,4 @@
 
 **2020-06-27**
 
-sperm whale’s head embraces nearly one third of his
+sperm whale’s head embraces nearly one third of his entire
