@@ -2,4 +2,4 @@
 
 **2020-06-27**
 
-sperm whale’s head embraces
+sperm whale’s head embraces nearly
