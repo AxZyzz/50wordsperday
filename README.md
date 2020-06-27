@@ -2,4 +2,4 @@
 
 **2020-06-27**
 
-sperm whale’s head embraces nearly one third of his entire bulk, and completely to suspend such a burden
+sperm whale’s head embraces nearly one third of his entire bulk, and completely to suspend such a burden as
