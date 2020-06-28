@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-06-27**
+**2020-06-28**
 
-sperm whale’s head embraces nearly one third of his entire bulk, and completely to suspend such a burden as that, even by the immense tackles of a whaler, this were as vain a thing as to attempt weighing a Dutch barn in jewellers’ scales. The Pequod’s whale being decapitated and
+the
