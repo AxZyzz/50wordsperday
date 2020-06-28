@@ -2,4 +2,4 @@
 
 **2020-06-28**
 
-the body stripped,
+the body stripped, the
