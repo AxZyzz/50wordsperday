@@ -2,4 +2,4 @@
 
 **2020-06-29**
 
-from the lower mast-head, and every yard-arm on that side projecting like a crane over the waves; there, that blood-dripping head hung
+from the lower mast-head, and every yard-arm on that side projecting like a crane over the waves; there, that blood-dripping head hung to
