@@ -2,4 +2,4 @@
 
 **2020-06-29**
 
-from the lower mast-head, and
+from the lower mast-head, and every
