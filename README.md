@@ -2,4 +2,4 @@
 
 **2020-06-29**
 
-from the lower mast-head, and every yard-arm on
+from the lower mast-head, and every yard-arm on that
