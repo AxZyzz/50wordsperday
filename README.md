@@ -2,4 +2,4 @@
 
 **2020-06-30**
 
-their dinner. Silence
+their dinner. Silence reigned
