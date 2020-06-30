@@ -2,4 +2,4 @@
 
 **2020-06-30**
 
-their dinner. Silence reigned over the before tumultuous but now deserted deck. An intense
+their dinner. Silence reigned over the before tumultuous but now deserted deck. An intense copper
