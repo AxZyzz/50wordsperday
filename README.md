@@ -2,4 +2,4 @@
 
 **2020-07-01**
 
-few turns on the quarter-deck, he
+few turns on the quarter-deck, he paused
