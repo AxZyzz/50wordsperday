@@ -2,4 +2,4 @@
 
 **2020-07-01**
 
-few turns on the quarter-deck, he paused to gaze over the side, then slowly getting into
+few turns on the quarter-deck, he paused to gaze over the side, then slowly getting into the
