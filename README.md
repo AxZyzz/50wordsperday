@@ -2,4 +2,4 @@
 
 **2020-07-02**
 
-leaning over with eyes attentively fixed on this head. It was a black and hooded head; and hanging there in the midst of so intense a calm, it seemed the Sphynx’s in the desert. “Speak,
+leaning over with eyes attentively fixed on this head. It was a black and hooded head; and hanging there in the midst of so intense a calm, it seemed the Sphynx’s in the desert. “Speak, thou
