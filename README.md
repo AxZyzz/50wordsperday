@@ -2,4 +2,4 @@
 
 **2020-07-02**
 
-leaning over with eyes attentively fixed on this head. It was a black and hooded head; and hanging there in
+leaning over with eyes attentively fixed on this head. It was a black and hooded head; and hanging there in the
