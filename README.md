@@ -2,4 +2,4 @@
 
 **2020-07-02**
 
-leaning over with eyes attentively fixed
+leaning over with eyes attentively fixed on
