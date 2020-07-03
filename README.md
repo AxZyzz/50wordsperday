@@ -2,4 +2,4 @@
 
 **2020-07-03**
 
-and there lookest hoary with mosses; speak, mighty head, and tell us the secret thing that is in
+and there lookest hoary with mosses; speak, mighty head, and tell us the secret thing that is in thee.
