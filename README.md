@@ -2,4 +2,4 @@
 
 **2020-07-03**
 
-and there lookest hoary with mosses; speak,
+and there lookest hoary with mosses; speak, mighty
