@@ -2,4 +2,4 @@
 
 **2020-07-04**
 
-hopes and anchors rot; where in her murderous hold this frigate earth is ballasted with bones of millions of the
+hopes and anchors rot; where in her murderous hold this frigate earth is ballasted with bones of millions of the drowned;
