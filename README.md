@@ -2,4 +2,4 @@
 
 **2020-07-04**
 
-hopes
+hopes and
