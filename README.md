@@ -2,4 +2,4 @@
 
 **2020-07-06**
 
-midnight deck; for hours he fell into the
+midnight deck; for hours he fell into the deeper
