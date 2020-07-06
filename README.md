@@ -2,4 +2,4 @@
 
 **2020-07-06**
 
-midnight deck; for
+midnight deck; for hours
