@@ -2,4 +2,4 @@
 
 **2020-07-07**
 
-an infidel of
+an infidel of Abraham,
