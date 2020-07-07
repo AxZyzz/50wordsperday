@@ -2,4 +2,4 @@
 
 **2020-07-07**
 
-an infidel of Abraham, and not one syllable is thine!” “Sail ho!” cried a triumphant voice from the main-mast-head. “Aye? Well, now, that’s cheering,” cried Ahab, suddenly erecting himself, while
+an infidel of Abraham, and not one syllable is thine!” “Sail ho!” cried a triumphant voice from the main-mast-head. “Aye? Well, now, that’s cheering,” cried Ahab, suddenly erecting himself, while whole
