@@ -2,4 +2,4 @@
 
 **2020-07-07**
 
-an infidel of Abraham, and not one syllable is thine!” “Sail ho!” cried a
+an infidel of Abraham, and not one syllable is thine!” “Sail ho!” cried a triumphant
