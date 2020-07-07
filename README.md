@@ -2,4 +2,4 @@
 
 **2020-07-07**
 
-an infidel of Abraham, and not one
+an infidel of Abraham, and not one syllable
