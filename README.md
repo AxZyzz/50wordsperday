@@ -2,4 +2,4 @@
 
 **2020-07-08**
 
-away?” “Three points on the starboard
+away?” “Three points on the starboard bow,
