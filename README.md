@@ -2,4 +2,4 @@
 
 **2020-07-08**
 
-away?” “Three points on the starboard bow, sir, and bringing down
+away?” “Three points on the starboard bow, sir, and bringing down her
