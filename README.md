@@ -2,4 +2,4 @@
 
 **2020-07-09**
 
-analogies! not the smallest
+analogies! not the smallest atom
