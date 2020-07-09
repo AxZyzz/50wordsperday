@@ -2,4 +2,4 @@
 
 **2020-07-09**
 
-analogies! not the smallest atom stirs or lives on matter,
+analogies! not the smallest atom stirs or lives on matter, but
