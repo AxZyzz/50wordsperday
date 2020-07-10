@@ -2,4 +2,4 @@
 
 **2020-07-10**
 
-glass the stranger’s boats
+glass the stranger’s boats and
