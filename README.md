@@ -2,4 +2,4 @@
 
 **2020-07-10**
 
-glass the
+glass the stranger’s
