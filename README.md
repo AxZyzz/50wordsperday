@@ -2,4 +2,4 @@
 
 **2020-07-10**
 
-glass the stranger’s boats and manned mast-heads proved her a whale-ship. But as she was
+glass the stranger’s boats and manned mast-heads proved her a whale-ship. But as she was so
