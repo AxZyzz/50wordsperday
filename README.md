@@ -2,4 +2,4 @@
 
 **2020-07-11**
 
-Here be it said, that like the vessels of military marines, the ships of the American Whale Fleet have each a
+Here be it said, that like the vessels of military marines, the ships of the American Whale Fleet have each a private
