@@ -2,4 +2,4 @@
 
 **2020-07-11**
 
-Here be it said, that like the vessels of
+Here be it said, that like the vessels of military
