@@ -2,4 +2,4 @@
 
 **2020-07-12**
 
-enabled to recognise each other upon the ocean, even at considerable distances and with no small facility.
+enabled to recognise each other upon the ocean, even at considerable distances and with no small facility. The
