@@ -2,4 +2,4 @@
 
 **2020-07-12**
 
-enabled to recognise
+enabled to recognise each
