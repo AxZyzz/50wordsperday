@@ -2,4 +2,4 @@
 
 **2020-07-13**
 
-the Pequod’s lee, and lowered a boat; it soon drew
+the Pequod’s lee, and lowered a boat; it soon drew nigh;
