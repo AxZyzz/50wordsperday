@@ -2,4 +2,4 @@
 
 **2020-07-13**
 
-the Pequod’s lee,
+the Pequod’s lee, and
