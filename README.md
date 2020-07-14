@@ -2,4 +2,4 @@
 
 **2020-07-14**
 
-Jeroboam had a malignant epidemic on board, and
+Jeroboam had a malignant epidemic on board, and that
