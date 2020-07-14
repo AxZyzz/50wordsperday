@@ -2,4 +2,4 @@
 
 **2020-07-14**
 
-Jeroboam had a malignant epidemic on board, and that Mayhew, her captain,
+Jeroboam had a malignant epidemic on board, and that Mayhew, her captain, was
