@@ -2,4 +2,4 @@
 
 **2020-07-14**
 
-Jeroboam had
+Jeroboam had a
