@@ -2,4 +2,4 @@
 
 **2020-07-15**
 
-the timid quarantine of the land, he
+the timid quarantine of the land, he peremptorily
