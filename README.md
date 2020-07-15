@@ -2,4 +2,4 @@
 
 **2020-07-15**
 
-the timid quarantine of the land, he peremptorily refused to come into direct contact with the Pequod. But this did by
+the timid quarantine of the land, he peremptorily refused to come into direct contact with the Pequod. But this did by no
