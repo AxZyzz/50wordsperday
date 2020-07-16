@@ -2,4 +2,4 @@
 
 **2020-07-16**
 
-keep parallel to
+keep parallel to the
