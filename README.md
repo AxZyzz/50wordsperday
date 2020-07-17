@@ -2,4 +2,4 @@
 
 **2020-07-17**
 
-brought to her proper
+brought to her proper bearings
