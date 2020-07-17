@@ -2,4 +2,4 @@
 
 **2020-07-17**
 
-brought to her proper bearings again. Subject to this, and other the like interruptions now and then, a conversation was sustained between the two
+brought to her proper bearings again. Subject to this, and other the like interruptions now and then, a conversation was sustained between the two parties;
