@@ -2,4 +2,4 @@
 
 **2020-07-17**
 
-brought to her proper bearings again. Subject to this,
+brought to her proper bearings again. Subject to this, and
