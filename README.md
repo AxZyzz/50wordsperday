@@ -2,4 +2,4 @@
 
 **2020-07-18**
 
-singular appearance, even in that wild whaling life where individual notabilities make up
+singular appearance, even in that wild whaling life where individual notabilities make up all
