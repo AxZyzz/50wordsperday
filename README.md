@@ -2,4 +2,4 @@
 
 **2020-07-18**
 
-singular appearance, even in that wild whaling life
+singular appearance, even in that wild whaling life where
