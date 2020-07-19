@@ -2,4 +2,4 @@
 
 **2020-07-19**
 
-were rolled up on his wrists. A deep, settled, fanatic delirium was in his eyes. So soon as this figure had been first descried, Stubb had exclaimed—“That’s he!
+were rolled up on his wrists. A deep, settled, fanatic delirium was in his eyes. So soon as this figure had been first descried, Stubb had exclaimed—“That’s he! that’s
