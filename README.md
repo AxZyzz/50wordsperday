@@ -2,4 +2,4 @@
 
 **2020-07-19**
 
-were rolled up on his wrists. A deep, settled,
+were rolled up on his wrists. A deep, settled, fanatic
