@@ -2,4 +2,4 @@
 
 **2020-07-19**
 
-were rolled up on his
+were rolled up on his wrists.
