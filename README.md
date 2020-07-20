@@ -2,4 +2,4 @@
 
 **2020-07-20**
 
-a certain man among her crew, some time previous when the Pequod spoke the Town-Ho. According
+a certain man among her crew, some time previous when the Pequod spoke the Town-Ho. According to
