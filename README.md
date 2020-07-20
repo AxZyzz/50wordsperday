@@ -2,4 +2,4 @@
 
 **2020-07-20**
 
-a certain man
+a certain man among
