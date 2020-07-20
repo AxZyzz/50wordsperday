@@ -2,4 +2,4 @@
 
 **2020-07-20**
 
-a certain man among her crew, some time previous
+a certain man among her crew, some time previous when
