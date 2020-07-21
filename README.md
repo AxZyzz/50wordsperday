@@ -2,4 +2,4 @@
 
 **2020-07-21**
 
-nurtured among the
+nurtured among the crazy
