@@ -2,4 +2,4 @@
 
 **2020-07-22**
 
-containing gunpowder, was supposed
+containing gunpowder, was supposed to
