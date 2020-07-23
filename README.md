@@ -2,4 +2,4 @@
 
 **2020-07-23**
 
-but straightway upon the ship’s getting out of sight of land, his insanity
+but straightway upon the ship’s getting out of sight of land, his insanity broke
