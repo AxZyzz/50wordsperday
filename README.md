@@ -2,4 +2,4 @@
 
 **2020-07-23**
 
-but straightway
+but straightway upon
