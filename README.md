@@ -2,4 +2,4 @@
 
 **2020-07-23**
 
-but straightway upon the ship’s getting
+but straightway upon the ship’s getting out
