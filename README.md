@@ -2,4 +2,4 @@
 
 **2020-07-24**
 
-and vicar-general of
+and vicar-general of all
