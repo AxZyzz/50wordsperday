@@ -2,4 +2,4 @@
 
 **2020-07-24**
 
-and vicar-general of all Oceanica. The unflinching
+and vicar-general of all Oceanica. The unflinching earnestness
