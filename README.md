@@ -2,4 +2,4 @@
 
 **2020-07-24**
 
-and vicar-general of all Oceanica. The unflinching earnestness with which he declared these things;—the dark, daring
+and vicar-general of all Oceanica. The unflinching earnestness with which he declared these things;—the dark, daring play
