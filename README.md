@@ -2,4 +2,4 @@
 
 **2020-07-25**
 
-Moreover, they
+Moreover, they were
