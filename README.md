@@ -2,4 +2,4 @@
 
 **2020-07-25**
 
-Moreover, they were afraid of him. As
+Moreover, they were afraid of him. As such
