@@ -2,4 +2,4 @@
 
 **2020-07-25**
 
-Moreover, they were
+Moreover, they were afraid
