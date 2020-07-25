@@ -2,4 +2,4 @@
 
 **2020-07-25**
 
-Moreover, they were afraid of him. As such a man, however, was not of much practical use in the ship, especially as he refused to work
+Moreover, they were afraid of him. As such a man, however, was not of much practical use in the ship, especially as he refused to work except
