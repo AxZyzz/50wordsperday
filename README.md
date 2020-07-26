@@ -2,4 +2,4 @@
 
 **2020-07-26**
 
-in the first convenient port, the archangel forthwith
+in the first convenient port, the archangel forthwith opened
