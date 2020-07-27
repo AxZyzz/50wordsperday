@@ -2,4 +2,4 @@
 
 **2020-07-27**
 
-captain and told him if Gabriel was
+captain and told him if Gabriel was sent
