@@ -2,4 +2,4 @@
 
 **2020-07-27**
 
-captain and
+captain and told
