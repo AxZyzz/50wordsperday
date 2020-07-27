@@ -2,4 +2,4 @@
 
 **2020-07-27**
 
-captain and told him if Gabriel was sent from the ship, not a
+captain and told him if Gabriel was sent from the ship, not a man
