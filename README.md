@@ -2,4 +2,4 @@
 
 **2020-07-28**
 
-had the complete freedom of the ship. The consequence
+had the complete freedom of the ship. The consequence of
