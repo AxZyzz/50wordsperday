@@ -2,4 +2,4 @@
 
 **2020-07-29**
 
-sole command; nor should it be stayed but according to his good
+sole command; nor should it be stayed but according to his good pleasure.
