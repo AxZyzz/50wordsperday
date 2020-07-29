@@ -2,4 +2,4 @@
 
 **2020-07-29**
 
-sole
+sole command;
