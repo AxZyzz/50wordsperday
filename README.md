@@ -2,4 +2,4 @@
 
 **2020-07-29**
 
-sole command; nor should
+sole command; nor should it
