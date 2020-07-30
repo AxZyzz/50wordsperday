@@ -2,4 +2,4 @@
 
 **2020-07-30**
 
-true. Nor is the history of fanatics half so striking in respect to the measureless self-deception of
+true. Nor is the history of fanatics half so striking in respect to the measureless self-deception of the
