@@ -2,4 +2,4 @@
 
 **2020-07-30**
 
-true. Nor is
+true. Nor is the
