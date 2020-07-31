@@ -2,4 +2,4 @@
 
 **2020-07-31**
 
-bulwarks, to Captain Mayhew, who stood in the boat’s stern; “come on
+bulwarks, to Captain Mayhew, who stood in the boat’s stern; “come on board.”
