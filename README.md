@@ -2,4 +2,4 @@
 
 **2020-07-31**
 
-bulwarks, to Captain Mayhew, who stood in the boat’s stern; “come on board.” But now Gabriel started to his feet. “Think, think of the fevers, yellow and bilious! Beware
+bulwarks, to Captain Mayhew, who stood in the boat’s stern; “come on board.” But now Gabriel started to his feet. “Think, think of the fevers, yellow and bilious! Beware of
