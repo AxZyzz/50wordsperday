@@ -2,4 +2,4 @@
 
 **2020-07-31**
 
-bulwarks, to Captain Mayhew, who
+bulwarks, to Captain Mayhew, who stood
