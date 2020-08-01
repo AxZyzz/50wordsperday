@@ -2,4 +2,4 @@
 
 **2020-08-01**
 
-far ahead,
+far ahead, and
