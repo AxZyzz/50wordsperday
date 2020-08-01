@@ -2,4 +2,4 @@
 
 **2020-08-01**
 
-far ahead, and its seethings drowned all speech. “Hast thou seen the White Whale?” demanded
+far ahead, and its seethings drowned all speech. “Hast thou seen the White Whale?” demanded Ahab,
