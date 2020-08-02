@@ -2,4 +2,4 @@
 
 **2020-08-02**
 
-fiends. Nothing was
+fiends. Nothing was said
