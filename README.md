@@ -2,4 +2,4 @@
 
 **2020-08-02**
 
-fiends. Nothing was said for some moments, while a
+fiends. Nothing was said for some moments, while a succession
