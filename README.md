@@ -2,4 +2,4 @@
 
 **2020-08-03**
 
-than his archangel nature seemed to warrant. When
+than his archangel nature seemed to warrant. When this
