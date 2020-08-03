@@ -2,4 +2,4 @@
 
 **2020-08-03**
 
-than his archangel nature seemed
+than his archangel nature seemed to
