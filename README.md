@@ -2,4 +2,4 @@
 
 **2020-08-04**
 
-left home, when upon speaking a whale-ship, her people were reliably apprised of the
+left home, when upon speaking a whale-ship, her people were reliably apprised of the existence
