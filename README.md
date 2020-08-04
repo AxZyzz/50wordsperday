@@ -2,4 +2,4 @@
 
 **2020-08-04**
 
-left home, when
+left home, when upon
