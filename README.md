@@ -2,4 +2,4 @@
 
 **2020-08-04**
 
-left home, when upon speaking a whale-ship, her
+left home, when upon speaking a whale-ship, her people
