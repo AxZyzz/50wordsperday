@@ -2,4 +2,4 @@
 
 **2020-08-05**
 
-pronouncing the White Whale to be no less a being than the Shaker God incarnated; the Shakers receiving the Bible. But when,
+pronouncing the White Whale to be no less a being than the Shaker God incarnated; the Shakers receiving the Bible. But when, some
