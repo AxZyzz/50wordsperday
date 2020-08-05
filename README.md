@@ -2,4 +2,4 @@
 
 **2020-08-05**
 
-pronouncing the
+pronouncing the White
