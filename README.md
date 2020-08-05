@@ -2,4 +2,4 @@
 
 **2020-08-05**
 
-pronouncing the White Whale to
+pronouncing the White Whale to be
