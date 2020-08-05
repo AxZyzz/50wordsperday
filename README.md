@@ -2,4 +2,4 @@
 
 **2020-08-05**
 
-pronouncing
+pronouncing the
