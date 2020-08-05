@@ -2,4 +2,4 @@
 
 **2020-08-05**
 
-pronouncing the White Whale to be no
+pronouncing the White Whale to be no less
