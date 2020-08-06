@@ -2,4 +2,4 @@
 
 **2020-08-06**
 
-not unwilling to let him have the
+not unwilling to let him have the opportunity,
