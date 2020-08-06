@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-08-05**
+**2020-08-06**
 
-pronouncing the White Whale to be no less a being than the Shaker God incarnated; the Shakers receiving the Bible. But when, some year or two afterwards, Moby Dick was fairly sighted from the mast-heads, Macey, the chief mate, burned with ardour to encounter him; and the captain himself being
+not
