@@ -2,4 +2,4 @@
 
 **2020-08-07**
 
-Gabriel, ascending to the
+Gabriel, ascending to the main-royal
