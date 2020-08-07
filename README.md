@@ -2,4 +2,4 @@
 
 **2020-08-07**
 
-Gabriel, ascending to the main-royal mast-head, was
+Gabriel, ascending to the main-royal mast-head, was tossing
