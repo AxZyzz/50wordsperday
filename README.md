@@ -2,4 +2,4 @@
 
 **2020-08-07**
 
-Gabriel, ascending
+Gabriel, ascending to
