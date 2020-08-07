@@ -2,4 +2,4 @@
 
 **2020-08-07**
 
-Gabriel, ascending to the main-royal mast-head,
+Gabriel, ascending to the main-royal mast-head, was
