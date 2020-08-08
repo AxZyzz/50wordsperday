@@ -2,4 +2,4 @@
 
 **2020-08-08**
 
-his wild exclamations upon the whale, and essaying to get a fair chance for his poised lance, lo! a broad white shadow rose from
+his wild exclamations upon the whale, and essaying to get a fair chance for his poised lance, lo! a broad white shadow rose from the
