@@ -2,4 +2,4 @@
 
 **2020-08-08**
 
-his wild exclamations upon the whale, and
+his wild exclamations upon the whale, and essaying
