@@ -2,4 +2,4 @@
 
 **2020-08-09**
 
-furious life, was smitten bodily into the air,
+furious life, was smitten bodily into the air, and
