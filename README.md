@@ -2,4 +2,4 @@
 
 **2020-08-09**
 
-furious life, was
+furious life, was smitten
