@@ -2,4 +2,4 @@
 
 **2020-08-09**
 
-furious life, was smitten bodily into the air, and making a long arc
+furious life, was smitten bodily into the air, and making a long arc in
