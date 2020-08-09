@@ -2,4 +2,4 @@
 
 **2020-08-09**
 
-furious life,
+furious life, was
