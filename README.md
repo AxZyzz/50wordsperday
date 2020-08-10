@@ -2,4 +2,4 @@
 
 **2020-08-10**
 
-well to parenthesize here, that of the fatal accidents in the Sperm-Whale Fishery, this
+well to parenthesize here, that of the fatal accidents in the Sperm-Whale Fishery, this kind
