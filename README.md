@@ -2,4 +2,4 @@
 
 **2020-08-10**
 
-well to
+well to parenthesize
