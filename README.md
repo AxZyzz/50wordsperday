@@ -2,4 +2,4 @@
 
 **2020-08-10**
 
-well to parenthesize here, that
+well to parenthesize here, that of
