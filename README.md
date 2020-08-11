@@ -2,4 +2,4 @@
 
 **2020-08-11**
 
-from its place and accompanies the body. But strangest of all is
+from its place and accompanies the body. But strangest of all is the
