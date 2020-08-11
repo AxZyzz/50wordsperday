@@ -2,4 +2,4 @@
 
 **2020-08-11**
 
-from its place and
+from its place and accompanies
