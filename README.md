@@ -2,4 +2,4 @@
 
 **2020-08-12**
 
-descried from the ship. Raising a
+descried from the ship. Raising a piercing
