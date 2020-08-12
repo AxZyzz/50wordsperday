@@ -2,4 +2,4 @@
 
 **2020-08-12**
 
-descried from the
+descried from the ship.
