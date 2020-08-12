@@ -2,4 +2,4 @@
 
 **2020-08-12**
 
-descried
+descried from
