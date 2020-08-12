@@ -2,4 +2,4 @@
 
 **2020-08-12**
 
-descried from the ship.
+descried from the ship. Raising
