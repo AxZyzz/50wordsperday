@@ -2,4 +2,4 @@
 
 **2020-08-12**
 
-descried from the ship. Raising a piercing shriek—“The vial! the vial!” Gabriel
+descried from the ship. Raising a piercing shriek—“The vial! the vial!” Gabriel called
