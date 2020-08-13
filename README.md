@@ -2,4 +2,4 @@
 
 **2020-08-13**
 
-prophecy,
+prophecy, which
