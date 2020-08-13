@@ -2,4 +2,4 @@
 
 **2020-08-13**
 
-prophecy, which any one
+prophecy, which any one might
