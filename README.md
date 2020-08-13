@@ -2,4 +2,4 @@
 
 **2020-08-13**
 
-prophecy, which any one might have done, and so have chanced to hit one of many marks in the
+prophecy, which any one might have done, and so have chanced to hit one of many marks in the wide
