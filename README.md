@@ -2,4 +2,4 @@
 
 **2020-08-13**
 
-prophecy, which any one might have done,
+prophecy, which any one might have done, and
