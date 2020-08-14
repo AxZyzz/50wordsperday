@@ -2,4 +2,4 @@
 
 **2020-08-14**
 
-he intended to
+he intended to hunt
