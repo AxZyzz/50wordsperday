@@ -2,4 +2,4 @@
 
 **2020-08-14**
 
-he intended
+he intended to
