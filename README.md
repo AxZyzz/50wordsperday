@@ -2,4 +2,4 @@
 
 **2020-08-14**
 
-he intended to hunt the White
+he intended to hunt the White Whale,
