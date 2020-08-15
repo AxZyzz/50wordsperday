@@ -2,4 +2,4 @@
 
 **2020-08-15**
 
-aside; then said to Mayhew, “Captain, I have just bethought me of my
+aside; then said to Mayhew, “Captain, I have just bethought me of my letter-bag;
