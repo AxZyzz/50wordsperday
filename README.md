@@ -2,4 +2,4 @@
 
 **2020-08-15**
 
-aside; then said to Mayhew,
+aside; then said to Mayhew, “Captain,
