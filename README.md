@@ -2,4 +2,4 @@
 
 **2020-08-16**
 
-whom they may be addressed, depends
+whom they may be addressed, depends upon
