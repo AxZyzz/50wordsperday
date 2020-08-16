@@ -2,4 +2,4 @@
 
 **2020-08-16**
 
-whom they may be addressed, depends upon the mere chance
+whom they may be addressed, depends upon the mere chance of
