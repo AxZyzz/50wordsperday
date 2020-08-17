@@ -2,4 +2,4 @@
 
 **2020-08-17**
 
-was sorely tumbled, damp,
+was sorely tumbled, damp, and
