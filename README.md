@@ -2,4 +2,4 @@
 
 **2020-08-17**
 
-was sorely tumbled, damp, and covered with a dull, spotted,
+was sorely tumbled, damp, and covered with a dull, spotted, green
