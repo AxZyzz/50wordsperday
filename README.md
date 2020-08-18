@@ -2,4 +2,4 @@
 
 **2020-08-18**
 
-a dim scrawl;—what’s this?” As he was studying it out, Starbuck took a long cutting-spade pole, and with
+a dim scrawl;—what’s this?” As he was studying it out, Starbuck took a long cutting-spade pole, and with his
