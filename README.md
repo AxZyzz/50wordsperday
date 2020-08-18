@@ -2,4 +2,4 @@
 
 **2020-08-18**
 
-a dim
+a dim scrawl;—what’s
