@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-08-18**
+**2020-08-19**
 
-a dim scrawl;—what’s this?” As he was studying it out, Starbuck took a long cutting-spade pole, and with his knife slightly split the end, to insert the letter there, and in that way, hand it to the boat, without its coming any closer to the ship. Meantime, Ahab holding the
+letter,
