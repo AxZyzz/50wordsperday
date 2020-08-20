@@ -2,4 +2,4 @@
 
 **2020-08-20**
 
-way.” “Curses throttle thee!” yelled Ahab. “Captain Mayhew, stand by now to receive it”;
+way.” “Curses throttle thee!” yelled Ahab. “Captain Mayhew, stand by now to receive it”; and
