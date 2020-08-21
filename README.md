@@ -2,4 +2,4 @@
 
 **2020-08-21**
 
-boat drifted a little towards
+boat drifted a little towards the
