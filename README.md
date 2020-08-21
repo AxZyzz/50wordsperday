@@ -2,4 +2,4 @@
 
 **2020-08-21**
 
-boat drifted a little towards the ship’s stern; so that, as if
+boat drifted a little towards the ship’s stern; so that, as if by
