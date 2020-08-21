@@ -2,4 +2,4 @@
 
 **2020-08-21**
 
-boat
+boat drifted
