@@ -2,4 +2,4 @@
 
 **2020-08-21**
 
-boat drifted a little towards the ship’s stern; so that, as if by magic, the letter suddenly ranged
+boat drifted a little towards the ship’s stern; so that, as if by magic, the letter suddenly ranged along
