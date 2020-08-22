@@ -2,4 +2,4 @@
 
 **2020-08-22**
 
-feet. Then Gabriel shrieked out to his comrades
+feet. Then Gabriel shrieked out to his comrades to
