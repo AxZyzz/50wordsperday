@@ -2,4 +2,4 @@
 
 **2020-08-22**
 
-feet. Then Gabriel shrieked out to his comrades to give way with their oars, and in that manner the
+feet. Then Gabriel shrieked out to his comrades to give way with their oars, and in that manner the mutinous
