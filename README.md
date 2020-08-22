@@ -2,4 +2,4 @@
 
 **2020-08-22**
 
-feet. Then Gabriel shrieked out
+feet. Then Gabriel shrieked out to
