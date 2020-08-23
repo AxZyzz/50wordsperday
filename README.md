@@ -2,4 +2,4 @@
 
 **2020-08-23**
 
-this wild affair. CHAPTER 72. The Monkey-Rope. In the
+this wild affair. CHAPTER 72. The Monkey-Rope. In the tumultuous
