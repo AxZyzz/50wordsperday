@@ -2,4 +2,4 @@
 
 **2020-08-23**
 
-this wild affair. CHAPTER 72. The Monkey-Rope. In the tumultuous business of cutting-in and attending
+this wild affair. CHAPTER 72. The Monkey-Rope. In the tumultuous business of cutting-in and attending to
