@@ -2,4 +2,4 @@
 
 **2020-08-24**
 
-one and
+one and the
