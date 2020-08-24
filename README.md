@@ -2,4 +2,4 @@
 
 **2020-08-24**
 
-one and the same time everything
+one and the same time everything has
