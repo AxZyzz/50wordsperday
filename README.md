@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-08-24**
+**2020-08-25**
 
-one and the same time everything has to be done everywhere. It is much the same with him who endeavors the description of the scene. We must now retrace our way a little. It was mentioned that upon first breaking ground in the whale’s back, the blubber-hook was inserted into
+the
