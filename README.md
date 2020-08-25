@@ -2,4 +2,4 @@
 
 **2020-08-25**
 
-the original hole there cut by the spades of the mates. But how did so clumsy
+the original hole there cut by the spades of the mates. But how did so clumsy and
