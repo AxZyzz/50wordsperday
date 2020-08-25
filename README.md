@@ -2,4 +2,4 @@
 
 **2020-08-25**
 
-the original hole there
+the original hole there cut
