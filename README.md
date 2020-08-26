@@ -2,4 +2,4 @@
 
 **2020-08-26**
 
-for the special purpose referred to.
+for the special purpose referred to. But
