@@ -2,4 +2,4 @@
 
 **2020-08-26**
 
-for the special purpose referred to. But in very many cases, circumstances require that the harpooneer shall remain on the whale
+for the special purpose referred to. But in very many cases, circumstances require that the harpooneer shall remain on the whale till
