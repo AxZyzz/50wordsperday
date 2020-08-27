@@ -2,4 +2,4 @@
 
 **2020-08-27**
 
-feet below the level of the deck, the poor harpooneer flounders about, half on the whale and half in the water, as
+feet below the level of the deck, the poor harpooneer flounders about, half on the whale and half in the water, as the
