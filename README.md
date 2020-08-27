@@ -2,4 +2,4 @@
 
 **2020-08-27**
 
-feet below the level of the deck, the poor harpooneer flounders about,
+feet below the level of the deck, the poor harpooneer flounders about, half
