@@ -2,4 +2,4 @@
 
 **2020-08-28**
 
-least, he appeared to uncommon advantage;
+least, he appeared to uncommon advantage; and
