@@ -2,4 +2,4 @@
 
 **2020-08-28**
 
-least, he appeared to uncommon advantage; and no one had a better chance to observe him, as will presently be
+least, he appeared to uncommon advantage; and no one had a better chance to observe him, as will presently be seen.
