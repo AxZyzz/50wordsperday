@@ -2,4 +2,4 @@
 
 **2020-08-29**
 
-while taking that hard-scrabble scramble upon the
+while taking that hard-scrabble scramble upon the dead
