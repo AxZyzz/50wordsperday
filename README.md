@@ -2,4 +2,4 @@
 
 **2020-08-29**
 
-while taking that hard-scrabble scramble upon the dead whale’s back. You have seen Italian organ-boys
+while taking that hard-scrabble scramble upon the dead whale’s back. You have seen Italian organ-boys holding
