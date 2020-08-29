@@ -2,4 +2,4 @@
 
 **2020-08-29**
 
-while
+while taking
