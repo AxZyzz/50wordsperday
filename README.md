@@ -2,4 +2,4 @@
 
 **2020-08-30**
 
-a strong strip of canvas belted
+a strong strip of canvas belted round
