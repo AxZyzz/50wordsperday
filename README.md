@@ -2,4 +2,4 @@
 
 **2020-08-30**
 
-a strong
+a strong strip
