@@ -2,4 +2,4 @@
 
 **2020-08-30**
 
-a strong strip of canvas belted round his waist. It was
+a strong strip of canvas belted round his waist. It was a
