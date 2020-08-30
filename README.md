@@ -2,4 +2,4 @@
 
 **2020-08-30**
 
-a strong strip of
+a strong strip of canvas
