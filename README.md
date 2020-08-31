@@ -2,4 +2,4 @@
 
 **2020-08-31**
 
-that for better or for worse, we two, for the time, were wedded; and should poor
+that for better or for worse, we two, for the time, were wedded; and should poor Queequeg
