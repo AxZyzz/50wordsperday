@@ -2,4 +2,4 @@
 
 **2020-08-31**
 
-that for better
+that for better or
