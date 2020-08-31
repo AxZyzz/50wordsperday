@@ -2,4 +2,4 @@
 
 **2020-08-31**
 
-that for better or for worse, we two, for
+that for better or for worse, we two, for the
