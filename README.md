@@ -2,4 +2,4 @@
 
 **2020-09-01**
 
-Queequeg
+Queequeg was
