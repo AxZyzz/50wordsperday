@@ -2,4 +2,4 @@
 
 **2020-09-01**
 
-Queequeg was my own inseparable
+Queequeg was my own inseparable twin
