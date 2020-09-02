@@ -2,4 +2,4 @@
 
 **2020-09-02**
 
-now merged in a joint
+now merged in a joint stock
