@@ -2,4 +2,4 @@
 
 **2020-09-02**
 
-now merged in a joint stock company of two; that my free will had received
+now merged in a joint stock company of two; that my free will had received a
