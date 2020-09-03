@@ -2,4 +2,4 @@
 
 **2020-09-03**
 
-could have so gross an injustice. And yet still further pondering—while I jerked him now and then from between
+could have so gross an injustice. And yet still further pondering—while I jerked him now and then from between the
