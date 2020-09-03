@@ -2,4 +2,4 @@
 
 **2020-09-03**
 
-could have so gross an injustice. And yet still
+could have so gross an injustice. And yet still further
