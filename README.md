@@ -2,4 +2,4 @@
 
 **2020-09-04**
 
-in most cases, he, one way or other, has this Siamese connexion with a plurality of
+in most cases, he, one way or other, has this Siamese connexion with a plurality of other
