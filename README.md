@@ -2,4 +2,4 @@
 
 **2020-09-04**
 
-in most cases, he, one way or
+in most cases, he, one way or other,
