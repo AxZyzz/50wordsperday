@@ -2,4 +2,4 @@
 
 **2020-09-05**
 
-and the multitudinous other evil chances of life. But handle Queequeg’s monkey-rope heedfully as
+and the multitudinous other evil chances of life. But handle Queequeg’s monkey-rope heedfully as I
