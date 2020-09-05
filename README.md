@@ -2,4 +2,4 @@
 
 **2020-09-05**
 
-and the multitudinous
+and the multitudinous other
