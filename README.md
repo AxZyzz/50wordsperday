@@ -2,4 +2,4 @@
 
 **2020-09-06**
 
-is found in all
+is found in all whalers;
