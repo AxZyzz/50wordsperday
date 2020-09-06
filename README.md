@@ -2,4 +2,4 @@
 
 **2020-09-06**
 
-is found in all whalers; but it was only in the Pequod that the monkey and his holder were ever tied together. This
+is found in all whalers; but it was only in the Pequod that the monkey and his holder were ever tied together. This improvement
