@@ -2,4 +2,4 @@
 
 **2020-09-06**
 
-is found in all whalers; but it was only in the
+is found in all whalers; but it was only in the Pequod
