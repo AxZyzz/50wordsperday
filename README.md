@@ -2,4 +2,4 @@
 
 **2020-09-07**
 
-faithfulness and
+faithfulness and vigilance
