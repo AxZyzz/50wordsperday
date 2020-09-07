@@ -2,4 +2,4 @@
 
 **2020-09-07**
 
-faithfulness and vigilance of his
+faithfulness and vigilance of his monkey-rope
