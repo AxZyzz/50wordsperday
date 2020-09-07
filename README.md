@@ -2,4 +2,4 @@
 
 **2020-09-07**
 
-faithfulness and vigilance of his monkey-rope holder. I have hinted that
+faithfulness and vigilance of his monkey-rope holder. I have hinted that I
