@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-09-06**
+**2020-09-07**
 
-is found in all whalers; but it was only in the Pequod that the monkey and his holder were ever tied together. This improvement upon the original usage was introduced by no less a man than Stubb, in order to afford the imperilled harpooneer the strongest possible guarantee for the
+faithfulness
