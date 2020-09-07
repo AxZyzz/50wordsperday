@@ -2,4 +2,4 @@
 
 **2020-09-07**
 
-faithfulness and vigilance of his monkey-rope holder. I have hinted that I would often jerk poor Queequeg from between the whale and the ship—where he would occasionally fall, from the
+faithfulness and vigilance of his monkey-rope holder. I have hinted that I would often jerk poor Queequeg from between the whale and the ship—where he would occasionally fall, from the incessant
