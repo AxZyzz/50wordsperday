@@ -2,4 +2,4 @@
 
 **2020-09-08**
 
-the massacre made upon
+the massacre made upon them
