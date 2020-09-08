@@ -2,4 +2,4 @@
 
 **2020-09-08**
 
-the massacre made upon them during the night,
+the massacre made upon them during the night, the
