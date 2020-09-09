@@ -2,4 +2,4 @@
 
 **2020-09-09**
 
-aside with his floundering feet. A thing altogether incredible were it
+aside with his floundering feet. A thing altogether incredible were it not
