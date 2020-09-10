@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-09-09**
+**2020-09-10**
 
-aside with his floundering feet. A thing altogether incredible were it not that attracted by such prey as a dead whale, the otherwise miscellaneously carnivorous shark will seldom touch a man. Nevertheless, it may well be believed that since they have such a ravenous finger in the pie, it is
+deemed
