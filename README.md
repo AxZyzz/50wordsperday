@@ -2,4 +2,4 @@
 
 **2020-09-10**
 
-deemed but wise to look sharp to them. Accordingly, besides the monkey-rope, with which I now and then
+deemed but wise to look sharp to them. Accordingly, besides the monkey-rope, with which I now and then jerked
