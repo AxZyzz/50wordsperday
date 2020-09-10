@@ -2,4 +2,4 @@
 
 **2020-09-10**
 
-deemed
+deemed but
