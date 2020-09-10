@@ -2,4 +2,4 @@
 
 **2020-09-10**
 
-deemed but wise to look sharp to them. Accordingly, besides the
+deemed but wise to look sharp to them. Accordingly, besides the monkey-rope,
