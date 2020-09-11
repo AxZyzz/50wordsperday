@@ -2,4 +2,4 @@
 
 **2020-09-11**
 
-the stages, Tashtego and
+the stages, Tashtego and Daggoo
