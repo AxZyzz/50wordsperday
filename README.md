@@ -2,4 +2,4 @@
 
 **2020-09-11**
 
-the stages, Tashtego and Daggoo continually flourished over his head a couple of
+the stages, Tashtego and Daggoo continually flourished over his head a couple of keen
