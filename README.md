@@ -2,4 +2,4 @@
 
 **2020-09-12**
 
-zeal to befriend him, and from the circumstance that both he and the sharks were at times half hidden
+zeal to befriend him, and from the circumstance that both he and the sharks were at times half hidden by
