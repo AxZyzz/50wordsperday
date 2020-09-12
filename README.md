@@ -2,4 +2,4 @@
 
 **2020-09-12**
 
-zeal to befriend him, and
+zeal to befriend him, and from
