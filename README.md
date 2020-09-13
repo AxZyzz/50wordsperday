@@ -2,4 +2,4 @@
 
 **2020-09-13**
 
-hook—poor Queequeg, I suppose,
+hook—poor Queequeg, I suppose, only
