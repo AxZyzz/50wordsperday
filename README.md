@@ -2,4 +2,4 @@
 
 **2020-09-13**
 
-hook—poor Queequeg, I suppose, only prayed to his Yojo, and gave
+hook—poor Queequeg, I suppose, only prayed to his Yojo, and gave up
