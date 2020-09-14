@@ -2,4 +2,4 @@
 
 **2020-09-14**
 
-you not the
+you not the precious
