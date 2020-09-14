@@ -2,4 +2,4 @@
 
 **2020-09-14**
 
-you not the precious image of each and
+you not the precious image of each and all
