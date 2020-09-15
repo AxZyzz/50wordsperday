@@ -2,4 +2,4 @@
 
 **2020-09-15**
 
-there is good cheer in store
+there is good cheer in store for
