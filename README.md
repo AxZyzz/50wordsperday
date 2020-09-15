@@ -2,4 +2,4 @@
 
 **2020-09-15**
 
-there is good cheer in store for you, Queequeg. For now, as with blue lips
+there is good cheer in store for you, Queequeg. For now, as with blue lips and
