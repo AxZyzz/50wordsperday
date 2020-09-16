@@ -2,4 +2,4 @@
 
 **2020-09-16**
 
-Cognac? No! hands him,
+Cognac? No! hands him, ye
