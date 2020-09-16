@@ -2,4 +2,4 @@
 
 **2020-09-16**
 
-Cognac? No! hands him, ye gods! hands him a cup of tepid ginger and water! “Ginger? Do I smell ginger?” suspiciously asked Stubb, coming near. “Yes, this must be ginger,” peering into the as yet untasted cup.
+Cognac? No! hands him, ye gods! hands him a cup of tepid ginger and water! “Ginger? Do I smell ginger?” suspiciously asked Stubb, coming near. “Yes, this must be ginger,” peering into the as yet untasted cup. Then
