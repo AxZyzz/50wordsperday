@@ -2,4 +2,4 @@
 
 **2020-09-16**
 
-Cognac? No! hands him, ye gods! hands him a cup of tepid
+Cognac? No! hands him, ye gods! hands him a cup of tepid ginger
