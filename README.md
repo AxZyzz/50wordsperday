@@ -2,4 +2,4 @@
 
 **2020-09-17**
 
-astonished steward slowly saying,
+astonished steward slowly saying, “Ginger?
