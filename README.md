@@ -2,4 +2,4 @@
 
 **2020-09-17**
 
-astonished steward slowly saying, “Ginger? ginger? and will you have the goodness to tell
+astonished steward slowly saying, “Ginger? ginger? and will you have the goodness to tell me,
