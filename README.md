@@ -2,4 +2,4 @@
 
 **2020-09-18**
 
-devil is ginger, I say, that you offer this cup
+devil is ginger, I say, that you offer this cup to
