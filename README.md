@@ -2,4 +2,4 @@
 
 **2020-09-18**
 
-devil is ginger, I say, that you offer this cup to our poor Queequeg here.” “There is some sneaking Temperance Society movement about this business,” he suddenly added, now approaching
+devil is ginger, I say, that you offer this cup to our poor Queequeg here.” “There is some sneaking Temperance Society movement about this business,” he suddenly added, now approaching Starbuck,
