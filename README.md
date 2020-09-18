@@ -2,4 +2,4 @@
 
 **2020-09-18**
 
-devil is ginger, I say,
+devil is ginger, I say, that
