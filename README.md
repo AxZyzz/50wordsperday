@@ -2,4 +2,4 @@
 
 **2020-09-19**
 
-Then watching the
+Then watching the mate’s
