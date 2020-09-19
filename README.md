@@ -2,4 +2,4 @@
 
 **2020-09-19**
 
-Then watching the mate’s countenance, he
+Then watching the mate’s countenance, he added,
