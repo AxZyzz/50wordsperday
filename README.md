@@ -2,4 +2,4 @@
 
 **2020-09-20**
 
-the life into a half-drowned man?” “I trust not,” said Starbuck, “it is
+the life into a half-drowned man?” “I trust not,” said Starbuck, “it is poor
