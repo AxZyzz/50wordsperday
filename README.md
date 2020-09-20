@@ -2,4 +2,4 @@
 
 **2020-09-20**
 
-the life into
+the life into a
