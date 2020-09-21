@@ -2,4 +2,4 @@
 
 **2020-09-21**
 
-want to murder us
+want to murder us all,
