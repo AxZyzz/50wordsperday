@@ -2,4 +2,4 @@
 
 **2020-09-23**
 
-a whale or something of
+a whale or something of that
