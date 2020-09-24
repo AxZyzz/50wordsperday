@@ -2,4 +2,4 @@
 
 **2020-09-24**
 
-The first contained strong spirits, and was handed to
+The first contained strong spirits, and was handed to Queequeg;
