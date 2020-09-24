@@ -2,4 +2,4 @@
 
 **2020-09-24**
 
-The first contained strong
+The first contained strong spirits,
