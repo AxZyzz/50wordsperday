@@ -2,4 +2,4 @@
 
 **2020-09-24**
 
-The first contained strong spirits, and was handed to Queequeg; the second was
+The first contained strong spirits, and was handed to Queequeg; the second was Aunt
