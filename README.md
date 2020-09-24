@@ -2,4 +2,4 @@
 
 **2020-09-24**
 
-The first contained
+The first contained strong
