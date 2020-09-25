@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-09-24**
+**2020-09-25**
 
-The first contained strong spirits, and was handed to Queequeg; the second was Aunt Charity’s gift, and that was freely given to the waves. CHAPTER 73. Stubb and Flask kill a Right Whale; and Then Have a Talk over Him. It must be borne in mind that all this time
+we
