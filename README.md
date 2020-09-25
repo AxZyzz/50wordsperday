@@ -2,4 +2,4 @@
 
 **2020-09-25**
 
-we have a Sperm Whale’s prodigious head hanging to the Pequod’s side. But we must let it continue hanging
+we have a Sperm Whale’s prodigious head hanging to the Pequod’s side. But we must let it continue hanging there
