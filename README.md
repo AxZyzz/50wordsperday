@@ -2,4 +2,4 @@
 
 **2020-09-26**
 
-pray heaven the tackles may hold. Now,
+pray heaven the tackles may hold. Now, during
