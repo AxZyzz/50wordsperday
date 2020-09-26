@@ -2,4 +2,4 @@
 
 **2020-09-26**
 
-pray heaven the tackles may hold. Now, during the past night and forenoon, the Pequod had gradually drifted into a sea, which, by its occasional patches of yellow brit, gave unusual tokens
+pray heaven the tackles may hold. Now, during the past night and forenoon, the Pequod had gradually drifted into a sea, which, by its occasional patches of yellow brit, gave unusual tokens of
