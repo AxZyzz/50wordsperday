@@ -2,4 +2,4 @@
 
 **2020-09-26**
 
-pray heaven the tackles may
+pray heaven the tackles may hold.
