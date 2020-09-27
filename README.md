@@ -2,4 +2,4 @@
 
 **2020-09-27**
 
-this particular time lurking anywhere near. And though all hands commonly disdained the capture of those inferior creatures; and though
+this particular time lurking anywhere near. And though all hands commonly disdained the capture of those inferior creatures; and though the
