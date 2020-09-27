@@ -2,4 +2,4 @@
 
 **2020-09-27**
 
-this particular time lurking anywhere near. And though
+this particular time lurking anywhere near. And though all
