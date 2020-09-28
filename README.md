@@ -2,4 +2,4 @@
 
 **2020-09-28**
 
-Sperm Whale had
+Sperm Whale had been
