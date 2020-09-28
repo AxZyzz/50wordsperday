@@ -2,4 +2,4 @@
 
 **2020-09-28**
 
-Sperm Whale had been brought
+Sperm Whale had been brought alongside
