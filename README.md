@@ -2,4 +2,4 @@
 
 **2020-09-28**
 
-Sperm Whale had been brought alongside and beheaded,
+Sperm Whale had been brought alongside and beheaded, to
