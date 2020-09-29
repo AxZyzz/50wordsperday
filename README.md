@@ -2,4 +2,4 @@
 
 **2020-09-29**
 
-Pulling further and further away, they at last became almost invisible to the men
+Pulling further and further away, they at last became almost invisible to the men at
