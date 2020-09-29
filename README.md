@@ -2,4 +2,4 @@
 
 **2020-09-29**
 
-Pulling further and further away, they at last became almost invisible to the men at the mast-head. But suddenly in the distance, they saw
+Pulling further and further away, they at last became almost invisible to the men at the mast-head. But suddenly in the distance, they saw a
