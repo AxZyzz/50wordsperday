@@ -2,4 +2,4 @@
 
 **2020-09-30**
 
-and the boats
+and the boats were
