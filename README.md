@@ -2,4 +2,4 @@
 
 **2020-09-30**
 
-and the boats were in plain sight, in the act of being
+and the boats were in plain sight, in the act of being dragged
