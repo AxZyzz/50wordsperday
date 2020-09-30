@@ -2,4 +2,4 @@
 
 **2020-09-30**
 
-and the boats were in plain sight, in the act
+and the boats were in plain sight, in the act of
