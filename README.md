@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-09-29**
+**2020-09-30**
 
-Pulling further and further away, they at last became almost invisible to the men at the mast-head. But suddenly in the distance, they saw a great heap of tumultuous white water, and soon after news came from aloft that one or both the boats must be fast. An interval passed
+and
