@@ -2,4 +2,4 @@
 
 **2020-10-01**
 
-rods of the planks, he wholly disappeared from view, as if diving under the
+rods of the planks, he wholly disappeared from view, as if diving under the keel.
