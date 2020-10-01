@@ -2,4 +2,4 @@
 
 **2020-10-01**
 
-rods of the planks, he wholly disappeared from view,
+rods of the planks, he wholly disappeared from view, as
