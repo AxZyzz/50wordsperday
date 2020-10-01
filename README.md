@@ -2,4 +2,4 @@
 
 **2020-10-01**
 
-rods of the planks, he
+rods of the planks, he wholly
