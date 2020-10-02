@@ -2,4 +2,4 @@
 
 **2020-10-02**
 
-yet in the tubs, and the whale not sounding very rapidly, they paid
+yet in the tubs, and the whale not sounding very rapidly, they paid out
