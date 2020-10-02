@@ -2,4 +2,4 @@
 
 **2020-10-02**
 
-yet in
+yet in the
