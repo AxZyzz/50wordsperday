@@ -2,4 +2,4 @@
 
 **2020-10-03**
 
-the
+the tightened
