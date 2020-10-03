@@ -2,4 +2,4 @@
 
 **2020-10-03**
 
-the tightened line in one direction, and
+the tightened line in one direction, and still
