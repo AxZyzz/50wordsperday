@@ -2,4 +2,4 @@
 
 **2020-10-03**
 
-the tightened line in one direction, and still
+the tightened line in one direction, and still plied
