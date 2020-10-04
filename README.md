@@ -2,4 +2,4 @@
 
 **2020-10-04**
 
-running like lightning along the keel, as the strained
+running like lightning along the keel, as the strained line,
