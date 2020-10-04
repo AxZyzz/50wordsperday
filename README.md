@@ -2,4 +2,4 @@
 
 **2020-10-04**
 
-running like lightning along the
+running like lightning along the keel,
