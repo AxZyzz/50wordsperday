@@ -2,4 +2,4 @@
 
 **2020-10-05**
 
-and once more the boats were
+and once more the boats were free
