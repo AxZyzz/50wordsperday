@@ -2,4 +2,4 @@
 
 **2020-10-05**
 
-and once more the boats were free to fly. But the fagged whale abated his speed,
+and once more the boats were free to fly. But the fagged whale abated his speed, and
