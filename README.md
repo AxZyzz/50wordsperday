@@ -2,4 +2,4 @@
 
 **2020-10-05**
 
-and once more
+and once more the
