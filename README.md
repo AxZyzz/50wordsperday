@@ -2,4 +2,4 @@
 
 **2020-10-06**
 
-till close flanking him on both sides, Stubb answered Flask with
+till close flanking him on both sides, Stubb answered Flask with lance
