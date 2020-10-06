@@ -2,4 +2,4 @@
 
 **2020-10-06**
 
-till close flanking
+till close flanking him
