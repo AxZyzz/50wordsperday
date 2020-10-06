@@ -2,4 +2,4 @@
 
 **2020-10-06**
 
-till close flanking him on both
+till close flanking him on both sides,
