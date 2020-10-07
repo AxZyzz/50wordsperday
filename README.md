@@ -2,4 +2,4 @@
 
 **2020-10-07**
 
-new gash, as the eager Israelites did at the new bursting
+new gash, as the eager Israelites did at the new bursting fountains
