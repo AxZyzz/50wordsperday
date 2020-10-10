@@ -2,4 +2,4 @@
 
 **2020-10-10**
 
-can never afterwards capsize?” “Why not? “I don’t know, but I heard that gamboge ghost of a Fedallah saying so, and he seems to know all about ships’ charms. But I sometimes think
+can never afterwards capsize?” “Why not? “I don’t know, but I heard that gamboge ghost of a Fedallah saying so, and he seems to know all about ships’ charms. But I sometimes think he’ll
