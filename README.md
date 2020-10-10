@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-10-09**
+**2020-10-10**
 
-it?” said Flask, coiling some spare line in the boat’s bow, “did you never hear that the ship which but once has a Sperm Whale’s head hoisted on her starboard side, and at the same time a Right Whale’s on the larboard; did you never hear, Stubb, that that ship
+can
