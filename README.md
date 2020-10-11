@@ -2,4 +2,4 @@
 
 **2020-10-11**
 
-you ever notice how that tusk of his is a sort of carved into
+you ever notice how that tusk of his is a sort of carved into a
