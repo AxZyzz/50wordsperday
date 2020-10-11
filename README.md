@@ -2,4 +2,4 @@
 
 **2020-10-11**
 
-you ever notice how that
+you ever notice how that tusk
