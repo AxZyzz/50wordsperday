@@ -2,4 +2,4 @@
 
 **2020-10-11**
 
-you ever notice
+you ever notice how
