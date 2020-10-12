@@ -2,4 +2,4 @@
 
 **2020-10-12**
 
-down there, Flask”—pointing into the sea with a peculiar motion of both hands—“Aye, will I! Flask, I take that Fedallah to be the devil in disguise. Do you believe that cock and bull
+down there, Flask”—pointing into the sea with a peculiar motion of both hands—“Aye, will I! Flask, I take that Fedallah to be the devil in disguise. Do you believe that cock and bull story
