@@ -2,4 +2,4 @@
 
 **2020-10-12**
 
-down there, Flask”—pointing into the sea with a
+down there, Flask”—pointing into the sea with a peculiar
