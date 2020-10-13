@@ -2,4 +2,4 @@
 
 **2020-10-13**
 
-why you don’t see his tail, is because he tucks it up out of
+why you don’t see his tail, is because he tucks it up out of sight;
