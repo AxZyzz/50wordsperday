@@ -2,4 +2,4 @@
 
 **2020-10-14**
 
-don’t he? He
+don’t he? He hasn’t
