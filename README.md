@@ -2,4 +2,4 @@
 
 **2020-10-15**
 
-with him for?” “Striking up
+with him for?” “Striking up a
