@@ -2,4 +2,4 @@
 
 **2020-10-15**
 
-with him for?” “Striking up a swap or
+with him for?” “Striking up a swap or a
