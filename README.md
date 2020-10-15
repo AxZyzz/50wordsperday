@@ -2,4 +2,4 @@
 
 **2020-10-15**
 
-with him for?” “Striking up a swap or a bargain, I suppose.” “Bargain?—about what?” “Why, do ye see, the old man is hard bent after that White
+with him for?” “Striking up a swap or a bargain, I suppose.” “Bargain?—about what?” “Why, do ye see, the old man is hard bent after that White Whale,
