@@ -2,4 +2,4 @@
 
 **2020-10-15**
 
-with him for?”
+with him for?” “Striking
