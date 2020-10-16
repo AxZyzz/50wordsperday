@@ -2,4 +2,4 @@
 
 **2020-10-16**
 
-or something of
+or something of that
