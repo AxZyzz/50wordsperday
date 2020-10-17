@@ -2,4 +2,4 @@
 
 **2020-10-17**
 
-old flag-ship once, switching his tail about devilish
+old flag-ship once, switching his tail about devilish easy
