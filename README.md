@@ -2,4 +2,4 @@
 
 **2020-10-18**
 
-business is that of yours,’ says the devil, getting mad,—‘I want to use
+business is that of yours,’ says the devil, getting mad,—‘I want to use him.’
