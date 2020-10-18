@@ -2,4 +2,4 @@
 
 **2020-10-18**
 
-business is that of
+business is that of yours,’
