@@ -2,4 +2,4 @@
 
 **2020-10-19**
 
-ready there? Well, then, pull ahead, and let’s get the whale alongside.” “I think I remember some such story as you were
+ready there? Well, then, pull ahead, and let’s get the whale alongside.” “I think I remember some such story as you were telling,”
