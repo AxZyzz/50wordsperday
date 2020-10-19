@@ -2,4 +2,4 @@
 
 **2020-10-19**
 
-ready there? Well, then, pull ahead, and let’s
+ready there? Well, then, pull ahead, and let’s get
