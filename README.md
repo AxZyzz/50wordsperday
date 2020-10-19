@@ -2,4 +2,4 @@
 
 **2020-10-19**
 
-ready there? Well,
+ready there? Well, then,
