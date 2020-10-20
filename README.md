@@ -2,4 +2,4 @@
 
 **2020-10-20**
 
-three bloody-minded soldadoes? Did ye read it there, Flask? I guess
+three bloody-minded soldadoes? Did ye read it there, Flask? I guess ye
