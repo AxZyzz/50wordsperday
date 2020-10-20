@@ -2,4 +2,4 @@
 
 **2020-10-20**
 
-three bloody-minded soldadoes? Did ye read it there, Flask? I guess ye did?” “No: never saw such a
+three bloody-minded soldadoes? Did ye read it there, Flask? I guess ye did?” “No: never saw such a book;
