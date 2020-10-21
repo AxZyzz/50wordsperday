@@ -2,4 +2,4 @@
 
 **2020-10-21**
 
-Pequod?” “Am I the same man
+Pequod?” “Am I the same man that
