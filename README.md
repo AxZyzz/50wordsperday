@@ -2,4 +2,4 @@
 
 **2020-10-21**
 
-Pequod?” “Am I the same man that helped kill this whale? Doesn’t the devil live for ever; who
+Pequod?” “Am I the same man that helped kill this whale? Doesn’t the devil live for ever; who ever
