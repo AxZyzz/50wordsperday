@@ -2,4 +2,4 @@
 
 **2020-10-23**
 
-a row with that mast, for oughts,
+a row with that mast, for oughts, do
