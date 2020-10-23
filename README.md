@@ -2,4 +2,4 @@
 
 **2020-10-23**
 
-a row with that mast, for oughts, do you see; well, that wouldn’t begin to be Fedallah’s age. Nor
+a row with that mast, for oughts, do you see; well, that wouldn’t begin to be Fedallah’s age. Nor all
