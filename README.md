@@ -2,4 +2,4 @@
 
 **2020-10-24**
 
-a sea-toss, if you got a good chance. Now, if he’s
+a sea-toss, if you got a good chance. Now, if he’s so
