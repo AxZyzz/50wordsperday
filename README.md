@@ -2,4 +2,4 @@
 
 **2020-10-25**
 
-back.” “Duck him again;
+back.” “Duck him again; and
