@@ -2,4 +2,4 @@
 
 **2020-10-26**
 
-the admiral’s cabin again for a long while, let alone down in the orlop there, where he lives, and
+the admiral’s cabin again for a long while, let alone down in the orlop there, where he lives, and hereabouts
