@@ -2,4 +2,4 @@
 
 **2020-10-26**
 
-the
+the admiral’s
