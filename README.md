@@ -2,4 +2,4 @@
 
 **2020-10-26**
 
-the admiral’s cabin again for a long while,
+the admiral’s cabin again for a long while, let
