@@ -2,4 +2,4 @@
 
 **2020-10-26**
 
-the admiral’s
+the admiral’s cabin
