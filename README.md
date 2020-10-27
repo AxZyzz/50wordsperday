@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-10-26**
+**2020-10-27**
 
-the admiral’s cabin again for a long while, let alone down in the orlop there, where he lives, and hereabouts on the upper decks where he sneaks so much. Damn the devil, Flask; so you suppose I’m afraid of the devil? Who’s afraid of him, except the old governor who
+daresn’t
