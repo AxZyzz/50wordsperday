@@ -2,4 +2,4 @@
 
 **2020-10-27**
 
-daresn’t catch him and put him in double-darbies, as he deserves, but lets
+daresn’t catch him and put him in double-darbies, as he deserves, but lets him
