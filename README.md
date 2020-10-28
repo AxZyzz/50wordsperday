@@ -2,4 +2,4 @@
 
 **2020-10-28**
 
-suppose
+suppose it?
