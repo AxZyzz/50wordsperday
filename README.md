@@ -2,4 +2,4 @@
 
 **2020-10-29**
 
-makes any fuss, by the Lord
+makes any fuss, by the Lord I’ll
