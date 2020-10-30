@@ -2,4 +2,4 @@
 
 **2020-10-30**
 
-docked in that queer
+docked in that queer fashion,
