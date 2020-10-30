@@ -2,4 +2,4 @@
 
 **2020-10-30**
 
-docked in that queer fashion, he’ll sneak off without the poor satisfaction of feeling his tail between his legs.”
+docked in that queer fashion, he’ll sneak off without the poor satisfaction of feeling his tail between his legs.” “And
