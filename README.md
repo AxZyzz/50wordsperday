@@ -2,4 +2,4 @@
 
 **2020-10-30**
 
-docked in that queer fashion, he’ll sneak
+docked in that queer fashion, he’ll sneak off
