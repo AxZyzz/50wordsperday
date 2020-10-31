@@ -2,4 +2,4 @@
 
 **2020-10-31**
 
-have been saying all along,
+have been saying all along, Stubb?”
