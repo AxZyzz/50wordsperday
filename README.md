@@ -2,4 +2,4 @@
 
 **2020-10-31**
 
-have been saying all along, Stubb?” “Mean or not mean, here we are at
+have been saying all along, Stubb?” “Mean or not mean, here we are at the
