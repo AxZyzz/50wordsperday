@@ -2,4 +2,4 @@
 
 **2020-11-01**
 
-soon see this right whale’s head
+soon see this right whale’s head hoisted
