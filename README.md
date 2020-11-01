@@ -2,4 +2,4 @@
 
 **2020-11-01**
 
-soon see this right whale’s head hoisted up opposite that parmacetti’s.” In good time,
+soon see this right whale’s head hoisted up opposite that parmacetti’s.” In good time, Flask’s
