@@ -2,4 +2,4 @@
 
 **2020-11-02**
 
-when on one side you hoist in Locke’s head, you go over that way; but now, on
+when on one side you hoist in Locke’s head, you go over that way; but now, on the
