@@ -2,4 +2,4 @@
 
 **2020-11-02**
 
-when on one
+when on one side
