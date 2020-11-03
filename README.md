@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-02**
+**2020-11-03**
 
-when on one side you hoist in Locke’s head, you go over that way; but now, on the other side, hoist in Kant’s and you come back again; but in very poor plight. Thus, some minds for ever keep trimming boat. Oh, ye foolish! throw all these thunder-heads overboard, and
+then
