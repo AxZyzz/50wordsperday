@@ -2,4 +2,4 @@
 
 **2020-11-03**
 
-then you will float light and right. In disposing of the body of a right
+then you will float light and right. In disposing of the body of a right whale,
