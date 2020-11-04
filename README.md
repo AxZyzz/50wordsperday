@@ -2,4 +2,4 @@
 
 **2020-11-04**
 
-former the lips and tongue are separately removed and hoisted on deck, with all the well known black bone attached to
+former the lips and tongue are separately removed and hoisted on deck, with all the well known black bone attached to what
