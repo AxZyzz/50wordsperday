@@ -2,4 +2,4 @@
 
 **2020-11-04**
 
-former the lips and tongue are separately removed and
+former the lips and tongue are separately removed and hoisted
