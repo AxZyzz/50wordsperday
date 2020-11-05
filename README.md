@@ -2,4 +2,4 @@
 
 **2020-11-05**
 
-a little resembled a mule carrying
+a little resembled a mule carrying a
