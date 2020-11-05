@@ -2,4 +2,4 @@
 
 **2020-11-05**
 
-a little resembled a mule carrying a pair of overburdening
+a little resembled a mule carrying a pair of overburdening panniers.
