@@ -2,4 +2,4 @@
 
 **2020-11-05**
 
-a little
+a little resembled
