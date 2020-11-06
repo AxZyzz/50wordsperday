@@ -2,4 +2,4 @@
 
 **2020-11-06**
 
-if the Parsee’s shadow was there at all it seemed only to
+if the Parsee’s shadow was there at all it seemed only to blend
