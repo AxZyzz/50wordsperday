@@ -2,4 +2,4 @@
 
 **2020-11-07**
 
-let us join them, and lay together our own. Of the grand order
+let us join them, and lay together our own. Of the grand order of
