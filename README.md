@@ -2,4 +2,4 @@
 
 **2020-11-07**
 
-let us join them, and
+let us join them, and lay
