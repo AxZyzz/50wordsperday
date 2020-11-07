@@ -2,4 +2,4 @@
 
 **2020-11-07**
 
-let us join them, and lay together our own. Of the grand order of folio leviathans, the Sperm Whale and the Right Whale are by far the most noteworthy. They are the only whales regularly hunted by man. To
+let us join them, and lay together our own. Of the grand order of folio leviathans, the Sperm Whale and the Right Whale are by far the most noteworthy. They are the only whales regularly hunted by man. To the
