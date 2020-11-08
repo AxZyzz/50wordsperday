@@ -2,4 +2,4 @@
 
 **2020-11-08**
 
-varieties of the whale. As the
+varieties of the whale. As the external
