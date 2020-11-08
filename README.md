@@ -2,4 +2,4 @@
 
 **2020-11-08**
 
-varieties of the whale. As the external difference between them is mainly observable in their heads; and as a head of each is this moment hanging from
+varieties of the whale. As the external difference between them is mainly observable in their heads; and as a head of each is this moment hanging from the
