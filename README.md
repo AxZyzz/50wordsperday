@@ -2,4 +2,4 @@
 
 **2020-11-09**
 
-to know, will you obtain a better chance to study practical cetology than here?
+to know, will you obtain a better chance to study practical cetology than here? In
