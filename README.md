@@ -2,4 +2,4 @@
 
 **2020-11-09**
 
-to know,
+to know, will
