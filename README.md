@@ -2,4 +2,4 @@
 
 **2020-11-10**
 
-sadly lacks. There is more character in
+sadly lacks. There is more character in the
