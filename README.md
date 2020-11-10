@@ -2,4 +2,4 @@
 
 **2020-11-10**
 
-sadly lacks. There is more character in the Sperm Whale’s
+sadly lacks. There is more character in the Sperm Whale’s head.
