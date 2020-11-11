@@ -2,4 +2,4 @@
 
 **2020-11-11**
 
-token of advanced age and large experience. In short, he
+token of advanced age and large experience. In short, he is
