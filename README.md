@@ -2,4 +2,4 @@
 
 **2020-11-12**
 
-down, near the angle
+down, near the angle of
