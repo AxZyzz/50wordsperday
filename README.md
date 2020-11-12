@@ -2,4 +2,4 @@
 
 **2020-11-12**
 
-down, near the angle of either whale’s jaw, if you narrowly search, you will at last see a lashless eye, which you would
+down, near the angle of either whale’s jaw, if you narrowly search, you will at last see a lashless eye, which you would fancy
