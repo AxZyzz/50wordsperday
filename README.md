@@ -2,4 +2,4 @@
 
 **2020-11-12**
 
-down, near the angle of either whale’s jaw, if
+down, near the angle of either whale’s jaw, if you
