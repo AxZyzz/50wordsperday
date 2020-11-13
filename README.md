@@ -2,4 +2,4 @@
 
 **2020-11-13**
 
-the whale’s eyes, it is plain that he can never
+the whale’s eyes, it is plain that he can never see
