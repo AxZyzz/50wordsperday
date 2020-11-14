@@ -2,4 +2,4 @@
 
 **2020-11-14**
 
-fare with you, did you sideways survey objects through your ears. You would find that you could only command some
+fare with you, did you sideways survey objects through your ears. You would find that you could only command some thirty
