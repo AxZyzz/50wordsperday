@@ -2,4 +2,4 @@
 
 **2020-11-14**
 
-fare with you, did you sideways survey objects
+fare with you, did you sideways survey objects through
