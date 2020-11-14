@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-13**
+**2020-11-14**
 
-the whale’s eyes, it is plain that he can never see an object which is exactly ahead, no more than he can one exactly astern. In a word, the position of the whale’s eyes corresponds to that of a man’s ears; and you may fancy, for yourself, how it would
+fare
