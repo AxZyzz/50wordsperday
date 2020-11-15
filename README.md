@@ -2,4 +2,4 @@
 
 **2020-11-15**
 
-in broad day, you would not be able to see him, any more than if he were stealing upon you
+in broad day, you would not be able to see him, any more than if he were stealing upon you from
