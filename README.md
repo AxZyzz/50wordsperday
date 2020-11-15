@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-14**
+**2020-11-15**
 
-fare with you, did you sideways survey objects through your ears. You would find that you could only command some thirty degrees of vision in advance of the straight side-line of sight; and about thirty more behind it. If your bitterest foe were walking straight towards you, with dagger uplifted
+in
