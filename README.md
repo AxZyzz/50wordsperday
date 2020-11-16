@@ -2,4 +2,4 @@
 
 **2020-11-16**
 
-front of a man—what, indeed, but his eyes? Moreover, while
+front of a man—what, indeed, but his eyes? Moreover, while in
