@@ -2,4 +2,4 @@
 
 **2020-11-16**
 
-front of a man—what, indeed, but his eyes? Moreover, while in most other animals that I can now think of, the eyes are so planted
+front of a man—what, indeed, but his eyes? Moreover, while in most other animals that I can now think of, the eyes are so planted as
