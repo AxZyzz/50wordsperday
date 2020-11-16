@@ -2,4 +2,4 @@
 
 **2020-11-16**
 
-front of a man—what, indeed,
+front of a man—what, indeed, but
