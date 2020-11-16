@@ -2,4 +2,4 @@
 
 **2020-11-16**
 
-front of a man—what, indeed, but his eyes? Moreover, while in most other animals that I
+front of a man—what, indeed, but his eyes? Moreover, while in most other animals that I can
