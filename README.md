@@ -2,4 +2,4 @@
 
 **2020-11-17**
 
-eyes, effectually divided as they
+eyes, effectually divided as they are
