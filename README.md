@@ -2,4 +2,4 @@
 
 **2020-11-17**
 
-eyes, effectually divided as they are by many cubic feet of solid
+eyes, effectually divided as they are by many cubic feet of solid head,
