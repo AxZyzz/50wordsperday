@@ -2,4 +2,4 @@
 
 **2020-11-18**
 
-and another distinct picture on that
+and another distinct picture on that side;
