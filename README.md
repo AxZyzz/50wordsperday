@@ -2,4 +2,4 @@
 
 **2020-11-18**
 
-and another distinct picture on that side; while all between must be profound darkness and
+and another distinct picture on that side; while all between must be profound darkness and nothingness
