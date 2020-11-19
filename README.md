@@ -2,4 +2,4 @@
 
 **2020-11-19**
 
-making two distinct windows,
+making two distinct windows, but
