@@ -2,4 +2,4 @@
 
 **2020-11-20**
 
-matter as touching the Leviathan. But I must be
+matter as touching the Leviathan. But I must be content
