@@ -2,4 +2,4 @@
 
 **2020-11-20**
 
-matter as touching
+matter as touching the
