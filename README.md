@@ -2,4 +2,4 @@
 
 **2020-11-20**
 
-matter as touching the Leviathan. But I must be content with a hint. So long as a man’s eyes are open in the light,
+matter as touching the Leviathan. But I must be content with a hint. So long as a man’s eyes are open in the light, the
