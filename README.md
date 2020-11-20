@@ -2,4 +2,4 @@
 
 **2020-11-20**
 
-matter as touching the
+matter as touching the Leviathan.
