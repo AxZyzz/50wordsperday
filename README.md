@@ -2,4 +2,4 @@
 
 **2020-11-21**
 
-that though he can
+that though he can take
