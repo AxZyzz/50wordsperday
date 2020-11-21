@@ -2,4 +2,4 @@
 
 **2020-11-21**
 
-that though he can take in an undiscriminating sweep of things at one glance, it is quite impossible for him, attentively,
+that though he can take in an undiscriminating sweep of things at one glance, it is quite impossible for him, attentively, and
