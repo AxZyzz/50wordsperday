@@ -2,4 +2,4 @@
 
 **2020-11-21**
 
-that though he can take in an
+that though he can take in an undiscriminating
