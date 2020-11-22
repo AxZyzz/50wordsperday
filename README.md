@@ -2,4 +2,4 @@
 
 **2020-11-22**
 
-other. But if you now come to separate these two objects, and surround each
+other. But if you now come to separate these two objects, and surround each by
