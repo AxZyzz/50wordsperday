@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-21**
+**2020-11-22**
 
-that though he can take in an undiscriminating sweep of things at one glance, it is quite impossible for him, attentively, and completely, to examine any two things—however large or however small—at one and the same instant of time; never mind if they lie side by side and touch each
+other.
