@@ -2,4 +2,4 @@
 
 **2020-11-23**
 
-consciousness. How is
+consciousness. How is it,
