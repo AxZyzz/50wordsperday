@@ -2,4 +2,4 @@
 
 **2020-11-23**
 
-consciousness. How is it, then, with the whale?
+consciousness. How is it, then, with the whale? True,
