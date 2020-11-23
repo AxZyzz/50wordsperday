@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-22**
+**2020-11-23**
 
-other. But if you now come to separate these two objects, and surround each by a circle of profound darkness; then, in order to see one of them, in such a manner as to bring your mind to bear on it, the other will be utterly excluded from your contemporary
+consciousness.
