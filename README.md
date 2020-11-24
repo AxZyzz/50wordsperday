@@ -2,4 +2,4 @@
 
 **2020-11-24**
 
-and the other in an exactly opposite direction? If he can, then
+and the other in an exactly opposite direction? If he can, then is
