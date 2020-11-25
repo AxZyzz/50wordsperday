@@ -2,4 +2,4 @@
 
 **2020-11-25**
 
-be but an
+be but an idle
