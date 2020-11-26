@@ -2,4 +2,4 @@
 
 **2020-11-26**
 
-helpless perplexity of volition, in which their divided and diametrically opposite powers of vision must involve them. But the ear of the whale is full as curious as
+helpless perplexity of volition, in which their divided and diametrically opposite powers of vision must involve them. But the ear of the whale is full as curious as the
