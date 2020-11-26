@@ -2,4 +2,4 @@
 
 **2020-11-26**
 
-helpless perplexity of volition, in which their divided and diametrically opposite powers
+helpless perplexity of volition, in which their divided and diametrically opposite powers of
