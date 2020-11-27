@@ -2,4 +2,4 @@
 
 **2020-11-27**
 
-discover that organ. The ear has no external leaf whatever; and into the hole itself you can hardly insert
+discover that organ. The ear has no external leaf whatever; and into the hole itself you can hardly insert a
