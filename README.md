@@ -2,4 +2,4 @@
 
 **2020-11-27**
 
-discover that organ. The ear has no
+discover that organ. The ear has no external
