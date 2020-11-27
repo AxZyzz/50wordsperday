@@ -2,4 +2,4 @@
 
 **2020-11-27**
 
-discover that organ. The ear
+discover that organ. The ear has
