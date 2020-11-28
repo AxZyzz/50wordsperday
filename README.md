@@ -2,4 +2,4 @@
 
 **2020-11-28**
 
-and the right. While the ear of the former has an external opening, that of the latter is entirely and evenly covered over with a membrane, so
+and the right. While the ear of the former has an external opening, that of the latter is entirely and evenly covered over with a membrane, so as
