@@ -2,4 +2,4 @@
 
 **2020-11-28**
 
-and the right. While the ear of the former has an external
+and the right. While the ear of the former has an external opening,
