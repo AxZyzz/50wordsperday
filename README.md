@@ -2,4 +2,4 @@
 
 **2020-11-28**
 
-and the right. While the ear
+and the right. While the ear of
