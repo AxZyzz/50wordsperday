@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-28**
+**2020-11-29**
 
-and the right. While the ear of the former has an external opening, that of the latter is entirely and evenly covered over with a membrane, so as to be quite imperceptible from without. Is it not curious, that so vast a being as the whale should see the world
+through
