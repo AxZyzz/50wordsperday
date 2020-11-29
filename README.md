@@ -2,4 +2,4 @@
 
 **2020-11-29**
 
-through so small an eye, and hear the thunder
+through so small an eye, and hear the thunder through
