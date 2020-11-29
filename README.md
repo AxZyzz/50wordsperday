@@ -2,4 +2,4 @@
 
 **2020-11-29**
 
-through so small
+through so small an
