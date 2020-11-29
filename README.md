@@ -2,4 +2,4 @@
 
 **2020-11-29**
 
-through so small an eye, and hear the thunder through an ear which is smaller
+through so small an eye, and hear the thunder through an ear which is smaller than
