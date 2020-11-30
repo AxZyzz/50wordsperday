@@ -2,4 +2,4 @@
 
 **2020-11-30**
 
-of hearing? Not at all.—Why then do you try to “enlarge” your mind? Subtilize it. Let us now with whatever levers and steam-engines we have at hand, cant over
+of hearing? Not at all.—Why then do you try to “enlarge” your mind? Subtilize it. Let us now with whatever levers and steam-engines we have at hand, cant over the
