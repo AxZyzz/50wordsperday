@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-11-29**
+**2020-11-30**
 
-through so small an eye, and hear the thunder through an ear which is smaller than a hare’s? But if his eyes were broad as the lens of Herschel’s great telescope; and his ears capacious as the porches of cathedrals; would that make him any longer of sight, or sharper
+of
