@@ -2,4 +2,4 @@
 
 **2020-12-01**
 
-down the mouth;
+down the mouth; and
