@@ -2,4 +2,4 @@
 
 **2020-12-01**
 
-down the mouth; and were it
+down the mouth; and were it not
