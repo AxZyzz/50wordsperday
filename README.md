@@ -2,4 +2,4 @@
 
 **2020-12-01**
 
-down the mouth; and were it not that the body is now completely separated from it, with a lantern we might descend into
+down the mouth; and were it not that the body is now completely separated from it, with a lantern we might descend into the
