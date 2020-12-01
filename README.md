@@ -2,4 +2,4 @@
 
 **2020-12-01**
 
-down the mouth; and were it not that the body is now completely
+down the mouth; and were it not that the body is now completely separated
