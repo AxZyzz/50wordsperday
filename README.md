@@ -2,4 +2,4 @@
 
 **2020-12-02**
 
-beautiful and chaste-looking mouth! from floor to ceiling,
+beautiful and chaste-looking mouth! from floor to ceiling, lined,
