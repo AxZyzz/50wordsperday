@@ -2,4 +2,4 @@
 
 **2020-12-03**
 
-of one side. If you pry it up, so as to get it overhead, and expose its rows of teeth, it seems a terrific portcullis; and
+of one side. If you pry it up, so as to get it overhead, and expose its rows of teeth, it seems a terrific portcullis; and such,
