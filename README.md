@@ -2,4 +2,4 @@
 
 **2020-12-03**
 
-of one side. If you pry it up, so
+of one side. If you pry it up, so as
