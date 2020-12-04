@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-12-03**
+**2020-12-04**
 
-of one side. If you pry it up, so as to get it overhead, and expose its rows of teeth, it seems a terrific portcullis; and such, alas! it proves to many a poor wight in the fishery, upon whom these spikes fall with impaling force. But far more terrible
+is
