@@ -2,4 +2,4 @@
 
 **2020-12-04**
 
-is it to behold, when fathoms down in
+is it to behold, when fathoms down in the
