@@ -2,4 +2,4 @@
 
 **2020-12-05**
 
-dispirited; out of sorts,
+dispirited; out of sorts, perhaps;
