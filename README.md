@@ -2,4 +2,4 @@
 
 **2020-12-05**
 
-dispirited; out of sorts, perhaps; hypochondriac; and so
+dispirited; out of sorts, perhaps; hypochondriac; and so supine,
