@@ -2,4 +2,4 @@
 
 **2020-12-05**
 
-dispirited; out
+dispirited; out of
