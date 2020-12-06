@@ -2,4 +2,4 @@
 
 **2020-12-06**
 
-practised artist—is disengaged and
+practised artist—is disengaged and hoisted
