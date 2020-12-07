@@ -2,4 +2,4 @@
 
 **2020-12-07**
 
-on board, as if it were an anchor; and when the proper time comes—some
+on board, as if it were an anchor; and when the proper time comes—some few
