@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-12-06**
+**2020-12-07**
 
-practised artist—is disengaged and hoisted on deck for the purpose of extracting the ivory teeth, and furnishing a supply of that hard white whalebone with which the fishermen fashion all sorts of curious articles, including canes, umbrella-stocks, and handles to riding-whips. With a long, weary hoist the jaw is dragged
+on
