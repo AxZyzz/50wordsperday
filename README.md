@@ -2,4 +2,4 @@
 
 **2020-12-07**
 
-on board, as if it
+on board, as if it were
