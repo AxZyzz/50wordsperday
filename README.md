@@ -2,4 +2,4 @@
 
 **2020-12-07**
 
-on board,
+on board, as
