@@ -2,4 +2,4 @@
 
 **2020-12-08**
 
-tackle being rigged from aloft, they
+tackle being rigged from aloft, they drag
