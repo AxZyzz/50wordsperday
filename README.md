@@ -2,4 +2,4 @@
 
 **2020-12-08**
 
-tackle being rigged from aloft, they drag out these teeth, as Michigan oxen drag stumps of old
+tackle being rigged from aloft, they drag out these teeth, as Michigan oxen drag stumps of old oaks
