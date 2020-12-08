@@ -2,4 +2,4 @@
 
 **2020-12-08**
 
-tackle being rigged from
+tackle being rigged from aloft,
