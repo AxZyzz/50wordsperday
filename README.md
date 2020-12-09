@@ -2,4 +2,4 @@
 
 **2020-12-09**
 
-slabs, and piled away like joists for
+slabs, and piled away like joists for building
