@@ -2,4 +2,4 @@
 
 **2020-12-09**
 
-slabs, and piled away
+slabs, and piled away like
