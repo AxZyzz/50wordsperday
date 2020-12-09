@@ -2,4 +2,4 @@
 
 **2020-12-09**
 
-slabs, and piled away like joists for building houses. CHAPTER 75. The Right Whale’s Head—Contrasted View. Crossing the deck, let us
+slabs, and piled away like joists for building houses. CHAPTER 75. The Right Whale’s Head—Contrasted View. Crossing the deck, let us now
