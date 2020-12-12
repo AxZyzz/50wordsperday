@@ -2,4 +2,4 @@
 
 **2020-12-12**
 
-at these two F-shaped spoutholes, you would
+at these two F-shaped spoutholes, you would take
