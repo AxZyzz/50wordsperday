@@ -2,4 +2,4 @@
 
 **2020-12-13**
 
-“crown,” and the Southern fishers the “bonnet” of the Right Whale; fixing your eyes solely on
+“crown,” and the Southern fishers the “bonnet” of the Right Whale; fixing your eyes solely on this,
