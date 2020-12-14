@@ -2,4 +2,4 @@
 
 **2020-12-14**
 
-bonnet, such an idea will be almost sure to occur to you; unless, indeed, your
+bonnet, such an idea will be almost sure to occur to you; unless, indeed, your fancy
