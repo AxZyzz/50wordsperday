@@ -2,4 +2,4 @@
 
 **2020-12-15**
 
-whose green crown has been put
+whose green crown has been put together
