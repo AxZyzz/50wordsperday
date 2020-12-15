@@ -2,4 +2,4 @@
 
 **2020-12-15**
 
-whose green crown has been put together for him in this marvellous manner. But if this whale be a
+whose green crown has been put together for him in this marvellous manner. But if this whale be a king,
