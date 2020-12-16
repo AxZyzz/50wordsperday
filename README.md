@@ -2,4 +2,4 @@
 
 **2020-12-16**
 
-carpenter’s measurement, about twenty
+carpenter’s measurement, about twenty feet
