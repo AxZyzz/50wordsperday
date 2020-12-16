@@ -2,4 +2,4 @@
 
 **2020-12-16**
 
-carpenter’s measurement, about twenty feet long and five
+carpenter’s measurement, about twenty feet long and five feet
