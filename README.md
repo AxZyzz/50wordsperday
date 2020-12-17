@@ -2,4 +2,4 @@
 
 **2020-12-17**
 
-was sailing down the Peruvian coast, when earthquakes caused the beach
+was sailing down the Peruvian coast, when earthquakes caused the beach to
