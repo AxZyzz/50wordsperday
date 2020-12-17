@@ -2,4 +2,4 @@
 
 **2020-12-17**
 
-was sailing down the Peruvian coast, when earthquakes caused the beach to gape. Over this lip, as
+was sailing down the Peruvian coast, when earthquakes caused the beach to gape. Over this lip, as over
