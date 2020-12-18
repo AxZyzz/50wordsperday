@@ -2,4 +2,4 @@
 
 **2020-12-18**
 
-the road that Jonah went? The roof is about twelve feet high,
+the road that Jonah went? The roof is about twelve feet high, and
