@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2020-12-18**
+**2020-12-19**
 
-the road that Jonah went? The roof is about twelve feet high, and runs to a pretty sharp angle, as if there were a regular ridge-pole there; while these ribbed, arched, hairy sides, present us with those wondrous, half vertical, scimetar-shaped slats of whalebone, say three hundred on a side,
+which
