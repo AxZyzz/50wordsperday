@@ -2,4 +2,4 @@
 
 **2020-12-19**
 
-which depending from
+which depending from the
