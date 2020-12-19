@@ -2,4 +2,4 @@
 
 **2020-12-19**
 
-which depending from the upper part of the head
+which depending from the upper part of the head or
