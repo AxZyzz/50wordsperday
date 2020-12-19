@@ -2,4 +2,4 @@
 
 **2020-12-19**
 
-which depending from the upper part
+which depending from the upper part of
