@@ -2,4 +2,4 @@
 
 **2020-12-20**
 
-openmouthed he goes through the seas
+openmouthed he goes through the seas of
