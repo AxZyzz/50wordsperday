@@ -2,4 +2,4 @@
 
 **2020-12-20**
 
-openmouthed he goes through the seas of brit in feeding time. In the central blinds of bone, as they stand in their natural
+openmouthed he goes through the seas of brit in feeding time. In the central blinds of bone, as they stand in their natural order,
