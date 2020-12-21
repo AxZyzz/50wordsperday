@@ -2,4 +2,4 @@
 
 **2020-12-21**
 
-Though the certainty
+Though the certainty of
