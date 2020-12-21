@@ -2,4 +2,4 @@
 
 **2020-12-21**
 
-Though the certainty of this criterion is far from demonstrable,
+Though the certainty of this criterion is far from demonstrable, yet
