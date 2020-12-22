@@ -2,4 +2,4 @@
 
 **2020-12-22**
 
-have prevailed the most curious fancies concerning
+have prevailed the most curious fancies concerning these
