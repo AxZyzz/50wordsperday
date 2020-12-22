@@ -2,4 +2,4 @@
 
 **2020-12-22**
 
-have prevailed the most curious fancies concerning these blinds. One voyager in Purchas calls them the
+have prevailed the most curious fancies concerning these blinds. One voyager in Purchas calls them the wondrous
