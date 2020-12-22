@@ -2,4 +2,4 @@
 
 **2020-12-22**
 
-have prevailed
+have prevailed the
