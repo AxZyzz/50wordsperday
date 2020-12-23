@@ -2,4 +2,4 @@
 
 **2020-12-23**
 
-his upper _chop_, which arch over his tongue on each side of his mouth.” *This reminds us that the Right Whale really has
+his upper _chop_, which arch over his tongue on each side of his mouth.” *This reminds us that the Right Whale really has a
