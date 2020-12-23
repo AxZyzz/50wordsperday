@@ -2,4 +2,4 @@
 
 **2020-12-23**
 
-his upper _chop_, which arch over his tongue on
+his upper _chop_, which arch over his tongue on each
