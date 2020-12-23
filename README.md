@@ -2,4 +2,4 @@
 
 **2020-12-23**
 
-his upper
+his upper _chop_,
