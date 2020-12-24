@@ -2,4 +2,4 @@
 
 **2020-12-24**
 
-Sometimes these tufts impart a rather brigandish expression
+Sometimes these tufts impart a rather brigandish expression to
