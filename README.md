@@ -2,4 +2,4 @@
 
 **2020-12-24**
 
-Sometimes these tufts impart a rather brigandish expression to his otherwise solemn countenance. As every one knows, these same “hogs’ bristles,” “fins,” “whiskers,” “blinds,” or whatever you please, furnish to the ladies their
+Sometimes these tufts impart a rather brigandish expression to his otherwise solemn countenance. As every one knows, these same “hogs’ bristles,” “fins,” “whiskers,” “blinds,” or whatever you please, furnish to the ladies their busks
