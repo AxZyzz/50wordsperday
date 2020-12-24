@@ -2,4 +2,4 @@
 
 **2020-12-24**
 
-Sometimes these tufts impart
+Sometimes these tufts impart a
