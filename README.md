@@ -2,4 +2,4 @@
 
 **2020-12-24**
 
-Sometimes these tufts impart a rather brigandish expression to his otherwise solemn countenance. As every one knows, these same
+Sometimes these tufts impart a rather brigandish expression to his otherwise solemn countenance. As every one knows, these same “hogs’
