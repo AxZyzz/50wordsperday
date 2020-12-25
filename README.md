@@ -2,4 +2,4 @@
 
 **2020-12-25**
 
-It was in Queen Anne’s time that the bone was in its glory, the farthingale being
+It was in Queen Anne’s time that the bone was in its glory, the farthingale being then
