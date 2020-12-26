@@ -2,4 +2,4 @@
 
 **2020-12-26**
 
-nowadays fly under the same jaws for protection; the umbrella being a tent
+nowadays fly under the same jaws for protection; the umbrella being a tent spread
