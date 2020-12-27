@@ -2,4 +2,4 @@
 
 **2020-12-27**
 
-would you not think you
+would you not think you were
