@@ -2,4 +2,4 @@
 
 **2020-12-28**
 
-tender,
+tender, and
