@@ -2,4 +2,4 @@
 
 **2020-12-28**
 
-tender, and apt to tear in pieces in hoisting it on deck. This
+tender, and apt to tear in pieces in hoisting it on deck. This particular
