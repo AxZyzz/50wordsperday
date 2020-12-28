@@ -2,4 +2,4 @@
 
 **2020-12-28**
 
-tender, and apt to tear in pieces in
+tender, and apt to tear in pieces in hoisting
