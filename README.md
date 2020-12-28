@@ -2,4 +2,4 @@
 
 **2020-12-28**
 
-tender, and apt
+tender, and apt to
