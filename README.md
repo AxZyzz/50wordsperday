@@ -2,4 +2,4 @@
 
 **2020-12-29**
 
-what I started
+what I started with—that
