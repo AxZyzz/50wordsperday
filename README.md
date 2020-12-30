@@ -2,4 +2,4 @@
 
 **2020-12-30**
 
-the Sperm Whale are there any of those blinds of bone; no huge
+the Sperm Whale are there any of those blinds of bone; no huge lower
