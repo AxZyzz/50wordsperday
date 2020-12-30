@@ -2,4 +2,4 @@
 
 **2020-12-30**
 
-the Sperm Whale are there any of those blinds of bone; no huge lower lip; and scarcely anything of a tongue. Again, the Right Whale has two external spout-holes, the Sperm Whale only one. Look your last, now, on these venerable
+the Sperm Whale are there any of those blinds of bone; no huge lower lip; and scarcely anything of a tongue. Again, the Right Whale has two external spout-holes, the Sperm Whale only one. Look your last, now, on these venerable hooded
