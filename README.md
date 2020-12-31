@@ -2,4 +2,4 @@
 
 **2020-12-31**
 
-will soon sink, unrecorded, in the sea; the other
+will soon sink, unrecorded, in the sea; the other will
