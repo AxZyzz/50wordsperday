@@ -2,4 +2,4 @@
 
 **2021-01-01**
 
-brow to be full of a prairie-like placidity, born of a speculative
+brow to be full of a prairie-like placidity, born of a speculative indifference
