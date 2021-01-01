@@ -2,4 +2,4 @@
 
 **2021-01-01**
 
-brow to be full of a prairie-like placidity, born
+brow to be full of a prairie-like placidity, born of
