@@ -2,4 +2,4 @@
 
 **2021-01-01**
 
-brow to be full
+brow to be full of
