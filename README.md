@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-01-01**
+**2021-01-02**
 
-brow to be full of a prairie-like placidity, born of a speculative indifference as to death. But mark the other head’s expression. See that amazing lower lip, pressed by accident against the vessel’s side, so as firmly to embrace the jaw. Does not this whole head seem to speak of
+an
