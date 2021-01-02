@@ -2,4 +2,4 @@
 
 **2021-01-02**
 
-an enormous practical resolution in facing death? This Right Whale I take to have been a Stoic; the Sperm Whale, a Platonian, who might have taken up Spinoza in his latter years. CHAPTER 76. The
+an enormous practical resolution in facing death? This Right Whale I take to have been a Stoic; the Sperm Whale, a Platonian, who might have taken up Spinoza in his latter years. CHAPTER 76. The Battering-Ram.
