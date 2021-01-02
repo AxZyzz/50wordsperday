@@ -2,4 +2,4 @@
 
 **2021-01-02**
 
-an enormous practical
+an enormous practical resolution
