@@ -2,4 +2,4 @@
 
 **2021-01-02**
 
-an enormous practical resolution in facing death? This Right Whale I take to have been a Stoic;
+an enormous practical resolution in facing death? This Right Whale I take to have been a Stoic; the
