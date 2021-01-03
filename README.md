@@ -2,4 +2,4 @@
 
 **2021-01-03**
 
-a sensible physiologist,
+a sensible physiologist, simply—particularly
