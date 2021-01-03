@@ -2,4 +2,4 @@
 
 **2021-01-03**
 
-a sensible physiologist, simply—particularly remark its front aspect, in all its
+a sensible physiologist, simply—particularly remark its front aspect, in all its compacted
