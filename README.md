@@ -2,4 +2,4 @@
 
 **2021-01-04**
 
-settle this matter with yourself, or for ever remain an infidel
+settle this matter with yourself, or for ever remain an infidel as
