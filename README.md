@@ -2,4 +2,4 @@
 
 **2021-01-04**
 
-settle this matter with yourself, or for ever
+settle this matter with yourself, or for ever remain
