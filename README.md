@@ -2,4 +2,4 @@
 
 **2021-01-05**
 
-presents an almost wholly vertical plane to the water; you observe
+presents an almost wholly vertical plane to the water; you observe that
