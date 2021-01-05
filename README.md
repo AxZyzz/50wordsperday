@@ -2,4 +2,4 @@
 
 **2021-01-05**
 
-presents an almost
+presents an almost wholly
