@@ -2,4 +2,4 @@
 
 **2021-01-05**
 
-presents an almost wholly vertical plane
+presents an almost wholly vertical plane to
