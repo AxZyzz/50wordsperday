@@ -2,4 +2,4 @@
 
 **2021-01-06**
 
-in the same way, indeed,
+in the same way, indeed, as
