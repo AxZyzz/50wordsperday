@@ -2,4 +2,4 @@
 
 **2021-01-06**
 
-in the same way, indeed, as though your own mouth
+in the same way, indeed, as though your own mouth were
