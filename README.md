@@ -2,4 +2,4 @@
 
 **2021-01-07**
 
-of his head, nearly one third
+of his head, nearly one third of
