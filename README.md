@@ -2,4 +2,4 @@
 
 **2021-01-07**
 
-of his head,
+of his head, nearly
