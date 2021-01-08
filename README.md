@@ -2,4 +2,4 @@
 
 **2021-01-08**
 
-only in the extreme, lower, backward sloping part of the front of the head, is
+only in the extreme, lower, backward sloping part of the front of the head, is there
