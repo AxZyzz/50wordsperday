@@ -2,4 +2,4 @@
 
 **2021-01-08**
 
-only in the extreme, lower, backward sloping
+only in the extreme, lower, backward sloping part
