@@ -2,4 +2,4 @@
 
 **2021-01-09**
 
-wad. Finally, though, as will soon be revealed, its
+wad. Finally, though, as will soon be revealed, its contents
