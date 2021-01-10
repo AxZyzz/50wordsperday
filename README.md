@@ -2,4 +2,4 @@
 
 **2021-01-10**
 
-the body of the whale, as the rind wraps an orange. Just so with the
+the body of the whale, as the rind wraps an orange. Just so with the head;
