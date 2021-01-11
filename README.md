@@ -2,4 +2,4 @@
 
 **2021-01-11**
 
-darted by the strongest
+darted by the strongest human
