@@ -2,4 +2,4 @@
 
 **2021-01-11**
 
-darted by the strongest human arm, impotently rebounds
+darted by the strongest human arm, impotently rebounds from
