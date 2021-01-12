@@ -2,4 +2,4 @@
 
 **2021-01-12**
 
-crush
+crush towards
