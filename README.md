@@ -2,4 +2,4 @@
 
 **2021-01-12**
 
-crush towards each
+crush towards each other
