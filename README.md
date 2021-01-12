@@ -2,4 +2,4 @@
 
 **2021-01-12**
 
-crush towards each other in the docks, what do the sailors do? They
+crush towards each other in the docks, what do the sailors do? They do
