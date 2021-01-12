@@ -2,4 +2,4 @@
 
 **2021-01-12**
 
-crush towards each other in the docks,
+crush towards each other in the docks, what
