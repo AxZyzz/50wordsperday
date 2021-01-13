@@ -2,4 +2,4 @@
 
 **2021-01-13**
 
-of ox-hide. That bravely and uninjured takes
+of ox-hide. That bravely and uninjured takes the
