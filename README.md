@@ -2,4 +2,4 @@
 
 **2021-01-13**
 
-of ox-hide. That bravely
+of ox-hide. That bravely and
