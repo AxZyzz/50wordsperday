@@ -2,4 +2,4 @@
 
 **2021-01-13**
 
-of ox-hide. That bravely and uninjured takes the jam which would have snapped all their oaken handspikes
+of ox-hide. That bravely and uninjured takes the jam which would have snapped all their oaken handspikes and
