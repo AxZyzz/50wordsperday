@@ -2,4 +2,4 @@
 
 **2021-01-14**
 
-swimming bladder in them, capable, at will, of distension or contraction; and as the Sperm Whale, as
+swimming bladder in them, capable, at will, of distension or contraction; and as the Sperm Whale, as far
