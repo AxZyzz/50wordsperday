@@ -2,4 +2,4 @@
 
 **2021-01-15**
 
-elevated out of the water; considering the unobstructed
+elevated out of the water; considering the unobstructed elasticity
