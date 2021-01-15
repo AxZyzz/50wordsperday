@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-01-14**
+**2021-01-15**
 
-swimming bladder in them, capable, at will, of distension or contraction; and as the Sperm Whale, as far as I know, has no such provision in him; considering, too, the otherwise inexplicable manner in which he now depresses his head altogether beneath the surface, and anon swims with it high
+elevated
