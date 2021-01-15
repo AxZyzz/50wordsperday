@@ -2,4 +2,4 @@
 
 **2021-01-15**
 
-elevated out of the water; considering the unobstructed elasticity of its envelope; considering the unique interior of
+elevated out of the water; considering the unobstructed elasticity of its envelope; considering the unique interior of his
