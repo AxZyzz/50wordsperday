@@ -2,4 +2,4 @@
 
 **2021-01-15**
 
-elevated out of
+elevated out of the
