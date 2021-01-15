@@ -2,4 +2,4 @@
 
 **2021-01-15**
 
-elevated out of the water;
+elevated out of the water; considering
