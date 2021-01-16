@@ -2,4 +2,4 @@
 
 **2021-01-16**
 
-susceptible to atmospheric distension and contraction. If this be so, fancy the irresistibleness of that might, to which the most impalpable and destructive of all elements contributes. Now, mark.
+susceptible to atmospheric distension and contraction. If this be so, fancy the irresistibleness of that might, to which the most impalpable and destructive of all elements contributes. Now, mark. Unerringly
