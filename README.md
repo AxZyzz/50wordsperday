@@ -2,4 +2,4 @@
 
 **2021-01-16**
 
-susceptible to atmospheric
+susceptible to atmospheric distension
