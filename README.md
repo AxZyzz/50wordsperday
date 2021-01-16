@@ -2,4 +2,4 @@
 
 **2021-01-16**
 
-susceptible
+susceptible to
