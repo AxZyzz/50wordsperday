@@ -2,4 +2,4 @@
 
 **2021-01-16**
 
-susceptible to atmospheric distension and contraction. If this be so,
+susceptible to atmospheric distension and contraction. If this be so, fancy
