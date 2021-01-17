@@ -2,4 +2,4 @@
 
 **2021-01-17**
 
-tremendous life, only to be adequately
+tremendous life, only to be adequately estimated
