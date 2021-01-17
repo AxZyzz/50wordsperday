@@ -2,4 +2,4 @@
 
 **2021-01-17**
 
-tremendous life, only to be adequately estimated as piled wood is—by the cord; and all
+tremendous life, only to be adequately estimated as piled wood is—by the cord; and all obedient
