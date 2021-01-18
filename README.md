@@ -2,4 +2,4 @@
 
 **2021-01-18**
 
-some of his more inconsiderable braining feats; I trust you will
+some of his more inconsiderable braining feats; I trust you will have
