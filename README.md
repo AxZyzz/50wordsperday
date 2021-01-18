@@ -2,4 +2,4 @@
 
 **2021-01-18**
 
-some of his more inconsiderable braining feats; I trust you will have renounced
+some of his more inconsiderable braining feats; I trust you will have renounced all
