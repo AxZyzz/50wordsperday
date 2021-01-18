@@ -2,4 +2,4 @@
 
 **2021-01-18**
 
-some of his more
+some of his more inconsiderable
