@@ -2,4 +2,4 @@
 
 **2021-01-19**
 
-your eye-brow. For unless you own the whale, you are but a provincial
+your eye-brow. For unless you own the whale, you are but a provincial and
