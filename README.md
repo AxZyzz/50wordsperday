@@ -2,4 +2,4 @@
 
 **2021-01-20**
 
-77. The Great Heidelburgh Tun. Now comes the Baling of the Case. But to comprehend it aright, you must know something of the curious internal structure of the thing operated upon.
+77. The Great Heidelburgh Tun. Now comes the Baling of the Case. But to comprehend it aright, you must know something of the curious internal structure of the thing operated upon. Regarding
