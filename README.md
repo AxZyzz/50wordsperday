@@ -2,4 +2,4 @@
 
 **2021-01-21**
 
-two quoins,* whereof the lower is
+two quoins,* whereof the lower is the
