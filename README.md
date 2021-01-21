@@ -2,4 +2,4 @@
 
 **2021-01-21**
 
-two quoins,* whereof the lower is the bony structure, forming the cranium and jaws, and the
+two quoins,* whereof the lower is the bony structure, forming the cranium and jaws, and the upper
