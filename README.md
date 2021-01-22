@@ -2,4 +2,4 @@
 
 **2021-01-22**
 
-you have two almost equal
+you have two almost equal parts,
