@@ -2,4 +2,4 @@
 
 **2021-01-22**
 
-you have two almost
+you have two almost equal
