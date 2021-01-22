@@ -2,4 +2,4 @@
 
 **2021-01-22**
 
-you have two almost equal parts, which before were naturally divided by an internal wall of a
+you have two almost equal parts, which before were naturally divided by an internal wall of a thick
