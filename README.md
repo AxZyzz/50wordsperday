@@ -2,4 +2,4 @@
 
 **2021-01-22**
 
-you have two almost equal parts, which before were naturally
+you have two almost equal parts, which before were naturally divided
