@@ -2,4 +2,4 @@
 
 **2021-01-23**
 
-a wedge in having its sharp
+a wedge in having its sharp end
