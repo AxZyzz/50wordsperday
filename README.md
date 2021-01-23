@@ -2,4 +2,4 @@
 
 **2021-01-23**
 
-a wedge in having its sharp end formed by the steep inclination of one side, instead of the mutual
+a wedge in having its sharp end formed by the steep inclination of one side, instead of the mutual tapering
