@@ -2,4 +2,4 @@
 
 **2021-01-24**
 
-white fibres throughout its whole extent. The upper part, known as the Case,
+white fibres throughout its whole extent. The upper part, known as the Case, may
