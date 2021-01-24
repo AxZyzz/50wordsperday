@@ -2,4 +2,4 @@
 
 **2021-01-24**
 
-white fibres throughout its
+white fibres throughout its whole
