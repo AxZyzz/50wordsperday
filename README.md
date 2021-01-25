@@ -2,4 +2,4 @@
 
 **2021-01-25**
 
-of his wondrous tun. Moreover, as that of Heidelburgh was
+of his wondrous tun. Moreover, as that of Heidelburgh was always
