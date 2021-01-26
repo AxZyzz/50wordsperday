@@ -2,4 +2,4 @@
 
 **2021-01-26**
 
-odoriferous state. Nor is this precious substance found
+odoriferous state. Nor is this precious substance found unalloyed
