@@ -2,4 +2,4 @@
 
 **2021-01-27**
 
-forming in water. A large whale’s case generally yields about five hundred gallons of sperm,
+forming in water. A large whale’s case generally yields about five hundred gallons of sperm, though
