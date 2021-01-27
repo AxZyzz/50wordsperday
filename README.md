@@ -2,4 +2,4 @@
 
 **2021-01-27**
 
-forming in water. A large whale’s case generally yields
+forming in water. A large whale’s case generally yields about
