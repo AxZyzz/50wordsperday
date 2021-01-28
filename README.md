@@ -2,4 +2,4 @@
 
 **2021-01-28**
 
-material the Heidelburgh Tun was coated within, but in superlative richness that coating could not possibly have compared with
+material the Heidelburgh Tun was coated within, but in superlative richness that coating could not possibly have compared with the
