@@ -2,4 +2,4 @@
 
 **2021-01-29**
 
-Sperm Whale embraces the
+Sperm Whale embraces the entire
