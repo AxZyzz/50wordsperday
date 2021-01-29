@@ -2,4 +2,4 @@
 
 **2021-01-29**
 
-Sperm Whale embraces the entire length
+Sperm Whale embraces the entire length of
