@@ -2,4 +2,4 @@
 
 **2021-01-29**
 
-Sperm Whale embraces the entire length of the entire top of
+Sperm Whale embraces the entire length of the entire top of the
