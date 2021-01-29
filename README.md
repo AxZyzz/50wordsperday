@@ -2,4 +2,4 @@
 
 **2021-01-29**
 
-Sperm Whale embraces the entire length of the entire top of the head; and since—as
+Sperm Whale embraces the entire length of the entire top of the head; and since—as has
