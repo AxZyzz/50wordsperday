@@ -2,4 +2,4 @@
 
 **2021-01-30**
 
-for the depth of the tun, when it is lengthwise hoisted up and down against a ship’s side. As in decapitating the whale, the operator’s instrument is
+for the depth of the tun, when it is lengthwise hoisted up and down against a ship’s side. As in decapitating the whale, the operator’s instrument is brought
