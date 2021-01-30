@@ -2,4 +2,4 @@
 
 **2021-01-30**
 
-for the depth of the tun, when it
+for the depth of the tun, when it is
