@@ -2,4 +2,4 @@
 
 **2021-01-31**
 
-a careless, untimely
+a careless, untimely stroke
