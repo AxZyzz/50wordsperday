@@ -2,4 +2,4 @@
 
 **2021-01-31**
 
-a careless, untimely stroke should invade the sanctuary and wastingly let out its invaluable
+a careless, untimely stroke should invade the sanctuary and wastingly let out its invaluable contents.
