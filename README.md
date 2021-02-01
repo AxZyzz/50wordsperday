@@ -2,4 +2,4 @@
 
 **2021-02-01**
 
-quite a wilderness of ropes in that
+quite a wilderness of ropes in that quarter.
