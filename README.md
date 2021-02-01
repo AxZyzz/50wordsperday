@@ -2,4 +2,4 @@
 
 **2021-02-01**
 
-quite a wilderness of ropes in that quarter. Thus much being said, attend
+quite a wilderness of ropes in that quarter. Thus much being said, attend now,
