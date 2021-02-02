@@ -2,4 +2,4 @@
 
 **2021-02-02**
 
-his erect posture, runs straight out
+his erect posture, runs straight out upon
