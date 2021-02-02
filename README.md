@@ -2,4 +2,4 @@
 
 **2021-02-02**
 
-his erect posture, runs straight out upon the overhanging mainyard-arm, to the part where it exactly projects
+his erect posture, runs straight out upon the overhanging mainyard-arm, to the part where it exactly projects over
