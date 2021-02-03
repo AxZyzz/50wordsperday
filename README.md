@@ -2,4 +2,4 @@
 
 **2021-02-03**
 
-from the yard-arm, he swings one end of the rope, till it is caught and
+from the yard-arm, he swings one end of the rope, till it is caught and firmly
