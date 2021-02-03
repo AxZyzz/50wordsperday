@@ -2,4 +2,4 @@
 
 **2021-02-03**
 
-from the yard-arm, he swings one
+from the yard-arm, he swings one end
