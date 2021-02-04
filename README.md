@@ -2,4 +2,4 @@
 
 **2021-02-04**
 
-of the company, to whom he
+of the company, to whom he vivaciously
