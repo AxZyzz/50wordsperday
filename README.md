@@ -2,4 +2,4 @@
 
 **2021-02-04**
 
-of the company, to whom he vivaciously cries—he seems some Turkish Muezzin calling the good people to
+of the company, to whom he vivaciously cries—he seems some Turkish Muezzin calling the good people to prayers
