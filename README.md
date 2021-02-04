@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-02-03**
+**2021-02-04**
 
-from the yard-arm, he swings one end of the rope, till it is caught and firmly held by a hand on deck. Then, hand-over-hand, down the other part, the Indian drops through the air, till dexterously he lands on the summit of the head. There—still high elevated above the rest
+of
