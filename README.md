@@ -2,4 +2,4 @@
 
 **2021-02-05**
 
-proceeds very heedfully,
+proceeds very heedfully, like
