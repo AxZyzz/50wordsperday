@@ -2,4 +2,4 @@
 
 **2021-02-06**
 
-being stretched across the deck, is there held by two or three alert hands.
+being stretched across the deck, is there held by two or three alert hands. These
