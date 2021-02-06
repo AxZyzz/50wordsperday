@@ -2,4 +2,4 @@
 
 **2021-02-06**
 
-being stretched across the deck,
+being stretched across the deck, is
