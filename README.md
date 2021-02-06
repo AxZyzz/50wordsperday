@@ -2,4 +2,4 @@
 
 **2021-02-06**
 
-being stretched
+being stretched across
