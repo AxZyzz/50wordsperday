@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-02-06**
+**2021-02-07**
 
-being stretched across the deck, is there held by two or three alert hands. These last now hoist the bucket within grasp of the Indian, to whom another person has reached up a very long pole. Inserting this pole into the bucket, Tashtego downward guides the bucket into the Tun,
+till
