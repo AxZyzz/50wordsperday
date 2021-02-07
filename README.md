@@ -2,4 +2,4 @@
 
 **2021-02-07**
 
-till it entirely disappears; then giving the word to the seamen at the whip, up comes the bucket again, all bubbling
+till it entirely disappears; then giving the word to the seamen at the whip, up comes the bucket again, all bubbling like
