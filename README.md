@@ -2,4 +2,4 @@
 
 **2021-02-07**
 
-till it entirely disappears; then giving
+till it entirely disappears; then giving the
