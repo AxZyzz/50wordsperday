@@ -2,4 +2,4 @@
 
 **2021-02-08**
 
-remounting aloft, it again goes through the same round until the deep cistern will yield no
+remounting aloft, it again goes through the same round until the deep cistern will yield no more.
