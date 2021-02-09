@@ -2,4 +2,4 @@
 
 **2021-02-09**
 
-of the Pequod had been baling some
+of the Pequod had been baling some time
