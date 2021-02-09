@@ -2,4 +2,4 @@
 
 **2021-02-09**
 
-of the Pequod had
+of the Pequod had been
