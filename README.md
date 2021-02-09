@@ -2,4 +2,4 @@
 
 **2021-02-09**
 
-of the Pequod had been baling some time in this way; several tubs had been filled with the fragrant sperm; when all at once a queer accident
+of the Pequod had been baling some time in this way; several tubs had been filled with the fragrant sperm; when all at once a queer accident happened.
