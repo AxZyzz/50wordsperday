@@ -2,4 +2,4 @@
 
 **2021-02-10**
 
-hold on the great cabled tackles suspending the head; or
+hold on the great cabled tackles suspending the head; or whether
