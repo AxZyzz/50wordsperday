@@ -2,4 +2,4 @@
 
 **2021-02-14**
 
-depth to which he had sunk. At this instant, while Daggoo, on the summit of the
+depth to which he had sunk. At this instant, while Daggoo, on the summit of the head,
