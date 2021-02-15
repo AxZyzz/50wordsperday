@@ -2,4 +2,4 @@
 
 **2021-02-15**
 
-head tore out,
+head tore out, and
