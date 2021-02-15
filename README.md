@@ -2,4 +2,4 @@
 
 **2021-02-15**
 
-head tore out, and with a vast vibration the enormous mass sideways swung, till the drunk ship reeled and shook as if smitten
+head tore out, and with a vast vibration the enormous mass sideways swung, till the drunk ship reeled and shook as if smitten by
