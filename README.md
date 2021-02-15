@@ -2,4 +2,4 @@
 
 **2021-02-15**
 
-head tore out, and with a vast
+head tore out, and with a vast vibration
