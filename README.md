@@ -2,4 +2,4 @@
 
 **2021-02-16**
 
-still more likely from the violent motions of the head. “Come down,
+still more likely from the violent motions of the head. “Come down, come
