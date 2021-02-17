@@ -2,4 +2,4 @@
 
 **2021-02-17**
 
-the bucket into the now collapsed well, meaning that the buried harpooneer should grasp it, and so
+the bucket into the now collapsed well, meaning that the buried harpooneer should grasp it, and so be
