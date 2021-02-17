@@ -2,4 +2,4 @@
 
 **2021-02-17**
 
-the bucket into the now
+the bucket into the now collapsed
