@@ -2,4 +2,4 @@
 
 **2021-02-17**
 
-the bucket into the now collapsed well, meaning that the
+the bucket into the now collapsed well, meaning that the buried
