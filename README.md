@@ -2,4 +2,4 @@
 
 **2021-02-18**
 
-“Stand
+“Stand clear
