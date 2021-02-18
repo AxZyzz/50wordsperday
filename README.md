@@ -2,4 +2,4 @@
 
 **2021-02-18**
 
-“Stand clear of the
+“Stand clear of the tackle!”
