@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-02-17**
+**2021-02-18**
 
-the bucket into the now collapsed well, meaning that the buried harpooneer should grasp it, and so be hoisted out. “In heaven’s name, man,” cried Stubb, “are you ramming home a cartridge there?—Avast! How will that help him; jamming that iron-bound bucket on top of his head? Avast, will ye!”
+“Stand
