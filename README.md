@@ -2,4 +2,4 @@
 
 **2021-02-19**
 
-all caught their breath, as half
+all caught their breath, as half swinging—now
