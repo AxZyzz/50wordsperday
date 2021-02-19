@@ -2,4 +2,4 @@
 
 **2021-02-19**
 
-all caught their breath, as half swinging—now over the
+all caught their breath, as half swinging—now over the sailors’
