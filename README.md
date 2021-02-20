@@ -2,4 +2,4 @@
 
 **2021-02-20**
 
-cleared away, when a naked figure with a
+cleared away, when a naked figure with a boarding-sword
