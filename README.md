@@ -2,4 +2,4 @@
 
 **2021-02-21**
 
-ripple, as moment
+ripple, as moment followed
