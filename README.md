@@ -2,4 +2,4 @@
 
 **2021-02-21**
 
-ripple, as moment followed moment, and no
+ripple, as moment followed moment, and no sign
