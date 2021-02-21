@@ -2,4 +2,4 @@
 
 **2021-02-21**
 
-ripple, as moment followed moment, and no sign of either the sinker or the diver could
+ripple, as moment followed moment, and no sign of either the sinker or the diver could be
