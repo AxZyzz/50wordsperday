@@ -2,4 +2,4 @@
 
 **2021-02-21**
 
-ripple, as moment followed moment, and no sign of either the sinker or the diver could be seen. Some hands now jumped into
+ripple, as moment followed moment, and no sign of either the sinker or the diver could be seen. Some hands now jumped into a
