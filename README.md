@@ -2,4 +2,4 @@
 
 **2021-02-22**
 
-further off from the side, we saw an
+further off from the side, we saw an arm
