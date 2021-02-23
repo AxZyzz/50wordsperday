@@ -2,4 +2,4 @@
 
 **2021-02-23**
 
-with one hand, and
+with one hand, and with
