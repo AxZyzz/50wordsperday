@@ -2,4 +2,4 @@
 
 **2021-02-23**
 
-with one hand, and with the other
+with one hand, and with the other clutching
