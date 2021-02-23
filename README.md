@@ -2,4 +2,4 @@
 
 **2021-02-23**
 
-with one hand, and with the other clutching the long hair of
+with one hand, and with the other clutching the long hair of the
