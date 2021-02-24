@@ -2,4 +2,4 @@
 
 **2021-02-24**
 
-after the slowly descending head, Queequeg with
+after the slowly descending head, Queequeg with his
