@@ -2,4 +2,4 @@
 
 **2021-02-24**
 
-after the slowly descending head, Queequeg with his
+after the slowly descending head, Queequeg with his keen
