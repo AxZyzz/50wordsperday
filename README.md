@@ -2,4 +2,4 @@
 
 **2021-02-24**
 
-after the slowly descending head, Queequeg with his keen sword had made side lunges near its bottom, so as to scuttle a large
+after the slowly descending head, Queequeg with his keen sword had made side lunges near its bottom, so as to scuttle a large hole
