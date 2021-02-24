@@ -2,4 +2,4 @@
 
 **2021-02-24**
 
-after the slowly descending head, Queequeg with his keen sword
+after the slowly descending head, Queequeg with his keen sword had
