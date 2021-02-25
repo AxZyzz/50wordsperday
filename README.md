@@ -2,4 +2,4 @@
 
 **2021-02-25**
 
-upon first
+upon first thrusting
