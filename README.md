@@ -2,4 +2,4 @@
 
 **2021-02-26**
 
-next trial, he came forth in the good old way—head foremost. As
+next trial, he came forth in the good old way—head foremost. As for
