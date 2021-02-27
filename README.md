@@ -2,4 +2,4 @@
 
 **2021-02-27**
 
-teeth, too,
+teeth, too, of
