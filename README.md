@@ -2,4 +2,4 @@
 
 **2021-02-27**
 
-teeth, too, of the most untoward and
+teeth, too, of the most untoward and apparently
