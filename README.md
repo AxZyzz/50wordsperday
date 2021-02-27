@@ -2,4 +2,4 @@
 
 **2021-02-27**
 
-teeth, too, of the most untoward and apparently hopeless impediments; which is a lesson by no means
+teeth, too, of the most untoward and apparently hopeless impediments; which is a lesson by no means to
