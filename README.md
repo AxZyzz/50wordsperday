@@ -2,4 +2,4 @@
 
 **2021-02-28**
 
-to some landsmen,
+to some landsmen, though
