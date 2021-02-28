@@ -2,4 +2,4 @@
 
 **2021-02-28**
 
-to some landsmen, though they themselves may have either seen or heard of some
+to some landsmen, though they themselves may have either seen or heard of some one’s
