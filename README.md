@@ -2,4 +2,4 @@
 
 **2021-02-28**
 
-to some landsmen, though they themselves may have either
+to some landsmen, though they themselves may have either seen
