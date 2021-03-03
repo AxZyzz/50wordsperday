@@ -2,4 +2,4 @@
 
 **2021-03-03**
 
-of which sinks in it like lead almost. But the
+of which sinks in it like lead almost. But the tendency
