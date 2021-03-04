@@ -2,4 +2,4 @@
 
 **2021-03-04**
 
-performing his agile obstetrics on the run, as you may say. Yes, it was a running delivery, so it was. Now, had Tashtego
+performing his agile obstetrics on the run, as you may say. Yes, it was a running delivery, so it was. Now, had Tashtego perished
