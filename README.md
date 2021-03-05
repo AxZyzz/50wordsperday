@@ -2,4 +2,4 @@
 
 **2021-03-05**
 
-secret inner chamber and sanctum sanctorum of the whale. Only
+secret inner chamber and sanctum sanctorum of the whale. Only one
