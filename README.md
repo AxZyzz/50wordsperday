@@ -2,4 +2,4 @@
 
 **2021-03-05**
 
-secret inner chamber and sanctum sanctorum of the whale. Only one sweeter end can
+secret inner chamber and sanctum sanctorum of the whale. Only one sweeter end can readily
