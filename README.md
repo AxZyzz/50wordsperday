@@ -2,4 +2,4 @@
 
 **2021-03-06**
 
-he died
+he died embalmed.
