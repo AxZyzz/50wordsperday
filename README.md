@@ -2,4 +2,4 @@
 
 **2021-03-06**
 
-he died embalmed. How many, think ye, have
+he died embalmed. How many, think ye, have likewise
