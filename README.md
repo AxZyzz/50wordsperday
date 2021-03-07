@@ -2,4 +2,4 @@
 
 **2021-03-07**
 
-yet undertaken. Such an enterprise would seem almost as hopeful as for Lavater
+yet undertaken. Such an enterprise would seem almost as hopeful as for Lavater to
