@@ -2,4 +2,4 @@
 
 **2021-03-08**
 
-the various faces of men, but also attentively studies the faces of horses, birds, serpents, and fish; and
+the various faces of men, but also attentively studies the faces of horses, birds, serpents, and fish; and dwells
