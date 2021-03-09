@@ -2,4 +2,4 @@
 
 **2021-03-09**
 
-Therefore, though I am but ill qualified for a pioneer, in the application of these two
+Therefore, though I am but ill qualified for a pioneer, in the application of these two semi-sciences
