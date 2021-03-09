@@ -2,4 +2,4 @@
 
 **2021-03-09**
 
-Therefore, though I am but ill qualified for
+Therefore, though I am but ill qualified for a
