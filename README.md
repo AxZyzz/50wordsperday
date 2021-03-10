@@ -2,4 +2,4 @@
 
 **2021-03-10**
 
-the nose is the central and most conspicuous of the
+the nose is the central and most conspicuous of the features;
