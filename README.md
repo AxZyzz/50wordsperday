@@ -2,4 +2,4 @@
 
 **2021-03-10**
 
-the nose is the central and most
+the nose is the central and most conspicuous
