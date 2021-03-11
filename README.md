@@ -2,4 +2,4 @@
 
 **2021-03-11**
 
-spire, cupola, monument, or tower of some sort, is deemed almost indispensable to the completion of the scene; so no
+spire, cupola, monument, or tower of some sort, is deemed almost indispensable to the completion of the scene; so no face
