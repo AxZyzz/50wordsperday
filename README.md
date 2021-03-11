@@ -2,4 +2,4 @@
 
 **2021-03-11**
 
-spire, cupola, monument, or
+spire, cupola, monument, or tower
