@@ -2,4 +2,4 @@
 
 **2021-03-12**
 
-so mighty a magnitude, all his proportions are so stately, that the same
+so mighty a magnitude, all his proportions are so stately, that the same deficiency
