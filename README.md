@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-03-12**
+**2021-03-13**
 
-so mighty a magnitude, all his proportions are so stately, that the same deficiency which in the sculptured Jove were hideous, in him is no blemish at all. Nay, it is an added grandeur. A nose to the whale would have been impertinent. As on your physiognomical voyage you sail
+round
