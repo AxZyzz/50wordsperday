@@ -2,4 +2,4 @@
 
 **2021-03-14**
 
-the most imposing physiognomical view to be had of the Sperm Whale, is that of the full front of his head. This aspect is sublime. In thought, a fine human brow is like the East
+the most imposing physiognomical view to be had of the Sperm Whale, is that of the full front of his head. This aspect is sublime. In thought, a fine human brow is like the East when
