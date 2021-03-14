@@ -2,4 +2,4 @@
 
 **2021-03-14**
 
-the most imposing physiognomical view to be had of the Sperm
+the most imposing physiognomical view to be had of the Sperm Whale,
