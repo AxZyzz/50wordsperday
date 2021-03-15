@@ -2,4 +2,4 @@
 
 **2021-03-15**
 
-the bull has a
+the bull has a touch
