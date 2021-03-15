@@ -2,4 +2,4 @@
 
 **2021-03-15**
 
-the bull has
+the bull has a
