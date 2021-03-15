@@ -2,4 +2,4 @@
 
 **2021-03-15**
 
-the bull has a touch of the
+the bull has a touch of the grand
