@@ -2,4 +2,4 @@
 
 **2021-03-15**
 
-the bull has a touch of the grand in it.
+the bull has a touch of the grand in it. Pushing
