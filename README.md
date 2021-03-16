@@ -2,4 +2,4 @@
 
 **2021-03-16**
 
-in most creatures, nay in
+in most creatures, nay in man
