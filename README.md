@@ -2,4 +2,4 @@
 
 **2021-03-18**
 
-that gazing on it,
+that gazing on it, in
