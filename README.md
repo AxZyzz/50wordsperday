@@ -2,4 +2,4 @@
 
 **2021-03-19**
 
-has none, proper; nothing but
+has none, proper; nothing but that
