@@ -2,4 +2,4 @@
 
 **2021-03-19**
 
-has none, proper; nothing but that one broad firmament of a forehead, pleated with riddles;
+has none, proper; nothing but that one broad firmament of a forehead, pleated with riddles; dumbly
