@@ -2,4 +2,4 @@
 
 **2021-03-20**
 
-perceive that
+perceive that horizontal,
