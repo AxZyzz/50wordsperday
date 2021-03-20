@@ -2,4 +2,4 @@
 
 **2021-03-20**
 
-perceive that horizontal, semi-crescentic depression in the forehead’s middle,
+perceive that horizontal, semi-crescentic depression in the forehead’s middle, which,
