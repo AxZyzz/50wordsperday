@@ -2,4 +2,4 @@
 
 **2021-03-20**
 
-perceive that horizontal,
+perceive that horizontal, semi-crescentic
