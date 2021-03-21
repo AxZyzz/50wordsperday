@@ -2,4 +2,4 @@
 
 **2021-03-21**
 
-is moreover declared in
+is moreover declared in his
