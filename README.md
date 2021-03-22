@@ -2,4 +2,4 @@
 
 **2021-03-22**
 
-no tongue, or at least it is so exceedingly
+no tongue, or at least it is so exceedingly small,
