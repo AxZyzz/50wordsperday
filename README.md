@@ -2,4 +2,4 @@
 
 **2021-03-22**
 
-no tongue, or at least it is so exceedingly small, as to be incapable of protrusion. If hereafter any highly
+no tongue, or at least it is so exceedingly small, as to be incapable of protrusion. If hereafter any highly cultured,
