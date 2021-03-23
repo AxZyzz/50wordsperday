@@ -2,4 +2,4 @@
 
 **2021-03-23**
 
-then be sure, exalted
+then be sure, exalted to
