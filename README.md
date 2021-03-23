@@ -2,4 +2,4 @@
 
 **2021-03-23**
 
-then be sure, exalted to Jove’s high seat, the great Sperm Whale shall lord it. Champollion deciphered the wrinkled granite hieroglyphics. But there
+then be sure, exalted to Jove’s high seat, the great Sperm Whale shall lord it. Champollion deciphered the wrinkled granite hieroglyphics. But there is
