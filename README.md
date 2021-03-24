@@ -2,4 +2,4 @@
 
 **2021-03-24**
 
-Sir William Jones, who read in thirty languages, could not
+Sir William Jones, who read in thirty languages, could not read
