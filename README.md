@@ -2,4 +2,4 @@
 
 **2021-03-25**
 
-80. The Nut. If the Sperm Whale be physiognomically a
+80. The Nut. If the Sperm Whale be physiognomically a Sphinx,
