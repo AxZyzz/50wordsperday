@@ -2,4 +2,4 @@
 
 **2021-03-25**
 
-80. The Nut. If the Sperm Whale be physiognomically a Sphinx, to the phrenologist his brain seems that geometrical circle which it is impossible
+80. The Nut. If the Sperm Whale be physiognomically a Sphinx, to the phrenologist his brain seems that geometrical circle which it is impossible to
