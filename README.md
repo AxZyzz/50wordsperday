@@ -2,4 +2,4 @@
 
 **2021-03-26**
 
-skull is as the side of a moderately inclined plane resting throughout on a level base. But in life—as we have elsewhere seen—this inclined plane is angularly filled
+skull is as the side of a moderately inclined plane resting throughout on a level base. But in life—as we have elsewhere seen—this inclined plane is angularly filled up,
