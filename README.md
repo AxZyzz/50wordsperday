@@ -2,4 +2,4 @@
 
 **2021-03-26**
 
-skull is as the side of a moderately
+skull is as the side of a moderately inclined
