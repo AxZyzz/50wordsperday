@@ -2,4 +2,4 @@
 
 **2021-03-27**
 
-crater to bed that part of the mass; while under the long floor
+crater to bed that part of the mass; while under the long floor of
