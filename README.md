@@ -2,4 +2,4 @@
 
 **2021-03-28**
 
-is hidden away behind its vast outworks, like the innermost citadel within the amplified
+is hidden away behind its vast outworks, like the innermost citadel within the amplified fortifications
