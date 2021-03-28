@@ -2,4 +2,4 @@
 
 **2021-03-28**
 
-is hidden away behind its vast outworks, like the innermost
+is hidden away behind its vast outworks, like the innermost citadel
