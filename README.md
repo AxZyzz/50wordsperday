@@ -2,4 +2,4 @@
 
 **2021-03-30**
 
-head of this Leviathan, in the creature’s living
+head of this Leviathan, in the creature’s living intact
