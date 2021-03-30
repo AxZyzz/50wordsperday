@@ -2,4 +2,4 @@
 
 **2021-03-30**
 
-head of this Leviathan, in the creature’s living intact state, is an entire delusion. As
+head of this Leviathan, in the creature’s living intact state, is an entire delusion. As for
