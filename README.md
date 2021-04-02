@@ -2,4 +2,4 @@
 
 **2021-04-02**
 
-fact of his prodigious bulk and power, you can best form
+fact of his prodigious bulk and power, you can best form to
