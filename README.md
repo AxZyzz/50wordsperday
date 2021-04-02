@@ -2,4 +2,4 @@
 
 **2021-04-02**
 
-fact of his prodigious bulk and power, you
+fact of his prodigious bulk and power, you can
