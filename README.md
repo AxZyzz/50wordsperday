@@ -2,4 +2,4 @@
 
 **2021-04-03**
 
-another idea for you. If you attentively
+another idea for you. If you attentively regard
