@@ -2,4 +2,4 @@
 
 **2021-04-03**
 
-another idea for you. If you attentively regard almost any quadruped’s
+another idea for you. If you attentively regard almost any quadruped’s spine,
