@@ -2,4 +2,4 @@
 
 **2021-04-04**
 
-the curious external resemblance, I take it the Germans
+the curious external resemblance, I take it the Germans were
