@@ -2,4 +2,4 @@
 
 **2021-04-04**
 
-the curious external resemblance, I take
+the curious external resemblance, I take it
