@@ -2,4 +2,4 @@
 
 **2021-04-04**
 
-the curious
+the curious external
