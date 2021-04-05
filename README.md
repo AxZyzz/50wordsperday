@@ -2,4 +2,4 @@
 
 **2021-04-05**
 
-prow of his
+prow of his canoe.
