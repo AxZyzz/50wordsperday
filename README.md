@@ -2,4 +2,4 @@
 
 **2021-04-05**
 
-prow of his canoe. Now, I consider that the phrenologists have omitted
+prow of his canoe. Now, I consider that the phrenologists have omitted an
