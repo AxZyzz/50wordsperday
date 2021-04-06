@@ -2,4 +2,4 @@
 
 **2021-04-06**
 
-your skull, whoever you are. A thin
+your skull, whoever you are. A thin joist
