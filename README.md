@@ -2,4 +2,4 @@
 
 **2021-04-06**
 
-your skull, whoever you are. A thin joist of a spine never yet
+your skull, whoever you are. A thin joist of a spine never yet upheld
