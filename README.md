@@ -2,4 +2,4 @@
 
 **2021-04-07**
 
-Whale. His
+Whale. His cranial
