@@ -2,4 +2,4 @@
 
 **2021-04-07**
 
-Whale. His cranial
+Whale. His cranial cavity
