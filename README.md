@@ -2,4 +2,4 @@
 
 **2021-04-07**
 
-Whale. His cranial cavity is continuous with the first neck-vertebra;
+Whale. His cranial cavity is continuous with the first neck-vertebra; and
