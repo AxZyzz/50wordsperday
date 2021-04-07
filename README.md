@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-04-06**
+**2021-04-07**
 
-your skull, whoever you are. A thin joist of a spine never yet upheld a full and noble soul. I rejoice in my spine, as in the firm audacious staff of that flag which I fling half out to the world. Apply this spinal branch of phrenology to the Sperm
+Whale.
