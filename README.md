@@ -2,4 +2,4 @@
 
 **2021-04-07**
 
-Whale. His cranial cavity is
+Whale. His cranial cavity is continuous
