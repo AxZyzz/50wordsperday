@@ -2,4 +2,4 @@
 
 **2021-04-08**
 
-but for a considerable distance remains of large capacity. Now, of
+but for a considerable distance remains of large capacity. Now, of course,
