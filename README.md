@@ -2,4 +2,4 @@
 
 **2021-04-09**
 
-remains of an undecreasing girth, almost
+remains of an undecreasing girth, almost equal
