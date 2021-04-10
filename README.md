@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-04-09**
+**2021-04-10**
 
-remains of an undecreasing girth, almost equal to that of the brain. Under all these circumstances, would it be unreasonable to survey and map out the whale’s spine phrenologically? For, viewed in this light, the wonderful comparative smallness of his brain proper is more than compensated by the wonderful comparative
+magnitude
