@@ -2,4 +2,4 @@
 
 **2021-04-11**
 
-therefore, in some sort, the outer convex mould of it. From
+therefore, in some sort, the outer convex mould of it. From its
