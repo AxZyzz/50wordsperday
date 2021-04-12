@@ -2,4 +2,4 @@
 
 **2021-04-12**
 
-The Virgin. The predestinated day arrived, and
+The Virgin. The predestinated day arrived, and we
