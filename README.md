@@ -2,4 +2,4 @@
 
 **2021-04-12**
 
-The Virgin. The predestinated
+The Virgin. The predestinated day
