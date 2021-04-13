@@ -2,4 +2,4 @@
 
 **2021-04-13**
 
-you still occasionally meet
+you still occasionally meet with
