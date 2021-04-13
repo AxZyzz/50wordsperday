@@ -2,4 +2,4 @@
 
 **2021-04-13**
 
-you still occasionally meet with their flag in the Pacific. For
+you still occasionally meet with their flag in the Pacific. For some
