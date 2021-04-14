@@ -2,4 +2,4 @@
 
 **2021-04-14**
 
-stern. “What has he in his hand there?” cried Starbuck, pointing to something wavingly held by the German. “Impossible!—a lamp-feeder!”
+stern. “What has he in his hand there?” cried Starbuck, pointing to something wavingly held by the German. “Impossible!—a lamp-feeder!” “Not
