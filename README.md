@@ -2,4 +2,4 @@
 
 **2021-04-14**
 
-stern. “What has he in his hand there?” cried Starbuck, pointing
+stern. “What has he in his hand there?” cried Starbuck, pointing to
