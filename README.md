@@ -2,4 +2,4 @@
 
 **2021-04-15**
 
-alongside
+alongside of
