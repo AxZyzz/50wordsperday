@@ -2,4 +2,4 @@
 
 **2021-04-15**
 
-alongside of
+alongside of him?—that’s
