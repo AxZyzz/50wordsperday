@@ -2,4 +2,4 @@
 
 **2021-04-16**
 
-much it may invertedly contradict
+much it may invertedly contradict the
