@@ -2,4 +2,4 @@
 
 **2021-04-16**
 
-much it may invertedly contradict the old
+much it may invertedly contradict the old proverb
