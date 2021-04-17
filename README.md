@@ -2,4 +2,4 @@
 
 **2021-04-17**
 
-heeding what he
+heeding what he had
