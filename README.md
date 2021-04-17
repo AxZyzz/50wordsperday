@@ -2,4 +2,4 @@
 
 **2021-04-17**
 
-heeding what he had in his hand; but in his broken lingo, the German soon evinced
+heeding what he had in his hand; but in his broken lingo, the German soon evinced his
