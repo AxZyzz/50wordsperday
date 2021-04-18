@@ -2,4 +2,4 @@
 
 **2021-04-18**
 
-drop of Bremen oil being gone,
+drop of Bremen oil being gone, and
