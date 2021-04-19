@@ -2,4 +2,4 @@
 
 **2021-04-19**
 
-necessities supplied, Derick departed; but he had not gained his
+necessities supplied, Derick departed; but he had not gained his ship’s
