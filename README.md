@@ -2,4 +2,4 @@
 
 **2021-04-19**
 
-necessities supplied, Derick departed; but he had not gained his ship’s side, when whales were almost simultaneously
+necessities supplied, Derick departed; but he had not gained his ship’s side, when whales were almost simultaneously raised
