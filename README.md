@@ -2,4 +2,4 @@
 
 **2021-04-19**
 
-necessities supplied, Derick departed; but
+necessities supplied, Derick departed; but he
