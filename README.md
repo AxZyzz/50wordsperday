@@ -2,4 +2,4 @@
 
 **2021-04-19**
 
-necessities
+necessities supplied,
