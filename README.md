@@ -2,4 +2,4 @@
 
 **2021-04-20**
 
-the leviathan lamp-feeders. Now, the game having risen to
+the leviathan lamp-feeders. Now, the game having risen to leeward,
