@@ -2,4 +2,4 @@
 
 **2021-04-20**
 
-the leviathan lamp-feeders. Now, the game having risen to leeward, he and the other three German boats that soon followed him, had
+the leviathan lamp-feeders. Now, the game having risen to leeward, he and the other three German boats that soon followed him, had considerably
