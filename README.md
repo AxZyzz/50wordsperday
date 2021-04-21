@@ -2,4 +2,4 @@
 
 **2021-04-21**
 
-the wind, rubbing their
+the wind, rubbing their flanks
