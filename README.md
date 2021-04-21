@@ -2,4 +2,4 @@
 
 **2021-04-21**
 
-the wind, rubbing their flanks as closely as so many spans of horses in harness.
+the wind, rubbing their flanks as closely as so many spans of horses in harness. They
