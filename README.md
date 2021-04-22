@@ -2,4 +2,4 @@
 
 **2021-04-22**
 
-by his comparatively slow progress, as
+by his comparatively slow progress, as well
