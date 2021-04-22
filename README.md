@@ -2,4 +2,4 @@
 
 **2021-04-22**
 
-by his comparatively slow progress, as well as by the unusual yellowish incrustations overgrowing him, seemed
+by his comparatively slow progress, as well as by the unusual yellowish incrustations overgrowing him, seemed afflicted
