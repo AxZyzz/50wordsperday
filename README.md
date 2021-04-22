@@ -2,4 +2,4 @@
 
 **2021-04-22**
 
-by his
+by his comparatively
