@@ -2,4 +2,4 @@
 
 **2021-04-22**
 
-by his comparatively
+by his comparatively slow
