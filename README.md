@@ -2,4 +2,4 @@
 
 **2021-04-23**
 
-he stuck to
+he stuck to their
