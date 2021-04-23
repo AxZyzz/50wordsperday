@@ -2,4 +2,4 @@
 
 **2021-04-23**
 
-he stuck to their wake, though indeed their back water must have retarded him, because
+he stuck to their wake, though indeed their back water must have retarded him, because the
