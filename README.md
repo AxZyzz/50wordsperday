@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-04-22**
+**2021-04-23**
 
-by his comparatively slow progress, as well as by the unusual yellowish incrustations overgrowing him, seemed afflicted with the jaundice, or some other infirmity. Whether this whale belonged to the pod in advance, seemed questionable; for it is not customary for such venerable leviathans to be at all social. Nevertheless,
+he
