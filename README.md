@@ -2,4 +2,4 @@
 
 **2021-04-24**
 
-gush, and spending itself in torn shreds, followed by strange subterranean commotions in
+gush, and spending itself in torn shreds, followed by strange subterranean commotions in him,
