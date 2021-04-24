@@ -2,4 +2,4 @@
 
 **2021-04-24**
 
-gush, and spending itself in torn shreds, followed
+gush, and spending itself in torn shreds, followed by
