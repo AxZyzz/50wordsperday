@@ -2,4 +2,4 @@
 
 **2021-04-25**
 
-of stomach-ache! Adverse
+of stomach-ache! Adverse winds
