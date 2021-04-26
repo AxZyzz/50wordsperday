@@ -2,4 +2,4 @@
 
 **2021-04-26**
 
-load of frightened horses, careens, buries,
+load of frightened horses, careens, buries, rolls,
