@@ -2,4 +2,4 @@
 
 **2021-04-27**
 
-lost that fin in battle, or had been born without
+lost that fin in battle, or had been born without it,
