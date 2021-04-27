@@ -2,4 +2,4 @@
 
 **2021-04-27**
 
-lost that fin in battle, or had been born without it, it were hard to say. “Only wait a bit, old chap, and I’ll give ye
+lost that fin in battle, or had been born without it, it were hard to say. “Only wait a bit, old chap, and I’ll give ye a
