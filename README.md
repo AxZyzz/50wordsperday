@@ -2,4 +2,4 @@
 
 **2021-04-28**
 
-“Give way, or the German will have him.” With one intent all the combined rival boats were pointed for this one fish,
+“Give way, or the German will have him.” With one intent all the combined rival boats were pointed for this one fish, because
