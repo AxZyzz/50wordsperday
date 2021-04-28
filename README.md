@@ -2,4 +2,4 @@
 
 **2021-04-28**
 
-“Give way, or the German will have him.” With one
+“Give way, or the German will have him.” With one intent
