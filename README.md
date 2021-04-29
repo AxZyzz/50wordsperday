@@ -2,4 +2,4 @@
 
 **2021-04-29**
 
-velocity, moreover,
+velocity, moreover, as
