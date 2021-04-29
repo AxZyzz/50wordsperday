@@ -2,4 +2,4 @@
 
 **2021-04-29**
 
-velocity, moreover, as almost to defy pursuit for the time. At this juncture the Pequod’s keels had shot by
+velocity, moreover, as almost to defy pursuit for the time. At this juncture the Pequod’s keels had shot by the
