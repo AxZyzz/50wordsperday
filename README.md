@@ -2,4 +2,4 @@
 
 **2021-04-29**
 
-velocity, moreover, as almost to defy pursuit for the time.
+velocity, moreover, as almost to defy pursuit for the time. At
