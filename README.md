@@ -2,4 +2,4 @@
 
 **2021-04-30**
 
-they feared, was, that from being already
+they feared, was, that from being already so
