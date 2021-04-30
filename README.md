@@ -2,4 +2,4 @@
 
 **2021-04-30**
 
-they feared, was, that from being already so nigh to his mark, he would
+they feared, was, that from being already so nigh to his mark, he would be
