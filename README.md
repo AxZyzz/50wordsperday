@@ -2,4 +2,4 @@
 
 **2021-04-30**
 
-they feared, was,
+they feared, was, that
