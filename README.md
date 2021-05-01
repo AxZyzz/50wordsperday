@@ -2,4 +2,4 @@
 
 **2021-05-01**
 
-at the other boats. “The ungracious and ungrateful dog!” cried Starbuck; “he mocks and dares me with the
+at the other boats. “The ungracious and ungrateful dog!” cried Starbuck; “he mocks and dares me with the very
