@@ -2,4 +2,4 @@
 
 **2021-05-02**
 
-my religion to get mad; but I’d like to eat that villainous Yarman—Pull—won’t ye? Are ye going to let
+my religion to get mad; but I’d like to eat that villainous Yarman—Pull—won’t ye? Are ye going to let that
