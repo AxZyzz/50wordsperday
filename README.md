@@ -2,4 +2,4 @@
 
 **2021-05-02**
 
-my religion to get mad; but
+my religion to get mad; but I’d
