@@ -2,4 +2,4 @@
 
 **2021-05-02**
 
-my religion to
+my religion to get
