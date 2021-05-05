@@ -2,4 +2,4 @@
 
 **2021-05-05**
 
-duff, my lads—such a sog! such a sogger!
+duff, my lads—such a sog! such a sogger! Don’t
