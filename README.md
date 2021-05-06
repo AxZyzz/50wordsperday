@@ -2,4 +2,4 @@
 
 **2021-05-06**
 
-his oil-can; perhaps with the double view of retarding his rivals’ way, and at the same time economically
+his oil-can; perhaps with the double view of retarding his rivals’ way, and at the same time economically accelerating
