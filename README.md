@@ -2,4 +2,4 @@
 
 **2021-05-07**
 
-are you the man to snap your spine in two-and-twenty pieces for the honor
+are you the man to snap your spine in two-and-twenty pieces for the honor of
