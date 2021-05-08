@@ -2,4 +2,4 @@
 
 **2021-05-08**
 
-neared him. In that fine, loose, chivalrous attitude of the headsman when
+neared him. In that fine, loose, chivalrous attitude of the headsman when drawing
