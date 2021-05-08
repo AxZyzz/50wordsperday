@@ -2,4 +2,4 @@
 
 **2021-05-08**
 
-neared him. In that fine,
+neared him. In that fine, loose,
