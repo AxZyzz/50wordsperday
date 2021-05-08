@@ -2,4 +2,4 @@
 
 **2021-05-08**
 
-neared
+neared him.
