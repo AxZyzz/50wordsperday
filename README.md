@@ -2,4 +2,4 @@
 
 **2021-05-10**
 
-his white-ash, and while, in consequence, Derick’s boat was nigh to capsizing, and
+his white-ash, and while, in consequence, Derick’s boat was nigh to capsizing, and he
