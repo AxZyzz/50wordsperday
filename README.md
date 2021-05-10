@@ -2,4 +2,4 @@
 
 **2021-05-10**
 
-his white-ash, and while, in consequence, Derick’s boat
+his white-ash, and while, in consequence, Derick’s boat was
