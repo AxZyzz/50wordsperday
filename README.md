@@ -2,4 +2,4 @@
 
 **2021-05-11**
 
-instant more, and all four boats were diagonically in the whale’s immediate
+instant more, and all four boats were diagonically in the whale’s immediate wake,
