@@ -2,4 +2,4 @@
 
 **2021-05-11**
 
-instant more, and all four boats were
+instant more, and all four boats were diagonically
