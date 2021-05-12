@@ -2,4 +2,4 @@
 
 **2021-05-12**
 
-a continual tormented jet;
+a continual tormented jet; while
