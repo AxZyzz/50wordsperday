@@ -2,4 +2,4 @@
 
 **2021-05-13**
 
-his one beating fin. So have I seen a bird with clipped wing making affrighted broken circles in the air, vainly striving to
+his one beating fin. So have I seen a bird with clipped wing making affrighted broken circles in the air, vainly striving to escape
