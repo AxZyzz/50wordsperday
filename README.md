@@ -2,4 +2,4 @@
 
 **2021-05-14**
 
-of the sea, was chained up
+of the sea, was chained up and
