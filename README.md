@@ -2,4 +2,4 @@
 
 **2021-05-15**
 
-so pitied. Seeing now
+so pitied. Seeing now that
