@@ -2,4 +2,4 @@
 
 **2021-05-15**
 
-so pitied. Seeing now that but a very few moments more would give the Pequod’s boats the advantage,
+so pitied. Seeing now that but a very few moments more would give the Pequod’s boats the advantage, and
