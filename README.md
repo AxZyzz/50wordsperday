@@ -2,4 +2,4 @@
 
 **2021-05-16**
 
-But no sooner did his harpooneer stand up for the stroke, than
+But no sooner did his harpooneer stand up for the stroke, than all
