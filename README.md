@@ -2,4 +2,4 @@
 
 **2021-05-17**
 
-foam and white-fire! The three boats, in the first fury of the whale’s
+foam and white-fire! The three boats, in the first fury of the whale’s headlong
