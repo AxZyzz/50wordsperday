@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-05-17**
+**2021-05-18**
 
-foam and white-fire! The three boats, in the first fury of the whale’s headlong rush, bumped the German’s aside with such force, that both Derick and his baffled harpooneer were spilled out, and sailed over by the three flying keels. “Don’t be afraid, my butter-boxes,” cried Stubb, casting a passing
+glance
