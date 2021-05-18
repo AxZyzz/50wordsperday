@@ -2,4 +2,4 @@
 
 **2021-05-18**
 
-glance upon them as he shot by; “ye’ll be picked up presently—all right—I saw
+glance upon them as he shot by; “ye’ll be picked up presently—all right—I saw some
