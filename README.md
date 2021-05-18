@@ -2,4 +2,4 @@
 
 **2021-05-18**
 
-glance upon them as he shot
+glance upon them as he shot by;
