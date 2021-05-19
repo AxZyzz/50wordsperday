@@ -2,4 +2,4 @@
 
 **2021-05-19**
 
-puts me in mind
+puts me in mind of
