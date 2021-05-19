@@ -2,4 +2,4 @@
 
 **2021-05-19**
 
-puts me in mind of fastening to an elephant in
+puts me in mind of fastening to an elephant in a
