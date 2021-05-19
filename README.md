@@ -2,4 +2,4 @@
 
 **2021-05-19**
 
-puts me in mind of fastening to
+puts me in mind of fastening to an
