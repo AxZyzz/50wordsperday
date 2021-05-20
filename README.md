@@ -2,4 +2,4 @@
 
 **2021-05-20**
 
-to Davy Jones—all a rush down an endless inclined plane! Hurrah! this whale carries the
+to Davy Jones—all a rush down an endless inclined plane! Hurrah! this whale carries the everlasting
