@@ -2,4 +2,4 @@
 
 **2021-05-21**
 
-deep grooves in them; while so fearful were the harpooneers that this rapid sounding would soon
+deep grooves in them; while so fearful were the harpooneers that this rapid sounding would soon exhaust
