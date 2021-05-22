@@ -2,4 +2,4 @@
 
 **2021-05-22**
 
-whence the three ropes went straight down into the blue—the gunwales
+whence the three ropes went straight down into the blue—the gunwales of
