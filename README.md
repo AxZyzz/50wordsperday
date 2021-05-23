@@ -2,4 +2,4 @@
 
 **2021-05-23**
 
-the position was
+the position was a
