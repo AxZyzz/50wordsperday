@@ -2,4 +2,4 @@
 
 **2021-05-23**
 
-the position was a little ticklish. But though boats have been taken down and lost in this
+the position was a little ticklish. But though boats have been taken down and lost in this way,
