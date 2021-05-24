@@ -2,4 +2,4 @@
 
 **2021-05-24**
 
-into soon rising again to meet the sharp lance of his foes. Yet
+into soon rising again to meet the sharp lance of his foes. Yet not
