@@ -2,4 +2,4 @@
 
 **2021-05-25**
 
-the more he is exhausted. Because, owing
+the more he is exhausted. Because, owing to
