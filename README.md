@@ -2,4 +2,4 @@
 
 **2021-05-25**
 
-the more he is exhausted. Because, owing to the enormous surface of him—in a full grown sperm whale something less
+the more he is exhausted. Because, owing to the enormous surface of him—in a full grown sperm whale something less than
