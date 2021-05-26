@@ -2,4 +2,4 @@
 
 **2021-05-26**
 
-vast, then, the burden
+vast, then, the burden of
