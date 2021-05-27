@@ -2,4 +2,4 @@
 
 **2021-05-27**
 
-board. As the three boats lay there on that gently rolling sea, gazing down into its eternal
+board. As the three boats lay there on that gently rolling sea, gazing down into its eternal blue
