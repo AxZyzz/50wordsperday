@@ -2,4 +2,4 @@
 
 **2021-05-27**
 
-board. As the three boats lay there on that gently rolling sea, gazing down into its eternal blue noon; and as not a single groan or cry of any sort,
+board. As the three boats lay there on that gently rolling sea, gazing down into its eternal blue noon; and as not a single groan or cry of any sort, nay,
