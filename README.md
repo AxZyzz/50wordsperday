@@ -2,4 +2,4 @@
 
 **2021-05-27**
 
-board. As the three boats lay there on that
+board. As the three boats lay there on that gently
