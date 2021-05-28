@@ -2,4 +2,4 @@
 
 **2021-05-28**
 
-that beneath all that silence and placidity, the utmost monster of the seas was writhing and wrenching in
+that beneath all that silence and placidity, the utmost monster of the seas was writhing and wrenching in agony!
