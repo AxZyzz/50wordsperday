@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-05-27**
+**2021-05-28**
 
-board. As the three boats lay there on that gently rolling sea, gazing down into its eternal blue noon; and as not a single groan or cry of any sort, nay, not so much as a ripple or a bubble came up from its depths; what landsman would have thought,
+that
