@@ -2,4 +2,4 @@
 
 **2021-05-29**
 
-eight day clock. Suspended? and to
+eight day clock. Suspended? and to what?
