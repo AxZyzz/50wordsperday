@@ -2,4 +2,4 @@
 
 **2021-05-29**
 
-eight day clock. Suspended? and to what? To three bits of board. Is
+eight day clock. Suspended? and to what? To three bits of board. Is this
