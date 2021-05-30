@@ -2,4 +2,4 @@
 
 **2021-05-30**
 
-nor the habergeon: he esteemeth iron as straw; the arrow cannot make
+nor the habergeon: he esteemeth iron as straw; the arrow cannot make him
