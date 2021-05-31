@@ -2,4 +2,4 @@
 
 **2021-05-31**
 
-Leviathan had run his head under the mountains of the sea, to hide him from the Pequod’s fish-spears! In that sloping afternoon sunlight, the shadows that the three boats sent down beneath the surface, must have been long enough and broad
+Leviathan had run his head under the mountains of the sea, to hide him from the Pequod’s fish-spears! In that sloping afternoon sunlight, the shadows that the three boats sent down beneath the surface, must have been long enough and broad enough
