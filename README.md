@@ -2,4 +2,4 @@
 
 **2021-05-31**
 
-Leviathan had run
+Leviathan had run his
