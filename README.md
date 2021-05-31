@@ -2,4 +2,4 @@
 
 **2021-05-31**
 
-Leviathan had run his head under the mountains of the sea, to hide him from the Pequod’s
+Leviathan had run his head under the mountains of the sea, to hide him from the Pequod’s fish-spears!
