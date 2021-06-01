@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-05-31**
+**2021-06-01**
 
-Leviathan had run his head under the mountains of the sea, to hide him from the Pequod’s fish-spears! In that sloping afternoon sunlight, the shadows that the three boats sent down beneath the surface, must have been long enough and broad enough to shade half Xerxes’ army. Who can tell
+how
