@@ -2,4 +2,4 @@
 
 **2021-06-01**
 
-how appalling to the wounded whale must have been such huge phantoms flitting over his head! “Stand by, men; he stirs,” cried Starbuck,
+how appalling to the wounded whale must have been such huge phantoms flitting over his head! “Stand by, men; he stirs,” cried Starbuck, as
