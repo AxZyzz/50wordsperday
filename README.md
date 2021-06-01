@@ -2,4 +2,4 @@
 
 **2021-06-01**
 
-how appalling to the wounded whale must have been such huge phantoms
+how appalling to the wounded whale must have been such huge phantoms flitting
