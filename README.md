@@ -2,4 +2,4 @@
 
 **2021-06-02**
 
-that every oarsman felt them in his seat. The next moment, relieved in great part from the downward strain at the bows,
+that every oarsman felt them in his seat. The next moment, relieved in great part from the downward strain at the bows, the
