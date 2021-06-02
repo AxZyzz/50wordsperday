@@ -2,4 +2,4 @@
 
 **2021-06-02**
 
-that every oarsman
+that every oarsman felt
