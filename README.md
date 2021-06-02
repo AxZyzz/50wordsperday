@@ -2,4 +2,4 @@
 
 **2021-06-02**
 
-that every oarsman felt them in his seat. The next moment, relieved in great
+that every oarsman felt them in his seat. The next moment, relieved in great part
