@@ -2,4 +2,4 @@
 
 **2021-06-03**
 
-Haul in!” cried Starbuck again; “he’s rising.” The lines, of which, hardly an instant before, not one hand’s breadth could have been gained, were now in long quick coils
+Haul in!” cried Starbuck again; “he’s rising.” The lines, of which, hardly an instant before, not one hand’s breadth could have been gained, were now in long quick coils flung
