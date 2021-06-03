@@ -2,4 +2,4 @@
 
 **2021-06-03**
 
-Haul in!” cried Starbuck again; “he’s
+Haul in!” cried Starbuck again; “he’s rising.”
