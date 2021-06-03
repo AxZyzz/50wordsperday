@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-06-02**
+**2021-06-03**
 
-that every oarsman felt them in his seat. The next moment, relieved in great part from the downward strain at the bows, the boats gave a sudden bounce upwards, as a small icefield will, when a dense herd of white bears are scared from it into the sea. “Haul in!
+Haul
