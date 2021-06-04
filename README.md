@@ -2,4 +2,4 @@
 
 **2021-06-04**
 
-motions plainly
+motions plainly denoted
