@@ -2,4 +2,4 @@
 
 **2021-06-04**
 
-motions plainly denoted his extreme exhaustion. In most land animals there
+motions plainly denoted his extreme exhaustion. In most land animals there are
