@@ -2,4 +2,4 @@
 
 **2021-06-04**
 
-motions plainly denoted his extreme
+motions plainly denoted his extreme exhaustion.
