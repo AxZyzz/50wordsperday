@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-06-04**
+**2021-06-05**
 
-motions plainly denoted his extreme exhaustion. In most land animals there are certain valves or flood-gates in many of their veins, whereby when wounded, the blood is in some degree at least instantly shut off in certain directions. Not so with the whale; one of whose peculiarities it is to
+have
