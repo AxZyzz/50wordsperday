@@ -2,4 +2,4 @@
 
 **2021-06-05**
 
-have an entire non-valvular structure of the blood-vessels, so that
+have an entire non-valvular structure of the blood-vessels, so that when
