@@ -2,4 +2,4 @@
 
 **2021-06-05**
 
-have an entire non-valvular structure of the blood-vessels, so that when pierced even by so small
+have an entire non-valvular structure of the blood-vessels, so that when pierced even by so small a
