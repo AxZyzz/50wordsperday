@@ -2,4 +2,4 @@
 
 **2021-06-06**
 
-surface, his life may be said to pour from him in incessant streams. Yet so vast is the quantity of blood in him, and so
+surface, his life may be said to pour from him in incessant streams. Yet so vast is the quantity of blood in him, and so distant
