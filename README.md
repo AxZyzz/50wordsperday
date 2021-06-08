@@ -2,4 +2,4 @@
 
 **2021-06-08**
 
-playing, while
+playing, while the
