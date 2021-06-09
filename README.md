@@ -2,4 +2,4 @@
 
 **2021-06-09**
 
-the boats now more closely surrounded
+the boats now more closely surrounded him,
