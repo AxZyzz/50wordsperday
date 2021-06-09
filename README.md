@@ -2,4 +2,4 @@
 
 **2021-06-09**
 
-the boats now more closely surrounded him, the whole upper part of his form,
+the boats now more closely surrounded him, the whole upper part of his form, with
