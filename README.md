@@ -2,4 +2,4 @@
 
 **2021-06-10**
 
-when prostrate,
+when prostrate, so
