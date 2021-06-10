@@ -2,4 +2,4 @@
 
 **2021-06-10**
 
-when prostrate, so from the points which the whale’s eyes had
+when prostrate, so from the points which the whale’s eyes had once
