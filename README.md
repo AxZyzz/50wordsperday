@@ -2,4 +2,4 @@
 
 **2021-06-11**
 
-light the gay bridals and other
+light the gay bridals and other merry-makings
