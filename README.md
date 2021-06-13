@@ -2,4 +2,4 @@
 
 **2021-06-13**
 
-whale now spouting thick blood,
+whale now spouting thick blood, with
