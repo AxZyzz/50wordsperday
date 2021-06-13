@@ -2,4 +2,4 @@
 
 **2021-06-13**
 
-whale now spouting thick blood, with swift fury blindly darted at the craft, bespattering
+whale now spouting thick blood, with swift fury blindly darted at the craft, bespattering them
