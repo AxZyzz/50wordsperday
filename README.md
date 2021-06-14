@@ -2,4 +2,4 @@
 
 **2021-06-14**
 
-he helplessly rolled away from
+he helplessly rolled away from the
