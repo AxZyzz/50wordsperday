@@ -2,4 +2,4 @@
 
 **2021-06-14**
 
-he helplessly rolled away from the wreck he had made; lay panting
+he helplessly rolled away from the wreck he had made; lay panting on
