@@ -2,4 +2,4 @@
 
 **2021-06-15**
 
-last expiring spout. As when by unseen hands the water is
+last expiring spout. As when by unseen hands the water is gradually
