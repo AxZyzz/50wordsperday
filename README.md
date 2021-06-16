@@ -2,4 +2,4 @@
 
 **2021-06-16**
 
-the body showed
+the body showed symptoms
