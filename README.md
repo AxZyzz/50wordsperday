@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-06-15**
+**2021-06-16**
 
-last expiring spout. As when by unseen hands the water is gradually drawn off from some mighty fountain, and with half-stifled melancholy gurglings the spray-column lowers and lowers to the ground—so the last long dying spout of the whale. Soon, while the crews were awaiting the arrival of the ship,
+the
