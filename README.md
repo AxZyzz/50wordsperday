@@ -2,4 +2,4 @@
 
 **2021-06-17**
 
-the ship drew nigh, the whale was transferred to her side, and was strongly secured there by
+the ship drew nigh, the whale was transferred to her side, and was strongly secured there by the
