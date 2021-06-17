@@ -2,4 +2,4 @@
 
 **2021-06-17**
 
-the ship drew nigh, the whale
+the ship drew nigh, the whale was
