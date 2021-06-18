@@ -2,4 +2,4 @@
 
 **2021-06-18**
 
-the entire length of
+the entire length of a
