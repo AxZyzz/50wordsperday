@@ -2,4 +2,4 @@
 
 **2021-06-18**
 
-the entire length of a corroded harpoon was found
+the entire length of a corroded harpoon was found imbedded
