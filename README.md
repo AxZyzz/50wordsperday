@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-06-17**
+**2021-06-18**
 
-the ship drew nigh, the whale was transferred to her side, and was strongly secured there by the stiffest fluke-chains, for it was plain that unless artificially upheld, the body would at once sink to the bottom. It so chanced that almost upon first cutting into him with the spade,
+the
