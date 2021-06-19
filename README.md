@@ -2,4 +2,4 @@
 
 **2021-06-19**
 
-kind to denote
+kind to denote their
