@@ -2,4 +2,4 @@
 
 **2021-06-19**
 
-kind to denote their
+kind to denote their place;
