@@ -2,4 +2,4 @@
 
 **2021-06-19**
 
-kind to denote their place; therefore, there must needs have been some other unknown reason in the present case fully to account for the ulceration
+kind to denote their place; therefore, there must needs have been some other unknown reason in the present case fully to account for the ulceration alluded
