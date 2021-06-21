@@ -2,4 +2,4 @@
 
 **2021-06-21**
 
-to further discoveries,
+to further discoveries, by
