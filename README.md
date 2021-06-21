@@ -2,4 +2,4 @@
 
 **2021-06-21**
 
-to further discoveries, by the
+to further discoveries, by the ship’s
