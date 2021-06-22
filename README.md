@@ -2,4 +2,4 @@
 
 **2021-06-22**
 
-ship would have been capsized, if still persisting in
+ship would have been capsized, if still persisting in locking
