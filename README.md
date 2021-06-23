@@ -2,4 +2,4 @@
 
 **2021-06-23**
 
-everything in the Pequod was aslant. To cross to the other side of the deck was like walking up the steep gabled roof
+everything in the Pequod was aslant. To cross to the other side of the deck was like walking up the steep gabled roof of
