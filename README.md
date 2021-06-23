@@ -2,4 +2,4 @@
 
 **2021-06-23**
 
-everything in the Pequod
+everything in the Pequod was
