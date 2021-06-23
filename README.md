@@ -2,4 +2,4 @@
 
 **2021-06-23**
 
-everything in the Pequod was aslant. To cross
+everything in the Pequod was aslant. To cross to
