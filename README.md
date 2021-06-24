@@ -2,4 +2,4 @@
 
 **2021-06-24**
 
-In vain handspikes and crows were brought to bear upon
+In vain handspikes and crows were brought to bear upon the
