@@ -2,4 +2,4 @@
 
 **2021-06-26**
 
-say with your handspikes, and run one
+say with your handspikes, and run one of
