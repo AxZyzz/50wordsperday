@@ -2,4 +2,4 @@
 
 **2021-06-26**
 
-say with your handspikes, and run one of ye for a prayer book and a pen-knife, and cut the big chains.” “Knife? Aye, aye,” cried Queequeg, and seizing the carpenter’s
+say with your handspikes, and run one of ye for a prayer book and a pen-knife, and cut the big chains.” “Knife? Aye, aye,” cried Queequeg, and seizing the carpenter’s heavy
