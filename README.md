@@ -2,4 +2,4 @@
 
 **2021-06-26**
 
-say with your handspikes,
+say with your handspikes, and
