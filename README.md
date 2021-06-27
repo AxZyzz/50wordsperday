@@ -2,4 +2,4 @@
 
 **2021-06-27**
 
-few strokes, full of sparks, were given,
+few strokes, full of sparks, were given, when
