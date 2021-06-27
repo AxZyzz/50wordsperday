@@ -2,4 +2,4 @@
 
 **2021-06-27**
 
-few strokes, full of sparks,
+few strokes, full of sparks, were
