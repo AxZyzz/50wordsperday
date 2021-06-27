@@ -2,4 +2,4 @@
 
 **2021-06-27**
 
-few strokes, full of sparks, were given, when the exceeding strain effected the rest. With a
+few strokes, full of sparks, were given, when the exceeding strain effected the rest. With a terrific
