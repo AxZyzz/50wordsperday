@@ -2,4 +2,4 @@
 
 **2021-06-27**
 
-few strokes, full
+few strokes, full of
