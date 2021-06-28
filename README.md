@@ -2,4 +2,4 @@
 
 **2021-06-28**
 
-accounted for
+accounted for it.
