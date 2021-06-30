@@ -2,4 +2,4 @@
 
 **2021-06-30**
 
-warm flush and May of life, with all their panting lard about them; even these brawny, buoyant heroes do sometimes sink. Be it said,
+warm flush and May of life, with all their panting lard about them; even these brawny, buoyant heroes do sometimes sink. Be it said, however,
