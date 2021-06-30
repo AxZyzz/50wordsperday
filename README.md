@@ -2,4 +2,4 @@
 
 **2021-06-30**
 
-warm flush and May of life, with
+warm flush and May of life, with all
