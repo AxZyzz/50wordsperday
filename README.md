@@ -2,4 +2,4 @@
 
 **2021-07-01**
 
-do. This difference in the species is no doubt imputable in no small degree to the greater quantity of bone in the Right Whale; his Venetian
+do. This difference in the species is no doubt imputable in no small degree to the greater quantity of bone in the Right Whale; his Venetian blinds
