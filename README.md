@@ -2,4 +2,4 @@
 
 **2021-07-02**
 
-lapse of many hours or
+lapse of many hours or several
