@@ -2,4 +2,4 @@
 
 **2021-07-02**
 
-lapse of many hours
+lapse of many hours or
