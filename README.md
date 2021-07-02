@@ -2,4 +2,4 @@
 
 **2021-07-02**
 
-lapse of many hours or several days, the sunken whale again
+lapse of many hours or several days, the sunken whale again rises,
