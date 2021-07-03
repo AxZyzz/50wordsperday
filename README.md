@@ -2,4 +2,4 @@
 
 **2021-07-03**
 
-In the Shore Whaling, on soundings, among the Bays of New Zealand,
+In the Shore Whaling, on soundings, among the Bays of New Zealand, when
