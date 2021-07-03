@@ -2,4 +2,4 @@
 
 **2021-07-03**
 
-In the Shore Whaling, on soundings, among
+In the Shore Whaling, on soundings, among the
