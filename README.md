@@ -2,4 +2,4 @@
 
 **2021-07-04**
 
-It was not long after the sinking of the body that a cry was heard from
+It was not long after the sinking of the body that a cry was heard from the
