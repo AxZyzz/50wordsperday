@@ -2,4 +2,4 @@
 
 **2021-07-04**
 
-It was not long after
+It was not long after the
