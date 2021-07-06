@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-07-05**
+**2021-07-06**
 
-power of swimming. Nevertheless, the Fin-Back’s spout is so similar to the Sperm Whale’s, that by unskilful fishermen it is often mistaken for it. And consequently Derick and all his host were now in valiant chase of this unnearable brute. The Virgin crowding all sail, made after her four young
+keels,
