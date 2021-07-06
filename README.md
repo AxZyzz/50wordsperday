@@ -2,4 +2,4 @@
 
 **2021-07-06**
 
-keels, and thus they all disappeared far to leeward, still in bold, hopeful chase. Oh! many are the Fin-Backs, and
+keels, and thus they all disappeared far to leeward, still in bold, hopeful chase. Oh! many are the Fin-Backs, and many
