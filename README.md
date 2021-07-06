@@ -2,4 +2,4 @@
 
 **2021-07-06**
 
-keels, and thus they all disappeared far to leeward,
+keels, and thus they all disappeared far to leeward, still
