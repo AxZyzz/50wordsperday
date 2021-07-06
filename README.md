@@ -2,4 +2,4 @@
 
 **2021-07-06**
 
-keels, and
+keels, and thus
