@@ -2,4 +2,4 @@
 
 **2021-07-07**
 
-dive into this matter of whaling, and push my researches up to the very spring-head of it
+dive into this matter of whaling, and push my researches up to the very spring-head of it so
