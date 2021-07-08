@@ -2,4 +2,4 @@
 
 **2021-07-08**
 
-have shed distinction
+have shed distinction upon
