@@ -2,4 +2,4 @@
 
 **2021-07-08**
 
-have shed distinction upon it, I am transported with the reflection that I
+have shed distinction upon it, I am transported with the reflection that I myself
