@@ -2,4 +2,4 @@
 
 **2021-07-09**
 
-by our brotherhood was not killed with any sordid intent.
+by our brotherhood was not killed with any sordid intent. Those
