@@ -2,4 +2,4 @@
 
 **2021-07-09**
 
-by our brotherhood was not killed with any sordid intent. Those were the knightly days of our profession, when we only
+by our brotherhood was not killed with any sordid intent. Those were the knightly days of our profession, when we only bore
