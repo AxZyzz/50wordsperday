@@ -2,4 +2,4 @@
 
 **2021-07-10**
 
-a king, was tied to a rock on the sea-coast, and as Leviathan was in the
+a king, was tied to a rock on the sea-coast, and as Leviathan was in the very
