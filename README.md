@@ -2,4 +2,4 @@
 
 **2021-07-10**
 
-a king, was
+a king, was tied
