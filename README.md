@@ -2,4 +2,4 @@
 
 **2021-07-11**
 
-of the present day; inasmuch as this Leviathan was slain at the
+of the present day; inasmuch as this Leviathan was slain at the very
