@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-07-10**
+**2021-07-11**
 
-a king, was tied to a rock on the sea-coast, and as Leviathan was in the very act of carrying her off, Perseus, the prince of whalemen, intrepidly advancing, harpooned the monster, and delivered and married the maid. It was an admirable artistic exploit, rarely achieved by the best harpooneers
+of
