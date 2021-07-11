@@ -2,4 +2,4 @@
 
 **2021-07-11**
 
-of the present day; inasmuch
+of the present day; inasmuch as
