@@ -2,4 +2,4 @@
 
 **2021-07-12**
 
-whale, which the city’s legends and all the inhabitants asserted
+whale, which the city’s legends and all the inhabitants asserted to
