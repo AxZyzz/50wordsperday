@@ -2,4 +2,4 @@
 
 **2021-07-12**
 
-whale, which the city’s legends and
+whale, which the city’s legends and all
