@@ -2,4 +2,4 @@
 
 **2021-07-13**
 
-Joppa that Jonah set sail. Akin to
+Joppa that Jonah set sail. Akin to the
