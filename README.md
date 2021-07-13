@@ -2,4 +2,4 @@
 
 **2021-07-13**
 
-Joppa that Jonah set sail. Akin to the adventure of Perseus
+Joppa that Jonah set sail. Akin to the adventure of Perseus and
