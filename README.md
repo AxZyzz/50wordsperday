@@ -2,4 +2,4 @@
 
 **2021-07-14**
 
-jumbled together, and often stand
+jumbled together, and often stand for
