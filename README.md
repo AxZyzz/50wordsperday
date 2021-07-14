@@ -2,4 +2,4 @@
 
 **2021-07-14**
 
-jumbled together, and often stand for each other. “Thou art as
+jumbled together, and often stand for each other. “Thou art as a
