@@ -2,4 +2,4 @@
 
 **2021-07-15**
 
-the exploit had St. George but encountered a crawling
+the exploit had St. George but encountered a crawling reptile
