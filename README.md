@@ -2,4 +2,4 @@
 
 **2021-07-15**
 
-the exploit had St. George but
+the exploit had St. George but encountered
