@@ -2,4 +2,4 @@
 
 **2021-07-16**
 
-whale. Let not the modern
+whale. Let not the modern paintings
