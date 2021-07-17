@@ -2,4 +2,4 @@
 
 **2021-07-17**
 
-when the true form of the whale was unknown to artists; and considering that as in Perseus’ case, St. George’s whale might
+when the true form of the whale was unknown to artists; and considering that as in Perseus’ case, St. George’s whale might have
