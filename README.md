@@ -2,4 +2,4 @@
 
 **2021-07-17**
 
-when the true form of the whale was
+when the true form of the whale was unknown
