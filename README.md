@@ -2,4 +2,4 @@
 
 **2021-07-18**
 
-bearing all this in mind, it will not appear altogether incompatible
+bearing all this in mind, it will not appear altogether incompatible with
