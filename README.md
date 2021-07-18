@@ -2,4 +2,4 @@
 
 **2021-07-18**
 
-bearing all this
+bearing all this in
