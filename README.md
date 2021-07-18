@@ -2,4 +2,4 @@
 
 **2021-07-18**
 
-bearing all this in
+bearing all this in mind,
