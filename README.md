@@ -2,4 +2,4 @@
 
 **2021-07-19**
 
-fish, flesh, and fowl idol
+fish, flesh, and fowl idol of
