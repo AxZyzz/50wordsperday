@@ -2,4 +2,4 @@
 
 **2021-07-20**
 
-stamp, even a whaleman, is the tutelary guardian of England; and by good rights, we harpooneers of
+stamp, even a whaleman, is the tutelary guardian of England; and by good rights, we harpooneers of Nantucket
