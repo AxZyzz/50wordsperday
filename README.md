@@ -2,4 +2,4 @@
 
 **2021-07-20**
 
-stamp, even a whaleman,
+stamp, even a whaleman, is
