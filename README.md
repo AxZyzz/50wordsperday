@@ -2,4 +2,4 @@
 
 **2021-07-20**
 
-stamp, even a whaleman, is the tutelary guardian of
+stamp, even a whaleman, is the tutelary guardian of England;
