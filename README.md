@@ -2,4 +2,4 @@
 
 **2021-07-21**
 
-do with a whale
+do with a whale like
