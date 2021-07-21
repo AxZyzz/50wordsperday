@@ -2,4 +2,4 @@
 
 **2021-07-21**
 
-do with a whale like their great patron), let them never eye a Nantucketer
+do with a whale like their great patron), let them never eye a Nantucketer with
