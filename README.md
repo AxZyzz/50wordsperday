@@ -2,4 +2,4 @@
 
 **2021-07-21**
 
-do with a whale like their great patron),
+do with a whale like their great patron), let
