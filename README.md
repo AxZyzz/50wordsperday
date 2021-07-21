@@ -2,4 +2,4 @@
 
 **2021-07-21**
 
-do with a whale like their
+do with a whale like their great
