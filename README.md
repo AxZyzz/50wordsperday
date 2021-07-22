@@ -2,4 +2,4 @@
 
 **2021-07-22**
 
-for though according to the Greek
+for though according to the Greek mythologies,
