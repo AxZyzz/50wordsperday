@@ -2,4 +2,4 @@
 
 **2021-07-22**
 
-for though according to the Greek mythologies, that antique Crockett and Kit Carson—that
+for though according to the Greek mythologies, that antique Crockett and Kit Carson—that brawny
