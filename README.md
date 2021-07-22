@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-07-21**
+**2021-07-22**
 
-do with a whale like their great patron), let them never eye a Nantucketer with disdain, since even in our woollen frocks and tarred trowsers we are much better entitled to St. George’s decoration than they. Whether to admit Hercules among us or not, concerning this I long remained dubious:
+for
