@@ -2,4 +2,4 @@
 
 **2021-07-24**
 
-whale is considered to be derived from the still more ancient Hebrew
+whale is considered to be derived from the still more ancient Hebrew story
