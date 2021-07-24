@@ -2,4 +2,4 @@
 
 **2021-07-24**
 
-whale is considered to be derived from the still more ancient Hebrew story of Jonah and the whale; and vice versâ; certainly they are very similar. If I claim the demi-god then,
+whale is considered to be derived from the still more ancient Hebrew story of Jonah and the whale; and vice versâ; certainly they are very similar. If I claim the demi-god then, why
