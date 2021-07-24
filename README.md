@@ -2,4 +2,4 @@
 
 **2021-07-24**
 
-whale is considered to be derived from
+whale is considered to be derived from the
