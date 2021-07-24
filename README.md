@@ -2,4 +2,4 @@
 
 **2021-07-24**
 
-whale is
+whale is considered
