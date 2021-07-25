@@ -2,4 +2,4 @@
 
 **2021-07-25**
 
-order. Our grand master is still to be named; for like royal kings of old times,
+order. Our grand master is still to be named; for like royal kings of old times, we
