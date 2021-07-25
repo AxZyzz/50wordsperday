@@ -2,4 +2,4 @@
 
 **2021-07-25**
 
-order. Our grand master is still to be
+order. Our grand master is still to be named;
