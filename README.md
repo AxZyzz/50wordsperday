@@ -2,4 +2,4 @@
 
 **2021-07-26**
 
-one of the three
+one of the three persons
