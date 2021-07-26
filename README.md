@@ -2,4 +2,4 @@
 
 **2021-07-26**
 
-one of the three persons in the godhead of the Hindoos; gives us this divine
+one of the three persons in the godhead of the Hindoos; gives us this divine Vishnoo
