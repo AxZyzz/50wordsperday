@@ -2,4 +2,4 @@
 
 **2021-07-26**
 
-one of the three persons in the godhead of
+one of the three persons in the godhead of the
