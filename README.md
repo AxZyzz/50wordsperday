@@ -2,4 +2,4 @@
 
 **2021-07-27**
 
-recreate the world after one of its periodical dissolutions, he gave birth
+recreate the world after one of its periodical dissolutions, he gave birth to
