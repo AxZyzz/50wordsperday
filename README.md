@@ -2,4 +2,4 @@
 
 **2021-07-28**
 
-practical hints to young architects, these Vedas were lying at the bottom of
+practical hints to young architects, these Vedas were lying at the bottom of the
