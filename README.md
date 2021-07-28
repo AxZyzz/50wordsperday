@@ -2,4 +2,4 @@
 
 **2021-07-28**
 
-practical hints to
+practical hints to young
