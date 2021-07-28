@@ -2,4 +2,4 @@
 
 **2021-07-28**
 
-practical
+practical hints
