@@ -2,4 +2,4 @@
 
 **2021-07-28**
 
-practical hints to young architects, these
+practical hints to young architects, these Vedas
