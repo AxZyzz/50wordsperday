@@ -2,4 +2,4 @@
 
 **2021-07-29**
 
-is called a horseman? Perseus, St. George,
+is called a horseman? Perseus, St. George, Hercules,
