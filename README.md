@@ -2,4 +2,4 @@
 
 **2021-07-29**
 
-is called a horseman? Perseus,
+is called a horseman? Perseus, St.
