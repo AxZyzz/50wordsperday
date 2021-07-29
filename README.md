@@ -2,4 +2,4 @@
 
 **2021-07-29**
 
-is called a horseman? Perseus, St. George, Hercules, Jonah, and Vishnoo!
+is called a horseman? Perseus, St. George, Hercules, Jonah, and Vishnoo! there’s
