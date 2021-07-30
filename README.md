@@ -2,4 +2,4 @@
 
 **2021-07-30**
 
-rather distrust this historical
+rather distrust this historical story
