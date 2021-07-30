@@ -2,4 +2,4 @@
 
 **2021-07-30**
 
-rather distrust this historical story of Jonah and the whale.
+rather distrust this historical story of Jonah and the whale. But
