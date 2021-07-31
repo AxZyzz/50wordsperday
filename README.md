@@ -2,4 +2,4 @@
 
 **2021-07-31**
 
-not make those traditions one whit the less facts, for all that. One old Sag-Harbor whaleman’s chief reason
+not make those traditions one whit the less facts, for all that. One old Sag-Harbor whaleman’s chief reason for
