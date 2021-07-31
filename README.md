@@ -2,4 +2,4 @@
 
 **2021-07-31**
 
-not make those traditions one whit the less facts, for
+not make those traditions one whit the less facts, for all
