@@ -2,4 +2,4 @@
 
 **2021-07-31**
 
-not make those
+not make those traditions
