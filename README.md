@@ -2,4 +2,4 @@
 
 **2021-08-01**
 
-only true with respect to
+only true with respect to a
