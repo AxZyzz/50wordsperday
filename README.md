@@ -2,4 +2,4 @@
 
 **2021-08-01**
 
-only true with respect to a species of the Leviathan (the Right Whale, and the varieties of that
+only true with respect to a species of the Leviathan (the Right Whale, and the varieties of that order),
