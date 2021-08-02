@@ -2,4 +2,4 @@
 
 **2021-08-02**
 
-necessary, hints the Bishop, that
+necessary, hints the Bishop, that we
