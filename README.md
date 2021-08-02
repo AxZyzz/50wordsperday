@@ -2,4 +2,4 @@
 
 **2021-08-02**
 
-necessary, hints the Bishop, that we consider Jonah as tombed in
+necessary, hints the Bishop, that we consider Jonah as tombed in the
