@@ -2,4 +2,4 @@
 
 **2021-08-03**
 
-players. Possibly, too, Jonah might have ensconced himself in
+players. Possibly, too, Jonah might have ensconced himself in a
