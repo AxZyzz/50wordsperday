@@ -2,4 +2,4 @@
 
 **2021-08-04**
 
-body and the whale’s gastric juices. But this objection likewise falls to the ground, because a German exegetist supposes that Jonah must have taken refuge in
+body and the whale’s gastric juices. But this objection likewise falls to the ground, because a German exegetist supposes that Jonah must have taken refuge in the
