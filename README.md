@@ -2,4 +2,4 @@
 
 **2021-08-04**
 
-body and the whale’s gastric
+body and the whale’s gastric juices.
