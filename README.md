@@ -2,4 +2,4 @@
 
 **2021-08-05**
 
-them. Besides, it has been divined by other continental
+them. Besides, it has been divined by other continental commentators,
