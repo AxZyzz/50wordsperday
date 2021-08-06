@@ -2,4 +2,4 @@
 
 **2021-08-06**
 
-nowadays christened the “Shark,” the “Gull,” the “Eagle.” Nor have there been wanting learned
+nowadays christened the “Shark,” the “Gull,” the “Eagle.” Nor have there been wanting learned exegetists
