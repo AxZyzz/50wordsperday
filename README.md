@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-08-05**
+**2021-08-06**
 
-them. Besides, it has been divined by other continental commentators, that when Jonah was thrown overboard from the Joppa ship, he straightway effected his escape to another vessel near by, some vessel with a whale for a figure-head; and, I would add, possibly called “The Whale,” as some craft are
+nowadays
