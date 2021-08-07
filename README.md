@@ -2,4 +2,4 @@
 
 **2021-08-07**
 
-therefore, seems worsted
+therefore, seems worsted all
