@@ -2,4 +2,4 @@
 
 **2021-08-07**
 
-therefore, seems worsted all round.
+therefore, seems worsted all round. But
