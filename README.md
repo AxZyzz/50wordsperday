@@ -2,4 +2,4 @@
 
 **2021-08-07**
 
-therefore, seems worsted all round. But he had still another reason for his want of faith.
+therefore, seems worsted all round. But he had still another reason for his want of faith. It
