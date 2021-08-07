@@ -2,4 +2,4 @@
 
 **2021-08-07**
 
-therefore, seems worsted all round. But he had still another reason for his want
+therefore, seems worsted all round. But he had still another reason for his want of
