@@ -2,4 +2,4 @@
 
 **2021-08-08**
 
-on the Tigris, very much more than three days’
+on the Tigris, very much more than three days’ journey
