@@ -2,4 +2,4 @@
 
 **2021-08-09**
 
-way of the Cape of Good
+way of the Cape of Good Hope.
