@@ -2,4 +2,4 @@
 
 **2021-08-09**
 
-way of the Cape of Good Hope. But not to speak of the passage through the whole length of the
+way of the Cape of Good Hope. But not to speak of the passage through the whole length of the Mediterranean,
