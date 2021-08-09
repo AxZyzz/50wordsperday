@@ -2,4 +2,4 @@
 
 **2021-08-09**
 
-way of the Cape of Good Hope. But not to speak of the passage
+way of the Cape of Good Hope. But not to speak of the passage through
