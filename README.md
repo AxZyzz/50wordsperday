@@ -2,4 +2,4 @@
 
 **2021-08-09**
 
-way of
+way of the
