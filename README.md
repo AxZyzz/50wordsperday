@@ -2,4 +2,4 @@
 
 **2021-08-10**
 
-Tigris waters, near the site of Nineveh, being too shallow for any whale to swim in. Besides, this idea of
+Tigris waters, near the site of Nineveh, being too shallow for any whale to swim in. Besides, this idea of Jonah’s
