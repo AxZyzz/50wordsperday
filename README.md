@@ -2,4 +2,4 @@
 
 **2021-08-11**
 
-so make modern history a liar.
+so make modern history a liar. But
