@@ -2,4 +2,4 @@
 
 **2021-08-11**
 
-so make modern history a liar. But all these foolish arguments of old Sag-Harbor only evinced his foolish pride
+so make modern history a liar. But all these foolish arguments of old Sag-Harbor only evinced his foolish pride of
