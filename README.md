@@ -2,4 +2,4 @@
 
 **2021-08-12**
 
-shows his
+shows his foolish,
