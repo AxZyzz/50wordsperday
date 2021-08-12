@@ -2,4 +2,4 @@
 
 **2021-08-12**
 
-shows his foolish, impious pride, and
+shows his foolish, impious pride, and abominable,
