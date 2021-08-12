@@ -2,4 +2,4 @@
 
 **2021-08-12**
 
-shows his foolish, impious pride, and abominable, devilish rebellion
+shows his foolish, impious pride, and abominable, devilish rebellion against
