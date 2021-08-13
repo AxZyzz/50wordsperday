@@ -2,4 +2,4 @@
 
 **2021-08-13**
 
-day, the highly enlightened Turks devoutly believe
+day, the highly enlightened Turks devoutly believe in
