@@ -2,4 +2,4 @@
 
 **2021-08-13**
 
-day, the highly enlightened Turks devoutly believe in the historical story of Jonah.
+day, the highly enlightened Turks devoutly believe in the historical story of Jonah. And
