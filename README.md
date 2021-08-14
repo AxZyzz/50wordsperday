@@ -2,4 +2,4 @@
 
 **2021-08-14**
 
-To make them run easily and swiftly,
+To make them run easily and swiftly, the
