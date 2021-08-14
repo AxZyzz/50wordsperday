@@ -2,4 +2,4 @@
 
 **2021-08-14**
 
-To make them run
+To make them run easily
