@@ -2,4 +2,4 @@
 
 **2021-08-15**
 
-be of no contemptible advantage; considering that oil and water are
+be of no contemptible advantage; considering that oil and water are hostile;
