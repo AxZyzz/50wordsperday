@@ -2,4 +2,4 @@
 
 **2021-08-15**
 
-be of no contemptible
+be of no contemptible advantage;
