@@ -2,4 +2,4 @@
 
 **2021-08-16**
 
-more than customary pains in that occupation; crawling under its bottom, where
+more than customary pains in that occupation; crawling under its bottom, where it
