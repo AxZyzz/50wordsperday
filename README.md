@@ -2,4 +2,4 @@
 
 **2021-08-17**
 
-it remain unwarranted by the
+it remain unwarranted by the event.
