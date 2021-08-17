@@ -2,4 +2,4 @@
 
 **2021-08-17**
 
-it remain unwarranted by the event. Towards noon whales were raised; but
+it remain unwarranted by the event. Towards noon whales were raised; but so
