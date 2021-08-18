@@ -2,4 +2,4 @@
 
 **2021-08-18**
 
-last succeeded in planting one iron; but the stricken whale, without at all sounding, still
+last succeeded in planting one iron; but the stricken whale, without at all sounding, still continued
