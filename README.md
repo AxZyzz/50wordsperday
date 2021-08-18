@@ -2,4 +2,4 @@
 
 **2021-08-18**
 
-last succeeded in planting one iron; but the
+last succeeded in planting one iron; but the stricken
