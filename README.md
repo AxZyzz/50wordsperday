@@ -2,4 +2,4 @@
 
 **2021-08-20**
 
-lance called pitchpoling. Small
+lance called pitchpoling. Small sword,
