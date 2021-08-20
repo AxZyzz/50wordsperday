@@ -2,4 +2,4 @@
 
 **2021-08-20**
 
-lance called pitchpoling. Small sword, or broad sword, in all its exercises
+lance called pitchpoling. Small sword, or broad sword, in all its exercises boasts
