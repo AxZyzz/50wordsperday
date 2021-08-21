@@ -2,4 +2,4 @@
 
 **2021-08-21**
 
-headway. Steel and wood included, the entire spear is some ten or twelve feet in length; the staff is
+headway. Steel and wood included, the entire spear is some ten or twelve feet in length; the staff is much
