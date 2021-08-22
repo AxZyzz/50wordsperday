@@ -2,4 +2,4 @@
 
 **2021-08-22**
 
-hauled back to the hand after darting. But before going further,
+hauled back to the hand after darting. But before going further, it
