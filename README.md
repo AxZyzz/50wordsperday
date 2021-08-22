@@ -2,4 +2,4 @@
 
 **2021-08-22**
 
-hauled back to the
+hauled back to the hand
