@@ -2,4 +2,4 @@
 
 **2021-08-22**
 
-hauled back to the hand after
+hauled back to the hand after darting.
