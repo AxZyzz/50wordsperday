@@ -2,4 +2,4 @@
 
 **2021-08-23**
 
-and
+and inferior
