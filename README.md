@@ -2,4 +2,4 @@
 
 **2021-08-23**
 
-and inferior length of the harpoon as compared with
+and inferior length of the harpoon as compared with the
