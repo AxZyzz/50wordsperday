@@ -2,4 +2,4 @@
 
 **2021-08-24**
 
-in the direst emergencies, was
+in the direst emergencies, was specially
