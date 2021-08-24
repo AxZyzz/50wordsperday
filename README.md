@@ -2,4 +2,4 @@
 
 **2021-08-24**
 
-in the direst emergencies, was specially qualified to
+in the direst emergencies, was specially qualified to excel
