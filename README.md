@@ -2,4 +2,4 @@
 
 **2021-08-25**
 
-if it be
+if it be exactly
