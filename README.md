@@ -2,4 +2,4 @@
 
 **2021-08-25**
 
-if it be exactly straight, Stubb whistlingly gathers up
+if it be exactly straight, Stubb whistlingly gathers up the
