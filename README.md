@@ -2,4 +2,4 @@
 
 **2021-08-25**
 
-if it be exactly straight, Stubb whistlingly gathers up the coil of the warp in one hand,
+if it be exactly straight, Stubb whistlingly gathers up the coil of the warp in one hand, so
