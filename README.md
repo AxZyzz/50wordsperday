@@ -2,4 +2,4 @@
 
 **2021-08-25**
 
-if it be exactly
+if it be exactly straight,
