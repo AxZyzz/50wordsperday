@@ -2,4 +2,4 @@
 
 **2021-08-26**
 
-it, he
+it, he steadily
