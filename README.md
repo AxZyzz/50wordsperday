@@ -2,4 +2,4 @@
 
 **2021-08-26**
 
-it, he steadily depresses the butt-end in his hand, thereby elevating the point till
+it, he steadily depresses the butt-end in his hand, thereby elevating the point till the
