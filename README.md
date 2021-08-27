@@ -2,4 +2,4 @@
 
 **2021-08-27**
 
-superb lofty arch the bright steel spans the foaming distance, and quivers in the life spot of
+superb lofty arch the bright steel spans the foaming distance, and quivers in the life spot of the
