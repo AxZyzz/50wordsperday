@@ -2,4 +2,4 @@
 
 **2021-08-28**
 
-were old Orleans whiskey, or old Ohio, or unspeakable old Monongahela! Then, Tashtego,
+were old Orleans whiskey, or old Ohio, or unspeakable old Monongahela! Then, Tashtego, lad,
