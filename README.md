@@ -2,4 +2,4 @@
 
 **2021-08-29**
 
-living stuff.” Again and again to such gamesome
+living stuff.” Again and again to such gamesome talk,
