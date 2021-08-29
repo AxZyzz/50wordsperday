@@ -2,4 +2,4 @@
 
 **2021-08-29**
 
-living stuff.” Again and again to such gamesome talk, the
+living stuff.” Again and again to such gamesome talk, the dexterous
