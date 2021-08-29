@@ -2,4 +2,4 @@
 
 **2021-08-29**
 
-living stuff.” Again and again to such gamesome talk, the dexterous dart
+living stuff.” Again and again to such gamesome talk, the dexterous dart is
