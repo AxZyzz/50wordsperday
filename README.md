@@ -2,4 +2,4 @@
 
 **2021-08-30**
 
-monster die. CHAPTER
+monster die. CHAPTER 85.
