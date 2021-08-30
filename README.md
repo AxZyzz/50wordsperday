@@ -2,4 +2,4 @@
 
 **2021-08-30**
 
-monster
+monster die.
