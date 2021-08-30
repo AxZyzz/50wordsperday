@@ -2,4 +2,4 @@
 
 **2021-08-30**
 
-monster die. CHAPTER 85. The Fountain. That for six thousand years—and no one knows how many millions of ages before—the great whales should
+monster die. CHAPTER 85. The Fountain. That for six thousand years—and no one knows how many millions of ages before—the great whales should have
