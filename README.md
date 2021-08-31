@@ -2,4 +2,4 @@
 
 **2021-08-31**
 
-some centuries back, thousands
+some centuries back, thousands of
