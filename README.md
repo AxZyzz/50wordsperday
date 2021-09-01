@@ -2,4 +2,4 @@
 
 **2021-09-01**
 
-it should still remain a problem, whether these spoutings are, after
+it should still remain a problem, whether these spoutings are, after all,
