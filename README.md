@@ -2,4 +2,4 @@
 
 **2021-09-03**
 
-a human being’s, the whale can
+a human being’s, the whale can only
