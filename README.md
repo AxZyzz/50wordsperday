@@ -2,4 +2,4 @@
 
 **2021-09-05**
 
-inasmuch as it withdraws from
+inasmuch as it withdraws from the
