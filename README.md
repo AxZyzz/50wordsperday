@@ -2,4 +2,4 @@
 
 **2021-09-05**
 
-inasmuch as
+inasmuch as it
