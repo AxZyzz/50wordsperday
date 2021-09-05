@@ -2,4 +2,4 @@
 
 **2021-09-05**
 
-inasmuch as it withdraws from the air a certain element, which being subsequently brought into contact with the
+inasmuch as it withdraws from the air a certain element, which being subsequently brought into contact with the blood
