@@ -2,4 +2,4 @@
 
 **2021-09-06**
 
-the blood in a man could be
+the blood in a man could be aerated
