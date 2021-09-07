@@ -2,4 +2,4 @@
 
 **2021-09-07**
 
-systematically lives, by
+systematically lives, by intervals,
