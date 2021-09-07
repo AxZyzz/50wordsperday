@@ -2,4 +2,4 @@
 
 **2021-09-07**
 
-systematically lives, by intervals, his full hour and more (when at
+systematically lives, by intervals, his full hour and more (when at the
