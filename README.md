@@ -2,4 +2,4 @@
 
 **2021-09-07**
 
-systematically lives, by intervals, his full hour and more (when at the bottom) without drawing a single
+systematically lives, by intervals, his full hour and more (when at the bottom) without drawing a single breath,
