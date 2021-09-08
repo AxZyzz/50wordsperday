@@ -2,4 +2,4 @@
 
 **2021-09-08**
 
-is supplied with a remarkable involved Cretan labyrinth
+is supplied with a remarkable involved Cretan labyrinth of
