@@ -2,4 +2,4 @@
 
 **2021-09-09**
 
-crossing the waterless desert carries a surplus
+crossing the waterless desert carries a surplus supply
