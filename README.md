@@ -2,4 +2,4 @@
 
 **2021-09-10**
 
-of that leviathan in _having
+of that leviathan in _having his
