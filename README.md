@@ -2,4 +2,4 @@
 
 **2021-09-10**
 
-of that leviathan in _having his
+of that leviathan in _having his spoutings
