@@ -2,4 +2,4 @@
 
 **2021-09-11**
 
-jets seventy times, that is, respires seventy breaths; then whenever
+jets seventy times, that is, respires seventy breaths; then whenever he
