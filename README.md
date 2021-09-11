@@ -2,4 +2,4 @@
 
 **2021-09-11**
 
-jets seventy times, that is, respires seventy breaths; then whenever he rises again, he will be sure
+jets seventy times, that is, respires seventy breaths; then whenever he rises again, he will be sure to
