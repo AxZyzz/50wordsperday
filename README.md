@@ -2,4 +2,4 @@
 
 **2021-09-12**
 
-make good his regular allowance of air. And
+make good his regular allowance of air. And not
