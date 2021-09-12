@@ -2,4 +2,4 @@
 
 **2021-09-12**
 
-make good his regular allowance of air. And not till those seventy breaths are told, will he finally go down
+make good his regular allowance of air. And not till those seventy breaths are told, will he finally go down to
