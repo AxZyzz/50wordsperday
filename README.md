@@ -2,4 +2,4 @@
 
 **2021-09-13**
 
-insist upon having his spoutings out, unless it be to replenish his reservoir of air, ere descending
+insist upon having his spoutings out, unless it be to replenish his reservoir of air, ere descending for
