@@ -2,4 +2,4 @@
 
 **2021-09-15**
 
-he has to attend to, waking
+he has to attend to, waking or
