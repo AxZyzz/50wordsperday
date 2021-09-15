@@ -2,4 +2,4 @@
 
 **2021-09-15**
 
-he has to
+he has to attend
