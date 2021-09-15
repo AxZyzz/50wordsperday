@@ -2,4 +2,4 @@
 
 **2021-09-15**
 
-he has to attend to, waking or sleeping, breathe he must, or die he will. But the Sperm Whale only
+he has to attend to, waking or sleeping, breathe he must, or die he will. But the Sperm Whale only breathes
