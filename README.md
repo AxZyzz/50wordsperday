@@ -2,4 +2,4 @@
 
 **2021-09-16**
 
-are mixed with water, then I opine we should be
+are mixed with water, then I opine we should be furnished
