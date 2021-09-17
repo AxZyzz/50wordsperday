@@ -2,4 +2,4 @@
 
 **2021-09-17**
 
-be expected
+be expected to
