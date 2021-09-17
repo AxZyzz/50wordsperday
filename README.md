@@ -2,4 +2,4 @@
 
 **2021-09-17**
 
-be expected to have the power of smelling. But owing to the mystery of the spout—whether it be water or
+be expected to have the power of smelling. But owing to the mystery of the spout—whether it be water or whether
