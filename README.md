@@ -2,4 +2,4 @@
 
 **2021-09-19**
 
-air or the upward exclusion of water, therefore the whale has
+air or the upward exclusion of water, therefore the whale has no
