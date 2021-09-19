@@ -2,4 +2,4 @@
 
 **2021-09-19**
 
-air or the upward exclusion of water, therefore the whale has no voice; unless you insult him by saying, that when he so strangely rumbles,
+air or the upward exclusion of water, therefore the whale has no voice; unless you insult him by saying, that when he so strangely rumbles, he
