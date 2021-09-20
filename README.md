@@ -2,4 +2,4 @@
 
 **2021-09-20**
 
-say to this world, unless forced
+say to this world, unless forced to
