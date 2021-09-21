@@ -2,4 +2,4 @@
 
 **2021-09-21**
 
-horizontally, just beneath the upper surface of his head, and a little to one side; this curious canal
+horizontally, just beneath the upper surface of his head, and a little to one side; this curious canal is
