@@ -2,4 +2,4 @@
 
 **2021-09-21**
 
-horizontally, just beneath the upper surface of his head,
+horizontally, just beneath the upper surface of his head, and
