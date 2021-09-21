@@ -2,4 +2,4 @@
 
 **2021-09-21**
 
-horizontally, just beneath
+horizontally, just beneath the
