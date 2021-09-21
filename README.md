@@ -2,4 +2,4 @@
 
 **2021-09-21**
 
-horizontally, just beneath the upper surface of his head, and a little to one side; this curious canal is very much like a
+horizontally, just beneath the upper surface of his head, and a little to one side; this curious canal is very much like a gas-pipe
