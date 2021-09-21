@@ -2,4 +2,4 @@
 
 **2021-09-21**
 
-horizontally,
+horizontally, just
