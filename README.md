@@ -2,4 +2,4 @@
 
 **2021-09-22**
 
-the spout of the Sperm Whale is the mere vapor of the exhaled breath, or whether that exhaled breath is
+the spout of the Sperm Whale is the mere vapor of the exhaled breath, or whether that exhaled breath is mixed
