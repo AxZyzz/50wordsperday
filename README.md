@@ -2,4 +2,4 @@
 
 **2021-09-23**
 
-that this is for the purpose
+that this is for the purpose of
