@@ -2,4 +2,4 @@
 
 **2021-09-24**
 
-Besides, if you regard him very closely, and time him with your watch, you
+Besides, if you regard him very closely, and time him with your watch, you will
