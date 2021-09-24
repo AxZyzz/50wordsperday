@@ -2,4 +2,4 @@
 
 **2021-09-24**
 
-Besides, if you regard him very closely,
+Besides, if you regard him very closely, and
