@@ -2,4 +2,4 @@
 
 **2021-09-25**
 
-have seen him spout; then declare what the spout
+have seen him spout; then declare what the spout is;
