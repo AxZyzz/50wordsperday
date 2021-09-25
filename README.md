@@ -2,4 +2,4 @@
 
 **2021-09-25**
 
-have seen him spout; then declare what the spout is; can you not tell water from air? My dear
+have seen him spout; then declare what the spout is; can you not tell water from air? My dear sir,
