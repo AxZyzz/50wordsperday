@@ -2,4 +2,4 @@
 
 **2021-09-26**
 
-you might almost stand in it, and yet be undecided as to what it is precisely. The central body of it is hidden in the snowy
+you might almost stand in it, and yet be undecided as to what it is precisely. The central body of it is hidden in the snowy sparkling
