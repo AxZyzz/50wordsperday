@@ -2,4 +2,4 @@
 
 **2021-09-26**
 
-you might almost stand in it, and yet be
+you might almost stand in it, and yet be undecided
