@@ -2,4 +2,4 @@
 
 **2021-09-27**
 
-a whale to get a close view of his spout, he is in a prodigious
+a whale to get a close view of his spout, he is in a prodigious commotion,
