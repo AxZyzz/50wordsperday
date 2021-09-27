@@ -2,4 +2,4 @@
 
 **2021-09-27**
 
-a whale to get a close view of his spout,
+a whale to get a close view of his spout, he
