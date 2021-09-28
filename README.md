@@ -2,4 +2,4 @@
 
 **2021-09-28**
 
-from its vapor; or
+from its vapor; or how
