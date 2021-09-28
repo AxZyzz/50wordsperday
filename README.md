@@ -2,4 +2,4 @@
 
 **2021-09-28**
 
-from its vapor; or how do you know
+from its vapor; or how do you know that
