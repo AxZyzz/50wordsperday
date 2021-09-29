@@ -2,4 +2,4 @@
 
 **2021-09-29**
 
-dromedary’s in the desert; even then, the
+dromedary’s in the desert; even then, the whale
