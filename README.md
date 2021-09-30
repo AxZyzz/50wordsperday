@@ -2,4 +2,4 @@
 
 **2021-09-30**
 
-the precise nature
+the precise nature of
