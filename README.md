@@ -2,4 +2,4 @@
 
 **2021-09-30**
 
-the precise nature of the whale spout. It will not do for
+the precise nature of the whale spout. It will not do for him
