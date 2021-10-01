@@ -2,4 +2,4 @@
 
 **2021-10-01**
 
-vapory shreds of the jet, which will often
+vapory shreds of the jet, which will often happen,
