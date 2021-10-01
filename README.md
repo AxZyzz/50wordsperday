@@ -2,4 +2,4 @@
 
 **2021-10-01**
 
-vapory shreds of the jet, which will often happen, your skin
+vapory shreds of the jet, which will often happen, your skin will
