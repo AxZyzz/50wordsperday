@@ -2,4 +2,4 @@
 
 **2021-10-02**
 
-peeled off
+peeled off from
