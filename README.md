@@ -2,4 +2,4 @@
 
 **2021-10-02**
 
-peeled off from his cheek and arm. Wherefore,
+peeled off from his cheek and arm. Wherefore, among
