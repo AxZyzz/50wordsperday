@@ -2,4 +2,4 @@
 
 **2021-10-02**
 
-peeled off from his
+peeled off from his cheek
