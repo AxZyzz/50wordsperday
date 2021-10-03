@@ -2,4 +2,4 @@
 
 **2021-10-03**
 
-thing the investigator can do then, it seems to me, is to let this deadly spout alone. Still, we can hypothesize, even if we cannot prove and establish. My
+thing the investigator can do then, it seems to me, is to let this deadly spout alone. Still, we can hypothesize, even if we cannot prove and establish. My hypothesis
