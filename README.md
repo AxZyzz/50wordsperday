@@ -2,4 +2,4 @@
 
 **2021-10-03**
 
-thing the investigator can do then,
+thing the investigator can do then, it
