@@ -2,4 +2,4 @@
 
 **2021-10-03**
 
-thing the investigator can do then, it seems to me, is to let this deadly
+thing the investigator can do then, it seems to me, is to let this deadly spout
