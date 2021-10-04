@@ -2,4 +2,4 @@
 
 **2021-10-04**
 
-considerations touching the great inherent dignity and sublimity of
+considerations touching the great inherent dignity and sublimity of the
