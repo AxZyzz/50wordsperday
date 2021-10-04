@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-10-03**
+**2021-10-04**
 
-thing the investigator can do then, it seems to me, is to let this deadly spout alone. Still, we can hypothesize, even if we cannot prove and establish. My hypothesis is this: that the spout is nothing but mist. And besides other reasons, to this conclusion I am impelled, by
+considerations
