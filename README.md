@@ -2,4 +2,4 @@
 
 **2021-10-04**
 
-considerations touching the great inherent
+considerations touching the great inherent dignity
