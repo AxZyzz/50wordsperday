@@ -2,4 +2,4 @@
 
 **2021-10-05**
 
-convinced that from the heads of all ponderous profound
+convinced that from the heads of all ponderous profound beings,
