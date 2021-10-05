@@ -2,4 +2,4 @@
 
 **2021-10-05**
 
-convinced that from the heads
+convinced that from the heads of
