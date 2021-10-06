@@ -2,4 +2,4 @@
 
 **2021-10-06**
 
-a mirror before me;
+a mirror before me; and
