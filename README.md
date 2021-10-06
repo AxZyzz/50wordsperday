@@ -2,4 +2,4 @@
 
 **2021-10-06**
 
-a mirror before me; and ere long saw reflected there, a curious
+a mirror before me; and ere long saw reflected there, a curious involved
