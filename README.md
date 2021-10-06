@@ -2,4 +2,4 @@
 
 **2021-10-06**
 
-a mirror before me; and ere long saw reflected there, a curious involved worming and undulation in the atmosphere
+a mirror before me; and ere long saw reflected there, a curious involved worming and undulation in the atmosphere over
