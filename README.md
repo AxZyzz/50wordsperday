@@ -2,4 +2,4 @@
 
 **2021-10-06**
 
-a mirror before me; and ere long saw reflected there,
+a mirror before me; and ere long saw reflected there, a
