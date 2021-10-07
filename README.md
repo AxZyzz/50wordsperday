@@ -2,4 +2,4 @@
 
 **2021-10-07**
 
-an additional argument for the above supposition. And how nobly it raises our conceit of the
+an additional argument for the above supposition. And how nobly it raises our conceit of the mighty,
