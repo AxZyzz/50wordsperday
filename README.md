@@ -2,4 +2,4 @@
 
 **2021-10-07**
 
-an additional argument for the above supposition. And how nobly it
+an additional argument for the above supposition. And how nobly it raises
