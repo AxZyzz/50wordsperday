@@ -2,4 +2,4 @@
 
 **2021-10-08**
 
-see
+see it—glorified
