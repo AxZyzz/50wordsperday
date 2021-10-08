@@ -2,4 +2,4 @@
 
 **2021-10-08**
 
-see it—glorified by a rainbow, as if Heaven itself had put its seal upon his thoughts. For, d’ye see, rainbows do not visit the clear air;
+see it—glorified by a rainbow, as if Heaven itself had put its seal upon his thoughts. For, d’ye see, rainbows do not visit the clear air; they
