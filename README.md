@@ -2,4 +2,4 @@
 
 **2021-10-08**
 
-see it—glorified by a rainbow, as if Heaven itself had put
+see it—glorified by a rainbow, as if Heaven itself had put its
