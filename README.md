@@ -2,4 +2,4 @@
 
 **2021-10-09**
 
-enkindling my
+enkindling my fog
