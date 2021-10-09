@@ -2,4 +2,4 @@
 
 **2021-10-09**
 
-enkindling my fog with a heavenly
+enkindling my fog with a heavenly ray.
