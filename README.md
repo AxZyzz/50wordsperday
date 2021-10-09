@@ -2,4 +2,4 @@
 
 **2021-10-09**
 
-enkindling my fog with a heavenly ray. And for this I thank God; for all have doubts; many deny; but
+enkindling my fog with a heavenly ray. And for this I thank God; for all have doubts; many deny; but doubts
