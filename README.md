@@ -2,4 +2,4 @@
 
 **2021-10-10**
 
-man who regards them both with equal
+man who regards them both with equal eye.
