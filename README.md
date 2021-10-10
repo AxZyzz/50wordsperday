@@ -2,4 +2,4 @@
 
 **2021-10-10**
 
-man who regards them both with equal eye. CHAPTER 86. The Tail. Other poets have warbled the praises of the soft eye of
+man who regards them both with equal eye. CHAPTER 86. The Tail. Other poets have warbled the praises of the soft eye of the
