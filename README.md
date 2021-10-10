@@ -2,4 +2,4 @@
 
 **2021-10-10**
 
-man who
+man who regards
