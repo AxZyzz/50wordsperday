@@ -2,4 +2,4 @@
 
 **2021-10-10**
 
-man who regards them both with equal eye. CHAPTER 86. The Tail. Other
+man who regards them both with equal eye. CHAPTER 86. The Tail. Other poets
