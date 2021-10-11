@@ -2,4 +2,4 @@
 
 **2021-10-11**
 
-at that point of the trunk where it tapers to about the girth of a man, it comprises upon its upper
+at that point of the trunk where it tapers to about the girth of a man, it comprises upon its upper surface
