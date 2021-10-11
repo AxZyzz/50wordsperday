@@ -2,4 +2,4 @@
 
 **2021-10-11**
 
-at that point of the trunk where it tapers
+at that point of the trunk where it tapers to
