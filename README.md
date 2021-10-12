@@ -2,4 +2,4 @@
 
 **2021-10-12**
 
-to less than an inch in thickness.
+to less than an inch in thickness. At
