@@ -2,4 +2,4 @@
 
 **2021-10-12**
 
-to less than an
+to less than an inch
