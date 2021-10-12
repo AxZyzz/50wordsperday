@@ -2,4 +2,4 @@
 
 **2021-10-12**
 
-to less than an inch in thickness. At the crotch or junction, these flukes
+to less than an inch in thickness. At the crotch or junction, these flukes slightly
