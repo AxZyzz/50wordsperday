@@ -2,4 +2,4 @@
 
 **2021-10-13**
 
-its utmost expansion in the full grown whale, the
+its utmost expansion in the full grown whale, the tail
