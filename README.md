@@ -2,4 +2,4 @@
 
 **2021-10-13**
 
-its utmost expansion in the full grown whale, the tail will considerably exceed twenty feet across. The entire member seems a
+its utmost expansion in the full grown whale, the tail will considerably exceed twenty feet across. The entire member seems a dense
