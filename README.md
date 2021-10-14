@@ -2,4 +2,4 @@
 
 **2021-10-14**
 
-layers, are long and horizontal; those of the middle one, very short, and running crosswise between
+layers, are long and horizontal; those of the middle one, very short, and running crosswise between the
