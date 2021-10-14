@@ -2,4 +2,4 @@
 
 **2021-10-14**
 
-layers, are long and horizontal;
+layers, are long and horizontal; those
