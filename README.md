@@ -2,4 +2,4 @@
 
 **2021-10-14**
 
-layers, are long and horizontal; those of the middle one, very
+layers, are long and horizontal; those of the middle one, very short,
