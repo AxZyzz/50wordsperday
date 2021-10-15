@@ -2,4 +2,4 @@
 
 **2021-10-15**
 
-course of tiles always alternating with the
+course of tiles always alternating with the stone
