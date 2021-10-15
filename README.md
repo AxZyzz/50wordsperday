@@ -2,4 +2,4 @@
 
 **2021-10-15**
 
-course of tiles always alternating with the stone in those wonderful relics of the antique, and which undoubtedly contribute so much to the great strength of the masonry. But as if this
+course of tiles always alternating with the stone in those wonderful relics of the antique, and which undoubtedly contribute so much to the great strength of the masonry. But as if this vast
