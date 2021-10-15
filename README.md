@@ -2,4 +2,4 @@
 
 **2021-10-15**
 
-course of tiles always alternating with the stone in those wonderful relics
+course of tiles always alternating with the stone in those wonderful relics of
