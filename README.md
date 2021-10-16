@@ -2,4 +2,4 @@
 
 **2021-10-16**
 
-over with a warp and woof of muscular fibres and filaments,
+over with a warp and woof of muscular fibres and filaments, which
