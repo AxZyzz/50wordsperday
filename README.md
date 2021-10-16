@@ -2,4 +2,4 @@
 
 **2021-10-16**
 
-over with a warp and woof of muscular fibres and filaments, which passing on either side the loins and running down into the flukes, insensibly
+over with a warp and woof of muscular fibres and filaments, which passing on either side the loins and running down into the flukes, insensibly blend
