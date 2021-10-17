@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-10-16**
+**2021-10-17**
 
-over with a warp and woof of muscular fibres and filaments, which passing on either side the loins and running down into the flukes, insensibly blend with them, and largely contribute to their might; so that in the tail the confluent measureless force of the whole whale seems concentrated to
+a
