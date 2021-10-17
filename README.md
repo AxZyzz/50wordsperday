@@ -2,4 +2,4 @@
 
 **2021-10-17**
 
-a point. Could annihilation occur to matter, this were the thing to
+a point. Could annihilation occur to matter, this were the thing to do
