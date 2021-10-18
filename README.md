@@ -2,4 +2,4 @@
 
 **2021-10-18**
 
-from it. Real strength never
+from it. Real strength never impairs
