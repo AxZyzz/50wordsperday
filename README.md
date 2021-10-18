@@ -2,4 +2,4 @@
 
 **2021-10-18**
 
-from it. Real strength never impairs beauty or harmony, but it often
+from it. Real strength never impairs beauty or harmony, but it often bestows
