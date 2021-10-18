@@ -2,4 +2,4 @@
 
 **2021-10-18**
 
-from it. Real strength
+from it. Real strength never
