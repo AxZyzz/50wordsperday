@@ -2,4 +2,4 @@
 
 **2021-10-18**
 
-from it. Real strength never impairs
+from it. Real strength never impairs beauty
