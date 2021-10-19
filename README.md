@@ -2,4 +2,4 @@
 
 **2021-10-19**
 
-As devout Eckerman lifted
+As devout Eckerman lifted the
