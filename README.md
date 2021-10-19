@@ -2,4 +2,4 @@
 
 **2021-10-19**
 
-As devout Eckerman lifted the
+As devout Eckerman lifted the linen
