@@ -2,4 +2,4 @@
 
 **2021-10-19**
 
-As devout Eckerman lifted the linen sheet from the naked corpse of Goethe, he was overwhelmed with
+As devout Eckerman lifted the linen sheet from the naked corpse of Goethe, he was overwhelmed with the
