@@ -2,4 +2,4 @@
 
 **2021-10-20**
 
-of the divine love in the Son, the soft, curled,
+of the divine love in the Son, the soft, curled, hermaphroditical
