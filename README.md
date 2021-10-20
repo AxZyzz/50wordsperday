@@ -2,4 +2,4 @@
 
 **2021-10-20**
 
-of the divine
+of the divine love
