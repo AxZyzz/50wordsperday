@@ -2,4 +2,4 @@
 
 **2021-10-20**
 
-of the divine love in the
+of the divine love in the Son,
