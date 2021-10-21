@@ -2,4 +2,4 @@
 
 **2021-10-21**
 
-hands it is conceded, form the peculiar practical virtues of his teachings. Such is the subtle elasticity of the organ I treat of, that whether wielded in sport, or in earnest, or in anger, whatever be the mood it be in,
+hands it is conceded, form the peculiar practical virtues of his teachings. Such is the subtle elasticity of the organ I treat of, that whether wielded in sport, or in earnest, or in anger, whatever be the mood it be in, its
