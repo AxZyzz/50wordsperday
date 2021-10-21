@@ -2,4 +2,4 @@
 
 **2021-10-21**
 
-hands it is conceded, form the peculiar practical virtues of his teachings. Such is the
+hands it is conceded, form the peculiar practical virtues of his teachings. Such is the subtle
