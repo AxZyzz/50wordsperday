@@ -2,4 +2,4 @@
 
 **2021-10-22**
 
-no fairy’s arm can transcend
+no fairy’s arm can transcend it.
