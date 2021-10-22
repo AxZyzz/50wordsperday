@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-10-21**
+**2021-10-22**
 
-hands it is conceded, form the peculiar practical virtues of his teachings. Such is the subtle elasticity of the organ I treat of, that whether wielded in sport, or in earnest, or in anger, whatever be the mood it be in, its flexions are invariably marked by exceeding grace. Therein
+no
