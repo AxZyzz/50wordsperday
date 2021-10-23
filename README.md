@@ -2,4 +2,4 @@
 
 **2021-10-23**
 
-a different manner from the tails of
+a different manner from the tails of all
