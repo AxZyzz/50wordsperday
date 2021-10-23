@@ -2,4 +2,4 @@
 
 **2021-10-23**
 
-a different manner from
+a different manner from the
