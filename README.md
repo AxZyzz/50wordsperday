@@ -2,4 +2,4 @@
 
 **2021-10-24**
 
-gives that singular darting,
+gives that singular darting, leaping
