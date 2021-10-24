@@ -2,4 +2,4 @@
 
 **2021-10-24**
 
-gives that singular darting, leaping motion to
+gives that singular darting, leaping motion to the
