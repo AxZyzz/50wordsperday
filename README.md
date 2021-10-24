@@ -2,4 +2,4 @@
 
 **2021-10-24**
 
-gives that singular darting, leaping motion to the monster when furiously swimming. His side-fins only serve to steer by. Second: It is
+gives that singular darting, leaping motion to the monster when furiously swimming. His side-fins only serve to steer by. Second: It is a
