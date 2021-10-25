@@ -2,4 +2,4 @@
 
 **2021-10-25**
 
-uses his tail. In striking at a boat, he swiftly curves away his flukes from it, and
+uses his tail. In striking at a boat, he swiftly curves away his flukes from it, and the
