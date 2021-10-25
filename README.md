@@ -2,4 +2,4 @@
 
 **2021-10-25**
 
-uses his tail. In
+uses his tail. In striking
