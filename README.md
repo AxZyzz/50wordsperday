@@ -2,4 +2,4 @@
 
 **2021-10-25**
 
-uses his tail. In striking at a
+uses his tail. In striking at a boat,
