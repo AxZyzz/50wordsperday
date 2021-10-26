@@ -2,4 +2,4 @@
 
 **2021-10-26**
 
-or boat can withstand
+or boat can withstand it.
