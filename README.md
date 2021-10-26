@@ -2,4 +2,4 @@
 
 **2021-10-26**
 
-or boat can withstand it. Your only salvation
+or boat can withstand it. Your only salvation lies
