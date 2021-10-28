@@ -2,4 +2,4 @@
 
 **2021-10-28**
 
-the whale the sense of touch is concentrated
+the whale the sense of touch is concentrated in
