@@ -2,4 +2,4 @@
 
 **2021-10-28**
 
-the whale the sense
+the whale the sense of
