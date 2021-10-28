@@ -2,4 +2,4 @@
 
 **2021-10-28**
 
-the whale the sense of touch is concentrated in the tail; for in this respect there is a delicacy in it only
+the whale the sense of touch is concentrated in the tail; for in this respect there is a delicacy in it only equalled
