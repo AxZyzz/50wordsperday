@@ -2,4 +2,4 @@
 
 **2021-10-28**
 
-the whale the sense of
+the whale the sense of touch
