@@ -2,4 +2,4 @@
 
 **2021-10-29**
 
-slowness moves his immense flukes from side to
+slowness moves his immense flukes from side to side
