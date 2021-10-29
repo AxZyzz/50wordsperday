@@ -2,4 +2,4 @@
 
 **2021-10-29**
 
-slowness moves his immense flukes from side to side upon the surface of the sea; and if he feel but a sailor’s whisker,
+slowness moves his immense flukes from side to side upon the surface of the sea; and if he feel but a sailor’s whisker, woe
