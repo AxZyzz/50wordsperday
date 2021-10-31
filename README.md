@@ -2,4 +2,4 @@
 
 **2021-10-31**
 
-when wounded in the fight, curved round his trunk and extracted the dart. Fourth: Stealing unawares upon the whale in
+when wounded in the fight, curved round his trunk and extracted the dart. Fourth: Stealing unawares upon the whale in the
