@@ -2,4 +2,4 @@
 
 **2021-10-31**
 
-when wounded in the fight, curved round his trunk and extracted the dart. Fourth: Stealing unawares upon the whale in the fancied security of the middle of solitary
+when wounded in the fight, curved round his trunk and extracted the dart. Fourth: Stealing unawares upon the whale in the fancied security of the middle of solitary seas,
