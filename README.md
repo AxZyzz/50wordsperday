@@ -2,4 +2,4 @@
 
 **2021-10-31**
 
-when wounded in the fight, curved round his trunk and
+when wounded in the fight, curved round his trunk and extracted
