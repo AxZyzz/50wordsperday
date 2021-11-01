@@ -2,4 +2,4 @@
 
 **2021-11-01**
 
-were a hearth. But still you see his
+were a hearth. But still you see his power
