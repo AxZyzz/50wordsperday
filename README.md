@@ -2,4 +2,4 @@
 
 **2021-11-01**
 
-were a hearth.
+were a hearth. But
