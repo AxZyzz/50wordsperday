@@ -2,4 +2,4 @@
 
 **2021-11-02**
 
-wreath of vapor from the spiracle at his other extremity,
+wreath of vapor from the spiracle at his other extremity, you
