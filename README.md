@@ -2,4 +2,4 @@
 
 **2021-11-03**
 
-surface; but when he is about to plunge into the deeps, his entire flukes with at least thirty feet of his body are
+surface; but when he is about to plunge into the deeps, his entire flukes with at least thirty feet of his body are tossed
