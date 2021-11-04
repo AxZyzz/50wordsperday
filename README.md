@@ -2,4 +2,4 @@
 
 **2021-11-04**
 
-of the whale’s flukes is perhaps the grandest sight to be seen in all
+of the whale’s flukes is perhaps the grandest sight to be seen in all animated
