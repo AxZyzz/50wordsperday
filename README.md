@@ -2,4 +2,4 @@
 
 **2021-11-04**
 
-of the whale’s flukes is perhaps the
+of the whale’s flukes is perhaps the grandest
