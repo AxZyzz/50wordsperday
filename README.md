@@ -2,4 +2,4 @@
 
 **2021-11-05**
 
-Hell. But in gazing at such scenes, it is all in all what mood you are in; if in the Dantean, the
+Hell. But in gazing at such scenes, it is all in all what mood you are in; if in the Dantean, the devils
