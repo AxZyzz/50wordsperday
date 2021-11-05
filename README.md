@@ -2,4 +2,4 @@
 
 **2021-11-05**
 
-Hell. But in gazing at such
+Hell. But in gazing at such scenes,
