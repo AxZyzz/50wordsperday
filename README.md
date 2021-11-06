@@ -2,4 +2,4 @@
 
 **2021-11-06**
 
-once saw a large herd
+once saw a large herd of
