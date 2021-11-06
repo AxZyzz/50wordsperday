@@ -2,4 +2,4 @@
 
 **2021-11-06**
 
-once saw a large herd of whales in the
+once saw a large herd of whales in the east,
