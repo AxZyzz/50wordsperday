@@ -2,4 +2,4 @@
 
 **2021-11-06**
 
-once saw a large herd of whales in the east, all heading towards the sun, and for a moment
+once saw a large herd of whales in the east, all heading towards the sun, and for a moment vibrating
