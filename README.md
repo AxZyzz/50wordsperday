@@ -2,4 +2,4 @@
 
 **2021-11-07**
 
-of the fire worshippers. As Ptolemy Philopater testified of the African
+of the fire worshippers. As Ptolemy Philopater testified of the African elephant,
