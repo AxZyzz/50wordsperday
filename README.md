@@ -2,4 +2,4 @@
 
 **2021-11-07**
 
-of the fire
+of the fire worshippers.
