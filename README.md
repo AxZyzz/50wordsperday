@@ -2,4 +2,4 @@
 
 **2021-11-08**
 
-comparison in this
+comparison in this chapter,
