@@ -2,4 +2,4 @@
 
 **2021-11-08**
 
-comparison in this chapter, between the
+comparison in this chapter, between the whale
