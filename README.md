@@ -2,4 +2,4 @@
 
 **2021-11-08**
 
-comparison in this chapter, between the whale and the elephant,
+comparison in this chapter, between the whale and the elephant, so
