@@ -2,4 +2,4 @@
 
 **2021-11-08**
 
-comparison in this chapter, between the whale and the elephant, so far as some aspects of the tail of
+comparison in this chapter, between the whale and the elephant, so far as some aspects of the tail of the
