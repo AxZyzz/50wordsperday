@@ -2,4 +2,4 @@
 
 **2021-11-09**
 
-For as the mightiest elephant is but a terrier to Leviathan, so,
+For as the mightiest elephant is but a terrier to Leviathan, so, compared
