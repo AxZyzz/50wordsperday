@@ -2,4 +2,4 @@
 
 **2021-11-09**
 
-For as the mightiest elephant
+For as the mightiest elephant is
