@@ -2,4 +2,4 @@
 
 **2021-11-10**
 
-sperm whale’s ponderous
+sperm whale’s ponderous flukes,
