@@ -2,4 +2,4 @@
 
 **2021-11-10**
 
-sperm whale’s ponderous flukes, which in repeated instances have one after the other hurled entire boats with all their
+sperm whale’s ponderous flukes, which in repeated instances have one after the other hurled entire boats with all their oars
