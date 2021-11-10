@@ -2,4 +2,4 @@
 
 **2021-11-10**
 
-sperm whale’s
+sperm whale’s ponderous
