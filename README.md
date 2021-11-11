@@ -2,4 +2,4 @@
 
 **2021-11-11**
 
-preposterous, inasmuch as in that
+preposterous, inasmuch as in that particular
