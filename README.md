@@ -2,4 +2,4 @@
 
 **2021-11-11**
 
-preposterous,
+preposterous, inasmuch
