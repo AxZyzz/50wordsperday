@@ -2,4 +2,4 @@
 
 **2021-11-12**
 
-water or dust in his trunk, and
+water or dust in his trunk, and then
