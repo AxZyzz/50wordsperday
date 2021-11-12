@@ -2,4 +2,4 @@
 
 **2021-11-12**
 
-water or dust in his trunk, and then elevating it, jet it forth in a stream. The more I consider this mighty
+water or dust in his trunk, and then elevating it, jet it forth in a stream. The more I consider this mighty tail,
