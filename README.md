@@ -2,4 +2,4 @@
 
 **2021-11-13**
 
-remain wholly inexplicable. In an extensive herd,
+remain wholly inexplicable. In an extensive herd, so
