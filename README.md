@@ -2,4 +2,4 @@
 
 **2021-11-13**
 
-remain wholly
+remain wholly inexplicable.
