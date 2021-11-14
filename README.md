@@ -2,4 +2,4 @@
 
 **2021-11-14**
 
-in his general body, full of
+in his general body, full of strangeness,
