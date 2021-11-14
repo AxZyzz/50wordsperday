@@ -2,4 +2,4 @@
 
 **2021-11-14**
 
-in his general body, full of strangeness, and unaccountable to his most experienced assailant. Dissect him how I may, then, I but go
+in his general body, full of strangeness, and unaccountable to his most experienced assailant. Dissect him how I may, then, I but go skin
