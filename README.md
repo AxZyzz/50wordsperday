@@ -2,4 +2,4 @@
 
 **2021-11-15**
 
-comprehend his
+comprehend his face,
