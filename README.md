@@ -2,4 +2,4 @@
 
 **2021-11-15**
 
-comprehend his face, when face he has
+comprehend his face, when face he has none?
