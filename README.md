@@ -2,4 +2,4 @@
 
 **2021-11-15**
 
-comprehend his face, when face he has none? Thou shalt see my back parts, my tail, he seems to
+comprehend his face, when face he has none? Thou shalt see my back parts, my tail, he seems to say,
