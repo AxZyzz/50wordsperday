@@ -2,4 +2,4 @@
 
 **2021-11-16**
 
-face. CHAPTER 87. The Grand Armada.
+face. CHAPTER 87. The Grand Armada. The
