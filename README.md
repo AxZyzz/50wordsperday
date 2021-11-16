@@ -2,4 +2,4 @@
 
 **2021-11-16**
 
-face. CHAPTER 87. The Grand Armada. The long and narrow peninsula of Malacca, extending
+face. CHAPTER 87. The Grand Armada. The long and narrow peninsula of Malacca, extending south-eastward
