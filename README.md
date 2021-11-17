@@ -2,4 +2,4 @@
 
 **2021-11-17**
 
-a vast mole, or rampart, lengthwise
+a vast mole, or rampart, lengthwise connecting
