@@ -2,4 +2,4 @@
 
 **2021-11-17**
 
-a vast mole, or rampart, lengthwise connecting Asia with Australia, and
+a vast mole, or rampart, lengthwise connecting Asia with Australia, and dividing
