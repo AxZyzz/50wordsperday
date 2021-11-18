@@ -2,4 +2,4 @@
 
 **2021-11-18**
 
-of Sunda, chiefly, vessels bound to China from
+of Sunda, chiefly, vessels bound to China from the
