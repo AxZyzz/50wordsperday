@@ -2,4 +2,4 @@
 
 **2021-11-18**
 
-of Sunda, chiefly, vessels bound to China from the west, emerge into
+of Sunda, chiefly, vessels bound to China from the west, emerge into the
