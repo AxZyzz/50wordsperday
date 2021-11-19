@@ -2,4 +2,4 @@
 
 **2021-11-19**
 
-to the central gateway opening into
+to the central gateway opening into some
