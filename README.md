@@ -2,4 +2,4 @@
 
 **2021-11-19**
 
-to the central
+to the central gateway
