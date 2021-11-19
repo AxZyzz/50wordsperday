@@ -2,4 +2,4 @@
 
 **2021-11-19**
 
-to the central gateway opening into some vast walled empire: and considering the inexhaustible wealth of spices, and
+to the central gateway opening into some vast walled empire: and considering the inexhaustible wealth of spices, and silks,
