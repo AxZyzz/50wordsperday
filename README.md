@@ -2,4 +2,4 @@
 
 **2021-11-20**
 
-of the land, should at least
+of the land, should at least bear
