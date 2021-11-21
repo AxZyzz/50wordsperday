@@ -2,4 +2,4 @@
 
 **2021-11-21**
 
-not demand the obsequious homage of lowered
+not demand the obsequious homage of lowered top-sails
