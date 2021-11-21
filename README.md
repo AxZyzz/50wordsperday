@@ -2,4 +2,4 @@
 
 **2021-11-21**
 
-not demand the obsequious homage of lowered top-sails from the endless procession
+not demand the obsequious homage of lowered top-sails from the endless procession of
