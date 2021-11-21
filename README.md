@@ -2,4 +2,4 @@
 
 **2021-11-21**
 
-not demand the obsequious homage
+not demand the obsequious homage of
