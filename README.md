@@ -2,4 +2,4 @@
 
 **2021-11-22**
 
-like this, they do by no
+like this, they do by no means
