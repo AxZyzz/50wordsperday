@@ -2,4 +2,4 @@
 
 **2021-11-23**
 
-of their spears. Though by the repeated bloody chastisements they
+of their spears. Though by the repeated bloody chastisements they have
