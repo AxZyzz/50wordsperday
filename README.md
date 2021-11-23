@@ -2,4 +2,4 @@
 
 **2021-11-23**
 
-of their
+of their spears.
