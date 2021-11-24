@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-11-23**
+**2021-11-24**
 
-of their spears. Though by the repeated bloody chastisements they have received at the hands of European cruisers, the audacity of these corsairs has of late been somewhat repressed; yet, even at the present day, we occasionally hear of English and American vessels, which, in those waters, have been remorselessly
+boarded
