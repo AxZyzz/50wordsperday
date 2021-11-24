@@ -2,4 +2,4 @@
 
 **2021-11-24**
 
-boarded and
+boarded and pillaged.
