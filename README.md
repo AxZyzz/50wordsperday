@@ -2,4 +2,4 @@
 
 **2021-11-24**
 
-boarded and pillaged. With a fair, fresh wind, the Pequod was now drawing nigh to these
+boarded and pillaged. With a fair, fresh wind, the Pequod was now drawing nigh to these straits;
