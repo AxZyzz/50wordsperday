@@ -2,4 +2,4 @@
 
 **2021-11-25**
 
-and gain the far coast of Japan, in time for the great whaling season there. By these
+and gain the far coast of Japan, in time for the great whaling season there. By these means,
