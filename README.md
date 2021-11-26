@@ -2,4 +2,4 @@
 
 **2021-11-26**
 
-his pursuit, firmly counted
+his pursuit, firmly counted upon
