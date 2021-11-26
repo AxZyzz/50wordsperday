@@ -2,4 +2,4 @@
 
 **2021-11-26**
 
-his pursuit,
+his pursuit, firmly
