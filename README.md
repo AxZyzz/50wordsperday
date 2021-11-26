@@ -2,4 +2,4 @@
 
 **2021-11-26**
 
-his pursuit, firmly counted upon giving battle
+his pursuit, firmly counted upon giving battle to
