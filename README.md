@@ -2,4 +2,4 @@
 
 **2021-11-26**
 
-his pursuit, firmly counted upon giving battle to Moby Dick, in
+his pursuit, firmly counted upon giving battle to Moby Dick, in the
