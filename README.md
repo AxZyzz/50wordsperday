@@ -2,4 +2,4 @@
 
 **2021-11-28**
 
-to foreign wharves; the world-wandering whale-ship
+to foreign wharves; the world-wandering whale-ship carries
