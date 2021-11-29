@@ -2,4 +2,4 @@
 
 **2021-11-29**
 
-Nantucket water; which, when three years
+Nantucket water; which, when three years afloat,
