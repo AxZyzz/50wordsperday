@@ -2,4 +2,4 @@
 
 **2021-11-30**
 
-at a score
+at a score of
