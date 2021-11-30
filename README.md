@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-11-29**
+**2021-11-30**
 
-Nantucket water; which, when three years afloat, the Nantucketer, in the Pacific, prefers to drink before the brackish fluid, but yesterday rafted off in casks, from the Peruvian or Indian streams. Hence it is, that, while other ships may have gone to China from New York, and back again, touching
+at
