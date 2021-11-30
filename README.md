@@ -2,4 +2,4 @@
 
 **2021-11-30**
 
-at a score of ports, the whale-ship, in all that interval, may not have
+at a score of ports, the whale-ship, in all that interval, may not have sighted
