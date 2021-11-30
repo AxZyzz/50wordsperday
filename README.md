@@ -2,4 +2,4 @@
 
 **2021-11-30**
 
-at a score of ports, the whale-ship, in all that interval, may not have sighted one grain of soil; her crew having seen no man but
+at a score of ports, the whale-ship, in all that interval, may not have sighted one grain of soil; her crew having seen no man but floating
