@@ -2,4 +2,4 @@
 
 **2021-12-01**
 
-ark!” Now, as many Sperm Whales had been captured off the western coast of Java, in the
+ark!” Now, as many Sperm Whales had been captured off the western coast of Java, in the near
