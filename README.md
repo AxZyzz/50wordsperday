@@ -2,4 +2,4 @@
 
 **2021-12-01**
 
-ark!” Now, as many Sperm Whales had been
+ark!” Now, as many Sperm Whales had been captured
