@@ -2,4 +2,4 @@
 
 **2021-12-02**
 
-more upon Java Head, the look-outs were repeatedly hailed, and admonished to keep wide awake. But though the green palmy
+more upon Java Head, the look-outs were repeatedly hailed, and admonished to keep wide awake. But though the green palmy cliffs
