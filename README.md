@@ -2,4 +2,4 @@
 
 **2021-12-02**
 
-more upon Java Head, the look-outs were repeatedly hailed, and admonished to
+more upon Java Head, the look-outs were repeatedly hailed, and admonished to keep
