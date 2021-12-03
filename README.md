@@ -2,4 +2,4 @@
 
 **2021-12-03**
 
-renouncing all thought of falling in with any game hereabouts,
+renouncing all thought of falling in with any game hereabouts, the
