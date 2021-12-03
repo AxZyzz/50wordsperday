@@ -2,4 +2,4 @@
 
 **2021-12-03**
 
-renouncing
+renouncing all
