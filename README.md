@@ -2,4 +2,4 @@
 
 **2021-12-03**
 
-renouncing all thought
+renouncing all thought of
