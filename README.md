@@ -2,4 +2,4 @@
 
 **2021-12-03**
 
-renouncing all thought of falling in with any game hereabouts, the ship had well
+renouncing all thought of falling in with any game hereabouts, the ship had well nigh
