@@ -2,4 +2,4 @@
 
 **2021-12-04**
 
-of late they have been hunted over all four oceans, the Sperm Whales, instead of
+of late they have been hunted over all four oceans, the Sperm Whales, instead of almost
