@@ -2,4 +2,4 @@
 
 **2021-12-05**
 
-them had sworn solemn league and covenant for mutual assistance
+them had sworn solemn league and covenant for mutual assistance and
