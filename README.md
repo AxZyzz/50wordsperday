@@ -2,4 +2,4 @@
 
 **2021-12-05**
 
-them had sworn solemn league
+them had sworn solemn league and
