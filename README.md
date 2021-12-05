@@ -2,4 +2,4 @@
 
 **2021-12-05**
 
-them had sworn solemn league and covenant for mutual assistance and protection. To this aggregation of the Sperm Whale
+them had sworn solemn league and covenant for mutual assistance and protection. To this aggregation of the Sperm Whale into
