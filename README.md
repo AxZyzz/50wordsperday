@@ -2,4 +2,4 @@
 
 **2021-12-05**
 
-them had sworn
+them had sworn solemn
