@@ -2,4 +2,4 @@
 
 **2021-12-06**
 
-single spout; and then be suddenly saluted
+single spout; and then be suddenly saluted by
