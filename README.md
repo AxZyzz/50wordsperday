@@ -2,4 +2,4 @@
 
 **2021-12-06**
 
-single spout; and then be suddenly saluted by what sometimes seems thousands on thousands. Broad on both bows, at the distance of some two or three miles, and forming a great semicircle, embracing one half
+single spout; and then be suddenly saluted by what sometimes seems thousands on thousands. Broad on both bows, at the distance of some two or three miles, and forming a great semicircle, embracing one half of
