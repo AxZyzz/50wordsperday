@@ -2,4 +2,4 @@
 
 **2021-12-06**
 
-single spout; and then be suddenly saluted by what sometimes seems thousands on thousands. Broad on both bows, at
+single spout; and then be suddenly saluted by what sometimes seems thousands on thousands. Broad on both bows, at the
