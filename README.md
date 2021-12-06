@@ -2,4 +2,4 @@
 
 **2021-12-06**
 
-single spout; and
+single spout; and then
