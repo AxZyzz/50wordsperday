@@ -2,4 +2,4 @@
 
 **2021-12-07**
 
-noon-day air. Unlike the straight perpendicular twin-jets of the Right Whale, which, dividing at top, fall over in two
+noon-day air. Unlike the straight perpendicular twin-jets of the Right Whale, which, dividing at top, fall over in two branches,
