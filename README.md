@@ -2,4 +2,4 @@
 
 **2021-12-07**
 
-noon-day air. Unlike the straight
+noon-day air. Unlike the straight perpendicular
