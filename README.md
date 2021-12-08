@@ -2,4 +2,4 @@
 
 **2021-12-08**
 
-leeward. Seen from
+leeward. Seen from the
