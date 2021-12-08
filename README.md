@@ -2,4 +2,4 @@
 
 **2021-12-08**
 
-leeward. Seen from the Pequod’s deck, then, as she would rise on a high hill of the sea, this host of vapory spouts, individually
+leeward. Seen from the Pequod’s deck, then, as she would rise on a high hill of the sea, this host of vapory spouts, individually curling
