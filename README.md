@@ -2,4 +2,4 @@
 
 **2021-12-08**
 
-leeward. Seen from the Pequod’s deck, then, as she would rise
+leeward. Seen from the Pequod’s deck, then, as she would rise on
