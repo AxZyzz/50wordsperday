@@ -2,4 +2,4 @@
 
 **2021-12-08**
 
-leeward. Seen from the Pequod’s
+leeward. Seen from the Pequod’s deck,
