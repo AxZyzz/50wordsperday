@@ -2,4 +2,4 @@
 
 **2021-12-09**
 
-a balmy autumnal
+a balmy autumnal morning,
