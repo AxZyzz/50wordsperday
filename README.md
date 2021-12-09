@@ -2,4 +2,4 @@
 
 **2021-12-09**
 
-a balmy autumnal morning, by some
+a balmy autumnal morning, by some horseman
