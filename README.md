@@ -2,4 +2,4 @@
 
 **2021-12-09**
 
-a balmy autumnal morning, by some horseman on a height. As marching armies approaching an
+a balmy autumnal morning, by some horseman on a height. As marching armies approaching an unfriendly
