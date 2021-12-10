@@ -2,4 +2,4 @@
 
 **2021-12-10**
 
-whales now seem hurrying forward through the
+whales now seem hurrying forward through the straits;
