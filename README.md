@@ -2,4 +2,4 @@
 
 **2021-12-10**
 
-whales now seem hurrying forward through the straits; gradually contracting the wings of their semicircle, and swimming on, in one solid, but
+whales now seem hurrying forward through the straits; gradually contracting the wings of their semicircle, and swimming on, in one solid, but still
