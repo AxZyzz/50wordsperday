@@ -2,4 +2,4 @@
 
 **2021-12-10**
 
-whales now seem
+whales now seem hurrying
