@@ -2,4 +2,4 @@
 
 **2021-12-11**
 
-the wind only held, little doubt had they, that chased through these Straits of Sunda, the vast host would only deploy into the
+the wind only held, little doubt had they, that chased through these Straits of Sunda, the vast host would only deploy into the Oriental
