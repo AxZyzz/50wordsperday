@@ -2,4 +2,4 @@
 
 **2021-12-12**
 
-temporarily be swimming, like the worshipped
+temporarily be swimming, like the worshipped white-elephant
