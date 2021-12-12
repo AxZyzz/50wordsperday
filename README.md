@@ -2,4 +2,4 @@
 
 **2021-12-12**
 
-temporarily be swimming, like the worshipped white-elephant in the coronation procession of the Siamese!
+temporarily be swimming, like the worshipped white-elephant in the coronation procession of the Siamese! So
