@@ -2,4 +2,4 @@
 
 **2021-12-12**
 
-temporarily be swimming, like the
+temporarily be swimming, like the worshipped
