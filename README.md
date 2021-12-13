@@ -2,4 +2,4 @@
 
 **2021-12-13**
 
-in our van, we beheld another in our rear. It seemed formed of detached white
+in our van, we beheld another in our rear. It seemed formed of detached white vapors,
