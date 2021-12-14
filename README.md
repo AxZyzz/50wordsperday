@@ -2,4 +2,4 @@
 
 **2021-12-14**
 
-revolved in his pivot-hole,
+revolved in his pivot-hole, crying,
