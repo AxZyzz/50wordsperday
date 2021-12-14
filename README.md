@@ -2,4 +2,4 @@
 
 **2021-12-14**
 
-revolved in his
+revolved in his pivot-hole,
