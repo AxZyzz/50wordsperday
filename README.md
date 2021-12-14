@@ -2,4 +2,4 @@
 
 **2021-12-14**
 
-revolved in his pivot-hole, crying, “Aloft there, and rig whips and buckets to wet the sails;—Malays, sir, and after us!” As if too long lurking behind the headlands, till
+revolved in his pivot-hole, crying, “Aloft there, and rig whips and buckets to wet the sails;—Malays, sir, and after us!” As if too long lurking behind the headlands, till the
