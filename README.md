@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-12-14**
+**2021-12-15**
 
-revolved in his pivot-hole, crying, “Aloft there, and rig whips and buckets to wet the sails;—Malays, sir, and after us!” As if too long lurking behind the headlands, till the Pequod should fairly have entered the straits, these rascally Asiatics were now in hot pursuit, to make up for their
+over-cautious
