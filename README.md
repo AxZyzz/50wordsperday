@@ -2,4 +2,4 @@
 
 **2021-12-16**
 
-paced the deck; in his forward turn beholding the monsters he
+paced the deck; in his forward turn beholding the monsters he chased,
