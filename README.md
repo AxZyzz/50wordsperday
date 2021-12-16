@@ -2,4 +2,4 @@
 
 **2021-12-16**
 
-paced the deck; in his forward turn beholding the monsters he chased, and in the after one the
+paced the deck; in his forward turn beholding the monsters he chased, and in the after one the bloodthirsty
