@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-12-15**
+**2021-12-16**
 
-over-cautious delay. But when the swift Pequod, with a fresh leading wind, was herself in hot chase; how very kind of these tawny philanthropists to assist in speeding her on to her own chosen pursuit,—mere riding-whips and rowels to her, that they were. As with glass under arm, Ahab to-and-fro
+paced
