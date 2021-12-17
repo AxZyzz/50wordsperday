@@ -2,4 +2,4 @@
 
 **2021-12-17**
 
-bethought him that through that gate lay the route to his vengeance,
+bethought him that through that gate lay the route to his vengeance, and
