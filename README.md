@@ -2,4 +2,4 @@
 
 **2021-12-17**
 
-bethought him that through that gate lay the route
+bethought him that through that gate lay the route to
