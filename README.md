@@ -2,4 +2,4 @@
 
 **2021-12-17**
 
-bethought him
+bethought him that
