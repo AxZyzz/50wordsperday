@@ -2,4 +2,4 @@
 
 **2021-12-18**
 
-him on with their curses;—when all these conceits had passed through his brain, Ahab’s brow was left gaunt and
+him on with their curses;—when all these conceits had passed through his brain, Ahab’s brow was left gaunt and ribbed,
