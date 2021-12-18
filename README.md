@@ -2,4 +2,4 @@
 
 **2021-12-18**
 
-him on with their
+him on with their curses;—when
