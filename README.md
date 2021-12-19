@@ -2,4 +2,4 @@
 
 **2021-12-19**
 
-few of the reckless crew; and when, after steadily dropping and dropping the
+few of the reckless crew; and when, after steadily dropping and dropping the pirates
