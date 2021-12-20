@@ -2,4 +2,4 @@
 
 **2021-12-20**
 
-been gaining upon
+been gaining upon the
