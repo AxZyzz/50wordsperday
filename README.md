@@ -2,4 +2,4 @@
 
 **2021-12-20**
 
-been gaining upon the ship, than to rejoice that
+been gaining upon the ship, than to rejoice that the
