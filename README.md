@@ -2,4 +2,4 @@
 
 **2021-12-21**
 
-spring to the boats. But no sooner did the herd, by some presumed wonderful instinct of the Sperm Whale, become notified
+spring to the boats. But no sooner did the herd, by some presumed wonderful instinct of the Sperm Whale, become notified of
