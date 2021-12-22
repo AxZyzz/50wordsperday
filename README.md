@@ -2,4 +2,4 @@
 
 **2021-12-22**
 
-all looked
+all looked like
