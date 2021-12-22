@@ -2,4 +2,4 @@
 
 **2021-12-22**
 
-all looked like flashing lines
+all looked like flashing lines of
