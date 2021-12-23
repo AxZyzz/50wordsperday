@@ -2,4 +2,4 @@
 
 **2021-12-23**
 
-now at last under the influence of that strange perplexity
+now at last under the influence of that strange perplexity of
