@@ -2,4 +2,4 @@
 
 **2021-12-23**
 
-now at last under the influence
+now at last under the influence of
