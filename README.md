@@ -2,4 +2,4 @@
 
 **2021-12-24**
 
-like King Porus’ elephants in the Indian battle with Alexander, they seemed going
+like King Porus’ elephants in the Indian battle with Alexander, they seemed going mad
