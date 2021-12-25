@@ -2,4 +2,4 @@
 
 **2021-12-25**
 
-of their
+of their number,
