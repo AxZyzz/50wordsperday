@@ -2,4 +2,4 @@
 
 **2021-12-25**
 
-of their number, who, completely paralysed as it were, helplessly floated like water-logged
+of their number, who, completely paralysed as it were, helplessly floated like water-logged dismantled
