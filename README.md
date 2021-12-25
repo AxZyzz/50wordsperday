@@ -2,4 +2,4 @@
 
 **2021-12-25**
 
-of their number, who, completely paralysed as it were, helplessly floated like water-logged dismantled ships on the sea. Had these Leviathans been but a flock of simple sheep, pursued over
+of their number, who, completely paralysed as it were, helplessly floated like water-logged dismantled ships on the sea. Had these Leviathans been but a flock of simple sheep, pursued over the
