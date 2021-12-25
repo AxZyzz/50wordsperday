@@ -2,4 +2,4 @@
 
 **2021-12-25**
 
-of their number, who,
+of their number, who, completely
