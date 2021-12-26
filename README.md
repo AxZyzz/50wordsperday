@@ -2,4 +2,4 @@
 
 **2021-12-26**
 
-characteristic of almost all herding creatures.
+characteristic of almost all herding creatures. Though
