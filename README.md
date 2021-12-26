@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-12-25**
+**2021-12-26**
 
-of their number, who, completely paralysed as it were, helplessly floated like water-logged dismantled ships on the sea. Had these Leviathans been but a flock of simple sheep, pursued over the pasture by three fierce wolves, they could not possibly have evinced such excessive dismay. But this occasional timidity is
+characteristic
