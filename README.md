@@ -2,4 +2,4 @@
 
 **2021-12-26**
 
-characteristic
+characteristic of
