@@ -2,4 +2,4 @@
 
 **2021-12-26**
 
-characteristic of almost
+characteristic of almost all
