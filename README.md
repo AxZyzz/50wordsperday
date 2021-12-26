@@ -2,4 +2,4 @@
 
 **2021-12-26**
 
-characteristic of almost all herding creatures. Though banding together in tens of thousands, the lion-maned
+characteristic of almost all herding creatures. Though banding together in tens of thousands, the lion-maned buffaloes
