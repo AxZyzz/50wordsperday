@@ -2,4 +2,4 @@
 
 **2021-12-26**
 
-characteristic of almost all herding creatures. Though banding together in tens of thousands,
+characteristic of almost all herding creatures. Though banding together in tens of thousands, the
