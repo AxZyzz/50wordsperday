@@ -2,4 +2,4 @@
 
 **2021-12-27**
 
-helter-skelter for the outlets, crowding, trampling, jamming, and remorselessly dashing each other to
+helter-skelter for the outlets, crowding, trampling, jamming, and remorselessly dashing each other to death.
