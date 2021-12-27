@@ -2,4 +2,4 @@
 
 **2021-12-27**
 
-helter-skelter for
+helter-skelter for the
