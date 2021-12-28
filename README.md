@@ -2,4 +2,4 @@
 
 **2021-12-28**
 
-the whales, as has been said, were in violent motion, yet it is to be
+the whales, as has been said, were in violent motion, yet it is to be observed
