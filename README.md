@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-12-27**
+**2021-12-28**
 
-helter-skelter for the outlets, crowding, trampling, jamming, and remorselessly dashing each other to death. Best, therefore, withhold any amazement at the strangely gallied whales before us, for there is no folly of the beasts of the earth which is not infinitely outdone by the madness of men. Though many of
+the
