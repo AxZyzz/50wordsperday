@@ -2,4 +2,4 @@
 
 **2021-12-29**
 
-on the outskirts
+on the outskirts of
