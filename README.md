@@ -2,4 +2,4 @@
 
 **2021-12-29**
 
-on the outskirts of the shoal. In about three minutes’ time,
+on the outskirts of the shoal. In about three minutes’ time, Queequeg’s
