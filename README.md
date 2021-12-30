@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-12-29**
+**2021-12-30**
 
-on the outskirts of the shoal. In about three minutes’ time, Queequeg’s harpoon was flung; the stricken fish darted blinding spray in our faces, and then running away with us like light, steered straight for the heart of the herd. Though such a movement on the part of the whale
+struck
