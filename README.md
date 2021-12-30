@@ -2,4 +2,4 @@
 
 **2021-12-30**
 
-struck under such circumstances, is in no
+struck under such circumstances, is in no wise
