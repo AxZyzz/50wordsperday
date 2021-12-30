@@ -2,4 +2,4 @@
 
 **2021-12-30**
 
-struck under
+struck under such
