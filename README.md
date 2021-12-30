@@ -2,4 +2,4 @@
 
 **2021-12-30**
 
-struck under such circumstances, is in no wise unprecedented; and indeed is almost always
+struck under such circumstances, is in no wise unprecedented; and indeed is almost always more
