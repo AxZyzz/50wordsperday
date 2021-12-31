@@ -2,4 +2,4 @@
 
 **2021-12-31**
 
-life and only exist in a delirious throb. As,
+life and only exist in a delirious throb. As, blind
