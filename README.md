@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2021-12-30**
+**2021-12-31**
 
-struck under such circumstances, is in no wise unprecedented; and indeed is almost always more or less anticipated; yet does it present one of the more perilous vicissitudes of the fishery. For as the swift monster drags you deeper and deeper into the frantic shoal, you bid adieu to circumspect
+life
