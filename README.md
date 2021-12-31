@@ -2,4 +2,4 @@
 
 **2021-12-31**
 
-life and
+life and only
