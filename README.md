@@ -2,4 +2,4 @@
 
 **2022-01-02**
 
-bit daunted, Queequeg steered us
+bit daunted, Queequeg steered us manfully;
