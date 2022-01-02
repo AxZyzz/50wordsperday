@@ -2,4 +2,4 @@
 
 **2022-01-02**
 
-bit daunted, Queequeg steered us manfully; now sheering off from this
+bit daunted, Queequeg steered us manfully; now sheering off from this monster
