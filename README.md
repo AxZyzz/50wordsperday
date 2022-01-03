@@ -2,4 +2,4 @@
 
 **2022-01-03**
 
-could reach by short darts, for there was no time
+could reach by short darts, for there was no time to
