@@ -2,4 +2,4 @@
 
 **2022-01-03**
 
-could reach by short darts,
+could reach by short darts, for
