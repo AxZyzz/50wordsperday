@@ -2,4 +2,4 @@
 
 **2022-01-03**
 
-could reach by short darts, for there was no time to make long ones. Nor were the oarsmen quite idle, though their wonted
+could reach by short darts, for there was no time to make long ones. Nor were the oarsmen quite idle, though their wonted duty
