@@ -2,4 +2,4 @@
 
 **2022-01-04**
 
-that of
+that of a
