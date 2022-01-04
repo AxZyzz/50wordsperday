@@ -2,4 +2,4 @@
 
 **2022-01-04**
 
-that of a sudden rose bodily to the
+that of a sudden rose bodily to the surface,
