@@ -2,4 +2,4 @@
 
 **2022-01-04**
 
-that of a sudden rose
+that of a sudden rose bodily
