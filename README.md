@@ -2,4 +2,4 @@
 
 **2022-01-04**
 
-that of a sudden rose bodily to the surface, and for an instant threatened to swamp us. “Hard down with your
+that of a sudden rose bodily to the surface, and for an instant threatened to swamp us. “Hard down with your tail,
