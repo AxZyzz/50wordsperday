@@ -2,4 +2,4 @@
 
 **2022-01-05**
 
-by the Nantucket Indians, called druggs. Two thick squares of wood of equal size are stoutly clenched together, so that they cross each other’s grain at right
+by the Nantucket Indians, called druggs. Two thick squares of wood of equal size are stoutly clenched together, so that they cross each other’s grain at right angles;
