@@ -2,4 +2,4 @@
 
 **2022-01-05**
 
-by the Nantucket Indians,
+by the Nantucket Indians, called
