@@ -2,4 +2,4 @@
 
 **2022-01-05**
 
-by the Nantucket Indians, called druggs. Two thick squares of wood of equal size
+by the Nantucket Indians, called druggs. Two thick squares of wood of equal size are
