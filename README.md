@@ -2,4 +2,4 @@
 
 **2022-01-05**
 
-by the Nantucket Indians, called druggs. Two
+by the Nantucket Indians, called druggs. Two thick
