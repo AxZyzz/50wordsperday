@@ -2,4 +2,4 @@
 
 **2022-01-06**
 
-looped, it can in a moment be
+looped, it can in a moment be fastened
