@@ -2,4 +2,4 @@
 
 **2022-01-07**
 
-you must kill all
+you must kill all you
