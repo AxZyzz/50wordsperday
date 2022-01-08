@@ -2,4 +2,4 @@
 
 **2022-01-08**
 
-The first and second were successfully darted, and we saw the whales staggeringly running off, fettered by the enormous
+The first and second were successfully darted, and we saw the whales staggeringly running off, fettered by the enormous sidelong
