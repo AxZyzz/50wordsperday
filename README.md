@@ -2,4 +2,4 @@
 
 **2022-01-08**
 
-The first and second were successfully darted, and we
+The first and second were successfully darted, and we saw
