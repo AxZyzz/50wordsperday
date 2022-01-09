@@ -2,4 +2,4 @@
 
 **2022-01-09**
 
-it caught under one of the seats of the boat, and in an instant tore it out and
+it caught under one of the seats of the boat, and in an instant tore it out and carried
