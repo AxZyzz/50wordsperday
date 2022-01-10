@@ -2,4 +2,4 @@
 
 **2022-01-10**
 
-or three drawers and shirts in, and so stopped the leaks for the time. It had
+or three drawers and shirts in, and so stopped the leaks for the time. It had been
