@@ -2,4 +2,4 @@
 
 **2022-01-11**
 
-circumference of commotion, the direful disorders seemed waning. So that when at
+circumference of commotion, the direful disorders seemed waning. So that when at last
