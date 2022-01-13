@@ -2,4 +2,4 @@
 
 **2022-01-13**
 
-his more quiet moods. Yes, we were now in that enchanted calm which they say lurks at the heart of every
+his more quiet moods. Yes, we were now in that enchanted calm which they say lurks at the heart of every commotion.
