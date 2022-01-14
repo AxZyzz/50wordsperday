@@ -2,4 +2,4 @@
 
 **2022-01-14**
 
-round and round, like multiplied spans of horses in a ring; and so closely shoulder to
+round and round, like multiplied spans of horses in a ring; and so closely shoulder to shoulder,
