@@ -2,4 +2,4 @@
 
 **2022-01-14**
 
-round and round, like multiplied spans of horses in a ring; and
+round and round, like multiplied spans of horses in a ring; and so
