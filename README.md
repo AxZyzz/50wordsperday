@@ -2,4 +2,4 @@
 
 **2022-01-14**
 
-round and round, like
+round and round, like multiplied
