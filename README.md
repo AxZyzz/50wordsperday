@@ -2,4 +2,4 @@
 
 **2022-01-16**
 
-were occasionally visited by
+were occasionally visited by small
