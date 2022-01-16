@@ -2,4 +2,4 @@
 
 **2022-01-16**
 
-were occasionally visited by small tame cows and calves; the women and
+were occasionally visited by small tame cows and calves; the women and children
