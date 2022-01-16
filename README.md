@@ -2,4 +2,4 @@
 
 **2022-01-16**
 
-were occasionally visited by small tame cows and calves; the women and children of this routed host. Now, inclusive of the occasional wide intervals between the revolving
+were occasionally visited by small tame cows and calves; the women and children of this routed host. Now, inclusive of the occasional wide intervals between the revolving outer
