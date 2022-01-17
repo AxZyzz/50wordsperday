@@ -2,4 +2,4 @@
 
 **2022-01-17**
 
-embraced by
+embraced by the
