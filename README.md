@@ -2,4 +2,4 @@
 
 **2022-01-17**
 
-embraced by the whole multitude, must have
+embraced by the whole multitude, must have contained
