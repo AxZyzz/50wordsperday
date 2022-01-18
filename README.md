@@ -2,4 +2,4 @@
 
 **2022-01-18**
 
-circumstance, because, as if the cows and calves had been purposely
+circumstance, because, as if the cows and calves had been purposely locked
