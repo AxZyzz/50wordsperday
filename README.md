@@ -2,4 +2,4 @@
 
 **2022-01-18**
 
-circumstance, because, as
+circumstance, because, as if
