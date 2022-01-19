@@ -2,4 +2,4 @@
 
 **2022-01-19**
 
-however it may have been, these smaller whales—now and then
+however it may have been, these smaller whales—now and then visiting
