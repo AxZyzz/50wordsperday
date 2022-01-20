@@ -2,4 +2,4 @@
 
 **2022-01-20**
 
-our gunwales, and touching them; till it almost
+our gunwales, and touching them; till it almost seemed
