@@ -2,4 +2,4 @@
 
 **2022-01-20**
 
-our gunwales, and touching them; till it almost seemed that some spell had suddenly domesticated
+our gunwales, and touching them; till it almost seemed that some spell had suddenly domesticated them.
