@@ -2,4 +2,4 @@
 
 **2022-01-21**
 
-still stranger world met our eyes
+still stranger world met our eyes as
