@@ -2,4 +2,4 @@
 
 **2022-01-22**
 
-depth exceedingly transparent; and as human infants while suckling will calmly and fixedly gaze away from the
+depth exceedingly transparent; and as human infants while suckling will calmly and fixedly gaze away from the breast,
