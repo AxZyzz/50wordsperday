@@ -2,4 +2,4 @@
 
 **2022-01-22**
 
-depth exceedingly transparent; and
+depth exceedingly transparent; and as
