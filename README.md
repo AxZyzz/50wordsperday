@@ -2,4 +2,4 @@
 
 **2022-01-23**
 
-up towards
+up towards us,
