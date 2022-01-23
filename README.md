@@ -2,4 +2,4 @@
 
 **2022-01-23**
 
-up towards us, but not at us, as
+up towards us, but not at us, as if
