@@ -2,4 +2,4 @@
 
 **2022-01-24**
 
-fourteen feet in length, and some six feet in girth. He was
+fourteen feet in length, and some six feet in girth. He was a
