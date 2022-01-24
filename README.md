@@ -2,4 +2,4 @@
 
 **2022-01-24**
 
-fourteen feet in length, and some six feet in girth. He was a little frisky; though as yet his body seemed scarce yet
+fourteen feet in length, and some six feet in girth. He was a little frisky; though as yet his body seemed scarce yet recovered
