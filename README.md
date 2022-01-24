@@ -2,4 +2,4 @@
 
 **2022-01-24**
 
-fourteen feet in
+fourteen feet in length,
