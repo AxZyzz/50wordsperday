@@ -2,4 +2,4 @@
 
 **2022-01-25**
 
-whale lies bent like a Tartar’s bow. The delicate
+whale lies bent like a Tartar’s bow. The delicate side-fins,
