@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-01-24**
+**2022-01-25**
 
-fourteen feet in length, and some six feet in girth. He was a little frisky; though as yet his body seemed scarce yet recovered from that irksome position it had so lately occupied in the maternal reticule; where, tail to head, and all ready for the final spring, the unborn
+whale
