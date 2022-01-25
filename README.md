@@ -2,4 +2,4 @@
 
 **2022-01-25**
 
-whale lies bent like a Tartar’s
+whale lies bent like a Tartar’s bow.
