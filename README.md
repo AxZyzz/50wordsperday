@@ -2,4 +2,4 @@
 
 **2022-01-26**
 
-big, one little!” “What ails ye, man?” cried Starbuck. “Look-e here,” said Queequeg, pointing
+big, one little!” “What ails ye, man?” cried Starbuck. “Look-e here,” said Queequeg, pointing down.
