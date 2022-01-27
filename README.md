@@ -2,4 +2,4 @@
 
 **2022-01-27**
 
-towards the air;
+towards the air; so
