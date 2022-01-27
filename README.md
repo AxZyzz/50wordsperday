@@ -2,4 +2,4 @@
 
 **2022-01-27**
 
-towards the air; so now, Starbuck saw long coils of the
+towards the air; so now, Starbuck saw long coils of the umbilical
