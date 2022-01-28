@@ -2,4 +2,4 @@
 
 **2022-01-28**
 
-so that the cub is thereby trapped. Some of the subtlest secrets of the seas seemed divulged to us
+so that the cub is thereby trapped. Some of the subtlest secrets of the seas seemed divulged to us in
