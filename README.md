@@ -2,4 +2,4 @@
 
 **2022-01-28**
 
-so that the cub is
+so that the cub is thereby
