@@ -2,4 +2,4 @@
 
 **2022-01-29**
 
-all seasons; after a gestation which may probably be set down at nine months, producing but one at a time;
+all seasons; after a gestation which may probably be set down at nine months, producing but one at a time; though
