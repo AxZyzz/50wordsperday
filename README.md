@@ -2,4 +2,4 @@
 
 **2022-01-29**
 
-all
+all seasons;
