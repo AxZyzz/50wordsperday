@@ -2,4 +2,4 @@
 
 **2022-01-29**
 
-all seasons; after a gestation which may probably
+all seasons; after a gestation which may probably be
