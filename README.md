@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-01-29**
+**2022-01-30**
 
-all seasons; after a gestation which may probably be set down at nine months, producing but one at a time; though in some few known instances giving birth to an Esau and Jacob:—a contingency provided for in suckling by two teats, curiously situated, one on each side of the anus;
+but
