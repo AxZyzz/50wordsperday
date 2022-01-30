@@ -2,4 +2,4 @@
 
 **2022-01-30**
 
-but the breasts themselves extend
+but the breasts themselves extend upwards
