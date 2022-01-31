@@ -2,4 +2,4 @@
 
 **2022-01-31**
 
-might do well with
+might do well with strawberries.
