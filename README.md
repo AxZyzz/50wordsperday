@@ -2,4 +2,4 @@
 
 **2022-01-31**
 
-might do well with strawberries. When overflowing with mutual esteem, the whales salute _more hominum_.
+might do well with strawberries. When overflowing with mutual esteem, the whales salute _more hominum_. And
