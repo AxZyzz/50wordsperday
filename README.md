@@ -2,4 +2,4 @@
 
 **2022-02-01**
 
-even so, amid the tornadoed Atlantic of my
+even so, amid the tornadoed Atlantic of my being,
