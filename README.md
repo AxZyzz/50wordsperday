@@ -2,4 +2,4 @@
 
 **2022-02-01**
 
-even so,
+even so, amid
