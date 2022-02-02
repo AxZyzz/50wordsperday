@@ -2,4 +2,4 @@
 
 **2022-02-02**
 
-entranced, the occasional sudden frantic spectacles in the distance evinced the
+entranced, the occasional sudden frantic spectacles in the distance evinced the activity
