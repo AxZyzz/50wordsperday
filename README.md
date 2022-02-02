@@ -2,4 +2,4 @@
 
 **2022-02-02**
 
-entranced, the occasional
+entranced, the occasional sudden
