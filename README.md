@@ -2,4 +2,4 @@
 
 **2022-02-02**
 
-entranced, the occasional sudden frantic
+entranced, the occasional sudden frantic spectacles
