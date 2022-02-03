@@ -2,4 +2,4 @@
 
 **2022-02-03**
 
-the sight of
+the sight of the
