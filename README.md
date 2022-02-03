@@ -2,4 +2,4 @@
 
 **2022-02-03**
 
-the sight of the enraged drugged whales now and then blindly darting to and
+the sight of the enraged drugged whales now and then blindly darting to and fro
