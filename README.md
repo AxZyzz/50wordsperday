@@ -2,4 +2,4 @@
 
 **2022-02-03**
 
-the sight of the enraged drugged whales now and then
+the sight of the enraged drugged whales now and then blindly
