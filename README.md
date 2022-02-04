@@ -2,4 +2,4 @@
 
 **2022-02-04**
 
-were, by sundering or maiming his gigantic
+were, by sundering or maiming his gigantic tail-tendon.
