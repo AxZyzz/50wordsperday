@@ -2,4 +2,4 @@
 
 **2022-02-04**
 
-were, by sundering or maiming his
+were, by sundering or maiming his gigantic
