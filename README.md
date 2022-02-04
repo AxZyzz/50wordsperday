@@ -2,4 +2,4 @@
 
 **2022-02-04**
 
-were, by sundering or maiming his gigantic tail-tendon. It is done by darting a
+were, by sundering or maiming his gigantic tail-tendon. It is done by darting a short-handled
