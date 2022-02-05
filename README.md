@@ -2,4 +2,4 @@
 
 **2022-02-05**
 
-along with him half of the harpoon
+along with him half of the harpoon line;
