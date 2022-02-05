@@ -2,4 +2,4 @@
 
 **2022-02-05**
 
-along with him half of the harpoon line; and in the extraordinary agony of the wound, he was now
+along with him half of the harpoon line; and in the extraordinary agony of the wound, he was now dashing
