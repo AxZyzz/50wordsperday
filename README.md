@@ -2,4 +2,4 @@
 
 **2022-02-05**
 
-along with him half of the harpoon line; and in the
+along with him half of the harpoon line; and in the extraordinary
