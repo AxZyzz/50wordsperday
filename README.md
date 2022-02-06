@@ -2,4 +2,4 @@
 
 **2022-02-06**
 
-an appalling spectacle enough, any way; yet the
+an appalling spectacle enough, any way; yet the peculiar
