@@ -2,4 +2,4 @@
 
 **2022-02-06**
 
-an appalling spectacle
+an appalling spectacle enough,
