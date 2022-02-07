@@ -2,4 +2,4 @@
 
 **2022-02-07**
 
-this whale had
+this whale had become
