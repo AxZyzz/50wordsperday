@@ -2,4 +2,4 @@
 
 **2022-02-07**
 
-this whale had become entangled in the harpoon-line that he towed; he
+this whale had become entangled in the harpoon-line that he towed; he had
