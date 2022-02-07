@@ -2,4 +2,4 @@
 
 **2022-02-07**
 
-this whale had become entangled in the harpoon-line that he towed; he had also run away with the cutting-spade
+this whale had become entangled in the harpoon-line that he towed; he had also run away with the cutting-spade in
