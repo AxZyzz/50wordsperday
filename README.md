@@ -2,4 +2,4 @@
 
 **2022-02-08**
 
-loose from his flesh. So that tormented to madness, he was
+loose from his flesh. So that tormented to madness, he was now
