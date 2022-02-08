@@ -2,4 +2,4 @@
 
 **2022-02-08**
 
-loose from his flesh.
+loose from his flesh. So
