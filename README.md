@@ -2,4 +2,4 @@
 
 **2022-02-08**
 
-loose from
+loose from his
