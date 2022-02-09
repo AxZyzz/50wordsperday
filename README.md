@@ -2,4 +2,4 @@
 
 **2022-02-09**
 
-whales forming the margin of our lake began to crowd a little, and tumble
+whales forming the margin of our lake began to crowd a little, and tumble against
