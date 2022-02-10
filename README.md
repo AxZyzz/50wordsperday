@@ -2,4 +2,4 @@
 
 **2022-02-10**
 
-in the more central circles began to swim in thickening
+in the more central circles began to swim in thickening clusters.
