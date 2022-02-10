@@ -2,4 +2,4 @@
 
 **2022-02-10**
 
-in the more central
+in the more central circles
