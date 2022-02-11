@@ -2,4 +2,4 @@
 
 **2022-02-11**
 
-their inner centre, as if to pile themselves up in one common
+their inner centre, as if to pile themselves up in one common mountain.
