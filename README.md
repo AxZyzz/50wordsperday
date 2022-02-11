@@ -2,4 +2,4 @@
 
 **2022-02-11**
 
-their inner centre, as if to pile themselves
+their inner centre, as if to pile themselves up
