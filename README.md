@@ -2,4 +2,4 @@
 
 **2022-02-12**
 
-him!—hit him! Stand up—stand up, and stay
+him!—hit him! Stand up—stand up, and stay so!
