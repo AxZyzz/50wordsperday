@@ -2,4 +2,4 @@
 
 **2022-02-12**
 
-him!—hit him! Stand up—stand up, and stay so! Spring, men—pull, men; never mind their
+him!—hit him! Stand up—stand up, and stay so! Spring, men—pull, men; never mind their backs—scrape
