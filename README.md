@@ -2,4 +2,4 @@
 
 **2022-02-13**
 
-giving
+giving way
