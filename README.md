@@ -2,4 +2,4 @@
 
 **2022-02-13**
 
-giving way rapidly, and at the
+giving way rapidly, and at the same
