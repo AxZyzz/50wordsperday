@@ -2,4 +2,4 @@
 
 **2022-02-13**
 
-giving way rapidly, and at the same time earnestly watching for another outlet. After many
+giving way rapidly, and at the same time earnestly watching for another outlet. After many similar
