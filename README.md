@@ -2,4 +2,4 @@
 
 **2022-02-14**
 
-purchased by the loss of Queequeg’s hat, who, while
+purchased by the loss of Queequeg’s hat, who, while standing
