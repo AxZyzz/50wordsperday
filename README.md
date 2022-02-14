@@ -2,4 +2,4 @@
 
 **2022-02-14**
 
-purchased
+purchased by
