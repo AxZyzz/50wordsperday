@@ -2,4 +2,4 @@
 
 **2022-02-14**
 
-purchased by the loss of
+purchased by the loss of Queequeg’s
