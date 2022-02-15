@@ -2,4 +2,4 @@
 
 **2022-02-15**
 
-was, it soon
+was, it soon resolved
