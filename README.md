@@ -2,4 +2,4 @@
 
 **2022-02-15**
 
-was, it soon resolved itself into what
+was, it soon resolved itself into what seemed
