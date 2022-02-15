@@ -2,4 +2,4 @@
 
 **2022-02-15**
 
-was, it soon resolved itself into what seemed a systematic
+was, it soon resolved itself into what seemed a systematic movement;
