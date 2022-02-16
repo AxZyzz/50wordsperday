@@ -2,4 +2,4 @@
 
 **2022-02-16**
 
-dropped astern, and likewise to
+dropped astern, and likewise to secure
