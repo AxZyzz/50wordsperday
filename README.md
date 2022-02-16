@@ -2,4 +2,4 @@
 
 **2022-02-16**
 
-dropped astern, and
+dropped astern, and likewise
