@@ -2,4 +2,4 @@
 
 **2022-02-16**
 
-dropped astern, and likewise to secure one which Flask had
+dropped astern, and likewise to secure one which Flask had killed
