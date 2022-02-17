@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-02-16**
+**2022-02-17**
 
-dropped astern, and likewise to secure one which Flask had killed and waifed. The waif is a pennoned pole, two or three of which are carried by every boat; and which, when additional game is at hand, are inserted upright into the floating body of a dead whale, both to
+mark
