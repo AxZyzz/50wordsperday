@@ -2,4 +2,4 @@
 
 **2022-02-17**
 
-mark its place on the sea, and also as token of prior possession, should the boats of any other ship
+mark its place on the sea, and also as token of prior possession, should the boats of any other ship draw
