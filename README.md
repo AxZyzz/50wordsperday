@@ -2,4 +2,4 @@
 
 **2022-02-17**
 
-mark its place on the sea, and also as token
+mark its place on the sea, and also as token of
