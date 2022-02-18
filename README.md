@@ -2,4 +2,4 @@
 
 **2022-02-18**
 
-captured. The rest contrived
+captured. The rest contrived to
