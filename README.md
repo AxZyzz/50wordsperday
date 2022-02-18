@@ -2,4 +2,4 @@
 
 **2022-02-18**
 
-captured. The rest contrived to escape for the time, but only to be
+captured. The rest contrived to escape for the time, but only to be taken,
