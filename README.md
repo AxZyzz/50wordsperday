@@ -2,4 +2,4 @@
 
 **2022-02-19**
 
-given the probable cause inducing those vast aggregations. Now,
+given the probable cause inducing those vast aggregations. Now, though
