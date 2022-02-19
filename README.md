@@ -2,4 +2,4 @@
 
 **2022-02-19**
 
-given the probable cause inducing those vast aggregations. Now, though such great bodies are at times encountered, yet, as must have been seen, even at the present
+given the probable cause inducing those vast aggregations. Now, though such great bodies are at times encountered, yet, as must have been seen, even at the present day,
