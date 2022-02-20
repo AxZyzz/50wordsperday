@@ -2,4 +2,4 @@
 
 **2022-02-20**
 
-of two sorts; those composed almost entirely of females, and those mustering none
+of two sorts; those composed almost entirely of females, and those mustering none but
