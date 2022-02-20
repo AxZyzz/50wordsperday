@@ -2,4 +2,4 @@
 
 **2022-02-20**
 
-of two sorts; those
+of two sorts; those composed
