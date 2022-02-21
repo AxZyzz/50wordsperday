@@ -2,4 +2,4 @@
 
 **2022-02-21**
 
-gallantry by falling in the rear
+gallantry by falling in the rear and
