@@ -2,4 +2,4 @@
 
 **2022-02-21**
 
-gallantry by falling in the rear and covering the flight of his ladies. In truth, this gentleman is a luxurious
+gallantry by falling in the rear and covering the flight of his ladies. In truth, this gentleman is a luxurious Ottoman,
