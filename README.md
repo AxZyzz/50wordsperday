@@ -2,4 +2,4 @@
 
 **2022-02-22**
 
-he is always of the largest leviathanic proportions, the ladies, even at full
+he is always of the largest leviathanic proportions, the ladies, even at full growth,
