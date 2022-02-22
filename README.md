@@ -2,4 +2,4 @@
 
 **2022-02-22**
 
-he is always
+he is always of
