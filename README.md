@@ -2,4 +2,4 @@
 
 **2022-02-23**
 
-upon the whole they are hereditarily entitled to _en bon point_. It is very curious to watch this harem and its lord in their indolent
+upon the whole they are hereditarily entitled to _en bon point_. It is very curious to watch this harem and its lord in their indolent ramblings.
