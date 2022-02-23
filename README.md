@@ -2,4 +2,4 @@
 
 **2022-02-23**
 
-upon the whole they are hereditarily entitled to _en
+upon the whole they are hereditarily entitled to _en bon
