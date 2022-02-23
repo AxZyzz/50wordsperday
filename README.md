@@ -2,4 +2,4 @@
 
 **2022-02-23**
 
-upon the
+upon the whole
