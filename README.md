@@ -2,4 +2,4 @@
 
 **2022-02-24**
 
-full flower
+full flower of
