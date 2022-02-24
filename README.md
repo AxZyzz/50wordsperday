@@ -2,4 +2,4 @@
 
 **2022-02-24**
 
-full flower of the Equatorial feeding season, having just returned, perhaps,
+full flower of the Equatorial feeding season, having just returned, perhaps, from
