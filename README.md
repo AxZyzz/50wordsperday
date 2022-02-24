@@ -2,4 +2,4 @@
 
 **2022-02-24**
 
-full flower of the Equatorial feeding
+full flower of the Equatorial feeding season,
