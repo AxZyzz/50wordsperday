@@ -2,4 +2,4 @@
 
 **2022-02-25**
 
-in anticipation
+in anticipation of
