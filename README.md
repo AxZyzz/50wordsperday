@@ -2,4 +2,4 @@
 
 **2022-02-25**
 
-in anticipation of the
+in anticipation of the cool
