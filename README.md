@@ -2,4 +2,4 @@
 
 **2022-02-26**
 
-that way,
+that way, presume
