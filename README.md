@@ -2,4 +2,4 @@
 
 **2022-02-26**
 
-that way, presume to draw confidentially close to
+that way, presume to draw confidentially close to one
