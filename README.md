@@ -2,4 +2,4 @@
 
 **2022-02-26**
 
-that way, presume to draw confidentially close to one of the ladies, with what prodigious fury the Bashaw assails
+that way, presume to draw confidentially close to one of the ladies, with what prodigious fury the Bashaw assails him,
