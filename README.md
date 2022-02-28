@@ -2,4 +2,4 @@
 
 **2022-02-28**
 
-their long lower jaws, sometimes locking them together, and so striving for
+their long lower jaws, sometimes locking them together, and so striving for the
