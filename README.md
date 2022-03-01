@@ -2,4 +2,4 @@
 
 **2022-03-01**
 
-of domestic bliss to betake himself away at
+of domestic bliss to betake himself away at the
