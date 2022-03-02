@@ -2,4 +2,4 @@
 
 **2022-03-02**
 
-his thousand concubines. Granting other whales to be in sight, the fishermen will seldom give
+his thousand concubines. Granting other whales to be in sight, the fishermen will seldom give chase
