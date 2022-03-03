@@ -2,4 +2,4 @@
 
 **2022-03-03**
 
-and daughters must take care of themselves; at least, with only the maternal help. For
+and daughters must take care of themselves; at least, with only the maternal help. For like
