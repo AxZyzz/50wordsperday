@@ -2,4 +2,4 @@
 
 **2022-03-04**
 
-all over the world;
+all over the world; every
