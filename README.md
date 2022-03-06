@@ -2,4 +2,4 @@
 
 **2022-03-06**
 
-whales is called by the fishermen a school, so is the lord and master of that school technically known as the
+whales is called by the fishermen a school, so is the lord and master of that school technically known as the schoolmaster.
