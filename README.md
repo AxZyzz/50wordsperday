@@ -2,4 +2,4 @@
 
 **2022-03-06**
 
-whales is called by the fishermen a
+whales is called by the fishermen a school,
