@@ -2,4 +2,4 @@
 
 **2022-03-07**
 
-the folly of it. His title, schoolmaster, would very naturally seem derived from the name
+the folly of it. His title, schoolmaster, would very naturally seem derived from the name bestowed
