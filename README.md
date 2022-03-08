@@ -2,4 +2,4 @@
 
 **2022-03-08**
 
-country-schoolmaster that famous Frenchman was in
+country-schoolmaster that famous Frenchman was in his
