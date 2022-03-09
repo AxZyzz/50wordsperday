@@ -2,4 +2,4 @@
 
 **2022-03-09**
 
-a lone whale—as a solitary Leviathan
+a lone whale—as a solitary Leviathan is
