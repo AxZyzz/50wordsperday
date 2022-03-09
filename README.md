@@ -2,4 +2,4 @@
 
 **2022-03-09**
 
-a lone whale—as a solitary Leviathan is called—proves an ancient one. Like venerable moss-bearded Daniel
+a lone whale—as a solitary Leviathan is called—proves an ancient one. Like venerable moss-bearded Daniel Boone,
