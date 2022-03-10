@@ -2,4 +2,4 @@
 
 **2022-03-10**
 
-secrets. The schools composing none but young and vigorous males, previously
+secrets. The schools composing none but young and vigorous males, previously mentioned,
