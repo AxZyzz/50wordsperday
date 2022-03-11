@@ -2,4 +2,4 @@
 
 **2022-03-11**
 
-dangerous to
+dangerous to encounter;
