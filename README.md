@@ -2,4 +2,4 @@
 
 **2022-03-11**
 
-dangerous to encounter; excepting those wondrous grey-headed, grizzled whales, sometimes met, and these will
+dangerous to encounter; excepting those wondrous grey-headed, grizzled whales, sometimes met, and these will fight
