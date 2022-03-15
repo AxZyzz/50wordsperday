@@ -2,4 +2,4 @@
 
 **2022-03-15**
 
-symbol and badge. It frequently happens that when several ships are cruising
+symbol and badge. It frequently happens that when several ships are cruising in
