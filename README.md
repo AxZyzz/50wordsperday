@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-03-14**
+**2022-03-15**
 
-near her and so long, as themselves to fall a prey. CHAPTER 89. Fast-Fish and Loose-Fish. The allusion to the waif and waif-poles in the last chapter but one, necessitates some account of the laws and regulations of the whale fishery, of which the waif may be deemed the grand
+symbol
