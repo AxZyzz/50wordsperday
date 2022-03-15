@@ -2,4 +2,4 @@
 
 **2022-03-15**
 
-symbol and badge. It frequently happens that when
+symbol and badge. It frequently happens that when several
