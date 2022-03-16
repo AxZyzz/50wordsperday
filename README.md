@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-03-15**
+**2022-03-16**
 
-symbol and badge. It frequently happens that when several ships are cruising in company, a whale may be struck by one vessel, then escape, and be finally killed and captured by another vessel; and herein are indirectly comprised many minor contingencies, all partaking of this one grand feature. For example,—after
+a
