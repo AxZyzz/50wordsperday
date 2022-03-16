@@ -2,4 +2,4 @@
 
 **2022-03-16**
 
-a weary and perilous chase and capture
+a weary and perilous chase and capture of
