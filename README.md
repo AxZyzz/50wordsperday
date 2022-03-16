@@ -2,4 +2,4 @@
 
 **2022-03-16**
 
-a weary and perilous chase and capture of a whale, the body may get loose from the ship by
+a weary and perilous chase and capture of a whale, the body may get loose from the ship by reason
