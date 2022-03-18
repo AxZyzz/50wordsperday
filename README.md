@@ -2,4 +2,4 @@
 
 **2022-03-18**
 
-But though no other
+But though no other nation
