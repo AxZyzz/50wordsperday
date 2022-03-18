@@ -2,4 +2,4 @@
 
 **2022-03-18**
 
-But though no other nation has ever had any written whaling law, yet the American fishermen have been their own
+But though no other nation has ever had any written whaling law, yet the American fishermen have been their own legislators
