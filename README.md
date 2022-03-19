@@ -2,4 +2,4 @@
 
 **2022-03-19**
 
-with other People’s Business. Yes; these laws might be engraven on a Queen Anne’s farthing, or the barb of a harpoon, and worn round the neck,
+with other People’s Business. Yes; these laws might be engraven on a Queen Anne’s farthing, or the barb of a harpoon, and worn round the neck, so
