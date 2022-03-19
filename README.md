@@ -2,4 +2,4 @@
 
 **2022-03-19**
 
-with other People’s Business. Yes;
+with other People’s Business. Yes; these
