@@ -2,4 +2,4 @@
 
 **2022-03-20**
 
-soonest catch it. But what plays the mischief with this masterly code is the admirable brevity of it, which necessitates a vast volume of commentaries to
+soonest catch it. But what plays the mischief with this masterly code is the admirable brevity of it, which necessitates a vast volume of commentaries to expound
