@@ -2,4 +2,4 @@
 
 **2022-03-22**
 
-long as the party waifing it
+long as the party waifing it plainly
