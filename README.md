@@ -2,4 +2,4 @@
 
 **2022-03-23**
 
-the more upright and honorable whalemen allowances
+the more upright and honorable whalemen allowances are
