@@ -2,4 +2,4 @@
 
 **2022-03-23**
 
-the more upright
+the more upright and
