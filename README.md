@@ -2,4 +2,4 @@
 
 **2022-03-24**
 
-was a curious case of whale-trover litigated in England, wherein the plaintiffs set forth
+was a curious case of whale-trover litigated in England, wherein the plaintiffs set forth that
