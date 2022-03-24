@@ -2,4 +2,4 @@
 
 **2022-03-24**
 
-was a curious case
+was a curious case of
