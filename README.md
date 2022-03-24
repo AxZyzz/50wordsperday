@@ -2,4 +2,4 @@
 
 **2022-03-24**
 
-was a curious case of
+was a curious case of whale-trover
