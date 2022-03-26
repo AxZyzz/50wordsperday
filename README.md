@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-03-25**
+**2022-03-26**
 
-not only their lines, but their boat itself. Ultimately the defendants (the crew of another ship) came up with the whale, struck, killed, seized, and finally appropriated it before the very eyes of the plaintiffs. And when those defendants were remonstrated with, their captain snapped his fingers in the plaintiffs’
+teeth,
