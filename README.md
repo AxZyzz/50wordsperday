@@ -2,4 +2,4 @@
 
 **2022-03-26**
 
-teeth, and assured them that by way of doxology to the deed
+teeth, and assured them that by way of doxology to the deed he
