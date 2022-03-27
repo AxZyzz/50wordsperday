@@ -2,4 +2,4 @@
 
 **2022-03-27**
 
-whale, line, harpoons,
+whale, line, harpoons, and
