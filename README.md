@@ -2,4 +2,4 @@
 
 **2022-03-27**
 
-whale, line, harpoons, and boat. Mr. Erskine was counsel for the defendants; Lord Ellenborough was
+whale, line, harpoons, and boat. Mr. Erskine was counsel for the defendants; Lord Ellenborough was the
