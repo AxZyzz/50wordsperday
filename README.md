@@ -2,4 +2,4 @@
 
 **2022-03-28**
 
-wife’s viciousness, had at last abandoned her upon the seas of life;
+wife’s viciousness, had at last abandoned her upon the seas of life; but
