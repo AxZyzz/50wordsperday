@@ -2,4 +2,4 @@
 
 **2022-03-28**
 
-wife’s viciousness, had at
+wife’s viciousness, had at last
