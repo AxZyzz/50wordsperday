@@ -2,4 +2,4 @@
 
 **2022-03-29**
 
-harpooned the lady, and had once had her fast, and only by reason of
+harpooned the lady, and had once had her fast, and only by reason of the
