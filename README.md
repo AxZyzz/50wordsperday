@@ -2,4 +2,4 @@
 
 **2022-03-30**
 
-subsequent gentleman’s property, along with whatever harpoon might have
+subsequent gentleman’s property, along with whatever harpoon might have been
