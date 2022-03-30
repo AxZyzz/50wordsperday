@@ -2,4 +2,4 @@
 
 **2022-03-30**
 
-subsequent gentleman’s
+subsequent gentleman’s property,
