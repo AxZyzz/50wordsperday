@@ -2,4 +2,4 @@
 
 **2022-03-31**
 
-set terms decided,
+set terms decided, to
