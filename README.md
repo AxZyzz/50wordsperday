@@ -2,4 +2,4 @@
 
 **2022-03-31**
 
-set terms decided, to
+set terms decided, to wit,—That
