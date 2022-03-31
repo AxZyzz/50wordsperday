@@ -2,4 +2,4 @@
 
 **2022-03-31**
 
-set terms decided, to wit,—That as for the boat, he awarded
+set terms decided, to wit,—That as for the boat, he awarded it
