@@ -2,4 +2,4 @@
 
 **2022-04-01**
 
-time of the final capture; and the harpoons and line because when the fish
+time of the final capture; and the harpoons and line because when the fish made
