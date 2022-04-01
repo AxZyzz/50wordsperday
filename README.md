@@ -2,4 +2,4 @@
 
 **2022-04-01**
 
-time of the final capture; and
+time of the final capture; and the
