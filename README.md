@@ -2,4 +2,4 @@
 
 **2022-04-01**
 
-time of the final capture; and the harpoons
+time of the final capture; and the harpoons and
