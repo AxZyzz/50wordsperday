@@ -2,4 +2,4 @@
 
 **2022-04-02**
 
-articles were
+articles were theirs.
