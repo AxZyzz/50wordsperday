@@ -2,4 +2,4 @@
 
 **2022-04-02**
 
-articles were theirs. A common man looking at this decision of the very learned Judge, might possibly object to it. But ploughed
+articles were theirs. A common man looking at this decision of the very learned Judge, might possibly object to it. But ploughed up
