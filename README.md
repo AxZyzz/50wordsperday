@@ -2,4 +2,4 @@
 
 **2022-04-03**
 
-in the above cited case; these two laws touching Fast-Fish and Loose-Fish, I
+in the above cited case; these two laws touching Fast-Fish and Loose-Fish, I say,
