@@ -2,4 +2,4 @@
 
 **2022-04-03**
 
-in the above cited case;
+in the above cited case; these
