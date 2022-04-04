@@ -2,4 +2,4 @@
 
 **2022-04-04**
 
-Is it not a saying in every one’s mouth, Possession is half of the law: that is, regardless of how the thing came
+Is it not a saying in every one’s mouth, Possession is half of the law: that is, regardless of how the thing came into
