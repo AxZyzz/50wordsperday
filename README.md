@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-04-03**
+**2022-04-04**
 
-in the above cited case; these two laws touching Fast-Fish and Loose-Fish, I say, will, on reflection, be found the fundamentals of all human jurisprudence; for notwithstanding its complicated tracery of sculpture, the Temple of the Law, like the Temple of the Philistines, has but two props to stand on.
+Is
