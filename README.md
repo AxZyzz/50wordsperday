@@ -2,4 +2,4 @@
 
 **2022-04-05**
 
-is the whole
+is the whole of
