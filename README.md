@@ -2,4 +2,4 @@
 
 **2022-04-05**
 
-is the whole of the law?
+is the whole of the law? What
