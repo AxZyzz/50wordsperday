@@ -2,4 +2,4 @@
 
 **2022-04-06**
 
-Woebegone, the bankrupt, on a loan to keep Woebegone’s family
+Woebegone, the bankrupt, on a loan to keep Woebegone’s family from
