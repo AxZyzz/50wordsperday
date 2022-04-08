@@ -2,4 +2,4 @@
 
 **2022-04-08**
 
-these, is not Possession the whole of the law? But if the doctrine of Fast-Fish be pretty generally applicable, the
+these, is not Possession the whole of the law? But if the doctrine of Fast-Fish be pretty generally applicable, the kindred
