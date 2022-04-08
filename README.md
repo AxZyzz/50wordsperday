@@ -2,4 +2,4 @@
 
 **2022-04-08**
 
-these, is not Possession the whole of the
+these, is not Possession the whole of the law?
