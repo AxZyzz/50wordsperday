@@ -2,4 +2,4 @@
 
 **2022-04-09**
 
-by way of waifing it for his royal master and mistress? What was Poland to
+by way of waifing it for his royal master and mistress? What was Poland to the
