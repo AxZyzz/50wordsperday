@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-04-08**
+**2022-04-09**
 
-these, is not Possession the whole of the law? But if the doctrine of Fast-Fish be pretty generally applicable, the kindred doctrine of Loose-Fish is still more widely so. That is internationally and universally applicable. What was America in 1492 but a Loose-Fish, in which Columbus struck the Spanish standard
+by
