@@ -2,4 +2,4 @@
 
 **2022-04-09**
 
-by way of waifing it for his
+by way of waifing it for his royal
