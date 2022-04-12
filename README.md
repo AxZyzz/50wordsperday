@@ -2,4 +2,4 @@
 
 **2022-04-12**
 
-on the coast of that land, the King,
+on the coast of that land, the King, as
