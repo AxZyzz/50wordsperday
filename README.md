@@ -2,4 +2,4 @@
 
 **2022-04-12**
 
-on the coast of that land, the King, as Honorary Grand Harpooneer, must have the head, and the Queen be respectfully presented with
+on the coast of that land, the King, as Honorary Grand Harpooneer, must have the head, and the Queen be respectfully presented with the
