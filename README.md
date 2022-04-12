@@ -2,4 +2,4 @@
 
 **2022-04-12**
 
-on the coast of that land, the King, as Honorary Grand Harpooneer, must
+on the coast of that land, the King, as Honorary Grand Harpooneer, must have
