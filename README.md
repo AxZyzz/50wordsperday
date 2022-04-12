@@ -2,4 +2,4 @@
 
 **2022-04-12**
 
-on the coast
+on the coast of
