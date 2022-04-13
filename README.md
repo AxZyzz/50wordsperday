@@ -2,4 +2,4 @@
 
 **2022-04-13**
 
-is to this day in force in England;
+is to this day in force in England; and
