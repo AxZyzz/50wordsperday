@@ -2,4 +2,4 @@
 
 **2022-04-14**
 
-of a separate car, specially reserved for the accommodation of royalty. In
+of a separate car, specially reserved for the accommodation of royalty. In the
