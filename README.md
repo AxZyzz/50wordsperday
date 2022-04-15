@@ -2,4 +2,4 @@
 
 **2022-04-15**
 
-of Dover, or
+of Dover, or Sandwich,
