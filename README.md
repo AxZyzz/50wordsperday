@@ -2,4 +2,4 @@
 
 **2022-04-15**
 
-of Dover, or Sandwich, or some
+of Dover, or Sandwich, or some one
