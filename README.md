@@ -2,4 +2,4 @@
 
 **2022-04-15**
 
-of Dover, or Sandwich, or some one of the Cinque Ports, had after a hard chase succeeded in killing
+of Dover, or Sandwich, or some one of the Cinque Ports, had after a hard chase succeeded in killing and
