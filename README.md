@@ -2,4 +2,4 @@
 
 **2022-04-16**
 
-or beadle, called a Lord Warden. Holding the office directly from the crown, I
+or beadle, called a Lord Warden. Holding the office directly from the crown, I believe,
