@@ -2,4 +2,4 @@
 
 **2022-04-16**
 
-or beadle, called
+or beadle, called a
