@@ -2,4 +2,4 @@
 
 **2022-04-17**
 
-in fobbing his perquisites; which are his chiefly by virtue of that
+in fobbing his perquisites; which are his chiefly by virtue of that same
