@@ -2,4 +2,4 @@
 
 **2022-04-18**
 
-precious oil and bone; and in fantasy
+precious oil and bone; and in fantasy sipping
