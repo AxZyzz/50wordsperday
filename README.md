@@ -2,4 +2,4 @@
 
 **2022-04-18**
 
-precious oil and bone; and in fantasy sipping rare tea with their wives, and good ale with their cronies, upon the strength of their
+precious oil and bone; and in fantasy sipping rare tea with their wives, and good ale with their cronies, upon the strength of their respective
