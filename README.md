@@ -2,4 +2,4 @@
 
 **2022-04-18**
 
-precious oil
+precious oil and
