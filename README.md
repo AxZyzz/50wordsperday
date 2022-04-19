@@ -2,4 +2,4 @@
 
 **2022-04-19**
 
-whale’s head, he says—“Hands off! this fish, my masters, is a Fast-Fish. I seize it as the
+whale’s head, he says—“Hands off! this fish, my masters, is a Fast-Fish. I seize it as the Lord
