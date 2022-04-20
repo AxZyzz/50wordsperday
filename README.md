@@ -2,4 +2,4 @@
 
 **2022-04-20**
 
-stranger. But that did in nowise mend
+stranger. But that did in nowise mend the
