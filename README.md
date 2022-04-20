@@ -2,4 +2,4 @@
 
 **2022-04-20**
 
-stranger.
+stranger. But
