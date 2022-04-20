@@ -2,4 +2,4 @@
 
 **2022-04-20**
 
-stranger. But that did in nowise mend the matter, or at all soften the hard
+stranger. But that did in nowise mend the matter, or at all soften the hard heart
