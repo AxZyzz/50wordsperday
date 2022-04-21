@@ -2,4 +2,4 @@
 
 **2022-04-21**
 
-“But the duke had nothing to do with taking this fish?” “It is
+“But the duke had nothing to do with taking this fish?” “It is his.”
