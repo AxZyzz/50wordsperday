@@ -2,4 +2,4 @@
 
 **2022-04-22**
 
-the Duke so very poor as to be forced
+the Duke so very poor as to be forced to
