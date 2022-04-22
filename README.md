@@ -2,4 +2,4 @@
 
 **2022-04-22**
 
-the Duke so very poor as to be forced to this desperate mode
+the Duke so very poor as to be forced to this desperate mode of
