@@ -2,4 +2,4 @@
 
 **2022-04-22**
 
-the Duke so very
+the Duke so very poor
