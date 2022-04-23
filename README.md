@@ -2,4 +2,4 @@
 
 **2022-04-23**
 
-“It is his.” In a
+“It is his.” In a word,
