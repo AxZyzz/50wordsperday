@@ -2,4 +2,4 @@
 
 **2022-04-23**
 
-“It is his.” In a word, the whale was seized and sold, and his Grace the Duke of Wellington received
+“It is his.” In a word, the whale was seized and sold, and his Grace the Duke of Wellington received the
