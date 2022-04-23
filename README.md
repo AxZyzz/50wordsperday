@@ -2,4 +2,4 @@
 
 **2022-04-23**
 
-“It is his.” In a word, the whale was seized and sold, and
+“It is his.” In a word, the whale was seized and sold, and his
