@@ -2,4 +2,4 @@
 
 **2022-04-24**
 
-honest clergyman of the town
+honest clergyman of the town respectfully
