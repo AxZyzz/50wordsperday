@@ -2,4 +2,4 @@
 
 **2022-04-24**
 
-honest clergyman of
+honest clergyman of the
