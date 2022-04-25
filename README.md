@@ -2,4 +2,4 @@
 
 **2022-04-25**
 
-obliged to the reverend gentleman if for the future he (the reverend gentleman) would decline meddling with other
+obliged to the reverend gentleman if for the future he (the reverend gentleman) would decline meddling with other people’s
