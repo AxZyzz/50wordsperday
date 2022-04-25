@@ -2,4 +2,4 @@
 
 **2022-04-25**
 
-obliged to the reverend gentleman if for the future
+obliged to the reverend gentleman if for the future he
