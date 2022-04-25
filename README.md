@@ -2,4 +2,4 @@
 
 **2022-04-25**
 
-obliged to
+obliged to the
