@@ -2,4 +2,4 @@
 
 **2022-04-25**
 
-obliged to the
+obliged to the reverend
