@@ -2,4 +2,4 @@
 
 **2022-04-26**
 
-case the alleged right of the
+case the alleged right of the Duke
