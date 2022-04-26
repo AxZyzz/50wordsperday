@@ -2,4 +2,4 @@
 
 **2022-04-26**
 
-case the
+case the alleged
