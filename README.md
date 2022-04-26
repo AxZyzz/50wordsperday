@@ -2,4 +2,4 @@
 
 **2022-04-26**
 
-case the alleged right of the Duke to the whale was a delegated one from the Sovereign. We must needs inquire then on what principle the
+case the alleged right of the Duke to the whale was a delegated one from the Sovereign. We must needs inquire then on what principle the Sovereign
