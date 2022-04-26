@@ -2,4 +2,4 @@
 
 **2022-04-26**
 
-case the alleged right of the Duke to the
+case the alleged right of the Duke to the whale
