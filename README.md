@@ -2,4 +2,4 @@
 
 **2022-04-27**
 
-Plowdon, the whale so caught belongs to the King and Queen, “because of its superior excellence.”
+Plowdon, the whale so caught belongs to the King and Queen, “because of its superior excellence.” And
