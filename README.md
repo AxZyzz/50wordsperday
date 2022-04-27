@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-04-26**
+**2022-04-27**
 
-case the alleged right of the Duke to the whale was a delegated one from the Sovereign. We must needs inquire then on what principle the Sovereign is originally invested with that right. The law itself has already been set forth. But Plowdon gives us the reason for it. Says
+Plowdon,
