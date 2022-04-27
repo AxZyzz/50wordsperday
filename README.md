@@ -2,4 +2,4 @@
 
 **2022-04-27**
 
-Plowdon, the whale so
+Plowdon, the whale so caught
