@@ -2,4 +2,4 @@
 
 **2022-04-28**
 
-lawyers! In his treatise on “Queen-Gold,” or Queen-pinmoney, an old King’s Bench author, one William Prynne, thus discourseth: “Ye tail is ye Queen’s, that ye Queen’s wardrobe may be supplied with ye whalebone.” Now this was written at a time when the
+lawyers! In his treatise on “Queen-Gold,” or Queen-pinmoney, an old King’s Bench author, one William Prynne, thus discourseth: “Ye tail is ye Queen’s, that ye Queen’s wardrobe may be supplied with ye whalebone.” Now this was written at a time when the black
