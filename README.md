@@ -2,4 +2,4 @@
 
 **2022-04-29**
 
-whale was largely used in ladies’ bodices. But this same bone is
+whale was largely used in ladies’ bodices. But this same bone is not
