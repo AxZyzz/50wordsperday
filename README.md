@@ -2,4 +2,4 @@
 
 **2022-04-29**
 
-whale was largely
+whale was largely used
