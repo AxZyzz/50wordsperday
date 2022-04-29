@@ -2,4 +2,4 @@
 
 **2022-04-29**
 
-whale was largely used in ladies’ bodices. But this same bone is not in the tail; it is in the
+whale was largely used in ladies’ bodices. But this same bone is not in the tail; it is in the head,
