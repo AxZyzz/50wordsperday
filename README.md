@@ -2,4 +2,4 @@
 
 **2022-04-30**
 
-There are two royal fish so styled by the English law writers—the whale and the sturgeon; both
+There are two royal fish so styled by the English law writers—the whale and the sturgeon; both royal
