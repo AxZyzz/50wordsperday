@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-04-30**
+**2022-05-01**
 
-There are two royal fish so styled by the English law writers—the whale and the sturgeon; both royal property under certain limitations, and nominally supplying the tenth branch of the crown’s ordinary revenue. I know not that any other author has hinted of the matter; but by inference it seems
+to
