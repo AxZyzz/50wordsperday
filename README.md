@@ -2,4 +2,4 @@
 
 **2022-05-01**
 
-to me that the sturgeon must be divided in the same way as the whale, the King receiving the highly dense and
+to me that the sturgeon must be divided in the same way as the whale, the King receiving the highly dense and elastic
