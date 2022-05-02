@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-05-01**
+**2022-05-02**
 
-to me that the sturgeon must be divided in the same way as the whale, the King receiving the highly dense and elastic head peculiar to that fish, which, symbolically regarded, may possibly be humorously grounded upon some presumed congeniality. And thus there seems a reason in all things, even
+in
