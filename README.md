@@ -2,4 +2,4 @@
 
 **2022-05-03**
 
-over a sleepy, vapory, mid-day sea, that the many noses on
+over a sleepy, vapory, mid-day sea, that the many noses on the
