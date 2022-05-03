@@ -2,4 +2,4 @@
 
 **2022-05-03**
 
-over a sleepy, vapory,
+over a sleepy, vapory, mid-day
