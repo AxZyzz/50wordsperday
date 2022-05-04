@@ -2,4 +2,4 @@
 
 **2022-05-04**
 
-those drugged whales we tickled the other day. I thought they would keel
+those drugged whales we tickled the other day. I thought they would keel up
