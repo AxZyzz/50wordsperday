@@ -2,4 +2,4 @@
 
 **2022-05-05**
 
-French colours from his peak;
+French colours from his peak; and
