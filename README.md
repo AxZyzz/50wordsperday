@@ -2,4 +2,4 @@
 
 **2022-05-05**
 
-French colours from his peak; and by the eddying cloud of vulture sea-fowl that
+French colours from his peak; and by the eddying cloud of vulture sea-fowl that circled,
