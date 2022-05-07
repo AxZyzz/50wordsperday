@@ -2,4 +2,4 @@
 
 **2022-05-07**
 
-moor alongside of it. Yet are there those who will
+moor alongside of it. Yet are there those who will still
