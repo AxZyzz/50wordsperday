@@ -2,4 +2,4 @@
 
 **2022-05-08**
 
-had a second whale alongside;
+had a second whale alongside; and
