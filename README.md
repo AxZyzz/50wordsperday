@@ -2,4 +2,4 @@
 
 **2022-05-09**
 
-entirely
+entirely bankrupt
