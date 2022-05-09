@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-05-08**
+**2022-05-09**
 
-had a second whale alongside; and this second whale seemed even more of a nosegay than the first. In truth, it turned out to be one of those problematical whales that seem to dry up and die with a sort of prodigious dyspepsia, or indigestion; leaving their defunct bodies almost
+entirely
