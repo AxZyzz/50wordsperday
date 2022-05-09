@@ -2,4 +2,4 @@
 
 **2022-05-09**
 
-entirely bankrupt of anything like oil. Nevertheless, in the proper place
+entirely bankrupt of anything like oil. Nevertheless, in the proper place we
