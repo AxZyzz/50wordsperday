@@ -2,4 +2,4 @@
 
 **2022-05-10**
 
-Stubb vowed he recognised his
+Stubb vowed he recognised his cutting
