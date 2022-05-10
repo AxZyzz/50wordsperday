@@ -2,4 +2,4 @@
 
 **2022-05-10**
 
-Stubb vowed he recognised his cutting spade-pole entangled in the lines that were knotted round the tail of one of these whales. “There’s a pretty fellow, now,” he banteringly laughed, standing in the ship’s
+Stubb vowed he recognised his cutting spade-pole entangled in the lines that were knotted round the tail of one of these whales. “There’s a pretty fellow, now,” he banteringly laughed, standing in the ship’s bows,
