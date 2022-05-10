@@ -2,4 +2,4 @@
 
 **2022-05-10**
 
-Stubb vowed he recognised his cutting spade-pole entangled in
+Stubb vowed he recognised his cutting spade-pole entangled in the
