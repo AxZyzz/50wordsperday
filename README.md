@@ -2,4 +2,4 @@
 
 **2022-05-11**
 
-poor devils in the fishery; sometimes lowering their
+poor devils in the fishery; sometimes lowering their boats
