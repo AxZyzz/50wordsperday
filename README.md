@@ -2,4 +2,4 @@
 
 **2022-05-12**
 
-the Captain’s wick into; aye, we all know these
+the Captain’s wick into; aye, we all know these things;
