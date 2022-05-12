@@ -2,4 +2,4 @@
 
 **2022-05-12**
 
-the Captain’s wick into; aye, we all know these things; but look ye, here’s a Crappo that is content with
+the Captain’s wick into; aye, we all know these things; but look ye, here’s a Crappo that is content with our
