@@ -2,4 +2,4 @@
 
 **2022-05-13**
 
-pass round a hat, some one, and let’s make him a present of a little oil for dear charity’s sake. For what oil he’ll
+pass round a hat, some one, and let’s make him a present of a little oil for dear charity’s sake. For what oil he’ll get
