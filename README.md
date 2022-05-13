@@ -2,4 +2,4 @@
 
 **2022-05-13**
 
-pass round a hat, some one, and let’s make him a present of
+pass round a hat, some one, and let’s make him a present of a
