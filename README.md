@@ -2,4 +2,4 @@
 
 **2022-05-14**
 
-why, I’ll agree to get more oil by
+why, I’ll agree to get more oil by chopping
