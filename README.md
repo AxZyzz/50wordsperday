@@ -2,4 +2,4 @@
 
 **2022-05-15**
 
-our old man has thought of that. It’s worth trying. Yes, I’m for it;” and so saying he started for the
+our old man has thought of that. It’s worth trying. Yes, I’m for it;” and so saying he started for the quarter-deck.
