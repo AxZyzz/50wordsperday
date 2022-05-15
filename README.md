@@ -2,4 +2,4 @@
 
 **2022-05-15**
 
-our old man has thought of that. It’s worth
+our old man has thought of that. It’s worth trying.
