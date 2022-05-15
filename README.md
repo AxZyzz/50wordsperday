@@ -2,4 +2,4 @@
 
 **2022-05-15**
 
-our old man has
+our old man has thought
