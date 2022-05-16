@@ -2,4 +2,4 @@
 
 **2022-05-16**
 
-of escaping except by its breezing
+of escaping except by its breezing up
