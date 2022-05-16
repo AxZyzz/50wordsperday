@@ -2,4 +2,4 @@
 
 **2022-05-16**
 
-of escaping except by its breezing up again. Issuing from the cabin, Stubb now called
+of escaping except by its breezing up again. Issuing from the cabin, Stubb now called his
