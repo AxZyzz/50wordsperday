@@ -2,4 +2,4 @@
 
 **2022-05-17**
 
-a huge drooping stalk,
+a huge drooping stalk, was
