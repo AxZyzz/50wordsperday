@@ -2,4 +2,4 @@
 
 **2022-05-17**
 
-a huge drooping stalk, was painted green, and
+a huge drooping stalk, was painted green, and for
