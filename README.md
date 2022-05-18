@@ -2,4 +2,4 @@
 
 **2022-05-18**
 
-the romantic name of this aromatic ship. Though Stubb did not understand the _Bouton_
+the romantic name of this aromatic ship. Though Stubb did not understand the _Bouton_ part
