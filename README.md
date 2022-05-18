@@ -2,4 +2,4 @@
 
 **2022-05-18**
 
-the romantic name of this aromatic ship. Though Stubb
+the romantic name of this aromatic ship. Though Stubb did
