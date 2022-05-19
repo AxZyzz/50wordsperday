@@ -2,4 +2,4 @@
 
 **2022-05-19**
 
-well; but how like
+well; but how like all
