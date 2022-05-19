@@ -2,4 +2,4 @@
 
 **2022-05-19**
 
-well; but how like all creation it smells!” Now in order to hold direct communication with the people on deck, he had to pull round the bows to the starboard side, and thus come close
+well; but how like all creation it smells!” Now in order to hold direct communication with the people on deck, he had to pull round the bows to the starboard side, and thus come close to
