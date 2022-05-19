@@ -2,4 +2,4 @@
 
 **2022-05-19**
 
-well; but how like all creation it smells!” Now in order to hold direct communication with the people on deck,
+well; but how like all creation it smells!” Now in order to hold direct communication with the people on deck, he
