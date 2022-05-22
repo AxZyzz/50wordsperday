@@ -2,4 +2,4 @@
 
 **2022-05-22**
 
-into a trumpet and
+into a trumpet and shouted—“No,
