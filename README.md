@@ -2,4 +2,4 @@
 
 **2022-05-22**
 
-into a trumpet and shouted—“No, Sir! No!” Upon which Ahab retired, and Stubb
+into a trumpet and shouted—“No, Sir! No!” Upon which Ahab retired, and Stubb returned
