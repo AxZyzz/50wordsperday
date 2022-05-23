@@ -2,4 +2,4 @@
 
 **2022-05-23**
 
-there?” said
+there?” said Stubb.
