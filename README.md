@@ -2,4 +2,4 @@
 
 **2022-05-23**
 
-there?” said Stubb. “Broke it?” “I wish it was broken, or that I didn’t have any nose at all!” answered the
+there?” said Stubb. “Broke it?” “I wish it was broken, or that I didn’t have any nose at all!” answered the Guernsey-man,
