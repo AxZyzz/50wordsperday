@@ -2,4 +2,4 @@
 
 **2022-05-25**
 
-pack those whales in ice while you’re working at ’em? But joking
+pack those whales in ice while you’re working at ’em? But joking aside,
