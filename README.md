@@ -2,4 +2,4 @@
 
 **2022-05-25**
 
-pack those whales in
+pack those whales in ice
