@@ -2,4 +2,4 @@
 
 **2022-05-27**
 
-fellow,”
+fellow,” rejoined
