@@ -2,4 +2,4 @@
 
 **2022-05-27**
 
-fellow,” rejoined Stubb, and with that
+fellow,” rejoined Stubb, and with that he
