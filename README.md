@@ -2,4 +2,4 @@
 
 **2022-05-27**
 
-fellow,” rejoined Stubb, and with that he soon mounted to the deck. There a queer scene presented
+fellow,” rejoined Stubb, and with that he soon mounted to the deck. There a queer scene presented itself.
