@@ -2,4 +2,4 @@
 
 **2022-05-28**
 
-a good humor. All their noses upwardly
+a good humor. All their noses upwardly projected
