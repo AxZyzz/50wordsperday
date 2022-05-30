@@ -2,4 +2,4 @@
 
 **2022-05-30**
 
-direction saw a fiery face thrust from behind the door, which was held ajar from within. This was
+direction saw a fiery face thrust from behind the door, which was held ajar from within. This was the
