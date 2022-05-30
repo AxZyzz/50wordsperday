@@ -2,4 +2,4 @@
 
 **2022-05-30**
 
-direction saw a fiery face thrust
+direction saw a fiery face thrust from
