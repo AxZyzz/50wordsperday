@@ -2,4 +2,4 @@
 
 **2022-05-31**
 
-not help yelling out his entreaties and
+not help yelling out his entreaties and indignations
