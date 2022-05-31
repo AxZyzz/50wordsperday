@@ -2,4 +2,4 @@
 
 **2022-05-31**
 
-not help yelling out his entreaties and indignations at times. Marking all this, Stubb argued well for his scheme, and turning to the
+not help yelling out his entreaties and indignations at times. Marking all this, Stubb argued well for his scheme, and turning to the Guernsey-man
