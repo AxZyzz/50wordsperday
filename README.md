@@ -2,4 +2,4 @@
 
 **2022-05-31**
 
-not help yelling out his entreaties and indignations at times. Marking all this, Stubb
+not help yelling out his entreaties and indignations at times. Marking all this, Stubb argued
