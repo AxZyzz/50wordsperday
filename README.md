@@ -2,4 +2,4 @@
 
 **2022-06-01**
 
-into so unsavory and unprofitable
+into so unsavory and unprofitable a
