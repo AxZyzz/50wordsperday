@@ -2,4 +2,4 @@
 
 **2022-06-01**
 
-into so unsavory and unprofitable a pickle. Sounding him carefully, Stubb further
+into so unsavory and unprofitable a pickle. Sounding him carefully, Stubb further perceived
