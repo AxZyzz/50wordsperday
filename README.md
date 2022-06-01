@@ -2,4 +2,4 @@
 
 **2022-06-01**
 
-into so unsavory and unprofitable a
+into so unsavory and unprofitable a pickle.
