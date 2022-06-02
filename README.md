@@ -2,4 +2,4 @@
 
 **2022-06-02**
 
-for both circumventing and satirizing
+for both circumventing and satirizing the
