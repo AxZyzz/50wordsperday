@@ -2,4 +2,4 @@
 
 **2022-06-02**
 
-for both circumventing and satirizing the
+for both circumventing and satirizing the Captain,
