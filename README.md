@@ -2,4 +2,4 @@
 
 **2022-06-03**
 
-to utter any nonsense that should come uppermost in him during the interview. By this time their
+to utter any nonsense that should come uppermost in him during the interview. By this time their destined
