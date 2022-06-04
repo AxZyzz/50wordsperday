@@ -2,4 +2,4 @@
 
 **2022-06-04**
 
-with watch-seals at his side. To this gentleman, Stubb
+with watch-seals at his side. To this gentleman, Stubb was
