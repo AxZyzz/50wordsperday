@@ -2,4 +2,4 @@
 
 **2022-06-05**
 
-may as well begin by telling him that he looks a sort of babyish
+may as well begin by telling him that he looks a sort of babyish to
