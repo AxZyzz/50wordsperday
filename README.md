@@ -2,4 +2,4 @@
 
 **2022-06-06**
 
-sailors, had all died of a
+sailors, had all died of a fever
