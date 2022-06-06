@@ -2,4 +2,4 @@
 
 **2022-06-06**
 
-sailors, had all died of a fever caught from a blasted whale they had brought alongside.” Upon this the captain
+sailors, had all died of a fever caught from a blasted whale they had brought alongside.” Upon this the captain started,
