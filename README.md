@@ -2,4 +2,4 @@
 
 **2022-06-06**
 
-sailors, had all died of a fever caught from a blasted whale
+sailors, had all died of a fever caught from a blasted whale they
