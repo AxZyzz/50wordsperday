@@ -2,4 +2,4 @@
 
 **2022-06-06**
 
-sailors, had all
+sailors, had all died
