@@ -2,4 +2,4 @@
 
 **2022-06-07**
 
-I’m quite certain that he’s no more fit to command a whale-ship than a St. Jago monkey. In fact, tell him from me he’s a baboon.” “He vows and declares, Monsieur, that the other whale, the dried one, is
+I’m quite certain that he’s no more fit to command a whale-ship than a St. Jago monkey. In fact, tell him from me he’s a baboon.” “He vows and declares, Monsieur, that the other whale, the dried one, is far
