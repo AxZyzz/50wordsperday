@@ -2,4 +2,4 @@
 
 **2022-06-07**
 
-I’m quite certain that he’s no more fit to command a whale-ship than a
+I’m quite certain that he’s no more fit to command a whale-ship than a St.
