@@ -2,4 +2,4 @@
 
 **2022-06-08**
 
-conjures us, as we value our lives, to cut loose from these fish.” Instantly the captain ran forward, and in a loud voice commanded his crew to
+conjures us, as we value our lives, to cut loose from these fish.” Instantly the captain ran forward, and in a loud voice commanded his crew to desist
