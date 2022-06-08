@@ -2,4 +2,4 @@
 
 **2022-06-08**
 
-conjures us, as we value
+conjures us, as we value our
