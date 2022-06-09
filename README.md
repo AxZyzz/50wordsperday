@@ -2,4 +2,4 @@
 
 **2022-06-09**
 
-the Guernsey-man,
+the Guernsey-man, when
