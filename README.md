@@ -2,4 +2,4 @@
 
 **2022-06-09**
 
-the Guernsey-man, when the Captain had returned to
+the Guernsey-man, when the Captain had returned to them.
