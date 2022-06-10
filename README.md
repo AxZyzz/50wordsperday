@@ -2,4 +2,4 @@
 
 **2022-06-10**
 
-Hearing this, the captain vowed that they were the grateful parties (meaning himself and mate) and concluded
+Hearing this, the captain vowed that they were the grateful parties (meaning himself and mate) and concluded by
