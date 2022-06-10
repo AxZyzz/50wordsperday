@@ -2,4 +2,4 @@
 
 **2022-06-10**
 
-Hearing this, the captain vowed that they
+Hearing this, the captain vowed that they were
