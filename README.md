@@ -2,4 +2,4 @@
 
 **2022-06-11**
 
-it’s against my principles
+it’s against my principles to
