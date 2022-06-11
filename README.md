@@ -2,4 +2,4 @@
 
 **2022-06-11**
 
-it’s against my principles to
+it’s against my principles to drink
