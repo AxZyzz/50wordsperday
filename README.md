@@ -2,4 +2,4 @@
 
 **2022-06-11**
 
-it’s against my principles to drink with the man I’ve diddled. In fact, tell him I
+it’s against my principles to drink with the man I’ve diddled. In fact, tell him I must
