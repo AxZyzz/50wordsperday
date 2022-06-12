@@ -2,4 +2,4 @@
 
 **2022-06-12**
 
-the ship away from
+the ship away from these
