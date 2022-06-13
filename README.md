@@ -2,4 +2,4 @@
 
 **2022-06-13**
 
-out the lighter whale of the
+out the lighter whale of the two
