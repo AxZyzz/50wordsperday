@@ -2,4 +2,4 @@
 
 **2022-06-13**
 
-out the lighter whale of the two from the ship’s side. While the Frenchman’s boats, then,
+out the lighter whale of the two from the ship’s side. While the Frenchman’s boats, then, were
