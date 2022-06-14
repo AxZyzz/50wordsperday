@@ -2,4 +2,4 @@
 
 **2022-06-14**
 
-cast off
+cast off from
