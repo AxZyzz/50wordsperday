@@ -2,4 +2,4 @@
 
 **2022-06-14**
 
-cast off from the whale; hoisting his boats, the Frenchman soon increased
+cast off from the whale; hoisting his boats, the Frenchman soon increased his
