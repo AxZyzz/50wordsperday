@@ -2,4 +2,4 @@
 
 **2022-06-15**
 
-his unrighteous cunning. Seizing his
+his unrighteous cunning. Seizing his sharp
