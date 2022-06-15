@@ -2,4 +2,4 @@
 
 **2022-06-15**
 
-his unrighteous
+his unrighteous cunning.
