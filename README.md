@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-06-14**
+**2022-06-15**
 
-cast off from the whale; hoisting his boats, the Frenchman soon increased his distance, while the Pequod slid in between him and Stubb’s whale. Whereupon Stubb quickly pulled to the floating body, and hailing the Pequod to give notice of his intentions, at once proceeded to reap the fruit of
+his
