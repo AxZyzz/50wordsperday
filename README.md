@@ -2,4 +2,4 @@
 
 **2022-06-15**
 
-his unrighteous cunning. Seizing his sharp boat-spade, he commenced an excavation in
+his unrighteous cunning. Seizing his sharp boat-spade, he commenced an excavation in the
