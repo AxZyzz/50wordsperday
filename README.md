@@ -2,4 +2,4 @@
 
 **2022-06-17**
 
-look disappointed,
+look disappointed, especially
