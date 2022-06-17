@@ -2,4 +2,4 @@
 
 **2022-06-17**
 
-look disappointed, especially as the horrible nosegay increased, when suddenly from out the very heart of this plague, there stole a faint
+look disappointed, especially as the horrible nosegay increased, when suddenly from out the very heart of this plague, there stole a faint stream
