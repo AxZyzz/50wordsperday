@@ -2,4 +2,4 @@
 
 **2022-06-17**
 
-look disappointed, especially as the horrible nosegay increased, when
+look disappointed, especially as the horrible nosegay increased, when suddenly
