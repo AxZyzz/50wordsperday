@@ -2,4 +2,4 @@
 
 **2022-06-18**
 
-at all blending with it for a
+at all blending with it for a time.
