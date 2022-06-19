@@ -2,4 +2,4 @@
 
 **2022-06-19**
 
-mottled old cheese; very unctuous and savory
+mottled old cheese; very unctuous and savory withal.
