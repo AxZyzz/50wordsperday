@@ -2,4 +2,4 @@
 
 **2022-06-20**
 
-lost in the sea, and still more, perhaps, might have been
+lost in the sea, and still more, perhaps, might have been secured
