@@ -2,4 +2,4 @@
 
 **2022-06-21**
 
-as an article
+as an article of
