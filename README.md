@@ -2,4 +2,4 @@
 
 **2022-06-21**
 
-as an article of commerce, that in 1791
+as an article of commerce, that in 1791 a
