@@ -2,4 +2,4 @@
 
 **2022-06-21**
 
-as an article of commerce, that in 1791 a certain Nantucket-born Captain Coffin was examined
+as an article of commerce, that in 1791 a certain Nantucket-born Captain Coffin was examined at
