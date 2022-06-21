@@ -2,4 +2,4 @@
 
 **2022-06-21**
 
-as an article of
+as an article of commerce,
