@@ -2,4 +2,4 @@
 
 **2022-06-21**
 
-as an article of commerce, that in 1791 a certain Nantucket-born Captain Coffin was examined at the bar of the English
+as an article of commerce, that in 1791 a certain Nantucket-born Captain Coffin was examined at the bar of the English House
