@@ -2,4 +2,4 @@
 
 **2022-06-22**
 
-the learned. Though the word ambergris is but the French compound for grey
+the learned. Though the word ambergris is but the French compound for grey amber,
