@@ -2,4 +2,4 @@
 
 **2022-06-22**
 
-the learned. Though
+the learned. Though the
