@@ -2,4 +2,4 @@
 
 **2022-06-23**
 
-is a hard,
+is a hard, transparent,
