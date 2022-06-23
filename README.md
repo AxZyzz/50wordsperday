@@ -2,4 +2,4 @@
 
 **2022-06-23**
 
-is a hard, transparent,
+is a hard, transparent, brittle,
