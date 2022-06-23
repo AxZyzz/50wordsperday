@@ -2,4 +2,4 @@
 
 **2022-06-23**
 
-is a hard, transparent, brittle,
+is a hard, transparent, brittle, odorless
