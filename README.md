@@ -2,4 +2,4 @@
 
 **2022-06-23**
 
-is a hard, transparent, brittle, odorless substance, used for mouth-pieces to pipes,
+is a hard, transparent, brittle, odorless substance, used for mouth-pieces to pipes, for
