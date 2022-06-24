@@ -2,4 +2,4 @@
 
 **2022-06-24**
 
-it to Mecca, for the same purpose that frankincense is carried to St. Peter’s in
+it to Mecca, for the same purpose that frankincense is carried to St. Peter’s in Rome.
