@@ -2,4 +2,4 @@
 
 **2022-06-24**
 
-it to Mecca, for the same purpose that
+it to Mecca, for the same purpose that frankincense
