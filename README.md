@@ -2,4 +2,4 @@
 
 **2022-06-25**
 
-a sick whale! Yet so it is. By some, ambergris is
+a sick whale! Yet so it is. By some, ambergris is supposed
