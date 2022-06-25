@@ -2,4 +2,4 @@
 
 **2022-06-25**
 
-a sick whale! Yet
+a sick whale! Yet so
