@@ -2,4 +2,4 @@
 
 **2022-06-26**
 
-then running out
+then running out of
