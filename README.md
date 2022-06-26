@@ -2,4 +2,4 @@
 
 **2022-06-26**
 
-then running out of harm’s way, as laborers
+then running out of harm’s way, as laborers do
