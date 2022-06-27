@@ -2,4 +2,4 @@
 
 **2022-06-27**
 
-pieces of small squid bones embalmed in that manner. Now that the incorruption of this most fragrant ambergris should be
+pieces of small squid bones embalmed in that manner. Now that the incorruption of this most fragrant ambergris should be found
