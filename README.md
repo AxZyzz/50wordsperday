@@ -2,4 +2,4 @@
 
 **2022-06-28**
 
-dishonor, but raised
+dishonor, but raised in
