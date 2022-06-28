@@ -2,4 +2,4 @@
 
 **2022-06-28**
 
-dishonor, but raised in glory. And likewise call to
+dishonor, but raised in glory. And likewise call to mind
