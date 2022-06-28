@@ -2,4 +2,4 @@
 
 **2022-06-28**
 
-dishonor, but raised in glory. And likewise call to mind that saying of Paracelsus about what it is
+dishonor, but raised in glory. And likewise call to mind that saying of Paracelsus about what it is that
