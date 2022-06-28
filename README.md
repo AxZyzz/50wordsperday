@@ -2,4 +2,4 @@
 
 **2022-06-28**
 
-dishonor, but raised in
+dishonor, but raised in glory.
