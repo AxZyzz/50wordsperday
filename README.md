@@ -2,4 +2,4 @@
 
 **2022-06-29**
 
-chapter with the above appeal, but cannot, owing to my anxiety to repel a charge often made against whalemen, and
+chapter with the above appeal, but cannot, owing to my anxiety to repel a charge often made against whalemen, and which,
