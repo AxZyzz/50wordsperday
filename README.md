@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-06-29**
+**2022-06-30**
 
-chapter with the above appeal, but cannot, owing to my anxiety to repel a charge often made against whalemen, and which, in the estimation of some already biased minds, might be considered as indirectly substantiated by what has been said of the Frenchman’s two whales. Elsewhere in this volume the
+slanderous
