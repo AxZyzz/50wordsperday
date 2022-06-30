@@ -2,4 +2,4 @@
 
 **2022-06-30**
 
-slanderous aspersion has been disproved, that
+slanderous aspersion has been disproved, that the
