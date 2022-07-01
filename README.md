@@ -2,4 +2,4 @@
 
 **2022-07-01**
 
-the Greenland whaling ships in London, more than two centuries ago. Because those whalemen did not then, and do not now, try out their oil
+the Greenland whaling ships in London, more than two centuries ago. Because those whalemen did not then, and do not now, try out their oil at
