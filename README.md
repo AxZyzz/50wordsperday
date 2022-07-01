@@ -2,4 +2,4 @@
 
 **2022-07-01**
 
-the Greenland whaling ships in London, more than two
+the Greenland whaling ships in London, more than two centuries
