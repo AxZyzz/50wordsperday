@@ -2,4 +2,4 @@
 
 **2022-07-01**
 
-the Greenland
+the Greenland whaling
