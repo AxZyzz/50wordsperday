@@ -2,4 +2,4 @@
 
 **2022-07-01**
 
-the Greenland whaling
+the Greenland whaling ships
