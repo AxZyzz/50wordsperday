@@ -2,4 +2,4 @@
 
 **2022-07-02**
 
-large casks, and carry
+large casks, and carry it
