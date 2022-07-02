@@ -2,4 +2,4 @@
 
 **2022-07-02**
 
-large casks, and carry it home in that manner; the shortness of the season
+large casks, and carry it home in that manner; the shortness of the season in
