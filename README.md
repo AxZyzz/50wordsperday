@@ -2,4 +2,4 @@
 
 **2022-07-02**
 
-large casks,
+large casks, and
