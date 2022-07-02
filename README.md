@@ -2,4 +2,4 @@
 
 **2022-07-02**
 
-large casks, and carry it home in that manner; the shortness of the season in those Icy Seas, and the sudden and violent storms
+large casks, and carry it home in that manner; the shortness of the season in those Icy Seas, and the sudden and violent storms to
