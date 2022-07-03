@@ -2,4 +2,4 @@
 
 **2022-07-03**
 
-the Greenland dock, a savor is given
+the Greenland dock, a savor is given forth
