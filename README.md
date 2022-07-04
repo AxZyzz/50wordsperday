@@ -2,4 +2,4 @@
 
 **2022-07-04**
 
-times, of a Dutch village called Schmerenburgh or Smeerenberg, which
+times, of a Dutch village called Schmerenburgh or Smeerenberg, which latter
