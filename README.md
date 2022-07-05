@@ -2,4 +2,4 @@
 
 **2022-07-05**
 
-afford a place for
+afford a place for the
