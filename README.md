@@ -2,4 +2,4 @@
 
 **2022-07-06**
 
-all this is quite different with a South Sea Sperm Whaler; which in a voyage of four years perhaps,
+all this is quite different with a South Sea Sperm Whaler; which in a voyage of four years perhaps, after
