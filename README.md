@@ -2,4 +2,4 @@
 
 **2022-07-06**
 
-all this is quite different with a South Sea Sperm
+all this is quite different with a South Sea Sperm Whaler;
