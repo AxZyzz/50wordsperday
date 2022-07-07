@@ -2,4 +2,4 @@
 
 **2022-07-07**
 
-scentless. The truth is, that living or dead, if
+scentless. The truth is, that living or dead, if but
