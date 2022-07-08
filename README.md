@@ -2,4 +2,4 @@
 
 **2022-07-08**
 
-the whale possibly be otherwise than
+the whale possibly be otherwise than fragrant,
