@@ -2,4 +2,4 @@
 
 **2022-07-08**
 
-the whale possibly be otherwise than fragrant, when, as a general thing, he
+the whale possibly be otherwise than fragrant, when, as a general thing, he enjoys
