@@ -2,4 +2,4 @@
 
 **2022-07-11**
 
-living and ever accompanying prophecy
+living and ever accompanying prophecy of
