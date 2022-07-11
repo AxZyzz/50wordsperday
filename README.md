@@ -2,4 +2,4 @@
 
 **2022-07-11**
 
-living and ever accompanying prophecy of whatever shattered sequel might prove her own. Now, in the whale
+living and ever accompanying prophecy of whatever shattered sequel might prove her own. Now, in the whale ship,
