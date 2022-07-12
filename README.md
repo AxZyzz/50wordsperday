@@ -2,4 +2,4 @@
 
 **2022-07-12**
 
-As a general thing,
+As a general thing, these
