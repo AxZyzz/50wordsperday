@@ -2,4 +2,4 @@
 
 **2022-07-13**
 
-little negro Pippin by nick-name, Pip by abbreviation. Poor Pip! ye
+little negro Pippin by nick-name, Pip by abbreviation. Poor Pip! ye have
