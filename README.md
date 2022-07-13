@@ -2,4 +2,4 @@
 
 **2022-07-13**
 
-little negro Pippin by nick-name, Pip
+little negro Pippin by nick-name, Pip by
