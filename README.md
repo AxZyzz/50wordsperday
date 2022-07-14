@@ -2,4 +2,4 @@
 
 **2022-07-14**
 
-colour, driven in one eccentric span. But
+colour, driven in one eccentric span. But while
