@@ -2,4 +2,4 @@
 
 **2022-07-15**
 
-relish than any other race. For blacks,
+relish than any other race. For blacks, the
