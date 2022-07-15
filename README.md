@@ -2,4 +2,4 @@
 
 **2022-07-15**
 
-relish than any other race. For blacks, the year’s calendar should show naught but three hundred and sixty-five Fourth of Julys
+relish than any other race. For blacks, the year’s calendar should show naught but three hundred and sixty-five Fourth of Julys and
