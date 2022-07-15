@@ -2,4 +2,4 @@
 
 **2022-07-15**
 
-relish than any
+relish than any other
