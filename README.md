@@ -2,4 +2,4 @@
 
 **2022-07-16**
 
-cabinets. But Pip loved life, and all life’s peaceable securities;
+cabinets. But Pip loved life, and all life’s peaceable securities; so
