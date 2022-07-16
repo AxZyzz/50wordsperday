@@ -2,4 +2,4 @@
 
 **2022-07-16**
 
-cabinets. But Pip loved life, and all life’s peaceable securities; so that the panic-striking business in which he had somehow unaccountably
+cabinets. But Pip loved life, and all life’s peaceable securities; so that the panic-striking business in which he had somehow unaccountably become
