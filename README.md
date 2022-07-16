@@ -2,4 +2,4 @@
 
 **2022-07-16**
 
-cabinets. But Pip loved life, and
+cabinets. But Pip loved life, and all
