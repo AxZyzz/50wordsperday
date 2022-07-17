@@ -2,4 +2,4 @@
 
 **2022-07-17**
 
-luridly illumined by strange wild
+luridly illumined by strange wild fires,
