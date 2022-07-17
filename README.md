@@ -2,4 +2,4 @@
 
 **2022-07-17**
 
-luridly
+luridly illumined
