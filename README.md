@@ -2,4 +2,4 @@
 
 **2022-07-17**
 
-luridly illumined by strange wild fires, that fictitiously showed him off to ten times
+luridly illumined by strange wild fires, that fictitiously showed him off to ten times the
