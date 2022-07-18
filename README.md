@@ -2,4 +2,4 @@
 
 **2022-07-18**
 
-into one star-belled tambourine. So, though in the clear air
+into one star-belled tambourine. So, though in the clear air of
