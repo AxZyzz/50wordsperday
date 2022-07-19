@@ -2,4 +2,4 @@
 
 **2022-07-19**
 
-up, not by the sun, but by some unnatural gases. Then come
+up, not by the sun, but by some unnatural gases. Then come out
