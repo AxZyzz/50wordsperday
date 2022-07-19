@@ -2,4 +2,4 @@
 
 **2022-07-19**
 
-up, not by the sun, but by some
+up, not by the sun, but by some unnatural
