@@ -2,4 +2,4 @@
 
 **2022-07-19**
 
-up, not by the sun,
+up, not by the sun, but
