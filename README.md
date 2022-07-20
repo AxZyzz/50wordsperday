@@ -2,4 +2,4 @@
 
 **2022-07-20**
 
-that in the ambergris affair Stubb’s after-oarsman chanced
+that in the ambergris affair Stubb’s after-oarsman chanced so
