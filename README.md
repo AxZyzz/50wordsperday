@@ -2,4 +2,4 @@
 
 **2022-07-21**
 
-whale; and therefore came off not altogether discreditably; though Stubb observing him, took care, afterwards, to exhort him to
+whale; and therefore came off not altogether discreditably; though Stubb observing him, took care, afterwards, to exhort him to cherish
