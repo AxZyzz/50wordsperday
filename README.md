@@ -2,4 +2,4 @@
 
 **2022-07-21**
 
-whale; and therefore came off not altogether discreditably; though
+whale; and therefore came off not altogether discreditably; though Stubb
