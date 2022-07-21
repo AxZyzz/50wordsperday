@@ -2,4 +2,4 @@
 
 **2022-07-21**
 
-whale; and
+whale; and therefore
