@@ -2,4 +2,4 @@
 
 **2022-07-24**
 
-dragged there by the line, which had taken several turns around his chest and
+dragged there by the line, which had taken several turns around his chest and neck.
