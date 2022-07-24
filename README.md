@@ -2,4 +2,4 @@
 
 **2022-07-24**
 
-dragged there by the line, which had taken
+dragged there by the line, which had taken several
