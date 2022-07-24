@@ -2,4 +2,4 @@
 
 **2022-07-24**
 
-dragged there by the line, which had taken several turns
+dragged there by the line, which had taken several turns around
