@@ -2,4 +2,4 @@
 
 **2022-07-24**
 
-dragged there by the line, which had taken several turns around his chest and neck. Tashtego stood in the bows. He was full of the fire of the hunt. He hated Pip for a poltroon.
+dragged there by the line, which had taken several turns around his chest and neck. Tashtego stood in the bows. He was full of the fire of the hunt. He hated Pip for a poltroon. Snatching
