@@ -2,4 +2,4 @@
 
 **2022-07-25**
 
-turning towards Stubb, exclaimed interrogatively, “Cut?” Meantime Pip’s blue,
+turning towards Stubb, exclaimed interrogatively, “Cut?” Meantime Pip’s blue, choked
