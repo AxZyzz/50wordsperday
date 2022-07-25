@@ -2,4 +2,4 @@
 
 **2022-07-25**
 
-turning towards Stubb, exclaimed interrogatively, “Cut?” Meantime Pip’s blue, choked face plainly looked, Do, for God’s sake! All
+turning towards Stubb, exclaimed interrogatively, “Cut?” Meantime Pip’s blue, choked face plainly looked, Do, for God’s sake! All passed
