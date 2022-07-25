@@ -2,4 +2,4 @@
 
 **2022-07-25**
 
-turning towards
+turning towards Stubb,
