@@ -2,4 +2,4 @@
 
 **2022-07-26**
 
-he recovered himself, the poor little negro was assailed
+he recovered himself, the poor little negro was assailed by
