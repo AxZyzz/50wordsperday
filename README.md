@@ -2,4 +2,4 @@
 
 **2022-07-26**
 
-he recovered himself, the
+he recovered himself, the poor
