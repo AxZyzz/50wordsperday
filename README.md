@@ -2,4 +2,4 @@
 
 **2022-07-26**
 
-he recovered himself,
+he recovered himself, the
