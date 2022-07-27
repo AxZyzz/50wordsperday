@@ -2,4 +2,4 @@
 
 **2022-07-27**
 
-jump from a boat, Pip, except—but all the rest
+jump from a boat, Pip, except—but all the rest was
