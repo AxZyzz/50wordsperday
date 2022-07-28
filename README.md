@@ -2,4 +2,4 @@
 
 **2022-07-28**
 
-if he should give undiluted conscientious advice to Pip, he would be
+if he should give undiluted conscientious advice to Pip, he would be leaving
