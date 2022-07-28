@@ -2,4 +2,4 @@
 
 **2022-07-28**
 
-if he should give undiluted conscientious advice to Pip,
+if he should give undiluted conscientious advice to Pip, he
