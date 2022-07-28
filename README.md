@@ -2,4 +2,4 @@
 
 **2022-07-28**
 
-if he should give undiluted
+if he should give undiluted conscientious
