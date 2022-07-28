@@ -2,4 +2,4 @@
 
 **2022-07-28**
 
-if he should give undiluted conscientious advice to Pip, he would be leaving him too wide
+if he should give undiluted conscientious advice to Pip, he would be leaving him too wide a
