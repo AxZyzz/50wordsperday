@@ -2,4 +2,4 @@
 
 **2022-07-29**
 
-you jump; mind that.
+you jump; mind that. We
