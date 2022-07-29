@@ -2,4 +2,4 @@
 
 **2022-07-29**
 
-you jump; mind that. We can’t afford to lose whales by the likes of you; a
+you jump; mind that. We can’t afford to lose whales by the likes of you; a whale
