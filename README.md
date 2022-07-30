@@ -2,4 +2,4 @@
 
 **2022-07-30**
 
-is a money-making animal, which
+is a money-making animal, which propensity
