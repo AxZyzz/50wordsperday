@@ -2,4 +2,4 @@
 
 **2022-07-30**
 
-is a money-making animal, which propensity too often interferes with his benevolence. But we are all in the hands
+is a money-making animal, which propensity too often interferes with his benevolence. But we are all in the hands of
