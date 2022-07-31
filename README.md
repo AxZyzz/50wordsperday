@@ -2,4 +2,4 @@
 
 **2022-07-31**
 
-whale started
+whale started to
