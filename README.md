@@ -2,4 +2,4 @@
 
 **2022-07-31**
 
-whale started to run, Pip was left behind on the
+whale started to run, Pip was left behind on the sea,
