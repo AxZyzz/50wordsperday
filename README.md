@@ -2,4 +2,4 @@
 
 **2022-07-31**
 
-whale started to run, Pip was left behind on the sea, like a hurried traveller’s trunk. Alas! Stubb was but too true to his word. It was a beautiful, bounteous, blue
+whale started to run, Pip was left behind on the sea, like a hurried traveller’s trunk. Alas! Stubb was but too true to his word. It was a beautiful, bounteous, blue day;
