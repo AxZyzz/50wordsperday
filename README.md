@@ -2,4 +2,4 @@
 
 **2022-08-01**
 
-hammered out to
+hammered out to the
