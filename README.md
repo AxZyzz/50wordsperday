@@ -2,4 +2,4 @@
 
 **2022-08-02**
 
-shoreless ocean
+shoreless ocean was
