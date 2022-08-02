@@ -2,4 +2,4 @@
 
 **2022-08-02**
 
-shoreless ocean was between Pip and Stubb. Out from the centre of the sea, poor Pip turned his
+shoreless ocean was between Pip and Stubb. Out from the centre of the sea, poor Pip turned his crisp,
