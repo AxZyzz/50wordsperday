@@ -2,4 +2,4 @@
 
 **2022-08-03**
 
-swimmer as to ride in a spring-carriage ashore. But the awful lonesomeness
+swimmer as to ride in a spring-carriage ashore. But the awful lonesomeness is
