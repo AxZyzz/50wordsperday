@@ -2,4 +2,4 @@
 
 **2022-08-03**
 
-swimmer as to ride
+swimmer as to ride in
