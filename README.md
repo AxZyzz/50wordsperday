@@ -2,4 +2,4 @@
 
 **2022-08-04**
 
-their ship and
+their ship and only
