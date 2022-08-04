@@ -2,4 +2,4 @@
 
 **2022-08-04**
 
-their ship and only coast along her sides. But had Stubb really abandoned
+their ship and only coast along her sides. But had Stubb really abandoned the
