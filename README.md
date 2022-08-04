@@ -2,4 +2,4 @@
 
 **2022-08-04**
 
-their ship and only coast
+their ship and only coast along
