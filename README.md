@@ -2,4 +2,4 @@
 
 **2022-08-04**
 
-their ship and only coast along her sides. But had Stubb really abandoned the poor little negro to his fate? No; he did not mean
+their ship and only coast along her sides. But had Stubb really abandoned the poor little negro to his fate? No; he did not mean to,
