@@ -2,4 +2,4 @@
 
 **2022-08-05**
 
-very quickly, and pick him up; though, indeed, such considerations towards oarsmen
+very quickly, and pick him up; though, indeed, such considerations towards oarsmen jeopardized
