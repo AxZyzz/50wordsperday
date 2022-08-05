@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-04**
+**2022-08-05**
 
-their ship and only coast along her sides. But had Stubb really abandoned the poor little negro to his fate? No; he did not mean to, at least. Because there were two boats in his wake, and he supposed, no doubt, that they would of course come up to Pip
+very
