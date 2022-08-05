@@ -2,4 +2,4 @@
 
 **2022-08-05**
 
-very quickly,
+very quickly, and
