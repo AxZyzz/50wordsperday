@@ -2,4 +2,4 @@
 
 **2022-08-05**
 
-very quickly, and pick him
+very quickly, and pick him up;
