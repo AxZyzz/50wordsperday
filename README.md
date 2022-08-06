@@ -2,4 +2,4 @@
 
 **2022-08-06**
 
-peculiar to military navies and armies. But
+peculiar to military navies and armies. But it
