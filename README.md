@@ -2,4 +2,4 @@
 
 **2022-08-06**
 
-peculiar to military navies
+peculiar to military navies and
