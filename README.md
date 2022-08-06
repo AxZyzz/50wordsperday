@@ -2,4 +2,4 @@
 
 **2022-08-06**
 
-peculiar to military navies and armies. But it so happened, that those boats, without seeing Pip, suddenly spying whales close to them on one side, turned, and
+peculiar to military navies and armies. But it so happened, that those boats, without seeing Pip, suddenly spying whales close to them on one side, turned, and gave
