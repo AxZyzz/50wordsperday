@@ -2,4 +2,4 @@
 
 **2022-08-06**
 
-peculiar
+peculiar to
