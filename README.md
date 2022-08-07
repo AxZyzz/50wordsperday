@@ -2,4 +2,4 @@
 
 **2022-08-07**
 
-ringed horizon began to expand around him
+ringed horizon began to expand around him miserably.
