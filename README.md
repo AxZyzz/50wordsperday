@@ -2,4 +2,4 @@
 
 **2022-08-07**
 
-ringed horizon began to expand around him miserably. By the merest chance the ship itself at last rescued
+ringed horizon began to expand around him miserably. By the merest chance the ship itself at last rescued him;
