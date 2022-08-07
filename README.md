@@ -2,4 +2,4 @@
 
 **2022-08-07**
 
-ringed horizon began
+ringed horizon began to
