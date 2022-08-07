@@ -2,4 +2,4 @@
 
 **2022-08-07**
 
-ringed
+ringed horizon
