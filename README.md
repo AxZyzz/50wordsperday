@@ -2,4 +2,4 @@
 
 **2022-08-08**
 
-the infinite of his
+the infinite of his soul.
