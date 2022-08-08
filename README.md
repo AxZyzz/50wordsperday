@@ -2,4 +2,4 @@
 
 **2022-08-08**
 
-the infinite of
+the infinite of his
