@@ -2,4 +2,4 @@
 
 **2022-08-08**
 
-the infinite of his soul. Not drowned entirely, though. Rather carried down alive to wondrous depths, where strange
+the infinite of his soul. Not drowned entirely, though. Rather carried down alive to wondrous depths, where strange shapes
