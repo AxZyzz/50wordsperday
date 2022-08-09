@@ -2,4 +2,4 @@
 
 **2022-08-09**
 
-multitudinous, God-omnipresent, coral insects, that out
+multitudinous, God-omnipresent, coral insects, that out of
