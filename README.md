@@ -2,4 +2,4 @@
 
 **2022-08-09**
 
-multitudinous, God-omnipresent, coral insects, that out of the firmament of waters heaved
+multitudinous, God-omnipresent, coral insects, that out of the firmament of waters heaved the
