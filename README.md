@@ -2,4 +2,4 @@
 
 **2022-08-09**
 
-multitudinous,
+multitudinous, God-omnipresent,
