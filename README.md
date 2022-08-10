@@ -2,4 +2,4 @@
 
 **2022-08-10**
 
-last to that celestial thought, which, to reason, is absurd and frantic; and weal or woe, feels then
+last to that celestial thought, which, to reason, is absurd and frantic; and weal or woe, feels then uncompromised,
