@@ -2,4 +2,4 @@
 
 **2022-08-10**
 
-last to that celestial thought, which,
+last to that celestial thought, which, to
