@@ -2,4 +2,4 @@
 
 **2022-08-10**
 
-last to that celestial thought, which, to reason, is
+last to that celestial thought, which, to reason, is absurd
