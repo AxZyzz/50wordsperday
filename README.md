@@ -2,4 +2,4 @@
 
 **2022-08-11**
 
-what like abandonment befell
+what like abandonment befell myself.
