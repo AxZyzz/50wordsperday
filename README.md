@@ -2,4 +2,4 @@
 
 **2022-08-11**
 
-what like
+what like abandonment
