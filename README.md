@@ -2,4 +2,4 @@
 
 **2022-08-12**
 
-some were occupied with this latter duty, others
+some were occupied with this latter duty, others were
