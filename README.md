@@ -2,4 +2,4 @@
 
 **2022-08-12**
 
-some were occupied
+some were occupied with
