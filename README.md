@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-11**
+**2022-08-12**
 
-what like abandonment befell myself. CHAPTER 94. A Squeeze of the Hand. That whale of Stubb’s, so dearly purchased, was duly brought to the Pequod’s side, where all those cutting and hoisting operations previously detailed, were regularly gone through, even to the baling of the Heidelburgh Tun, or Case. While
+some
