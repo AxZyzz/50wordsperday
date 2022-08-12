@@ -2,4 +2,4 @@
 
 **2022-08-12**
 
-some were occupied with this latter duty, others were employed in
+some were occupied with this latter duty, others were employed in dragging
