@@ -2,4 +2,4 @@
 
 **2022-08-12**
 
-some were occupied with this latter duty, others were employed in dragging away the larger tubs, so soon as filled
+some were occupied with this latter duty, others were employed in dragging away the larger tubs, so soon as filled with
