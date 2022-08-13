@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-12**
+**2022-08-13**
 
-some were occupied with this latter duty, others were employed in dragging away the larger tubs, so soon as filled with the sperm; and when the proper time arrived, this same sperm was carefully manipulated ere going to the try-works, of which anon. It had cooled and crystallized to such
+a
