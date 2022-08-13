@@ -2,4 +2,4 @@
 
 **2022-08-13**
 
-a degree, that when, with several others,
+a degree, that when, with several others, I
