@@ -2,4 +2,4 @@
 
 **2022-08-13**
 
-a degree, that when, with several others, I sat down before a
+a degree, that when, with several others, I sat down before a large
