@@ -2,4 +2,4 @@
 
 **2022-08-13**
 
-a degree,
+a degree, that
