@@ -2,4 +2,4 @@
 
 **2022-08-15**
 
-As I sat
+As I sat there
