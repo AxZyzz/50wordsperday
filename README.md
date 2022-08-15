@@ -2,4 +2,4 @@
 
 **2022-08-15**
 
-As I sat there at my
+As I sat there at my ease,
