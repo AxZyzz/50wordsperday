@@ -2,4 +2,4 @@
 
 **2022-08-15**
 
-As I sat there at my ease, cross-legged on
+As I sat there at my ease, cross-legged on the
