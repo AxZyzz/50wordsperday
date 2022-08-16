@@ -2,4 +2,4 @@
 
 **2022-08-16**
 
-hour; as they richly broke to my fingers,
+hour; as they richly broke to my fingers, and
