@@ -2,4 +2,4 @@
 
 **2022-08-17**
 
-forgot all about our horrible oath; in that inexpressible sperm, I washed my
+forgot all about our horrible oath; in that inexpressible sperm, I washed my hands
