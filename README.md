@@ -2,4 +2,4 @@
 
 **2022-08-18**
 
-all ill-will, or petulance, or malice, of any sort whatsoever. Squeeze! squeeze! squeeze! all the morning long; I
+all ill-will, or petulance, or malice, of any sort whatsoever. Squeeze! squeeze! squeeze! all the morning long; I squeezed
