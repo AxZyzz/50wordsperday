@@ -2,4 +2,4 @@
 
 **2022-08-18**
 
-all ill-will,
+all ill-will, or
