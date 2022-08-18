@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-17**
+**2022-08-18**
 
-forgot all about our horrible oath; in that inexpressible sperm, I washed my hands and my heart of it; I almost began to credit the old Paracelsan superstition that sperm is of rare virtue in allaying the heat of anger; while bathing in that bath, I felt divinely free from
+all
