@@ -2,4 +2,4 @@
 
 **2022-08-18**
 
-all ill-will, or
+all ill-will, or petulance,
