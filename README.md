@@ -2,4 +2,4 @@
 
 **2022-08-18**
 
-all ill-will, or petulance, or malice, of any sort whatsoever. Squeeze! squeeze! squeeze! all the morning long; I squeezed that sperm till I myself almost melted into it; I squeezed that sperm till a strange
+all ill-will, or petulance, or malice, of any sort whatsoever. Squeeze! squeeze! squeeze! all the morning long; I squeezed that sperm till I myself almost melted into it; I squeezed that sperm till a strange sort
