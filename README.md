@@ -2,4 +2,4 @@
 
 **2022-08-18**
 
-all ill-will, or petulance, or malice,
+all ill-will, or petulance, or malice, of
