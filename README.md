@@ -2,4 +2,4 @@
 
 **2022-08-19**
 
-in it, mistaking their hands for the gentle globules. Such an abounding, affectionate, friendly,
+in it, mistaking their hands for the gentle globules. Such an abounding, affectionate, friendly, loving
