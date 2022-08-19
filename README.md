@@ -2,4 +2,4 @@
 
 **2022-08-19**
 
-in it, mistaking their
+in it, mistaking their hands
