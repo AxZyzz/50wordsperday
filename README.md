@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-18**
+**2022-08-19**
 
-all ill-will, or petulance, or malice, of any sort whatsoever. Squeeze! squeeze! squeeze! all the morning long; I squeezed that sperm till I myself almost melted into it; I squeezed that sperm till a strange sort of insanity came over me; and I found myself unwittingly squeezing my co-laborers’ hands
+in
