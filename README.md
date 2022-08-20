@@ -2,4 +2,4 @@
 
 **2022-08-20**
 
-any social acerbities, or know the slightest
+any social acerbities, or know the slightest ill-humor
