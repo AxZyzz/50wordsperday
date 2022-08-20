@@ -2,4 +2,4 @@
 
 **2022-08-20**
 
-any social acerbities, or know
+any social acerbities, or know the
