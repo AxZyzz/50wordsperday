@@ -2,4 +2,4 @@
 
 **2022-08-21**
 
-now, since by many prolonged, repeated experiences, I have
+now, since by many prolonged, repeated experiences, I have perceived
