@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-21**
+**2022-08-22**
 
-now, since by many prolonged, repeated experiences, I have perceived that in all cases man must eventually lower, or at least shift, his conceit of attainable felicity; not placing it anywhere in the intellect or the fancy; but in the wife, the heart, the bed, the table, the saddle, the
+fireside,
