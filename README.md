@@ -2,4 +2,4 @@
 
 **2022-08-22**
 
-fireside, the country; now that I have perceived all this, I am ready
+fireside, the country; now that I have perceived all this, I am ready to
