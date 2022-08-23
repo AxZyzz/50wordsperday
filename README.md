@@ -2,4 +2,4 @@
 
 **2022-08-23**
 
-speak of other things akin to it, in the business of preparing the sperm whale for the try-works. First comes white-horse, so
+speak of other things akin to it, in the business of preparing the sperm whale for the try-works. First comes white-horse, so called,
