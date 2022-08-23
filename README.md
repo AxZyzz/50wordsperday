@@ -2,4 +2,4 @@
 
 **2022-08-23**
 
-speak of other things akin to it,
+speak of other things akin to it, in
