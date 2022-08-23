@@ -2,4 +2,4 @@
 
 **2022-08-23**
 
-speak of
+speak of other
