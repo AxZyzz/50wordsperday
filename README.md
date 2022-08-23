@@ -2,4 +2,4 @@
 
 **2022-08-23**
 
-speak of other things akin to it, in the business of preparing the sperm whale
+speak of other things akin to it, in the business of preparing the sperm whale for
