@@ -2,4 +2,4 @@
 
 **2022-08-24**
 
-muscle—but still contains some oil. After being severed from the whale, the white-horse is
+muscle—but still contains some oil. After being severed from the whale, the white-horse is first
