@@ -2,4 +2,4 @@
 
 **2022-08-25**
 
-the blanket of blubber, and often participating to a considerable degree
+the blanket of blubber, and often participating to a considerable degree in
