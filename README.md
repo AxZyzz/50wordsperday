@@ -2,4 +2,4 @@
 
 **2022-08-25**
 
-the blanket of blubber, and often participating to a considerable degree in its unctuousness. It
+the blanket of blubber, and often participating to a considerable degree in its unctuousness. It is
