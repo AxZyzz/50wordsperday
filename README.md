@@ -2,4 +2,4 @@
 
 **2022-08-25**
 
-the blanket of
+the blanket of blubber,
