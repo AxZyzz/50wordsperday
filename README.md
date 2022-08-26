@@ -2,4 +2,4 @@
 
 **2022-08-26**
 
-and purple. It is plums
+and purple. It is plums of
