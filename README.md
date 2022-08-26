@@ -2,4 +2,4 @@
 
 **2022-08-26**
 
-and purple. It is plums of rubies,
+and purple. It is plums of rubies, in
