@@ -2,4 +2,4 @@
 
 **2022-08-26**
 
-and purple. It
+and purple. It is
