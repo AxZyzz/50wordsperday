@@ -2,4 +2,4 @@
 
 **2022-08-26**
 
-and purple. It is plums of rubies, in pictures of citron. Spite of reason, it is hard to keep yourself from eating it. I
+and purple. It is plums of rubies, in pictures of citron. Spite of reason, it is hard to keep yourself from eating it. I confess,
