@@ -2,4 +2,4 @@
 
 **2022-08-27**
 
-le Gros might have tasted, supposing him to have been killed the first
+le Gros might have tasted, supposing him to have been killed the first day
