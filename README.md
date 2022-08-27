@@ -2,4 +2,4 @@
 
 **2022-08-27**
 
-le Gros might have
+le Gros might have tasted,
