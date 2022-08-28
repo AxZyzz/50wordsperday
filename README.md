@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-08-27**
+**2022-08-28**
 
-le Gros might have tasted, supposing him to have been killed the first day after the venison season, and that particular venison season contemporary with an unusually fine vintage of the vineyards of Champagne. There is another substance, and a very singular one, which turns up in the course of
+this
