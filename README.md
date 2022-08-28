@@ -2,4 +2,4 @@
 
 **2022-08-28**
 
-this business, but which I feel it to be very puzzling adequately to describe. It is called slobgollion; an appellation original with the
+this business, but which I feel it to be very puzzling adequately to describe. It is called slobgollion; an appellation original with the whalemen,
