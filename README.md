@@ -2,4 +2,4 @@
 
 **2022-08-28**
 
-this business,
+this business, but
