@@ -2,4 +2,4 @@
 
 **2022-08-29**
 
-prolonged squeezing, and subsequent decanting. I hold it to be the wondrously thin, ruptured membranes of the case, coalescing. Gurry, so called, is a term properly belonging
+prolonged squeezing, and subsequent decanting. I hold it to be the wondrously thin, ruptured membranes of the case, coalescing. Gurry, so called, is a term properly belonging to
