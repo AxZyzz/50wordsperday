@@ -2,4 +2,4 @@
 
 **2022-08-29**
 
-prolonged squeezing, and subsequent decanting. I hold it to be the wondrously thin,
+prolonged squeezing, and subsequent decanting. I hold it to be the wondrously thin, ruptured
