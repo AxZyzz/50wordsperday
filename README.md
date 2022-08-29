@@ -2,4 +2,4 @@
 
 **2022-08-29**
 
-prolonged squeezing,
+prolonged squeezing, and
