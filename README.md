@@ -2,4 +2,4 @@
 
 **2022-08-30**
 
-of the Greenland
+of the Greenland or
