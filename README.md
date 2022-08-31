@@ -2,4 +2,4 @@
 
 **2022-08-31**
 
-tendinous stuff cut from
+tendinous stuff cut from the
