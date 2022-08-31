@@ -2,4 +2,4 @@
 
 **2022-08-31**
 
-tendinous stuff cut from the tapering
+tendinous stuff cut from the tapering part
