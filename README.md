@@ -2,4 +2,4 @@
 
 **2022-08-31**
 
-tendinous stuff cut from the tapering part of Leviathan’s tail: it averages an inch in
+tendinous stuff cut from the tapering part of Leviathan’s tail: it averages an inch in thickness,
