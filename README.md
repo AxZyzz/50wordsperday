@@ -2,4 +2,4 @@
 
 **2022-09-01**
 
-allures along with it all impurities. But to learn all about these recondite matters, your best way is at once to descend into the blubber-room, and
+allures along with it all impurities. But to learn all about these recondite matters, your best way is at once to descend into the blubber-room, and have
