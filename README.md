@@ -2,4 +2,4 @@
 
 **2022-09-01**
 
-allures along with it
+allures along with it all
