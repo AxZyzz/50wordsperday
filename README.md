@@ -2,4 +2,4 @@
 
 **2022-09-02**
 
-the whale. When the proper time
+the whale. When the proper time arrives
