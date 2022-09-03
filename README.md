@@ -2,4 +2,4 @@
 
 **2022-09-03**
 
-spade-man. The whaling-pike is similar to a frigate’s boarding-weapon of the same name. The gaff is something like a boat-hook. With his gaff, the
+spade-man. The whaling-pike is similar to a frigate’s boarding-weapon of the same name. The gaff is something like a boat-hook. With his gaff, the gaffman
