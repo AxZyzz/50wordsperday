@@ -2,4 +2,4 @@
 
 **2022-09-03**
 
-spade-man. The whaling-pike is similar to
+spade-man. The whaling-pike is similar to a
