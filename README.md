@@ -2,4 +2,4 @@
 
 **2022-09-04**
 
-on the sheet itself, perpendicularly chopping it into the portable horse-pieces. This spade
+on the sheet itself, perpendicularly chopping it into the portable horse-pieces. This spade is
