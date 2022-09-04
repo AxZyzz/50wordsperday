@@ -2,4 +2,4 @@
 
 **2022-09-04**
 
-on the sheet itself, perpendicularly chopping it into the portable horse-pieces. This spade is sharp as hone can make it; the spademan’s
+on the sheet itself, perpendicularly chopping it into the portable horse-pieces. This spade is sharp as hone can make it; the spademan’s feet
