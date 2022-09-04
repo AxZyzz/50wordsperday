@@ -2,4 +2,4 @@
 
 **2022-09-04**
 
-on the sheet itself, perpendicularly chopping it into
+on the sheet itself, perpendicularly chopping it into the
