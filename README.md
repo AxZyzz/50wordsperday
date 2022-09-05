@@ -2,4 +2,4 @@
 
 **2022-09-05**
 
-one of his assistants’, would you be very much astonished? Toes are
+one of his assistants’, would you be very much astonished? Toes are scarce
