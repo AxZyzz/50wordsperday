@@ -2,4 +2,4 @@
 
 **2022-09-05**
 
-one of his
+one of his assistants’,
