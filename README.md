@@ -2,4 +2,4 @@
 
 **2022-09-06**
 
-that you would have scanned with no small curiosity a very strange, enigmatical object, which you would have
+that you would have scanned with no small curiosity a very strange, enigmatical object, which you would have seen
