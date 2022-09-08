@@ -2,4 +2,4 @@
 
 **2022-09-08**
 
-likeness was. Such an idol as that
+likeness was. Such an idol as that found
