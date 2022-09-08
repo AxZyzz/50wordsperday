@@ -2,4 +2,4 @@
 
 **2022-09-08**
 
-likeness was. Such an idol as that found in the secret groves of Queen Maachah
+likeness was. Such an idol as that found in the secret groves of Queen Maachah in
