@@ -2,4 +2,4 @@
 
 **2022-09-09**
 
-of the First Book of Kings. Look at the sailor,
+of the First Book of Kings. Look at the sailor, called
