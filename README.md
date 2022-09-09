@@ -2,4 +2,4 @@
 
 **2022-09-09**
 
-of the First Book of
+of the First Book of Kings.
