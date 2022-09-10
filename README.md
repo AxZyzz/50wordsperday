@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-09-09**
+**2022-09-10**
 
-of the First Book of Kings. Look at the sailor, called the mincer, who now comes along, and assisted by two allies, heavily backs the grandissimus, as the mariners call it, and with bowed shoulders, staggers off with it as if he were a grenadier carrying a dead comrade from
+the
