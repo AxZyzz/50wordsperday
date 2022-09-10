@@ -2,4 +2,4 @@
 
 **2022-09-10**
 
-the field. Extending it upon the forecastle deck, he
+the field. Extending it upon the forecastle deck, he now
