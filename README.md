@@ -2,4 +2,4 @@
 
 **2022-09-11**
 
-and at last hangs it, well spread, in the rigging, to dry. Ere long, it
+and at last hangs it, well spread, in the rigging, to dry. Ere long, it is
