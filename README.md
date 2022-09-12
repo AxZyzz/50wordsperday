@@ -2,4 +2,4 @@
 
 **2022-09-12**
 
-stands before you invested in the full canonicals of his calling. Immemorial
+stands before you invested in the full canonicals of his calling. Immemorial to
