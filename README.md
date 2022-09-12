@@ -2,4 +2,4 @@
 
 **2022-09-12**
 
-stands before you invested in the full canonicals of his calling. Immemorial to all his order, this investiture alone will adequately protect him, while employed in the peculiar functions of his office. That office consists in mincing the
+stands before you invested in the full canonicals of his calling. Immemorial to all his order, this investiture alone will adequately protect him, while employed in the peculiar functions of his office. That office consists in mincing the horse-pieces
