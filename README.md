@@ -2,4 +2,4 @@
 
 **2022-09-12**
 
-stands before you
+stands before you invested
