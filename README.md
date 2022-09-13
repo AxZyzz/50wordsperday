@@ -2,4 +2,4 @@
 
 **2022-09-13**
 
-a curious wooden horse, planted endwise against the
+a curious wooden horse, planted endwise against the bulwarks,
