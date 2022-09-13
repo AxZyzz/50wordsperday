@@ -2,4 +2,4 @@
 
 **2022-09-13**
 
-a curious
+a curious wooden
