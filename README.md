@@ -2,4 +2,4 @@
 
 **2022-09-13**
 
-a curious wooden horse, planted endwise against the bulwarks, and with a capacious tub beneath
+a curious wooden horse, planted endwise against the bulwarks, and with a capacious tub beneath it,
