@@ -2,4 +2,4 @@
 
 **2022-09-13**
 
-a curious wooden horse, planted
+a curious wooden horse, planted endwise
