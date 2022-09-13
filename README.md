@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-09-12**
+**2022-09-13**
 
-stands before you invested in the full canonicals of his calling. Immemorial to all his order, this investiture alone will adequately protect him, while employed in the peculiar functions of his office. That office consists in mincing the horse-pieces of blubber for the pots; an operation which is conducted at
+a
