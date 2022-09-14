@@ -2,4 +2,4 @@
 
 **2022-09-14**
 
-a lad for a Pope were this mincer!*
+a lad for a Pope were this mincer!* *Bible
