@@ -2,4 +2,4 @@
 
 **2022-09-14**
 
-a lad for a Pope were this mincer!* *Bible leaves! Bible leaves! This is the
+a lad for a Pope were this mincer!* *Bible leaves! Bible leaves! This is the invariable
