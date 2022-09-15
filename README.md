@@ -2,4 +2,4 @@
 
 **2022-09-15**
 
-oil is much accelerated, and its quantity considerably increased, besides perhaps improving it in quality. CHAPTER 96. The Try-Works. Besides
+oil is much accelerated, and its quantity considerably increased, besides perhaps improving it in quality. CHAPTER 96. The Try-Works. Besides her
