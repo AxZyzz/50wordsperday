@@ -2,4 +2,4 @@
 
 **2022-09-15**
 
-oil is much accelerated, and its
+oil is much accelerated, and its quantity
