@@ -2,4 +2,4 @@
 
 **2022-09-16**
 
-completed ship. It is as if from the
+completed ship. It is as if from the open
