@@ -2,4 +2,4 @@
 
 **2022-09-16**
 
-completed ship. It is as if from the open field a brick-kiln were transported to her planks. The try-works are planted
+completed ship. It is as if from the open field a brick-kiln were transported to her planks. The try-works are planted between
