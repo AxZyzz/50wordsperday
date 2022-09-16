@@ -2,4 +2,4 @@
 
 **2022-09-16**
 
-completed ship. It
+completed ship. It is
