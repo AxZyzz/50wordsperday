@@ -2,4 +2,4 @@
 
 **2022-09-17**
 
-mass of brick and mortar, some ten feet by eight square, and five in height. The foundation
+mass of brick and mortar, some ten feet by eight square, and five in height. The foundation does
