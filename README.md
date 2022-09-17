@@ -2,4 +2,4 @@
 
 **2022-09-17**
 
-mass of brick and mortar, some ten
+mass of brick and mortar, some ten feet
