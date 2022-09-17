@@ -2,4 +2,4 @@
 
 **2022-09-17**
 
-mass of
+mass of brick
