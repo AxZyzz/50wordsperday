@@ -2,4 +2,4 @@
 
 **2022-09-18**
 
-flanks it is cased with wood, and at top completely covered by a large, sloping, battened hatchway. Removing this
+flanks it is cased with wood, and at top completely covered by a large, sloping, battened hatchway. Removing this hatch
