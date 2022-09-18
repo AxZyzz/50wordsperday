@@ -2,4 +2,4 @@
 
 **2022-09-18**
 
-flanks it is cased with wood, and at top completely covered by a
+flanks it is cased with wood, and at top completely covered by a large,
