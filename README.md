@@ -2,4 +2,4 @@
 
 **2022-09-18**
 
-flanks it is cased with wood,
+flanks it is cased with wood, and
