@@ -2,4 +2,4 @@
 
 **2022-09-18**
 
-flanks it is
+flanks it is cased
