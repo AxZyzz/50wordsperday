@@ -2,4 +2,4 @@
 
 **2022-09-19**
 
-sand, till they shine
+sand, till they shine within
