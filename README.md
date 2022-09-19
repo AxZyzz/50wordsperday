@@ -2,4 +2,4 @@
 
 **2022-09-19**
 
-sand, till they shine within like silver punch-bowls. During the night-watches some cynical old sailors will crawl into them and
+sand, till they shine within like silver punch-bowls. During the night-watches some cynical old sailors will crawl into them and coil
