@@ -2,4 +2,4 @@
 
 **2022-09-20**
 
-a place also for profound mathematical meditation. It was
+a place also for profound mathematical meditation. It was in
