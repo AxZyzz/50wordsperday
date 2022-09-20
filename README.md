@@ -2,4 +2,4 @@
 
 **2022-09-20**
 
-a place also for profound mathematical meditation. It was in the left hand try-pot
+a place also for profound mathematical meditation. It was in the left hand try-pot of
