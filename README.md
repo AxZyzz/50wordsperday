@@ -2,4 +2,4 @@
 
 **2022-09-20**
 
-a place also for profound
+a place also for profound mathematical
