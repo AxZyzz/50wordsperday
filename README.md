@@ -2,4 +2,4 @@
 
 **2022-09-21**
 
-any point in precisely the same time. Removing the fire-board from
+any point in precisely the same time. Removing the fire-board from the
