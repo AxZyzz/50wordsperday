@@ -2,4 +2,4 @@
 
 **2022-09-21**
 
-any point in precisely the same
+any point in precisely the same time.
