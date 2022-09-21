@@ -2,4 +2,4 @@
 
 **2022-09-21**
 
-any point in precisely the same time. Removing the fire-board from the front of the try-works, the bare masonry of that side is exposed, penetrated by the two iron mouths of the furnaces, directly underneath
+any point in precisely the same time. Removing the fire-board from the front of the try-works, the bare masonry of that side is exposed, penetrated by the two iron mouths of the furnaces, directly underneath the
