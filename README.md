@@ -2,4 +2,4 @@
 
 **2022-09-22**
 
-the fire is prevented from communicating itself to the deck, by means of a shallow
+the fire is prevented from communicating itself to the deck, by means of a shallow reservoir
