@@ -2,4 +2,4 @@
 
 **2022-09-22**
 
-the fire is
+the fire is prevented
