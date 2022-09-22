@@ -2,4 +2,4 @@
 
 **2022-09-22**
 
-the fire is prevented from communicating itself to the
+the fire is prevented from communicating itself to the deck,
