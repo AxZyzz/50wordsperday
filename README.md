@@ -2,4 +2,4 @@
 
 **2022-09-23**
 
-open direct from the rear wall. And here let us go back for a moment. It was about nine o’clock
+open direct from the rear wall. And here let us go back for a moment. It was about nine o’clock at
