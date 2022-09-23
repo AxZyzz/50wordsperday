@@ -2,4 +2,4 @@
 
 **2022-09-23**
 
-open direct from
+open direct from the
