@@ -2,4 +2,4 @@
 
 **2022-09-23**
 
-open direct from the rear wall. And here let us go back for a moment.
+open direct from the rear wall. And here let us go back for a moment. It
