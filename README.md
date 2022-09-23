@@ -2,4 +2,4 @@
 
 **2022-09-23**
 
-open direct from the rear
+open direct from the rear wall.
