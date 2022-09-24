@@ -2,4 +2,4 @@
 
 **2022-09-24**
 
-You cook, fire the works.” This was an easy thing, for the carpenter had been thrusting his shavings
+You cook, fire the works.” This was an easy thing, for the carpenter had been thrusting his shavings into
