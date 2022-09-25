@@ -2,4 +2,4 @@
 
 **2022-09-25**
 
-no wood is used, except as a means of quick ignition to the staple fuel. In a word, after being tried out,
+no wood is used, except as a means of quick ignition to the staple fuel. In a word, after being tried out, the
