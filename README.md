@@ -2,4 +2,4 @@
 
 **2022-09-25**
 
-no wood is used,
+no wood is used, except
