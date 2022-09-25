@@ -2,4 +2,4 @@
 
 **2022-09-25**
 
-no wood is used, except as a means of quick ignition to the staple fuel. In a word, after being tried out, the crisp, shrivelled blubber, now called scraps or fritters, still contains considerable of its unctuous properties. These fritters feed the flames. Like a
+no wood is used, except as a means of quick ignition to the staple fuel. In a word, after being tried out, the crisp, shrivelled blubber, now called scraps or fritters, still contains considerable of its unctuous properties. These fritters feed the flames. Like a plethoric
