@@ -2,4 +2,4 @@
 
 **2022-09-26**
 
-self-consuming misanthrope, once ignited,
+self-consuming misanthrope, once ignited, the
