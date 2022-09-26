@@ -2,4 +2,4 @@
 
 **2022-09-26**
 
-self-consuming
+self-consuming misanthrope,
