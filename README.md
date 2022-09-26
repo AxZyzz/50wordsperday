@@ -2,4 +2,4 @@
 
 **2022-09-26**
 
-self-consuming misanthrope, once ignited, the whale
+self-consuming misanthrope, once ignited, the whale supplies
