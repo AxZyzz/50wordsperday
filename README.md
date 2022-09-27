@@ -2,4 +2,4 @@
 
 **2022-09-27**
 
-an unspeakable, wild, Hindoo
+an unspeakable, wild, Hindoo odor
