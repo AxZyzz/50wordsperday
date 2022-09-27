@@ -2,4 +2,4 @@
 
 **2022-09-27**
 
-an unspeakable, wild, Hindoo odor about it, such as may lurk in
+an unspeakable, wild, Hindoo odor about it, such as may lurk in the
