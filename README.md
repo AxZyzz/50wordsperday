@@ -2,4 +2,4 @@
 
 **2022-09-28**
 
-had been made; the wind was
+had been made; the wind was freshening;
