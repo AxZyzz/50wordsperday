@@ -2,4 +2,4 @@
 
 **2022-09-28**
 
-had been made; the wind was freshening; the wild ocean darkness was intense.
+had been made; the wind was freshening; the wild ocean darkness was intense. But
