@@ -2,4 +2,4 @@
 
 **2022-09-29**
 
-on, as if remorselessly commissioned to some vengeful deed. So the pitch and sulphur-freighted brigs of the bold
+on, as if remorselessly commissioned to some vengeful deed. So the pitch and sulphur-freighted brigs of the bold Hydriote,
