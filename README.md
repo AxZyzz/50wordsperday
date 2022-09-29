@@ -2,4 +2,4 @@
 
 **2022-09-29**
 
-on, as if remorselessly commissioned to
+on, as if remorselessly commissioned to some
