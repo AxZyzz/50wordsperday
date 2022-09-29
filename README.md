@@ -2,4 +2,4 @@
 
 **2022-09-29**
 
-on, as if remorselessly commissioned to some vengeful
+on, as if remorselessly commissioned to some vengeful deed.
