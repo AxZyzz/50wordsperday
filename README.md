@@ -2,4 +2,4 @@
 
 **2022-09-30**
 
-the works, now afforded a wide hearth in
+the works, now afforded a wide hearth in front
