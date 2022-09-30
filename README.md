@@ -2,4 +2,4 @@
 
 **2022-09-30**
 
-the works, now
+the works, now afforded
