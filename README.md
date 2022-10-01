@@ -2,4 +2,4 @@
 
 **2022-10-01**
 
-darted, curling, out of the doors to catch them by
+darted, curling, out of the doors to catch them by the
