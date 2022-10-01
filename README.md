@@ -2,4 +2,4 @@
 
 **2022-10-01**
 
-darted, curling, out of
+darted, curling, out of the
