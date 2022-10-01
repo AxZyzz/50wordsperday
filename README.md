@@ -2,4 +2,4 @@
 
 **2022-10-01**
 
-darted, curling, out of the doors to catch them by the feet. The smoke rolled away in sullen heaps. To
+darted, curling, out of the doors to catch them by the feet. The smoke rolled away in sullen heaps. To every
