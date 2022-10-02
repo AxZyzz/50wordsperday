@@ -2,4 +2,4 @@
 
 **2022-10-02**
 
-further side of the wide wooden hearth, was the windlass. This served
+further side of the wide wooden hearth, was the windlass. This served for
