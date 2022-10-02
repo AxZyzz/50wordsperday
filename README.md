@@ -2,4 +2,4 @@
 
 **2022-10-02**
 
-further side of the wide wooden hearth, was the
+further side of the wide wooden hearth, was the windlass.
