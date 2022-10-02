@@ -2,4 +2,4 @@
 
 **2022-10-02**
 
-further side of the wide wooden hearth, was the windlass. This served for a sea-sofa. Here lounged the watch, when not otherwise employed, looking into the red heat of the fire,
+further side of the wide wooden hearth, was the windlass. This served for a sea-sofa. Here lounged the watch, when not otherwise employed, looking into the red heat of the fire, till
