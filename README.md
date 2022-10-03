@@ -2,4 +2,4 @@
 
 **2022-10-03**
 
-matted beards, and the contrasting barbaric brilliancy of their teeth, all these were strangely revealed
+matted beards, and the contrasting barbaric brilliancy of their teeth, all these were strangely revealed in
