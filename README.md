@@ -2,4 +2,4 @@
 
 **2022-10-03**
 
-matted beards, and
+matted beards, and the
