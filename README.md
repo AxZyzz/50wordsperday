@@ -2,4 +2,4 @@
 
 **2022-10-03**
 
-matted beards, and the contrasting barbaric
+matted beards, and the contrasting barbaric brilliancy
