@@ -2,4 +2,4 @@
 
 **2022-10-04**
 
-the flames from the furnace; as to
+the flames from the furnace; as to and
