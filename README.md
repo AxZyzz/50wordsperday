@@ -2,4 +2,4 @@
 
 **2022-10-05**
 
-blackness
+blackness of
