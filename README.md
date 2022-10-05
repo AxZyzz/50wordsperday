@@ -2,4 +2,4 @@
 
 **2022-10-05**
 
-blackness of the sea and the night, and scornfully champed the white bone in her mouth, and
+blackness of the sea and the night, and scornfully champed the white bone in her mouth, and viciously
