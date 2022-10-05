@@ -2,4 +2,4 @@
 
 **2022-10-05**
 
-blackness of the sea and the night, and
+blackness of the sea and the night, and scornfully
