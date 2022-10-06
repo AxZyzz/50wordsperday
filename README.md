@@ -2,4 +2,4 @@
 
 **2022-10-06**
 
-of her monomaniac commander’s soul. So seemed
+of her monomaniac commander’s soul. So seemed it
