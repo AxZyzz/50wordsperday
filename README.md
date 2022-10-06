@@ -2,4 +2,4 @@
 
 **2022-10-06**
 
-of her monomaniac
+of her monomaniac commander’s
