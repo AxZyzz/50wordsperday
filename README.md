@@ -2,4 +2,4 @@
 
 **2022-10-06**
 
-of her monomaniac commander’s soul. So seemed it to me, as I stood at her helm, and for long hours silently guided the way of
+of her monomaniac commander’s soul. So seemed it to me, as I stood at her helm, and for long hours silently guided the way of this
