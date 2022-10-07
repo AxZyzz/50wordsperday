@@ -2,4 +2,4 @@
 
 **2022-10-07**
 
-The continual sight of the fiend
+The continual sight of the fiend shapes
