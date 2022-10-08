@@ -2,4 +2,4 @@
 
 **2022-10-08**
 
-in particular, a
+in particular, a strange
