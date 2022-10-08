@@ -2,4 +2,4 @@
 
 **2022-10-08**
 
-in particular, a strange (and ever since inexplicable)
+in particular, a strange (and ever since inexplicable) thing
