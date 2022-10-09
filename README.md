@@ -2,4 +2,4 @@
 
 **2022-10-09**
 
-the wind; I thought my eyes were open; I was half conscious of putting my fingers to the
+the wind; I thought my eyes were open; I was half conscious of putting my fingers to the lids
