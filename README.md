@@ -2,4 +2,4 @@
 
 **2022-10-09**
 
-the wind; I thought my eyes
+the wind; I thought my eyes were
