@@ -2,4 +2,4 @@
 
 **2022-10-09**
 
-the wind; I
+the wind; I thought
