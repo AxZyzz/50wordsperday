@@ -2,4 +2,4 @@
 
 **2022-10-10**
 
-been watching the card, by the steady binnacle lamp illuminating it. Nothing seemed
+been watching the card, by the steady binnacle lamp illuminating it. Nothing seemed before
