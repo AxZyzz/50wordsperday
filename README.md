@@ -2,4 +2,4 @@
 
 **2022-10-10**
 
-been watching the
+been watching the card,
