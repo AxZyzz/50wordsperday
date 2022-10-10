@@ -2,4 +2,4 @@
 
 **2022-10-10**
 
-been watching the card, by the steady binnacle
+been watching the card, by the steady binnacle lamp
