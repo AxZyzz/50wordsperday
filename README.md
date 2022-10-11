@@ -2,4 +2,4 @@
 
 **2022-10-11**
 
-rushing from all havens astern. A stark, bewildered feeling, as of death, came over me. Convulsively my
+rushing from all havens astern. A stark, bewildered feeling, as of death, came over me. Convulsively my hands
