@@ -2,4 +2,4 @@
 
 **2022-10-11**
 
-rushing from all havens astern. A stark, bewildered
+rushing from all havens astern. A stark, bewildered feeling,
