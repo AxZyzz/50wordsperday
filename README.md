@@ -2,4 +2,4 @@
 
 **2022-10-11**
 
-rushing from
+rushing from all
