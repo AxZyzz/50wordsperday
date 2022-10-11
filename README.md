@@ -2,4 +2,4 @@
 
 **2022-10-11**
 
-rushing from all havens astern. A
+rushing from all havens astern. A stark,
