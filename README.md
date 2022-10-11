@@ -2,4 +2,4 @@
 
 **2022-10-11**
 
-rushing
+rushing from
