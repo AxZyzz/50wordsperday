@@ -2,4 +2,4 @@
 
 **2022-10-12**
 
-sleep I had turned
+sleep I had turned myself
