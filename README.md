@@ -2,4 +2,4 @@
 
 **2022-10-12**
 
-sleep I had turned myself about, and was fronting the ship’s stern, with
+sleep I had turned myself about, and was fronting the ship’s stern, with my
