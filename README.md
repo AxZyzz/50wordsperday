@@ -2,4 +2,4 @@
 
 **2022-10-13**
 
-the relief from this unnatural hallucination of the night, and the
+the relief from this unnatural hallucination of the night, and the fatal
