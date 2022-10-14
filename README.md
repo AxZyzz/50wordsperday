@@ -2,4 +2,4 @@
 
 **2022-10-14**
 
-of the hitching tiller; believe not the artificial
+of the hitching tiller; believe not the artificial fire,
