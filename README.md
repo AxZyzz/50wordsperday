@@ -2,4 +2,4 @@
 
 **2022-10-14**
 
-of the hitching tiller; believe not the artificial fire, when its redness makes all things look ghastly. To-morrow,
+of the hitching tiller; believe not the artificial fire, when its redness makes all things look ghastly. To-morrow, in
