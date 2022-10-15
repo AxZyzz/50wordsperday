@@ -2,4 +2,4 @@
 
 **2022-10-15**
 
-glad sun, the only true lamp—all others but liars! Nevertheless the
+glad sun, the only true lamp—all others but liars! Nevertheless the sun
