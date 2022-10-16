@@ -2,4 +2,4 @@
 
 **2022-10-16**
 
-this earth, and which is two thirds of this earth. So, therefore, that mortal man
+this earth, and which is two thirds of this earth. So, therefore, that mortal man who
