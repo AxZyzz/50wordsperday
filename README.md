@@ -2,4 +2,4 @@
 
 **2022-10-16**
 
-this earth, and which is two
+this earth, and which is two thirds
