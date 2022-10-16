@@ -2,4 +2,4 @@
 
 **2022-10-16**
 
-this earth,
+this earth, and
