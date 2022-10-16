@@ -2,4 +2,4 @@
 
 **2022-10-16**
 
-this earth, and which is two thirds of this earth. So, therefore,
+this earth, and which is two thirds of this earth. So, therefore, that
