@@ -2,4 +2,4 @@
 
 **2022-10-17**
 
-of all books is Solomon’s, and Ecclesiastes
+of all books is Solomon’s, and Ecclesiastes is
