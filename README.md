@@ -2,4 +2,4 @@
 
 **2022-10-17**
 
-of all books is Solomon’s, and Ecclesiastes is the fine hammered steel of woe.
+of all books is Solomon’s, and Ecclesiastes is the fine hammered steel of woe. “All
