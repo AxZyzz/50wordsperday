@@ -2,4 +2,4 @@
 
 **2022-10-17**
 
-of all books is
+of all books is Solomon’s,
