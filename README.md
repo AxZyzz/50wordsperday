@@ -2,4 +2,4 @@
 
 **2022-10-18**
 
-calls Cowper, Young, Pascal, Rousseau, poor devils all
+calls Cowper, Young, Pascal, Rousseau, poor devils all of
