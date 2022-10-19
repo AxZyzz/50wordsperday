@@ -2,4 +2,4 @@
 
 **2022-10-19**
 
-man that wandereth out of the way of understanding shall remain”
+man that wandereth out of the way of understanding shall remain” (_i.e._,
