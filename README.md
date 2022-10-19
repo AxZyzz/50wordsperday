@@ -2,4 +2,4 @@
 
 **2022-10-19**
 
-man that wandereth out of
+man that wandereth out of the
