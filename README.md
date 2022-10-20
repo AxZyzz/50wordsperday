@@ -2,4 +2,4 @@
 
 **2022-10-20**
 
-is a woe that is madness. And there is a Catskill eagle in some souls that can
+is a woe that is madness. And there is a Catskill eagle in some souls that can alike
