@@ -2,4 +2,4 @@
 
 **2022-10-20**
 
-is a woe that is madness. And there
+is a woe that is madness. And there is
