@@ -2,4 +2,4 @@
 
 **2022-10-21**
 
-in the mountains; so
+in the mountains; so that
