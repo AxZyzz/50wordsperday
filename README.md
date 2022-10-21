@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-10-20**
+**2022-10-21**
 
-is a woe that is madness. And there is a Catskill eagle in some souls that can alike dive down into the blackest gorges, and soar out of them again and become invisible in the sunny spaces. And even if he for ever flies within the gorge, that gorge is
+in
