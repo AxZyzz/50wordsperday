@@ -2,4 +2,4 @@
 
 **2022-10-22**
 
-single moment you would have almost thought you were standing in some illuminated shrine of canonized kings and counsellors. There they lay in their
+single moment you would have almost thought you were standing in some illuminated shrine of canonized kings and counsellors. There they lay in their triangular
