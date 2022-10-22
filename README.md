@@ -2,4 +2,4 @@
 
 **2022-10-22**
 
-single moment you would have almost thought you were standing in some illuminated
+single moment you would have almost thought you were standing in some illuminated shrine
