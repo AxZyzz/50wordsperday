@@ -2,4 +2,4 @@
 
 **2022-10-23**
 
-than the milk of queens. To dress in the dark, and eat in the dark, and stumble
+than the milk of queens. To dress in the dark, and eat in the dark, and stumble in
