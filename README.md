@@ -2,4 +2,4 @@
 
 **2022-10-23**
 
-than the milk
+than the milk of
