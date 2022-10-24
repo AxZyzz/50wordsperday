@@ -2,4 +2,4 @@
 
 **2022-10-24**
 
-lays him down in
+lays him down in it;
