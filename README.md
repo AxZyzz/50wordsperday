@@ -2,4 +2,4 @@
 
 **2022-10-24**
 
-lays him down in it; so that in the pitchiest night the ship’s black hull still houses an illumination. See with what
+lays him down in it; so that in the pitchiest night the ship’s black hull still houses an illumination. See with what entire
