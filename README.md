@@ -2,4 +2,4 @@
 
 **2022-10-25**
 
-ale at a vat. He burns,
+ale at a vat. He burns, too,
