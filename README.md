@@ -2,4 +2,4 @@
 
 **2022-10-26**
 
-its freshness and genuineness, even as the traveller on the prairie hunts up his own supper of game. CHAPTER 98. Stowing
+its freshness and genuineness, even as the traveller on the prairie hunts up his own supper of game. CHAPTER 98. Stowing Down
