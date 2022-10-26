@@ -2,4 +2,4 @@
 
 **2022-10-26**
 
-its freshness and genuineness, even as the traveller on
+its freshness and genuineness, even as the traveller on the
