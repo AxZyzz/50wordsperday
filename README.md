@@ -2,4 +2,4 @@
 
 **2022-10-26**
 
-its freshness and genuineness, even as the traveller on the prairie hunts up his own supper of game. CHAPTER 98. Stowing Down and Clearing Up. Already has it been related how the great leviathan is afar
+its freshness and genuineness, even as the traveller on the prairie hunts up his own supper of game. CHAPTER 98. Stowing Down and Clearing Up. Already has it been related how the great leviathan is afar off
