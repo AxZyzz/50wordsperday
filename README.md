@@ -2,4 +2,4 @@
 
 **2022-10-26**
 
-its freshness
+its freshness and
