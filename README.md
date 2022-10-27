@@ -2,4 +2,4 @@
 
 **2022-10-27**
 
-slaughtered in
+slaughtered in the
