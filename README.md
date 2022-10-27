@@ -2,4 +2,4 @@
 
 **2022-10-27**
 
-slaughtered in the valleys of the deep; how he is then towed alongside and beheaded; and how (on the principle which entitled the
+slaughtered in the valleys of the deep; how he is then towed alongside and beheaded; and how (on the principle which entitled the headsman
