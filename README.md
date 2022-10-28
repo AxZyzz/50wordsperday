@@ -2,4 +2,4 @@
 
 **2022-10-28**
 
-is condemned to the pots, and,
+is condemned to the pots, and, like
