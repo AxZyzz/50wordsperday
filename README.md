@@ -2,4 +2,4 @@
 
 **2022-10-28**
 
-is
+is condemned
