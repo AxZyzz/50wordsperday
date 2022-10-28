@@ -2,4 +2,4 @@
 
 **2022-10-28**
 
-is condemned to the pots, and, like Shadrach, Meshach, and Abednego, his spermaceti, oil,
+is condemned to the pots, and, like Shadrach, Meshach, and Abednego, his spermaceti, oil, and
