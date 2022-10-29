@@ -2,4 +2,4 @@
 
 **2022-10-29**
 
-and striking them down into the hold, where once again leviathan returns to his native profundities, sliding along beneath the surface as before; but, alas! never more to rise and blow. While still warm, the oil, like hot punch, is received into the six-barrel casks; and while, perhaps,
+and striking them down into the hold, where once again leviathan returns to his native profundities, sliding along beneath the surface as before; but, alas! never more to rise and blow. While still warm, the oil, like hot punch, is received into the six-barrel casks; and while, perhaps, the
