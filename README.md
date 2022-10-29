@@ -2,4 +2,4 @@
 
 **2022-10-29**
 
-and striking them down
+and striking them down into
