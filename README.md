@@ -2,4 +2,4 @@
 
 **2022-10-29**
 
-and striking them down into the hold, where once again leviathan returns to his native profundities, sliding along
+and striking them down into the hold, where once again leviathan returns to his native profundities, sliding along beneath
