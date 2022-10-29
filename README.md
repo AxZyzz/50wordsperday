@@ -2,4 +2,4 @@
 
 **2022-10-29**
 
-and striking them down into the hold, where once again leviathan returns to
+and striking them down into the hold, where once again leviathan returns to his
