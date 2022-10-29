@@ -2,4 +2,4 @@
 
 **2022-10-29**
 
-and striking them down into the hold, where
+and striking them down into the hold, where once
