@@ -2,4 +2,4 @@
 
 **2022-10-29**
 
-and
+and striking
