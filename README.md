@@ -2,4 +2,4 @@
 
 **2022-10-30**
 
-is pitching
+is pitching and
