@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-10-29**
+**2022-10-30**
 
-and striking them down into the hold, where once again leviathan returns to his native profundities, sliding along beneath the surface as before; but, alas! never more to rise and blow. While still warm, the oil, like hot punch, is received into the six-barrel casks; and while, perhaps, the ship
+is
