@@ -2,4 +2,4 @@
 
 **2022-10-30**
 
-is pitching and rolling this way and that
+is pitching and rolling this way and that in
