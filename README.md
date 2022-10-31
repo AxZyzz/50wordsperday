@@ -2,4 +2,4 @@
 
 **2022-10-31**
 
-hoops, rap, rap, go as many hammers as can play upon
+hoops, rap, rap, go as many hammers as can play upon them,
