@@ -2,4 +2,4 @@
 
 **2022-10-31**
 
-hoops, rap, rap, go as many hammers as can play upon them, for now, _ex officio_, every sailor is a cooper. At length, when the last pint is casked, and all is cool, then
+hoops, rap, rap, go as many hammers as can play upon them, for now, _ex officio_, every sailor is a cooper. At length, when the last pint is casked, and all is cool, then the
