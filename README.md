@@ -2,4 +2,4 @@
 
 **2022-11-01**
 
-the casks to their final rest in the sea. This done, the hatches are replaced, and hermetically closed, like
+the casks to their final rest in the sea. This done, the hatches are replaced, and hermetically closed, like a
