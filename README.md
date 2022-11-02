@@ -2,4 +2,4 @@
 
 **2022-11-02**
 
-blood and oil; on the sacred quarter-deck enormous masses of the whale’s head are profanely
+blood and oil; on the sacred quarter-deck enormous masses of the whale’s head are profanely piled;
