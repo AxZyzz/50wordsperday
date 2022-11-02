@@ -2,4 +2,4 @@
 
 **2022-11-02**
 
-blood and oil; on the sacred quarter-deck enormous masses of the whale’s head are profanely piled; great rusty casks lie about, as in a brewery yard; the smoke
+blood and oil; on the sacred quarter-deck enormous masses of the whale’s head are profanely piled; great rusty casks lie about, as in a brewery yard; the smoke from
