@@ -2,4 +2,4 @@
 
 **2022-11-02**
 
-blood and oil; on
+blood and oil; on the
