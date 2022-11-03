@@ -2,4 +2,4 @@
 
 **2022-11-03**
 
-while on all hands the din is deafening. But a day or two after, you look
+while on all hands the din is deafening. But a day or two after, you look about
