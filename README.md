@@ -2,4 +2,4 @@
 
 **2022-11-03**
 
-while on all
+while on all hands
