@@ -2,4 +2,4 @@
 
 **2022-11-03**
 
-while on all hands the din is deafening. But a day or two after, you look about you, and prick your ears in this self-same ship; and were it not
+while on all hands the din is deafening. But a day or two after, you look about you, and prick your ears in this self-same ship; and were it not for
