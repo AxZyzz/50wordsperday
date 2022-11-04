@@ -2,4 +2,4 @@
 
 **2022-11-04**
 
-scrupulously neat commander. The unmanufactured sperm oil possesses
+scrupulously neat commander. The unmanufactured sperm oil possesses a
