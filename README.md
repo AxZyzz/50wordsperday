@@ -2,4 +2,4 @@
 
 **2022-11-05**
 
-and whenever
+and whenever any
