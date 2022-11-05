@@ -2,4 +2,4 @@
 
 **2022-11-05**
 
-and whenever any
+and whenever any adhesiveness
