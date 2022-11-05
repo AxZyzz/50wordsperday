@@ -2,4 +2,4 @@
 
 **2022-11-05**
 
-and whenever any adhesiveness from the back of the whale remains clinging
+and whenever any adhesiveness from the back of the whale remains clinging to
