@@ -2,4 +2,4 @@
 
 **2022-11-06**
 
-implements which have been in use are likewise faithfully cleansed and put away. The great hatch is scrubbed and
+implements which have been in use are likewise faithfully cleansed and put away. The great hatch is scrubbed and placed
