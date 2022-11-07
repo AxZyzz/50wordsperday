@@ -2,4 +2,4 @@
 
 **2022-11-07**
 
-the entire ship’s company, the whole of this conscientious duty
+the entire ship’s company, the whole of this conscientious duty is
