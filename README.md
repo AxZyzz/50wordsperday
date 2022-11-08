@@ -2,4 +2,4 @@
 
 **2022-11-08**
 
-elated step, they pace
+elated step, they pace the
