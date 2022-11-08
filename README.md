@@ -2,4 +2,4 @@
 
 **2022-11-08**
 
-elated step, they pace the planks in twos and threes, and humorously
+elated step, they pace the planks in twos and threes, and humorously discourse
