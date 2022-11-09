@@ -2,4 +2,4 @@
 
 **2022-11-09**
 
-mariners of oil, and bone, and blubber, were little short of audacity. They know not the
+mariners of oil, and bone, and blubber, were little short of audacity. They know not the thing
