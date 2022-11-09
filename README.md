@@ -2,4 +2,4 @@
 
 **2022-11-09**
 
-mariners of oil, and bone, and blubber, were little
+mariners of oil, and bone, and blubber, were little short
