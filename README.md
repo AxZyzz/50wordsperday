@@ -2,4 +2,4 @@
 
 **2022-11-10**
 
-soil the old oaken furniture, and drop at least one small grease-spot somewhere. Yes; and many is
+soil the old oaken furniture, and drop at least one small grease-spot somewhere. Yes; and many is the
