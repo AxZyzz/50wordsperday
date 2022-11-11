@@ -2,4 +2,4 @@
 
 **2022-11-11**
 
-the Line,—they only step to the deck to carry vast chains, and heave the heavy windlass, and cut and slash, yea, and in their very sweatings to be smoked and
+the Line,—they only step to the deck to carry vast chains, and heave the heavy windlass, and cut and slash, yea, and in their very sweatings to be smoked and burned
