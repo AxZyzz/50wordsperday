@@ -2,4 +2,4 @@
 
 **2022-11-11**
 
-the Line,—they only step to the deck to carry vast chains, and heave the
+the Line,—they only step to the deck to carry vast chains, and heave the heavy
