@@ -2,4 +2,4 @@
 
 **2022-11-12**
 
-this, they have finally bestirred themselves to cleanse the ship, and
+this, they have finally bestirred themselves to cleanse the ship, and make
