@@ -2,4 +2,4 @@
 
 **2022-11-13**
 
-and go through
+and go through the
