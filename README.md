@@ -2,4 +2,4 @@
 
 **2022-11-13**
 
-and go through the whole weary
+and go through the whole weary thing
