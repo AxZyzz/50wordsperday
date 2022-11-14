@@ -2,4 +2,4 @@
 
 **2022-11-14**
 
-to live here in clean tabernacles of the soul; hardly is this done, when—_There she
+to live here in clean tabernacles of the soul; hardly is this done, when—_There she blows!_—the
