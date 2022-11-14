@@ -2,4 +2,4 @@
 
 **2022-11-14**
 
-to live here in clean tabernacles of the
+to live here in clean tabernacles of the soul;
