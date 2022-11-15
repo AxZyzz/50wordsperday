@@ -2,4 +2,4 @@
 
 **2022-11-15**
 
-did die,
+did die, so
