@@ -2,4 +2,4 @@
 
 **2022-11-15**
 
-did die, so good, so wise, so mild; I sailed with thee along the Peruvian coast last
+did die, so good, so wise, so mild; I sailed with thee along the Peruvian coast last voyage—and,
