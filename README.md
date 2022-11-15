@@ -2,4 +2,4 @@
 
 **2022-11-15**
 
-did die, so good, so wise, so
+did die, so good, so wise, so mild;
