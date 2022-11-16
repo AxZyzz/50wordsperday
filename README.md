@@ -2,4 +2,4 @@
 
 **2022-11-16**
 
-quarter-deck,
+quarter-deck, taking
