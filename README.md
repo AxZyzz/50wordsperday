@@ -2,4 +2,4 @@
 
 **2022-11-16**
 
-quarter-deck, taking regular turns at either limit, the binnacle and
+quarter-deck, taking regular turns at either limit, the binnacle and mainmast;
