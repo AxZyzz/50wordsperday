@@ -2,4 +2,4 @@
 
 **2022-11-17**
 
-strangely eyeing the particular object before him. When he halted before the binnacle, with his glance fastened on the pointed needle in
+strangely eyeing the particular object before him. When he halted before the binnacle, with his glance fastened on the pointed needle in the
