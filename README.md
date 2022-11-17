@@ -2,4 +2,4 @@
 
 **2022-11-17**
 
-strangely eyeing the particular object before him. When
+strangely eyeing the particular object before him. When he
