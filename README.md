@@ -2,4 +2,4 @@
 
 **2022-11-17**
 
-strangely eyeing the
+strangely eyeing the particular
