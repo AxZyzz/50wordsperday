@@ -2,4 +2,4 @@
 
 **2022-11-18**
 
-the same riveted glance
+the same riveted glance fastened
