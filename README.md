@@ -2,4 +2,4 @@
 
 **2022-11-18**
 
-the same riveted glance fastened upon the riveted gold coin there,
+the same riveted glance fastened upon the riveted gold coin there, he
