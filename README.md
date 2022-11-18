@@ -2,4 +2,4 @@
 
 **2022-11-18**
 
-the same riveted glance fastened upon the riveted gold coin there, he still wore the same aspect
+the same riveted glance fastened upon the riveted gold coin there, he still wore the same aspect of
