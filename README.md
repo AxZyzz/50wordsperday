@@ -2,4 +2,4 @@
 
 **2022-11-19**
 
-stamped on it, as though now for the first time beginning to interpret
+stamped on it, as though now for the first time beginning to interpret for
