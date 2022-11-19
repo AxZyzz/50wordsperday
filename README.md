@@ -2,4 +2,4 @@
 
 **2022-11-19**
 
-stamped on it,
+stamped on it, as
