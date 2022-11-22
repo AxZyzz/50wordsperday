@@ -2,4 +2,4 @@
 
 **2022-11-22**
 
-with thick darkness which might cover any pilfering approach, nevertheless every sunrise found the doubloon where the sunset left it
+with thick darkness which might cover any pilfering approach, nevertheless every sunrise found the doubloon where the sunset left it last.
