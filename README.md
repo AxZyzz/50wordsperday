@@ -2,4 +2,4 @@
 
 **2022-11-22**
 
-with thick darkness
+with thick darkness which
