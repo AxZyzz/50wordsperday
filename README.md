@@ -2,4 +2,4 @@
 
 **2022-11-22**
 
-with thick darkness which might cover any pilfering approach, nevertheless
+with thick darkness which might cover any pilfering approach, nevertheless every
