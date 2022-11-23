@@ -2,4 +2,4 @@
 
 **2022-11-23**
 
-talisman. Sometimes they talked it over in the
+talisman. Sometimes they talked it over in the weary
