@@ -2,4 +2,4 @@
 
 **2022-11-23**
 
-talisman. Sometimes they talked
+talisman. Sometimes they talked it
