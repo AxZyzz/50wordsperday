@@ -2,4 +2,4 @@
 
 **2022-11-23**
 
-talisman. Sometimes they talked it over in the weary watch by night, wondering whose it was to be at last, and whether he would ever
+talisman. Sometimes they talked it over in the weary watch by night, wondering whose it was to be at last, and whether he would ever live
