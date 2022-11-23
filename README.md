@@ -2,4 +2,4 @@
 
 **2022-11-23**
 
-talisman.
+talisman. Sometimes
