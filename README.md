@@ -2,4 +2,4 @@
 
 **2022-11-24**
 
-volcanoes; sun’s
+volcanoes; sun’s disks
