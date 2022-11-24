@@ -2,4 +2,4 @@
 
 **2022-11-24**
 
-volcanoes;
+volcanoes; sun’s
