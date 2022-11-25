@@ -2,4 +2,4 @@
 
 **2022-11-25**
 
-a most wealthy
+a most wealthy example
