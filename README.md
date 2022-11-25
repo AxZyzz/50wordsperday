@@ -2,4 +2,4 @@
 
 **2022-11-25**
 
-a most wealthy example of these things. On its round border it bore the letters,
+a most wealthy example of these things. On its round border it bore the letters, REPUBLICA
