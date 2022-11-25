@@ -2,4 +2,4 @@
 
 **2022-11-25**
 
-a most wealthy example of these things. On its round
+a most wealthy example of these things. On its round border
