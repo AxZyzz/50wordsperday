@@ -2,4 +2,4 @@
 
 **2022-11-26**
 
-the Andes, in the unwaning clime that knows no autumn. Zoned
+the Andes, in the unwaning clime that knows no autumn. Zoned by
