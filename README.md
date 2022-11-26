@@ -2,4 +2,4 @@
 
 **2022-11-26**
 
-the Andes, in the unwaning clime that knows
+the Andes, in the unwaning clime that knows no
