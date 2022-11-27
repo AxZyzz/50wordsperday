@@ -2,4 +2,4 @@
 
 **2022-11-27**
 
-marked with their
+marked with their usual
