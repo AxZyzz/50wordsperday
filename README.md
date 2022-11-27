@@ -2,4 +2,4 @@
 
 **2022-11-27**
 
-marked with their usual cabalistics, and the keystone sun entering the equinoctial point at Libra. Before this equatorial coin, Ahab, not unobserved by others,
+marked with their usual cabalistics, and the keystone sun entering the equinoctial point at Libra. Before this equatorial coin, Ahab, not unobserved by others, was
