@@ -2,4 +2,4 @@
 
 **2022-11-28**
 
-firm tower, that is Ahab; the volcano,
+firm tower, that is Ahab; the volcano, that
