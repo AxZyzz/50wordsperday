@@ -2,4 +2,4 @@
 
 **2022-11-28**
 
-firm tower, that is Ahab; the volcano, that is Ahab; the courageous, the undaunted,
+firm tower, that is Ahab; the volcano, that is Ahab; the courageous, the undaunted, and
