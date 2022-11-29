@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-11-28**
+**2022-11-29**
 
-firm tower, that is Ahab; the volcano, that is Ahab; the courageous, the undaunted, and victorious fowl, that, too, is Ahab; all are Ahab; and this round gold is but the image of the rounder globe, which, like a magician’s glass, to each and every man in turn but mirrors
+back
