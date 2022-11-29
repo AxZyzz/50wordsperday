@@ -2,4 +2,4 @@
 
 **2022-11-29**
 
-back his own mysterious self. Great pains,
+back his own mysterious self. Great pains, small
