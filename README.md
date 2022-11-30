@@ -2,4 +2,4 @@
 
 **2022-11-30**
 
-of a former equinox at
+of a former equinox at Aries!
