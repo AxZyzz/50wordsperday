@@ -2,4 +2,4 @@
 
 **2022-11-30**
 
-of a former
+of a former equinox
