@@ -2,4 +2,4 @@
 
 **2022-11-30**
 
-of a former equinox at Aries! From storm to storm! So be it,
+of a former equinox at Aries! From storm to storm! So be it, then.
