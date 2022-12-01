@@ -2,4 +2,4 @@
 
 **2022-12-01**
 
-pressed the gold, but devil’s
+pressed the gold, but devil’s claws
