@@ -2,4 +2,4 @@
 
 **2022-12-01**
 
-pressed the gold, but devil’s claws must have left
+pressed the gold, but devil’s claws must have left their
