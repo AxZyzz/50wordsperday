@@ -2,4 +2,4 @@
 
 **2022-12-02**
 
-heaven-abiding peaks, that almost seem the Trinity, in some faint earthly symbol.
+heaven-abiding peaks, that almost seem the Trinity, in some faint earthly symbol. So
