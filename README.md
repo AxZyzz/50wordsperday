@@ -2,4 +2,4 @@
 
 **2022-12-02**
 
-heaven-abiding peaks,
+heaven-abiding peaks, that
