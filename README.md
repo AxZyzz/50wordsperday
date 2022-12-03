@@ -2,4 +2,4 @@
 
 **2022-12-03**
 
-soil; but if we lift them, the bright sun
+soil; but if we lift them, the bright sun meets
