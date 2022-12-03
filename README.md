@@ -2,4 +2,4 @@
 
 **2022-12-03**
 
-soil; but if we lift them, the bright sun meets our
+soil; but if we lift them, the bright sun meets our glance
