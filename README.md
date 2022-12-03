@@ -2,4 +2,4 @@
 
 **2022-12-03**
 
-soil; but if we lift them, the bright sun meets our glance half way, to cheer. Yet,
+soil; but if we lift them, the bright sun meets our glance half way, to cheer. Yet, oh,
