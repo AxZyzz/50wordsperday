@@ -2,4 +2,4 @@
 
 **2022-12-04**
 
-still sadly to me. I will quit it, lest Truth shake me falsely.” “There now’s the old Mogul,” soliloquized Stubb by
+still sadly to me. I will quit it, lest Truth shake me falsely.” “There now’s the old Mogul,” soliloquized Stubb by the
