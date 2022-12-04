@@ -2,4 +2,4 @@
 
 **2022-12-04**
 
-still sadly to me. I will quit it, lest
+still sadly to me. I will quit it, lest Truth
