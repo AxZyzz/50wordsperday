@@ -2,4 +2,4 @@
 
 **2022-12-05**
 
-all from looking at
+all from looking at a
