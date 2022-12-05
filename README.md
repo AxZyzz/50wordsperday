@@ -2,4 +2,4 @@
 
 **2022-12-05**
 
-all from looking at a piece
+all from looking at a piece of
