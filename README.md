@@ -2,4 +2,4 @@
 
 **2022-12-05**
 
-all from looking at a piece of gold, which did I have it now on Negro Hill or in Corlaer’s Hook, I’d not look
+all from looking at a piece of gold, which did I have it now on Negro Hill or in Corlaer’s Hook, I’d not look at
