@@ -2,4 +2,4 @@
 
 **2022-12-05**
 
-all from looking at a piece of gold, which did I have it now on Negro Hill
+all from looking at a piece of gold, which did I have it now on Negro Hill or
