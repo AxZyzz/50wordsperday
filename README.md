@@ -2,4 +2,4 @@
 
 **2022-12-06**
 
-voyagings; your doubloons of old Spain, your doubloons of Peru, your doubloons of
+voyagings; your doubloons of old Spain, your doubloons of Peru, your doubloons of Chili,
