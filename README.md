@@ -2,4 +2,4 @@
 
 **2022-12-06**
 
-voyagings; your doubloons
+voyagings; your doubloons of
