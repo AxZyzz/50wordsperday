@@ -2,4 +2,4 @@
 
 **2022-12-07**
 
-so killing wonderful? By Golconda! let me read it
+so killing wonderful? By Golconda! let me read it once.
