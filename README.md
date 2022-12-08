@@ -2,4 +2,4 @@
 
 **2022-12-08**
 
-arithmetic, I’ll try my hand at raising
+arithmetic, I’ll try my hand at raising a
