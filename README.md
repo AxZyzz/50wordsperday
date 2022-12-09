@@ -2,4 +2,4 @@
 
 **2022-12-09**
 
-Bull and Jimimi! here’s Gemini
+Bull and Jimimi! here’s Gemini himself,
