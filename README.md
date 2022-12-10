@@ -2,4 +2,4 @@
 
 **2022-12-10**
 
-to give us the bare
+to give us the bare words
