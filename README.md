@@ -2,4 +2,4 @@
 
 **2022-12-10**
 
-to give us
+to give us the
