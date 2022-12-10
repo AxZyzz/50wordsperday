@@ -2,4 +2,4 @@
 
 **2022-12-10**
 
-to give us the bare words and facts, but
+to give us the bare words and facts, but we
