@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-12-10**
+**2022-12-11**
 
-to give us the bare words and facts, but we come in to supply the thoughts. That’s my small experience, so far as the Massachusetts calendar, and Bowditch’s navigator, and Daboll’s arithmetic go. Signs and wonders, eh? Pity if there is nothing wonderful in signs, and significant in wonders! There’s
+a
