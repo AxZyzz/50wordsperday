@@ -2,4 +2,4 @@
 
 **2022-12-12**
 
-us; then, Taurus, or the Bull—he bumps us the first thing;
+us; then, Taurus, or the Bull—he bumps us the first thing; then
