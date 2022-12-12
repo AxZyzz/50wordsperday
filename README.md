@@ -2,4 +2,4 @@
 
 **2022-12-12**
 
-us; then, Taurus, or
+us; then, Taurus, or the
