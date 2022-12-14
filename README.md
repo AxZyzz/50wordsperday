@@ -2,4 +2,4 @@
 
 **2022-12-14**
 
-we suddenly jump, as Scorpio, or the Scorpion, stings us in the rear; we are curing
+we suddenly jump, as Scorpio, or the Scorpion, stings us in the rear; we are curing the
