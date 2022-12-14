@@ -2,4 +2,4 @@
 
 **2022-12-14**
 
-we suddenly jump, as Scorpio, or the Scorpion,
+we suddenly jump, as Scorpio, or the Scorpion, stings
