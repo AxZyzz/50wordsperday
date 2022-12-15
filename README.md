@@ -2,4 +2,4 @@
 
 **2022-12-15**
 
-comes rushing, and headlong we are tossed;
+comes rushing, and headlong we are tossed; when
