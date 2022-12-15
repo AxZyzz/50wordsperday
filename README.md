@@ -2,4 +2,4 @@
 
 **2022-12-15**
 
-comes rushing, and headlong
+comes rushing, and headlong we
