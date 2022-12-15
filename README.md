@@ -2,4 +2,4 @@
 
 **2022-12-15**
 
-comes rushing, and headlong we are tossed; when Aquarius, or the Water-bearer, pours
+comes rushing, and headlong we are tossed; when Aquarius, or the Water-bearer, pours out
