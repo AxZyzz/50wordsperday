@@ -2,4 +2,4 @@
 
 **2022-12-17**
 
-There; he’s before it; he’ll out with something presently. So, so; he’s beginning.” “I see nothing
+There; he’s before it; he’ll out with something presently. So, so; he’s beginning.” “I see nothing here,
