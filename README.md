@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-12-17**
+**2022-12-18**
 
-There; he’s before it; he’ll out with something presently. So, so; he’s beginning.” “I see nothing here, but a round thing made of gold, and whoever raises a certain whale, this round thing belongs to him. So, what’s all this staring been about? It is worth sixteen dollars, that’s true;
+and
