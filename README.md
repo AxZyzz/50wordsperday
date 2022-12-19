@@ -2,4 +2,4 @@
 
 **2022-12-19**
 
-be really wise it has a foolish look to
+be really wise it has a foolish look to it;
