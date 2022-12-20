@@ -2,4 +2,4 @@
 
 **2022-12-20**
 
-before the doubloon; halloa,
+before the doubloon; halloa, and
