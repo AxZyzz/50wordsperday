@@ -2,4 +2,4 @@
 
 **2022-12-20**
 
-before the doubloon; halloa, and goes round on the other side of the mast; why, there’s a
+before the doubloon; halloa, and goes round on the other side of the mast; why, there’s a horse-shoe
