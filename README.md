@@ -2,4 +2,4 @@
 
 **2022-12-21**
 
-must be in a month and a day, when the sun stands in some one of
+must be in a month and a day, when the sun stands in some one of these
