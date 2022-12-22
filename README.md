@@ -2,4 +2,4 @@
 
 **2022-12-22**
 
-sign; for there it is, right opposite
+sign; for there it is, right opposite the
