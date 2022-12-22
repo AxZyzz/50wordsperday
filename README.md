@@ -2,4 +2,4 @@
 
 **2022-12-22**
 
-sign; for there it is, right opposite the gold. And what’s the horse-shoe sign? The lion is the horse-shoe sign—the roaring
+sign; for there it is, right opposite the gold. And what’s the horse-shoe sign? The lion is the horse-shoe sign—the roaring and
