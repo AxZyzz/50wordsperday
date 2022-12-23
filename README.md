@@ -2,4 +2,4 @@
 
 **2022-12-23**
 
-of world, you see. Dodge again! here comes Queequeg—all tattooing—looks like the signs of the Zodiac himself. What says the Cannibal? As I live
+of world, you see. Dodge again! here comes Queequeg—all tattooing—looks like the signs of the Zodiac himself. What says the Cannibal? As I live he’s
