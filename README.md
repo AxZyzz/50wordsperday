@@ -2,4 +2,4 @@
 
 **2022-12-23**
 
-of world, you see. Dodge again! here comes Queequeg—all tattooing—looks
+of world, you see. Dodge again! here comes Queequeg—all tattooing—looks like
