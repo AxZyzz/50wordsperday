@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-12-22**
+**2022-12-23**
 
-sign; for there it is, right opposite the gold. And what’s the horse-shoe sign? The lion is the horse-shoe sign—the roaring and devouring lion. Ship, old ship! my old head shakes to think of thee.” “There’s another rendering now; but still one text. All sorts of men in one kind
+of
