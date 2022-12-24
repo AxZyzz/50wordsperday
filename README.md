@@ -2,4 +2,4 @@
 
 **2022-12-24**
 
-the old women talk Surgeon’s Astronomy in the back country. And by
+the old women talk Surgeon’s Astronomy in the back country. And by Jove,
