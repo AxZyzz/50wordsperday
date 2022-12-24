@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-12-23**
+**2022-12-24**
 
-of world, you see. Dodge again! here comes Queequeg—all tattooing—looks like the signs of the Zodiac himself. What says the Cannibal? As I live he’s comparing notes; looking at his thigh bone; thinks the sun is in the thigh, or in the calf, or in the bowels, I suppose, as
+the
