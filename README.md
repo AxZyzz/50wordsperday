@@ -2,4 +2,4 @@
 
 **2022-12-25**
 
-But, aside again! here comes that ghost-devil, Fedallah; tail coiled
+But, aside again! here comes that ghost-devil, Fedallah; tail coiled out
