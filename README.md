@@ -2,4 +2,4 @@
 
 **2022-12-26**
 
-coin—fire worshipper, depend upon it. Ho! more and more. This way comes
+coin—fire worshipper, depend upon it. Ho! more and more. This way comes Pip—poor
