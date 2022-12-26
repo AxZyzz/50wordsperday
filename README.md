@@ -2,4 +2,4 @@
 
 **2022-12-26**
 
-coin—fire worshipper, depend upon it. Ho! more and more. This way comes Pip—poor boy! would he had died, or I; he’s half horrible to me. He too has
+coin—fire worshipper, depend upon it. Ho! more and more. This way comes Pip—poor boy! would he had died, or I; he’s half horrible to me. He too has been
