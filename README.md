@@ -2,4 +2,4 @@
 
 **2022-12-26**
 
-coin—fire worshipper, depend upon
+coin—fire worshipper, depend upon it.
