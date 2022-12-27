@@ -2,4 +2,4 @@
 
 **2022-12-27**
 
-hear him. Hark!” “I look, you look, he looks; we look, ye look, they look.” “Upon my soul, he’s been studying Murray’s Grammar! Improving
+hear him. Hark!” “I look, you look, he looks; we look, ye look, they look.” “Upon my soul, he’s been studying Murray’s Grammar! Improving his
