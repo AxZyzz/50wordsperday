@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2022-12-26**
+**2022-12-27**
 
-coin—fire worshipper, depend upon it. Ho! more and more. This way comes Pip—poor boy! would he had died, or I; he’s half horrible to me. He too has been watching all of these interpreters—myself included—and look now, he comes to read, with that unearthly idiot face. Stand away again and
+hear
