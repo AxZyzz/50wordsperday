@@ -2,4 +2,4 @@
 
 **2022-12-30**
 
-vicinity. I can stand the rest, for they have plain wits; but he’s too crazy-witty for my sanity. So, so,
+vicinity. I can stand the rest, for they have plain wits; but he’s too crazy-witty for my sanity. So, so, I
