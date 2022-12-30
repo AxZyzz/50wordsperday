@@ -2,4 +2,4 @@
 
 **2022-12-30**
 
-vicinity. I
+vicinity. I can
