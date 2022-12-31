@@ -2,4 +2,4 @@
 
 **2022-12-31**
 
-if it stays here, that is ugly, too, for when aught’s nailed to the mast it’s a
+if it stays here, that is ugly, too, for when aught’s nailed to the mast it’s a sign
