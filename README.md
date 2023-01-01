@@ -2,4 +2,4 @@
 
 **2023-01-01**
 
-found a silver ring grown over in it; some old darkey’s wedding
+found a silver ring grown over in it; some old darkey’s wedding ring.
