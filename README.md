@@ -2,4 +2,4 @@
 
 **2023-01-01**
 
-found a silver ring grown
+found a silver ring grown over
