@@ -2,4 +2,4 @@
 
 **2023-01-02**
 
-gold! the precious, precious, gold! the green miser’ll hoard ye soon! Hish!
+gold! the precious, precious, gold! the green miser’ll hoard ye soon! Hish! hish!
