@@ -2,4 +2,4 @@
 
 **2023-01-02**
 
-gold! the precious, precious, gold! the green miser’ll hoard ye soon! Hish! hish! God goes ’mong the worlds blackberrying. Cook! ho, cook! and cook us! Jenny! hey, hey, hey, hey,
+gold! the precious, precious, gold! the green miser’ll hoard ye soon! Hish! hish! God goes ’mong the worlds blackberrying. Cook! ho, cook! and cook us! Jenny! hey, hey, hey, hey, hey,
