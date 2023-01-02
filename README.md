@@ -2,4 +2,4 @@
 
 **2023-01-02**
 
-gold! the precious, precious, gold! the green miser’ll
+gold! the precious, precious, gold! the green miser’ll hoard
