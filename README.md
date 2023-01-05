@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-01-04**
+**2023-01-05**
 
-reclining in his own boat’s bow. He was a darkly-tanned, burly, good-natured, fine-looking man, of sixty or thereabouts, dressed in a spacious roundabout, that hung round him in festoons of blue pilot-cloth; and one empty arm of this jacket streamed behind him like the broidered arm of a hussar’s surcoat.
+“Hast
