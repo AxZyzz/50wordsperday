@@ -2,4 +2,4 @@
 
 **2023-01-05**
 
-“Hast seen the White Whale?” “See you this?” and withdrawing it from the folds that had hidden it, he held
+“Hast seen the White Whale?” “See you this?” and withdrawing it from the folds that had hidden it, he held up
