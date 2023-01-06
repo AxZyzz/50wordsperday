@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-01-05**
+**2023-01-06**
 
-“Hast seen the White Whale?” “See you this?” and withdrawing it from the folds that had hidden it, he held up a white arm of sperm whale bone, terminating in a wooden head like a mallet. “Man my boat!” cried Ahab, impetuously, and tossing about the oars near him—“Stand by
+to
