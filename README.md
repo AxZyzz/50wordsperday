@@ -2,4 +2,4 @@
 
 **2023-01-06**
 
-to lower!” In less than a minute, without quitting his little craft, he and his crew were
+to lower!” In less than a minute, without quitting his little craft, he and his crew were dropped
