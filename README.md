@@ -2,4 +2,4 @@
 
 **2023-01-07**
 
-leg he had never once stepped on board
+leg he had never once stepped on board of
