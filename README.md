@@ -2,4 +2,4 @@
 
 **2023-01-07**
 
-leg he had never once
+leg he had never once stepped
