@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-01-06**
+**2023-01-07**
 
-to lower!” In less than a minute, without quitting his little craft, he and his crew were dropped to the water, and were soon alongside of the stranger. But here a curious difficulty presented itself. In the excitement of the moment, Ahab had forgotten that since the loss of his
+leg
