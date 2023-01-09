@@ -2,4 +2,4 @@
 
 **2023-01-09**
 
-way down to the kelson. So, deprived
+way down to the kelson. So, deprived of
