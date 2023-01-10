@@ -2,4 +2,4 @@
 
 **2023-01-10**
 
-hinted, perhaps, that every
+hinted, perhaps, that every little
