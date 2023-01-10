@@ -2,4 +2,4 @@
 
 **2023-01-10**
 
-hinted, perhaps, that every little untoward circumstance that befell him, and which indirectly sprang from his luckless mishap,
+hinted, perhaps, that every little untoward circumstance that befell him, and which indirectly sprang from his luckless mishap, almost
