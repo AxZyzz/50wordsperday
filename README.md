@@ -2,4 +2,4 @@
 
 **2023-01-11**
 
-perpendicular ladder
+perpendicular ladder of
