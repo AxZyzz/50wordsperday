@@ -2,4 +2,4 @@
 
 **2023-01-11**
 
-perpendicular ladder of nailed cleets there, and swinging towards him a pair of tastefully-ornamented man-ropes; for
+perpendicular ladder of nailed cleets there, and swinging towards him a pair of tastefully-ornamented man-ropes; for at
