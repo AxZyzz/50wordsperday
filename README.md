@@ -2,4 +2,4 @@
 
 **2023-01-11**
 
-perpendicular ladder of nailed cleets there, and swinging towards him a pair of
+perpendicular ladder of nailed cleets there, and swinging towards him a pair of tastefully-ornamented
