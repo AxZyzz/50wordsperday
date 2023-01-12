@@ -2,4 +2,4 @@
 
 **2023-01-12**
 
-strange captain, observing
+strange captain, observing at
