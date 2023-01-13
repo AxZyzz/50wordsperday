@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-01-12**
+**2023-01-13**
 
-strange captain, observing at a glance how affairs stood, cried out, “I see, I see!—avast heaving there! Jump, boys, and swing over the cutting-tackle.” As good luck would have it, they had had a whale alongside a day or two previous, and the great tackles were still aloft, and the
+massive
