@@ -2,4 +2,4 @@
 
 **2023-01-13**
 
-massive curved blubber-hook, now clean and dry, was still attached to
+massive curved blubber-hook, now clean and dry, was still attached to the
