@@ -2,4 +2,4 @@
 
 **2023-01-14**
 
-apple tree), and then giving the word, held himself fast, and at the same time also helped to hoist his own weight,
+apple tree), and then giving the word, held himself fast, and at the same time also helped to hoist his own weight, by
