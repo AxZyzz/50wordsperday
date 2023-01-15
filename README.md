@@ -2,4 +2,4 @@
 
 **2023-01-15**
 
-With his ivory arm frankly thrust forth in welcome,
+With his ivory arm frankly thrust forth in welcome, the
