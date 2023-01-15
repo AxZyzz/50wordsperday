@@ -2,4 +2,4 @@
 
 **2023-01-15**
 
-With his ivory arm frankly thrust forth in welcome, the other captain advanced,
+With his ivory arm frankly thrust forth in welcome, the other captain advanced, and
