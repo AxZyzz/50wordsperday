@@ -2,4 +2,4 @@
 
 **2023-01-15**
 
-With his ivory arm
+With his ivory arm frankly
