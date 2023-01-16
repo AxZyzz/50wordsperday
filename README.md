@@ -2,4 +2,4 @@
 
 **2023-01-16**
 
-can shrink, d’ye
+can shrink, d’ye see;
