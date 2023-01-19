@@ -2,4 +2,4 @@
 
 **2023-01-19**
 
-one of them; a regular circus horse he was, too, that went milling and milling
+one of them; a regular circus horse he was, too, that went milling and milling round
