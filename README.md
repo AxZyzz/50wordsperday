@@ -2,4 +2,4 @@
 
 **2023-01-19**
 
-one of them; a regular circus horse he was, too,
+one of them; a regular circus horse he was, too, that
