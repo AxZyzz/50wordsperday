@@ -2,4 +2,4 @@
 
 **2023-01-20**
 
-head and hump, all crows’ feet and
+head and hump, all crows’ feet and wrinkles.”
