@@ -2,4 +2,4 @@
 
 **2023-01-22**
 
-the line, it got foul
+the line, it got foul of
