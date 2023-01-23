@@ -2,4 +2,4 @@
 
 **2023-01-23**
 
-and what a noble great whale
+and what a noble great whale it
