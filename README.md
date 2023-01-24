@@ -2,4 +2,4 @@
 
 **2023-01-24**
 
-I have a devil of a boat’s
+I have a devil of a boat’s crew
