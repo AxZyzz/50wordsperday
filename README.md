@@ -2,4 +2,4 @@
 
 **2023-01-24**
 
-I have a devil of a boat’s crew for a pull on a whale-line); seeing all this,
+I have a devil of a boat’s crew for a pull on a whale-line); seeing all this, I
