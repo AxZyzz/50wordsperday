@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-01-24**
+**2023-01-25**
 
-I have a devil of a boat’s crew for a pull on a whale-line); seeing all this, I say, I jumped into my first mate’s boat—Mr. Mounttop’s here (by the way, Captain—Mounttop; Mounttop—the captain);—as I was saying, I jumped into Mounttop’s boat, which, d’ye see, was gunwale and gunwale with
+mine,
