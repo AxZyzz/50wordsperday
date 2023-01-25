@@ -2,4 +2,4 @@
 
 **2023-01-25**
 
-mine, then; and snatching
+mine, then; and snatching the
