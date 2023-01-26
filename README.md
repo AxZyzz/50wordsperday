@@ -2,4 +2,4 @@
 
 **2023-01-26**
 
-in the air, like a marble steeple. No use sterning
+in the air, like a marble steeple. No use sterning all,
