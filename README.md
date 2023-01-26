@@ -2,4 +2,4 @@
 
 **2023-01-26**
 
-in the air, like a marble steeple. No use sterning all, then; but as I was groping at midday, with a blinding sun, all
+in the air, like a marble steeple. No use sterning all, then; but as I was groping at midday, with a blinding sun, all crown-jewels;
