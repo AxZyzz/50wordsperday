@@ -2,4 +2,4 @@
 
 **2023-01-27**
 
-two, leaving each half in splinters; and, flukes first,
+two, leaving each half in splinters; and, flukes first, the
