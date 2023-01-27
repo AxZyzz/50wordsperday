@@ -2,4 +2,4 @@
 
 **2023-01-27**
 
-two, leaving each half in
+two, leaving each half in splinters;
