@@ -2,4 +2,4 @@
 
 **2023-01-29**
 
-just here, I say, and bore me down to Hell’s flames, I was thinking; when, when, all of a sudden, thank the good
+just here, I say, and bore me down to Hell’s flames, I was thinking; when, when, all of a sudden, thank the good God,
