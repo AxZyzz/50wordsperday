@@ -2,4 +2,4 @@
 
 **2023-01-29**
 
-just here, I say,
+just here, I say, and
