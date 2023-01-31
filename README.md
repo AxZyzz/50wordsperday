@@ -2,4 +2,4 @@
 
 **2023-01-31**
 
-board. His face was an exceedingly round but sober one;
+board. His face was an exceedingly round but sober one; he
