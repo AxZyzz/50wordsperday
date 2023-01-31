@@ -2,4 +2,4 @@
 
 **2023-01-31**
 
-board. His face was an
+board. His face was an exceedingly
