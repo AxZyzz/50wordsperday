@@ -2,4 +2,4 @@
 
 **2023-01-31**
 
-board. His face
+board. His face was
