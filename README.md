@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-01-31**
+**2023-02-01**
 
-board. His face was an exceedingly round but sober one; he was dressed in a faded blue woollen frock or shirt, and patched trowsers; and had thus far been dividing his attention between a marlingspike he held in one hand, and a pill-box held in the other, occasionally casting a
+critical
