@@ -2,4 +2,4 @@
 
 **2023-02-01**
 
-critical glance at the ivory limbs
+critical glance at the ivory limbs of
