@@ -2,4 +2,4 @@
 
 **2023-02-01**
 
-critical glance at the ivory limbs of the two crippled captains.
+critical glance at the ivory limbs of the two crippled captains. But,
