@@ -2,4 +2,4 @@
 
 **2023-02-01**
 
-critical glance
+critical glance at
