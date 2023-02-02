@@ -2,4 +2,4 @@
 
 **2023-02-02**
 
-old Sammy—” “Samuel Enderby is the name of my ship,” interrupted the one-armed
+old Sammy—” “Samuel Enderby is the name of my ship,” interrupted the one-armed captain,
