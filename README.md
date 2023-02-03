@@ -2,4 +2,4 @@
 
 **2023-02-03**
 
-with him nights; was very
+with him nights; was very severe
