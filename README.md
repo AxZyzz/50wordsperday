@@ -2,4 +2,4 @@
 
 **2023-02-03**
 
-with him nights; was very severe with him in the matter of diet—” “Oh, very severe!” chimed
+with him nights; was very severe with him in the matter of diet—” “Oh, very severe!” chimed in
