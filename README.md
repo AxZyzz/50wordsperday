@@ -2,4 +2,4 @@
 
 **2023-02-04**
 
-over, about three o’clock in the morning. Oh, ye stars! he sat up with
+over, about three o’clock in the morning. Oh, ye stars! he sat up with me
