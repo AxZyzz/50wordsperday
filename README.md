@@ -2,4 +2,4 @@
 
 **2023-02-05**
 
-heave ahead, boy, I’d rather be killed by you than
+heave ahead, boy, I’d rather be killed by you than kept
