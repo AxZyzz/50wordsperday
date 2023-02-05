@@ -2,4 +2,4 @@
 
 **2023-02-05**
 
-heave ahead, boy, I’d rather be killed by you than kept alive by any other
+heave ahead, boy, I’d rather be killed by you than kept alive by any other man.”
