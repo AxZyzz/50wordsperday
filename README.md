@@ -2,4 +2,4 @@
 
 **2023-02-06**
 
-I may as well say—en passant, as the French remark—that I myself—that is to say, Jack Bunger, late of
+I may as well say—en passant, as the French remark—that I myself—that is to say, Jack Bunger, late of the
