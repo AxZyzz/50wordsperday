@@ -2,4 +2,4 @@
 
 **2023-02-08**
 
-as ugly gaping wound as surgeon ever saw; more than two feet and several inches long. I measured it
+as ugly gaping wound as surgeon ever saw; more than two feet and several inches long. I measured it with
