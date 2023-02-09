@@ -2,4 +2,4 @@
 
 **2023-02-09**
 
-is against all rule”—pointing at
+is against all rule”—pointing at it
