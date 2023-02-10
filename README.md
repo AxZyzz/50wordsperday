@@ -2,4 +2,4 @@
 
 **2023-02-10**
 
-sometimes. Do ye see this dent, sir”—removing his hat, and brushing aside his hair, and exposing a bowl-like cavity in his skull, but which bore not the slightest scarry trace, or any token of ever having been a wound—“Well, the captain
+sometimes. Do ye see this dent, sir”—removing his hat, and brushing aside his hair, and exposing a bowl-like cavity in his skull, but which bore not the slightest scarry trace, or any token of ever having been a wound—“Well, the captain there
