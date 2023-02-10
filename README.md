@@ -2,4 +2,4 @@
 
 **2023-02-10**
 
-sometimes. Do ye see this dent,
+sometimes. Do ye see this dent, sir”—removing
