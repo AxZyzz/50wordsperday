@@ -2,4 +2,4 @@
 
 **2023-02-10**
 
-sometimes. Do ye see this dent, sir”—removing his hat, and brushing
+sometimes. Do ye see this dent, sir”—removing his hat, and brushing aside
