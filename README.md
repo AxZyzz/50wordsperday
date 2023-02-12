@@ -2,4 +2,4 @@
 
 **2023-02-12**
 
-ages, you rascal.” “What became of the White
+ages, you rascal.” “What became of the White Whale?”
