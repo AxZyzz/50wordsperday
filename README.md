@@ -2,4 +2,4 @@
 
 **2023-02-13**
 
-hinted, I didn’t then know what whale it was that had served me such a
+hinted, I didn’t then know what whale it was that had served me such a trick,
