@@ -2,4 +2,4 @@
 
 **2023-02-13**
 
-hinted, I didn’t then know what whale
+hinted, I didn’t then know what whale it
