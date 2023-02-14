@@ -2,4 +2,4 @@
 
 **2023-02-14**
 
-fasten?” “Didn’t want to try to: ain’t one limb
+fasten?” “Didn’t want to try to: ain’t one limb enough?
