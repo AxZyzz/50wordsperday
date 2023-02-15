@@ -2,4 +2,4 @@
 
 **2023-02-15**
 
-and mathematically bowing
+and mathematically bowing to
