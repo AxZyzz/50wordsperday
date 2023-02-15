@@ -2,4 +2,4 @@
 
 **2023-02-15**
 
-and mathematically bowing to each Captain in succession—“Do you know, gentlemen, that the digestive organs of the whale are so inscrutably constructed by Divine Providence, that it is quite impossible for him to
+and mathematically bowing to each Captain in succession—“Do you know, gentlemen, that the digestive organs of the whale are so inscrutably constructed by Divine Providence, that it is quite impossible for him to completely
