@@ -2,4 +2,4 @@
 
 **2023-02-16**
 
-the White Whale’s malice is
+the White Whale’s malice is only
