@@ -2,4 +2,4 @@
 
 **2023-02-16**
 
-the White Whale’s malice is only his awkwardness. For he never means
+the White Whale’s malice is only his awkwardness. For he never means to
