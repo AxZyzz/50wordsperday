@@ -2,4 +2,4 @@
 
 **2023-02-17**
 
-one drop into him in good earnest, and there it stayed for a
+one drop into him in good earnest, and there it stayed for a twelvemonth
