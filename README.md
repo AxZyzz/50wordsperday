@@ -2,4 +2,4 @@
 
 **2023-02-17**
 
-one drop into him in good earnest,
+one drop into him in good earnest, and
