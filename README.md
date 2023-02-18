@@ -2,4 +2,4 @@
 
 **2023-02-18**
 
-Yes, Captain Boomer, if you are quick
+Yes, Captain Boomer, if you are quick enough
