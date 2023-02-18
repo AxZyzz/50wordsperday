@@ -2,4 +2,4 @@
 
 **2023-02-18**
 
-Yes, Captain Boomer, if you are quick enough about it, and have a mind to
+Yes, Captain Boomer, if you are quick enough about it, and have a mind to pawn
