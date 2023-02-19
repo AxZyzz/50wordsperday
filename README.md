@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-02-18**
+**2023-02-19**
 
-Yes, Captain Boomer, if you are quick enough about it, and have a mind to pawn one arm for the sake of the privilege of giving decent burial to the other, why in that case the arm is yours; only let the whale have another chance at you shortly, that’s
+all.”
