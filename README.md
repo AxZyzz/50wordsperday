@@ -2,4 +2,4 @@
 
 **2023-02-20**
 
-great glory in killing him, I know that;
+great glory in killing him, I know that; and
