@@ -2,4 +2,4 @@
 
 **2023-02-20**
 
-great glory in
+great glory in killing
