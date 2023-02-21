@@ -2,4 +2,4 @@
 
 **2023-02-21**
 
-that accursed thing is not always what least allures. He’s all a magnet!
+that accursed thing is not always what least allures. He’s all a magnet! How
