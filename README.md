@@ -2,4 +2,4 @@
 
 **2023-02-21**
 
-that accursed thing is
+that accursed thing is not
