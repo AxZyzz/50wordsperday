@@ -2,4 +2,4 @@
 
 **2023-02-21**
 
-that accursed
+that accursed thing
