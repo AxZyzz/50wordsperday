@@ -2,4 +2,4 @@
 
 **2023-02-21**
 
-that accursed thing is not always what least allures. He’s all a magnet! How long since thou saw’st him last? Which way heading?”
+that accursed thing is not always what least allures. He’s all a magnet! How long since thou saw’st him last? Which way heading?” “Bless
