@@ -2,4 +2,4 @@
 
 **2023-02-21**
 
-that accursed thing is not always what least
+that accursed thing is not always what least allures.
