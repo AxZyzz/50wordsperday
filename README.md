@@ -2,4 +2,4 @@
 
 **2023-02-22**
 
-boiling point!—his pulse makes these planks beat!—sir!”—taking a lancet from his pocket, and drawing near to Ahab’s arm. “Avast!” roared Ahab, dashing him against the bulwarks—“Man the boat! Which
+boiling point!—his pulse makes these planks beat!—sir!”—taking a lancet from his pocket, and drawing near to Ahab’s arm. “Avast!” roared Ahab, dashing him against the bulwarks—“Man the boat! Which way
