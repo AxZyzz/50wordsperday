@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-02-21**
+**2023-02-22**
 
-that accursed thing is not always what least allures. He’s all a magnet! How long since thou saw’st him last? Which way heading?” “Bless my soul, and curse the foul fiend’s,” cried Bunger, stoopingly walking round Ahab, and like a dog, strangely snuffing; “this man’s blood—bring the thermometer!—it’s at the
+boiling
