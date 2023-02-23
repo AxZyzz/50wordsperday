@@ -2,4 +2,4 @@
 
 **2023-02-23**
 
-I think.—Is your Captain crazy?” whispering Fedallah. But Fedallah, putting a finger on his lip, slid over the bulwarks to take the boat’s steering oar, and Ahab, swinging the
+I think.—Is your Captain crazy?” whispering Fedallah. But Fedallah, putting a finger on his lip, slid over the bulwarks to take the boat’s steering oar, and Ahab, swinging the cutting-tackle
