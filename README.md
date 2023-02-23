@@ -2,4 +2,4 @@
 
 **2023-02-23**
 
-I think.—Is your Captain crazy?” whispering
+I think.—Is your Captain crazy?” whispering Fedallah.
