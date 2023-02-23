@@ -2,4 +2,4 @@
 
 **2023-02-23**
 
-I think.—Is your Captain crazy?” whispering Fedallah. But Fedallah, putting a finger on his lip, slid over the
+I think.—Is your Captain crazy?” whispering Fedallah. But Fedallah, putting a finger on his lip, slid over the bulwarks
