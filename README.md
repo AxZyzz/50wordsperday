@@ -2,4 +2,4 @@
 
 **2023-02-24**
 
-stern, and the Manilla men were springing to their oars. In vain the
+stern, and the Manilla men were springing to their oars. In vain the English
