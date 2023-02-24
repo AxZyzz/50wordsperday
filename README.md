@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-02-23**
+**2023-02-24**
 
-I think.—Is your Captain crazy?” whispering Fedallah. But Fedallah, putting a finger on his lip, slid over the bulwarks to take the boat’s steering oar, and Ahab, swinging the cutting-tackle towards him, commanded the ship’s sailors to stand by to lower. In a moment he was standing in the boat’s
+stern,
