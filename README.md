@@ -2,4 +2,4 @@
 
 **2023-02-24**
 
-stern, and the Manilla
+stern, and the Manilla men
