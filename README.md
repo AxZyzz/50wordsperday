@@ -2,4 +2,4 @@
 
 **2023-02-25**
 
-sight, be it set down here, that she hailed from London,
+sight, be it set down here, that she hailed from London, and
