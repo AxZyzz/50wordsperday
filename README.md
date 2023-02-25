@@ -2,4 +2,4 @@
 
 **2023-02-25**
 
-sight, be it
+sight, be it set
