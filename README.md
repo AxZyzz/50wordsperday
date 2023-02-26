@@ -2,4 +2,4 @@
 
 **2023-02-26**
 
-of the Tudors and Bourbons, in point of real
+of the Tudors and Bourbons, in point of real historical
