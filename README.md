@@ -2,4 +2,4 @@
 
 **2023-02-27**
 
-hunted the Sperm Whale; though for some score of years previous (ever since 1726)
+hunted the Sperm Whale; though for some score of years previous (ever since 1726) our
