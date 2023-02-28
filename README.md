@@ -2,4 +2,4 @@
 
 **2023-02-28**
 
-the first among
+the first among mankind
