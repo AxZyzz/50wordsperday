@@ -2,4 +2,4 @@
 
 **2023-02-28**
 
-the first among mankind to harpoon with civilized steel the great Sperm Whale; and that for half a century they were the only people of the whole globe who so harpooned him. In 1778, a fine ship, the Amelia, fitted out for the express purpose,
+the first among mankind to harpoon with civilized steel the great Sperm Whale; and that for half a century they were the only people of the whole globe who so harpooned him. In 1778, a fine ship, the Amelia, fitted out for the express purpose, and
