@@ -2,4 +2,4 @@
 
 **2023-02-28**
 
-the first among mankind to harpoon with civilized
+the first among mankind to harpoon with civilized steel
