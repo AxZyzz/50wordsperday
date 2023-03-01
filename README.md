@@ -2,4 +2,4 @@
 
 **2023-03-01**
 
-of the vigorous Enderbys, boldly rounded Cape Horn, and was the first among
+of the vigorous Enderbys, boldly rounded Cape Horn, and was the first among the
