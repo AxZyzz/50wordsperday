@@ -2,4 +2,4 @@
 
 **2023-03-01**
 
-of the vigorous Enderbys,
+of the vigorous Enderbys, boldly
