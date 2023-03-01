@@ -2,4 +2,4 @@
 
 **2023-03-01**
 
-of the vigorous Enderbys, boldly rounded Cape Horn,
+of the vigorous Enderbys, boldly rounded Cape Horn, and
