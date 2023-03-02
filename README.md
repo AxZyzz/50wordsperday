@@ -2,4 +2,4 @@
 
 **2023-03-02**
 
-example was soon followed by other ships, English
+example was soon followed by other ships, English and
