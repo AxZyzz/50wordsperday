@@ -2,4 +2,4 @@
 
 **2023-03-04**
 
-this is not all. In 1819, the same house fitted out a discovery whale ship of their own, to go on a
+this is not all. In 1819, the same house fitted out a discovery whale ship of their own, to go on a tasting
