@@ -2,4 +2,4 @@
 
 **2023-03-05**
 
-became
+became generally
