@@ -2,4 +2,4 @@
 
 **2023-03-05**
 
-became generally known. The Syren in this famous voyage was commanded by a Captain Coffin, a Nantucketer. All honor to the Enderbies, therefore, whose house, I think, exists to the present day; though doubtless the original Samuel must long ago have
+became generally known. The Syren in this famous voyage was commanded by a Captain Coffin, a Nantucketer. All honor to the Enderbies, therefore, whose house, I think, exists to the present day; though doubtless the original Samuel must long ago have slipped
