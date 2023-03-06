@@ -2,4 +2,4 @@
 
 **2023-03-06**
 
-the other world. The ship named after him was worthy of the honor, being a very fast sailer and a noble craft every way. I boarded her
+the other world. The ship named after him was worthy of the honor, being a very fast sailer and a noble craft every way. I boarded her once
