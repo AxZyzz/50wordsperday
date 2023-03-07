@@ -2,4 +2,4 @@
 
 **2023-03-07**
 
-and they were all trumps—every soul on board. A short life to
+and they were all trumps—every soul on board. A short life to them,
