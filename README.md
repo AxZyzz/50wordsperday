@@ -2,4 +2,4 @@
 
 **2023-03-07**
 
-and they were all trumps—every soul on
+and they were all trumps—every soul on board.
