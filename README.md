@@ -2,4 +2,4 @@
 
 **2023-03-08**
 
-forget me, and the devil remember me, if I ever lose sight of
+forget me, and the devil remember me, if I ever lose sight of it.
