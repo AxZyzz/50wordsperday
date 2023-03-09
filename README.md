@@ -2,4 +2,4 @@
 
 **2023-03-09**
 
-all—were called to reef topsails, we
+all—were called to reef topsails, we were
