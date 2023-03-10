@@ -2,4 +2,4 @@
 
 **2023-03-10**
 
-the masts did not go overboard; and by and by we scrambled down, so sober, that
+the masts did not go overboard; and by and by we scrambled down, so sober, that we
