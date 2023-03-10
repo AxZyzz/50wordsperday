@@ -2,4 +2,4 @@
 
 **2023-03-10**
 
-the masts did not go overboard; and by and by we scrambled down, so sober, that we had to pass the flip again, though the savage salt spray bursting down the forecastle scuttle, rather
+the masts did not go overboard; and by and by we scrambled down, so sober, that we had to pass the flip again, though the savage salt spray bursting down the forecastle scuttle, rather too
