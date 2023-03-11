@@ -2,4 +2,4 @@
 
 **2023-03-11**
 
-in it. They said it was bull-beef; others, that it was dromedary beef; but I do not know, for certain, how that
+in it. They said it was bull-beef; others, that it was dromedary beef; but I do not know, for certain, how that was.
