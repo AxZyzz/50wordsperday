@@ -2,4 +2,4 @@
 
 **2023-03-12**
 
-were swallowed. If you
+were swallowed. If you stooped
