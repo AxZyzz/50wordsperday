@@ -2,4 +2,4 @@
 
 **2023-03-13**
 
-very easy to step over into a dark corner when you ate it. But all in all, taking her
+very easy to step over into a dark corner when you ate it. But all in all, taking her from
