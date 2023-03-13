@@ -2,4 +2,4 @@
 
 **2023-03-13**
 
-very easy to step over into a dark
+very easy to step over into a dark corner
