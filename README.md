@@ -2,4 +2,4 @@
 
 **2023-03-14**
 
-fare and plenty; fine flip and strong; crack fellows all, and capital from boot heels to hat-band. But why was
+fare and plenty; fine flip and strong; crack fellows all, and capital from boot heels to hat-band. But why was it,
