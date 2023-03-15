@@ -2,4 +2,4 @@
 
 **2023-03-15**
 
-the can,
+the can, and
