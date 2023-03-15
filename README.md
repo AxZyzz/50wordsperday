@@ -2,4 +2,4 @@
 
 **2023-03-15**
 
-the can, and the joke; and were not soon weary of
+the can, and the joke; and were not soon weary of eating,
