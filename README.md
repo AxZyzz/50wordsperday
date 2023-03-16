@@ -2,4 +2,4 @@
 
 **2023-03-16**
 
-English were preceded in the whale fishery by the Hollanders, Zealanders, and Danes; from whom they
+English were preceded in the whale fishery by the Hollanders, Zealanders, and Danes; from whom they derived
