@@ -2,4 +2,4 @@
 
 **2023-03-16**
 
-English were preceded in the whale
+English were preceded in the whale fishery
