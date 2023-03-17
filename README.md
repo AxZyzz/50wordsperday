@@ -2,4 +2,4 @@
 
 **2023-03-17**
 
-but not so the English whaler. Hence, in the English, this thing of
+but not so the English whaler. Hence, in the English, this thing of whaling
