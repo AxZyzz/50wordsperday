@@ -2,4 +2,4 @@
 
 **2023-03-18**
 
-I stumbled upon an ancient Dutch volume, which, by the musty
+I stumbled upon an ancient Dutch volume, which, by the musty whaling
