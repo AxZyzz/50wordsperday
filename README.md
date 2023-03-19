@@ -2,4 +2,4 @@
 
 **2023-03-19**
 
-cooper. I was reinforced in this opinion by seeing
+cooper. I was reinforced in this opinion by seeing that
