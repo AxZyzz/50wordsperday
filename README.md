@@ -2,4 +2,4 @@
 
 **2023-03-20**
 
-translation, giving him a box of sperm candles for his trouble—this same Dr. Snodhead, so soon as he spied
+translation, giving him a box of sperm candles for his trouble—this same Dr. Snodhead, so soon as he spied the
