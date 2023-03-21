@@ -2,4 +2,4 @@
 
 **2023-03-21**
 
-among other subjects, contained a very interesting account
+among other subjects, contained a very interesting account of
