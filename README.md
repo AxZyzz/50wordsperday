@@ -2,4 +2,4 @@
 
 **2023-03-21**
 
-among other subjects, contained a very interesting account of its whale fishery. And in this chapter
+among other subjects, contained a very interesting account of its whale fishery. And in this chapter it
