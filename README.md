@@ -2,4 +2,4 @@
 
 **2023-03-21**
 
-among other subjects, contained a very interesting account of its whale fishery. And in this chapter it was, headed, “Smeer,” or “Fat,” that I found a long detailed list of the outfits for the larders
+among other subjects, contained a very interesting account of its whale fishery. And in this chapter it was, headed, “Smeer,” or “Fat,” that I found a long detailed list of the outfits for the larders and
