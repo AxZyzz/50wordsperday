@@ -2,4 +2,4 @@
 
 **2023-03-22**
 
-Snodhead, I transcribe the following: 400,000 lbs. of beef. 60,000 lbs. Friesland pork. 150,000 lbs. of stock fish. 550,000 lbs. of biscuit. 72,000 lbs. of soft bread. 2,800 firkins of butter.
+Snodhead, I transcribe the following: 400,000 lbs. of beef. 60,000 lbs. Friesland pork. 150,000 lbs. of stock fish. 550,000 lbs. of biscuit. 72,000 lbs. of soft bread. 2,800 firkins of butter. 20,000
