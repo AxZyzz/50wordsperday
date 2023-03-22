@@ -2,4 +2,4 @@
 
 **2023-03-22**
 
-Snodhead, I transcribe the following: 400,000 lbs. of
+Snodhead, I transcribe the following: 400,000 lbs. of beef.
