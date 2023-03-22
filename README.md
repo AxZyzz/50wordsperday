@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-03-21**
+**2023-03-22**
 
-among other subjects, contained a very interesting account of its whale fishery. And in this chapter it was, headed, “Smeer,” or “Fat,” that I found a long detailed list of the outfits for the larders and cellars of 180 sail of Dutch whalemen; from which list, as translated by Dr.
+Snodhead,
