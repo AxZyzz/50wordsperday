@@ -2,4 +2,4 @@
 
 **2023-03-22**
 
-Snodhead, I transcribe the following: 400,000 lbs. of beef. 60,000 lbs. Friesland pork.
+Snodhead, I transcribe the following: 400,000 lbs. of beef. 60,000 lbs. Friesland pork. 150,000
