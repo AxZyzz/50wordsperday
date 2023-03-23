@@ -2,4 +2,4 @@
 
 **2023-03-23**
 
-of beer. Most statistical tables are parchingly dry in the reading; not so
+of beer. Most statistical tables are parchingly dry in the reading; not so in
