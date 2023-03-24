@@ -2,4 +2,4 @@
 
 **2023-03-24**
 
-beer, beef, and bread, during
+beer, beef, and bread, during which
