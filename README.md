@@ -2,4 +2,4 @@
 
 **2023-03-24**
 
-beer, beef,
+beer, beef, and
