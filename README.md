@@ -2,4 +2,4 @@
 
 **2023-03-24**
 
-beer, beef, and bread, during which many profound thoughts were incidentally suggested to me, capable of
+beer, beef, and bread, during which many profound thoughts were incidentally suggested to me, capable of a
