@@ -2,4 +2,4 @@
 
 **2023-03-25**
 
-fishery. In the first place, the amount of butter, and Texel and Leyden cheese consumed, seems amazing. I impute it, though,
+fishery. In the first place, the amount of butter, and Texel and Leyden cheese consumed, seems amazing. I impute it, though, to
