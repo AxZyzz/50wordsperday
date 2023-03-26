@@ -2,4 +2,4 @@
 
 **2023-03-26**
 
-the very coasts of that Esquimaux country where the convivial natives pledge each other in bumpers of train oil. The quantity of beer, too,
+the very coasts of that Esquimaux country where the convivial natives pledge each other in bumpers of train oil. The quantity of beer, too, is
