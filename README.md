@@ -2,4 +2,4 @@
 
 **2023-03-27**
 
-of one of these Dutch whalemen, including the short voyage to and from
+of one of these Dutch whalemen, including the short voyage to and from the
