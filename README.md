@@ -2,4 +2,4 @@
 
 **2023-03-28**
 
-barrels of beer per man, for a twelve weeks’
+barrels of beer per man, for a twelve weeks’ allowance,
