@@ -2,4 +2,4 @@
 
 **2023-03-28**
 
-barrels of beer per man, for a twelve weeks’ allowance, exclusive of his fair proportion of that 550 ankers of gin. Now, whether these gin and beer harpooneers, so fuddled as one might fancy them to
+barrels of beer per man, for a twelve weeks’ allowance, exclusive of his fair proportion of that 550 ankers of gin. Now, whether these gin and beer harpooneers, so fuddled as one might fancy them to have
