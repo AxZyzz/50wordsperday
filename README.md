@@ -2,4 +2,4 @@
 
 **2023-03-29**
 
-head, and take good
+head, and take good aim
