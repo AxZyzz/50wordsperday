@@ -2,4 +2,4 @@
 
 **2023-03-29**
 
-head, and take good aim at flying whales; this would seem somewhat improbable. Yet they did aim at
+head, and take good aim at flying whales; this would seem somewhat improbable. Yet they did aim at them,
