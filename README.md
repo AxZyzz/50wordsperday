@@ -2,4 +2,4 @@
 
 **2023-03-30**
 
-to make the harpooneer sleepy at the mast-head and
+to make the harpooneer sleepy at the mast-head and boozy
