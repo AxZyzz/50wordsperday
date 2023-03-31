@@ -2,4 +2,4 @@
 
 **2023-03-31**
 
-whalers have not neglected so excellent an example. For, say they, when cruising in an empty ship, if you can get nothing better out of the world, get a good dinner out of it, at least. And this empties the decanter. CHAPTER 102. A Bower in the Arsacides.
+whalers have not neglected so excellent an example. For, say they, when cruising in an empty ship, if you can get nothing better out of the world, get a good dinner out of it, at least. And this empties the decanter. CHAPTER 102. A Bower in the Arsacides. Hitherto,
