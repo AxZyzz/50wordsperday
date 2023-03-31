@@ -2,4 +2,4 @@
 
 **2023-03-31**
 
-whalers have not
+whalers have not neglected
