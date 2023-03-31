@@ -2,4 +2,4 @@
 
 **2023-03-31**
 
-whalers have not neglected so excellent an
+whalers have not neglected so excellent an example.
