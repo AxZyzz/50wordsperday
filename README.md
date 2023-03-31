@@ -2,4 +2,4 @@
 
 **2023-03-31**
 
-whalers have not neglected so excellent an example. For, say they, when cruising in
+whalers have not neglected so excellent an example. For, say they, when cruising in an
