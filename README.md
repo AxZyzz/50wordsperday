@@ -2,4 +2,4 @@
 
 **2023-04-01**
 
-descriptively treating of the Sperm Whale, I have chiefly dwelt
+descriptively treating of the Sperm Whale, I have chiefly dwelt upon
