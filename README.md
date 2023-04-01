@@ -2,4 +2,4 @@
 
 **2023-04-01**
 
-descriptively treating of the Sperm
+descriptively treating of the Sperm Whale,
