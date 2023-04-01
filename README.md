@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-03-31**
+**2023-04-01**
 
-whalers have not neglected so excellent an example. For, say they, when cruising in an empty ship, if you can get nothing better out of the world, get a good dinner out of it, at least. And this empties the decanter. CHAPTER 102. A Bower in the Arsacides. Hitherto, in
+descriptively
