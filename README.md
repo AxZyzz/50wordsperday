@@ -2,4 +2,4 @@
 
 **2023-04-02**
 
-points of his hose, unbuckling his garters,
+points of his hose, unbuckling his garters, and
