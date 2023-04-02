@@ -2,4 +2,4 @@
 
 **2023-04-02**
 
-points of
+points of his
