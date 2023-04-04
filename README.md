@@ -2,4 +2,4 @@
 
 **2023-04-04**
 
-on your deck for examination, as
+on your deck for examination, as a
