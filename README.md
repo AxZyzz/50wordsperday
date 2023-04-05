@@ -2,4 +2,4 @@
 
 **2023-04-05**
 
-the frame-work of leviathan; and belike of the
+the frame-work of leviathan; and belike of the tallow-vats,
