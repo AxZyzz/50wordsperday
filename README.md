@@ -2,4 +2,4 @@
 
 **2023-04-05**
 
-the frame-work of leviathan; and belike of the tallow-vats, dairy-rooms, butteries, and cheeseries in his
+the frame-work of leviathan; and belike of the tallow-vats, dairy-rooms, butteries, and cheeseries in his bowels.
