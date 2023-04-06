@@ -2,4 +2,4 @@
 
 **2023-04-06**
 
-I belonged to, a small cub Sperm Whale was once bodily
+I belonged to, a small cub Sperm Whale was once bodily hoisted
