@@ -2,4 +2,4 @@
 
 **2023-04-07**
 
-breaking the seal and reading
+breaking the seal and reading all
