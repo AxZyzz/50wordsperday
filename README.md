@@ -2,4 +2,4 @@
 
 **2023-04-08**
 
-For being at Tranque, years ago, when attached to the trading-ship Dey
+For being at Tranque, years ago, when attached to the trading-ship Dey of
