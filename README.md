@@ -2,4 +2,4 @@
 
 **2023-04-09**
 
-capital. Among many other fine qualities, my royal friend Tranquo, being gifted
+capital. Among many other fine qualities, my royal friend Tranquo, being gifted with
