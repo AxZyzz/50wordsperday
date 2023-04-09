@@ -2,4 +2,4 @@
 
 **2023-04-09**
 
-capital. Among many
+capital. Among many other
