@@ -2,4 +2,4 @@
 
 **2023-04-09**
 
-capital. Among many other fine qualities, my royal friend
+capital. Among many other fine qualities, my royal friend Tranquo,
