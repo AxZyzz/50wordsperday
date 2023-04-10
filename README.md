@@ -2,4 +2,4 @@
 
 **2023-04-10**
 
-aromatic canoes; and all these distributed among whatever natural wonders, the wonder-freighted, tribute-rendering waves had cast upon his shores. Chief among these latter was a great Sperm Whale, which, after an unusually long raging gale, had been
+aromatic canoes; and all these distributed among whatever natural wonders, the wonder-freighted, tribute-rendering waves had cast upon his shores. Chief among these latter was a great Sperm Whale, which, after an unusually long raging gale, had been found
