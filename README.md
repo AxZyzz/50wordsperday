@@ -2,4 +2,4 @@
 
 **2023-04-11**
 
-tufted droopings seemed his verdant jet. When the vast body had at last been stripped of its fathom-deep enfoldings, and the
+tufted droopings seemed his verdant jet. When the vast body had at last been stripped of its fathom-deep enfoldings, and the bones
