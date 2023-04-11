@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-04-10**
+**2023-04-11**
 
-aromatic canoes; and all these distributed among whatever natural wonders, the wonder-freighted, tribute-rendering waves had cast upon his shores. Chief among these latter was a great Sperm Whale, which, after an unusually long raging gale, had been found dead and stranded, with his head against a cocoa-nut tree, whose plumage-like,
+tufted
