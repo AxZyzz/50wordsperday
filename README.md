@@ -2,4 +2,4 @@
 
 **2023-04-12**
 
-were hung with
+were hung with trophies;
