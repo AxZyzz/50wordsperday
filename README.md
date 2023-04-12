@@ -2,4 +2,4 @@
 
 **2023-04-12**
 
-were hung with trophies; the vertebræ were carved with Arsacidean annals, in strange
+were hung with trophies; the vertebræ were carved with Arsacidean annals, in strange hieroglyphics;
