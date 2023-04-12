@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-04-11**
+**2023-04-12**
 
-tufted droopings seemed his verdant jet. When the vast body had at last been stripped of its fathom-deep enfoldings, and the bones become dust dry in the sun, then the skeleton was carefully transported up the Pupella glen, where a grand temple of lordly palms now sheltered it. The ribs
+were
