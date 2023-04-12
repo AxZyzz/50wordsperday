@@ -2,4 +2,4 @@
 
 **2023-04-12**
 
-were hung with trophies; the vertebræ were carved
+were hung with trophies; the vertebræ were carved with
