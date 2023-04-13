@@ -2,4 +2,4 @@
 
 **2023-04-13**
 
-like the hair-hung sword that so affrighted Damocles. It was a wondrous sight.
+like the hair-hung sword that so affrighted Damocles. It was a wondrous sight. The
