@@ -2,4 +2,4 @@
 
 **2023-04-13**
 
-like the hair-hung sword that so affrighted Damocles. It was
+like the hair-hung sword that so affrighted Damocles. It was a
