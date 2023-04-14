@@ -2,4 +2,4 @@
 
 **2023-04-14**
 
-ground-vine tendrils formed the warp and woof, and the living flowers the figures. All the
+ground-vine tendrils formed the warp and woof, and the living flowers the figures. All the trees,
