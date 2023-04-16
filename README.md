@@ -2,4 +2,4 @@
 
 **2023-04-16**
 
-weaves; and by that weaving is he deafened, that he
+weaves; and by that weaving is he deafened, that he hears
