@@ -2,4 +2,4 @@
 
 **2023-04-16**
 
-weaves; and by that weaving is he deafened, that he hears no mortal voice; and
+weaves; and by that weaving is he deafened, that he hears no mortal voice; and by
