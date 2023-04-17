@@ -2,4 +2,4 @@
 
 **2023-04-17**
 
-material factories. The spoken words that are inaudible among the flying spindles; those same words are plainly
+material factories. The spoken words that are inaudible among the flying spindles; those same words are plainly heard
