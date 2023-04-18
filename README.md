@@ -2,4 +2,4 @@
 
 **2023-04-18**
 
-may be overheard afar. Now, amid the green, life-restless loom of that Arsacidean wood, the great, white, worshipped skeleton lay lounging—a gigantic idler! Yet, as the ever-woven verdant warp and woof intermixed and hummed around him, the
+may be overheard afar. Now, amid the green, life-restless loom of that Arsacidean wood, the great, white, worshipped skeleton lay lounging—a gigantic idler! Yet, as the ever-woven verdant warp and woof intermixed and hummed around him, the mighty
