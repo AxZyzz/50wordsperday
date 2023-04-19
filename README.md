@@ -2,4 +2,4 @@
 
 **2023-04-19**
 
-every month assuming greener, fresher
+every month assuming greener, fresher verdure;
