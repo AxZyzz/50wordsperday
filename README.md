@@ -2,4 +2,4 @@
 
 **2023-04-20**
 
-where the real jet had issued, I marvelled that the king should regard a chapel as an object of vertu. He
+where the real jet had issued, I marvelled that the king should regard a chapel as an object of vertu. He laughed.
