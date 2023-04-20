@@ -2,4 +2,4 @@
 
 **2023-04-20**
 
-where the real jet had issued, I marvelled that the king
+where the real jet had issued, I marvelled that the king should
