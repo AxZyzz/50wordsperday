@@ -2,4 +2,4 @@
 
 **2023-04-21**
 
-the ribs—and with a ball of Arsacidean twine, wandered, eddied long amid
+the ribs—and with a ball of Arsacidean twine, wandered, eddied long amid its
