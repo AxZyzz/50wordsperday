@@ -2,4 +2,4 @@
 
 **2023-04-22**
 
-a green measuring-rod, I once more dived within the skeleton. From their arrow-slit in the skull, the priests perceived me taking the
+a green measuring-rod, I once more dived within the skeleton. From their arrow-slit in the skull, the priests perceived me taking the altitude
