@@ -2,4 +2,4 @@
 
 **2023-04-23**
 
-hereupon a fierce contest rose among them,
+hereupon a fierce contest rose among them, concerning
