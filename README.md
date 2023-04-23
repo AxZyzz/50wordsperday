@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-04-22**
+**2023-04-23**
 
-a green measuring-rod, I once more dived within the skeleton. From their arrow-slit in the skull, the priests perceived me taking the altitude of the final rib, “How now!” they shouted; “Dar’st thou measure this our god! That’s for us.” “Aye, priests—well, how long do ye make him, then?” But
+hereupon
