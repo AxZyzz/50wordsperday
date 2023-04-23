@@ -2,4 +2,4 @@
 
 **2023-04-23**
 
-hereupon a fierce
+hereupon a fierce contest
