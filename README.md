@@ -2,4 +2,4 @@
 
 **2023-04-25**
 
-fin-backs and other whales. Likewise, I have heard that in the museum of Manchester, in New Hampshire, they have what the proprietors call “the only perfect specimen of a Greenland or River Whale in the United States.” Moreover, at a place in
+fin-backs and other whales. Likewise, I have heard that in the museum of Manchester, in New Hampshire, they have what the proprietors call “the only perfect specimen of a Greenland or River Whale in the United States.” Moreover, at a place in Yorkshire,
