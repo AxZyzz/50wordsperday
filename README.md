@@ -2,4 +2,4 @@
 
 **2023-04-25**
 
-fin-backs and other whales. Likewise, I have heard
+fin-backs and other whales. Likewise, I have heard that
