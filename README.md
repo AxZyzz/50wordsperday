@@ -2,4 +2,4 @@
 
 **2023-04-26**
 
-Sir Clifford Constable has in
+Sir Clifford Constable has in his
