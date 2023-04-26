@@ -2,4 +2,4 @@
 
 **2023-04-26**
 
-Sir Clifford Constable has in his possession the skeleton of a Sperm Whale, but of moderate size,
+Sir Clifford Constable has in his possession the skeleton of a Sperm Whale, but of moderate size, by
