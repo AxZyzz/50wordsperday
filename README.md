@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-04-25**
+**2023-04-26**
 
-fin-backs and other whales. Likewise, I have heard that in the museum of Manchester, in New Hampshire, they have what the proprietors call “the only perfect specimen of a Greenland or River Whale in the United States.” Moreover, at a place in Yorkshire, England, Burton Constable by name, a certain
+Sir
