@@ -2,4 +2,4 @@
 
 **2023-04-27**
 
-King Tranquo
+King Tranquo seizing
