@@ -2,4 +2,4 @@
 
 **2023-04-27**
 
-King Tranquo seizing his because he wanted it; and
+King Tranquo seizing his because he wanted it; and Sir
