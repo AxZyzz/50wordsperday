@@ -2,4 +2,4 @@
 
 **2023-04-27**
 
-King Tranquo seizing his because
+King Tranquo seizing his because he
