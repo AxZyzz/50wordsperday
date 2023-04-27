@@ -2,4 +2,4 @@
 
 **2023-04-27**
 
-King Tranquo seizing his because he wanted it; and Sir Clifford, because he was lord of the seignories of those parts.
+King Tranquo seizing his because he wanted it; and Sir Clifford, because he was lord of the seignories of those parts. Sir
