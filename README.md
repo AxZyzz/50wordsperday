@@ -2,4 +2,4 @@
 
 **2023-04-28**
 
-like a gigantic
+like a gigantic fan—and
