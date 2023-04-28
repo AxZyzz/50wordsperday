@@ -2,4 +2,4 @@
 
 **2023-04-28**
 
-like a gigantic fan—and swing
+like a gigantic fan—and swing all
