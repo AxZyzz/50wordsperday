@@ -2,4 +2,4 @@
 
 **2023-04-28**
 
-like a gigantic fan—and swing all day upon his lower jaw. Locks
+like a gigantic fan—and swing all day upon his lower jaw. Locks are
