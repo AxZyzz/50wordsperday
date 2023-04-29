@@ -2,4 +2,4 @@
 
 **2023-04-29**
 
-whispering gallery in the
+whispering gallery in the spinal
