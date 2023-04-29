@@ -2,4 +2,4 @@
 
 **2023-04-29**
 
-whispering gallery in the spinal column; threepence to hear the
+whispering gallery in the spinal column; threepence to hear the echo
