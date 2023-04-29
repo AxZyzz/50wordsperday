@@ -2,4 +2,4 @@
 
 **2023-04-29**
 
-whispering gallery in the spinal column; threepence to hear the echo in the hollow of his cerebellum; and sixpence for the unrivalled view from his forehead. The skeleton dimensions I shall now proceed to set down are copied verbatim
+whispering gallery in the spinal column; threepence to hear the echo in the hollow of his cerebellum; and sixpence for the unrivalled view from his forehead. The skeleton dimensions I shall now proceed to set down are copied verbatim from
