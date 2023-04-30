@@ -2,4 +2,4 @@
 
 **2023-04-30**
 
-my wild wanderings at that period, there was
+my wild wanderings at that period, there was no
