@@ -2,4 +2,4 @@
 
 **2023-04-30**
 
-my wild wanderings at that period, there was no other secure way of
+my wild wanderings at that period, there was no other secure way of preserving
