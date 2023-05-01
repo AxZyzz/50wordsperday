@@ -2,4 +2,4 @@
 
 **2023-05-01**
 
-did not trouble myself
+did not trouble myself with
