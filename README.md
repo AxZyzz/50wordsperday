@@ -2,4 +2,4 @@
 
 **2023-05-01**
 
-did not trouble myself with the
+did not trouble myself with the odd
