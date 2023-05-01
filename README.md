@@ -2,4 +2,4 @@
 
 **2023-05-01**
 
-did not trouble myself with the odd inches; nor, indeed, should inches at all enter into a congenial admeasurement
+did not trouble myself with the odd inches; nor, indeed, should inches at all enter into a congenial admeasurement of
