@@ -2,4 +2,4 @@
 
 **2023-05-02**
 
-whose skeleton we are briefly to exhibit. Such
+whose skeleton we are briefly to exhibit. Such a
