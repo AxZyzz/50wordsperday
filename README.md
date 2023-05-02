@@ -2,4 +2,4 @@
 
 **2023-05-02**
 
-whose skeleton we are briefly to exhibit. Such a statement may prove useful here. According to a careful
+whose skeleton we are briefly to exhibit. Such a statement may prove useful here. According to a careful calculation
