@@ -2,4 +2,4 @@
 
 **2023-05-03**
 
-I say, a Sperm Whale of the largest magnitude, between
+I say, a Sperm Whale of the largest magnitude, between eighty-five
