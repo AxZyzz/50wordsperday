@@ -2,4 +2,4 @@
 
 **2023-05-03**
 
-I say, a Sperm Whale of the largest magnitude, between eighty-five and ninety feet in length, and something less than
+I say, a Sperm Whale of the largest magnitude, between eighty-five and ninety feet in length, and something less than forty
