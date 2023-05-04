@@ -2,4 +2,4 @@
 
 **2023-05-04**
 
-of a whole village of one thousand one hundred inhabitants. Think
+of a whole village of one thousand one hundred inhabitants. Think you
