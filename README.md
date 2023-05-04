@@ -2,4 +2,4 @@
 
 **2023-05-04**
 
-of a whole village
+of a whole village of
