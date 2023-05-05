@@ -2,4 +2,4 @@
 
 **2023-05-05**
 
-fins, and divers other parts, I shall now simply
+fins, and divers other parts, I shall now simply point
