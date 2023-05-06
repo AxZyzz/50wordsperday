@@ -2,4 +2,4 @@
 
 **2023-05-06**
 
-and as nothing
+and as nothing is
