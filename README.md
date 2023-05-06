@@ -2,4 +2,4 @@
 
 **2023-05-06**
 
-and as nothing is to be repeated concerning it in this chapter, you must not fail to carry it in your
+and as nothing is to be repeated concerning it in this chapter, you must not fail to carry it in your mind,
