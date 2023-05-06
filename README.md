@@ -2,4 +2,4 @@
 
 **2023-05-06**
 
-and as nothing is to be
+and as nothing is to be repeated
