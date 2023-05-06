@@ -2,4 +2,4 @@
 
 **2023-05-06**
 
-and as nothing is to be repeated concerning it in this
+and as nothing is to be repeated concerning it in this chapter,
