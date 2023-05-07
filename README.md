@@ -2,4 +2,4 @@
 
 **2023-05-07**
 
-Whale’s skeleton at Tranque measured seventy-two feet; so that when fully invested and
+Whale’s skeleton at Tranque measured seventy-two feet; so that when fully invested and extended
