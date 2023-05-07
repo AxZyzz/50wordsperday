@@ -2,4 +2,4 @@
 
 **2023-05-07**
 
-Whale’s skeleton at
+Whale’s skeleton at Tranque
