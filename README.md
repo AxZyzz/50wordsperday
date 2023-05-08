@@ -2,4 +2,4 @@
 
 **2023-05-08**
 
-twenty feet, leaving some fifty feet of plain back-bone. Attached to this
+twenty feet, leaving some fifty feet of plain back-bone. Attached to this back-bone,
