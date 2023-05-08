@@ -2,4 +2,4 @@
 
 **2023-05-08**
 
-twenty feet, leaving
+twenty feet, leaving some
