@@ -2,4 +2,4 @@
 
 **2023-05-09**
 
-in a straight line, not
+in a straight line, not a
