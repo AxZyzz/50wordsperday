@@ -2,4 +2,4 @@
 
 **2023-05-09**
 
-in a straight line, not a little resembled the hull of a great ship new-laid upon the stocks, when only some twenty of her naked
+in a straight line, not a little resembled the hull of a great ship new-laid upon the stocks, when only some twenty of her naked bow-ribs
