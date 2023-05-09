@@ -2,4 +2,4 @@
 
 **2023-05-09**
 
-in a
+in a straight
