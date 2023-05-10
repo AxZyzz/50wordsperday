@@ -2,4 +2,4 @@
 
 **2023-05-10**
 
-to begin from the neck, was nearly six
+to begin from the neck, was nearly six feet
