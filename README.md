@@ -2,4 +2,4 @@
 
 **2023-05-11**
 
-tenth and last only spanned five feet and some inches. In general thickness, they all bore a seemly correspondence to their length. The middle
+tenth and last only spanned five feet and some inches. In general thickness, they all bore a seemly correspondence to their length. The middle ribs
