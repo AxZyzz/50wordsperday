@@ -2,4 +2,4 @@
 
 **2023-05-11**
 
-tenth and last only spanned five feet and some inches. In general thickness, they
+tenth and last only spanned five feet and some inches. In general thickness, they all
