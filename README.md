@@ -2,4 +2,4 @@
 
 **2023-05-11**
 
-tenth and last only spanned five feet
+tenth and last only spanned five feet and
