@@ -2,4 +2,4 @@
 
 **2023-05-12**
 
-ribs, I could not but be struck anew with the circumstance,
+ribs, I could not but be struck anew with the circumstance, so
