@@ -2,4 +2,4 @@
 
 **2023-05-12**
 
-ribs, I could not but be struck anew with the circumstance, so variously repeated in this book, that the skeleton of the whale
+ribs, I could not but be struck anew with the circumstance, so variously repeated in this book, that the skeleton of the whale is
