@@ -2,4 +2,4 @@
 
 **2023-05-13**
 
-which, in life, is greatest in
+which, in life, is greatest in depth.
