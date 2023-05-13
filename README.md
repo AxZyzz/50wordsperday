@@ -2,4 +2,4 @@
 
 **2023-05-13**
 
-which, in life, is greatest in depth. Now, the greatest depth of the invested body of this particular whale must have been at least sixteen feet;
+which, in life, is greatest in depth. Now, the greatest depth of the invested body of this particular whale must have been at least sixteen feet; whereas,
