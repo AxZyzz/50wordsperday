@@ -2,4 +2,4 @@
 
 **2023-05-14**
 
-living magnitude of that part. Besides, for some way, where I now saw but a naked spine, all that had been
+living magnitude of that part. Besides, for some way, where I now saw but a naked spine, all that had been once
