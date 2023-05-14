@@ -2,4 +2,4 @@
 
 **2023-05-14**
 
-living magnitude
+living magnitude of
