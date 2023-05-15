@@ -2,4 +2,4 @@
 
 **2023-05-15**
 
-in place of the weighty and majestic,
+in place of the weighty and majestic, but
