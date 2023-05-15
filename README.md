@@ -2,4 +2,4 @@
 
 **2023-05-15**
 
-in place of
+in place of the
