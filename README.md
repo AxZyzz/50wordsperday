@@ -2,4 +2,4 @@
 
 **2023-05-15**
 
-in place of the weighty and majestic, but boneless flukes, an utter blank! How vain and foolish, then, thought I, for
+in place of the weighty and majestic, but boneless flukes, an utter blank! How vain and foolish, then, thought I, for timid
