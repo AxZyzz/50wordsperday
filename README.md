@@ -2,4 +2,4 @@
 
 **2023-05-15**
 
-in place of the weighty and majestic, but boneless
+in place of the weighty and majestic, but boneless flukes,
