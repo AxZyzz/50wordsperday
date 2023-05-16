@@ -2,4 +2,4 @@
 
 **2023-05-16**
 
-of quickest perils;
+of quickest perils; only
