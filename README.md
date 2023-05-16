@@ -2,4 +2,4 @@
 
 **2023-05-16**
 
-of quickest perils; only when within the
+of quickest perils; only when within the eddyings
