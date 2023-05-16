@@ -2,4 +2,4 @@
 
 **2023-05-16**
 
-of quickest perils; only when within the eddyings of his angry flukes; only on the profound unbounded sea, can the fully invested whale be
+of quickest perils; only when within the eddyings of his angry flukes; only on the profound unbounded sea, can the fully invested whale be truly
