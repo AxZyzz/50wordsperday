@@ -2,4 +2,4 @@
 
 **2023-05-17**
 
-up on end. No speedy enterprise. But now
+up on end. No speedy enterprise. But now it’s
