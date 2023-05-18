@@ -2,4 +2,4 @@
 
 **2023-05-18**
 
-The largest, a middle one, is in width something less than three
+The largest, a middle one, is in width something less than three feet,
