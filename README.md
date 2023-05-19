@@ -2,4 +2,4 @@
 
 **2023-05-19**
 
-ones, but they had been lost by some little cannibal urchins, the
+ones, but they had been lost by some little cannibal urchins, the priest’s
