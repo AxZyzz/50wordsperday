@@ -2,4 +2,4 @@
 
 **2023-05-19**
 
-ones, but they had been lost
+ones, but they had been lost by
