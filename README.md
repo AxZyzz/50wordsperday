@@ -2,4 +2,4 @@
 
 **2023-05-20**
 
-his mighty bulk the whale affords a most congenial theme whereon to enlarge, amplify, and generally
+his mighty bulk the whale affords a most congenial theme whereon to enlarge, amplify, and generally expatiate.
