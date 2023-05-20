@@ -2,4 +2,4 @@
 
 **2023-05-20**
 
-his mighty
+his mighty bulk
