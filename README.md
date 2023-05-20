@@ -2,4 +2,4 @@
 
 **2023-05-20**
 
-his mighty bulk the
+his mighty bulk the whale
