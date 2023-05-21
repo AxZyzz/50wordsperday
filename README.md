@@ -2,4 +2,4 @@
 
 **2023-05-21**
 
-he measures about the waist;
+he measures about the waist; only
