@@ -2,4 +2,4 @@
 
 **2023-05-21**
 
-he measures about the waist; only think of the gigantic involutions of his intestines, where they
+he measures about the waist; only think of the gigantic involutions of his intestines, where they lie
