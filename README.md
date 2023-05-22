@@ -2,4 +2,4 @@
 
 **2023-05-22**
 
-the enterprise;
+the enterprise; not
