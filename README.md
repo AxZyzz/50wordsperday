@@ -2,4 +2,4 @@
 
 **2023-05-22**
 
-the enterprise; not overlooking the minutest seminal
+the enterprise; not overlooking the minutest seminal germs
