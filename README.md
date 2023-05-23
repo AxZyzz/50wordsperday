@@ -2,4 +2,4 @@
 
 **2023-05-23**
 
-Applied to any other creature than
+Applied to any other creature than the
