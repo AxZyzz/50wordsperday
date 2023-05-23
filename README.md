@@ -2,4 +2,4 @@
 
 **2023-05-23**
 
-Applied to
+Applied to any
