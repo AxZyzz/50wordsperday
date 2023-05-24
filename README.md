@@ -2,4 +2,4 @@
 
 **2023-05-24**
 
-said, that whenever it has been convenient to consult one in the
+said, that whenever it has been convenient to consult one in the course
