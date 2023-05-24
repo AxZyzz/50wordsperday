@@ -2,4 +2,4 @@
 
 **2023-05-24**
 
-said, that whenever it has been convenient to consult one in the course of these dissertations, I have invariably
+said, that whenever it has been convenient to consult one in the course of these dissertations, I have invariably used
