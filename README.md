@@ -2,4 +2,4 @@
 
 **2023-05-25**
 
-whale author like me. One often hears of writers that rise and swell with their subject, though it may seem
+whale author like me. One often hears of writers that rise and swell with their subject, though it may seem but
