@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-05-24**
+**2023-05-25**
 
-said, that whenever it has been convenient to consult one in the course of these dissertations, I have invariably used a huge quarto edition of Johnson, expressly purchased for that purpose; because that famous lexicographer’s uncommon personal bulk more fitted him to compile a lexicon to be used by a
+whale
