@@ -2,4 +2,4 @@
 
 **2023-05-26**
 
-inkstand! Friends, hold my arms! For in the mere act of penning my thoughts of this Leviathan,
+inkstand! Friends, hold my arms! For in the mere act of penning my thoughts of this Leviathan, they
