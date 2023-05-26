@@ -2,4 +2,4 @@
 
 **2023-05-26**
 
-inkstand! Friends, hold my
+inkstand! Friends, hold my arms!
