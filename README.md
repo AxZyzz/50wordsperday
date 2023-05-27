@@ -2,4 +2,4 @@
 
 **2023-05-27**
 
-past, present,
+past, present, and
