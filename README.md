@@ -2,4 +2,4 @@
 
 **2023-05-27**
 
-past, present, and to come, with all
+past, present, and to come, with all the
