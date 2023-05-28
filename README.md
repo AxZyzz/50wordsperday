@@ -2,4 +2,4 @@
 
 **2023-05-28**
 
-mighty theme. No great
+mighty theme. No great and
