@@ -2,4 +2,4 @@
 
 **2023-05-28**
 
-mighty theme. No great and enduring volume can
+mighty theme. No great and enduring volume can ever
