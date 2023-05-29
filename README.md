@@ -2,4 +2,4 @@
 
 **2023-05-29**
 
-also a great digger of ditches, canals
+also a great digger of ditches, canals and
