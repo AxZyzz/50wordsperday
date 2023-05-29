@@ -2,4 +2,4 @@
 
 **2023-05-29**
 
-also a great digger of ditches, canals and wells, wine-vaults, cellars, and cisterns of all
+also a great digger of ditches, canals and wells, wine-vaults, cellars, and cisterns of all sorts.
