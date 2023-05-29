@@ -2,4 +2,4 @@
 
 **2023-05-29**
 
-also a great digger of ditches, canals and wells, wine-vaults, cellars, and cisterns of all sorts. Likewise, by way of preliminary, I desire to remind the reader, that while in the earlier geological
+also a great digger of ditches, canals and wells, wine-vaults, cellars, and cisterns of all sorts. Likewise, by way of preliminary, I desire to remind the reader, that while in the earlier geological strata
