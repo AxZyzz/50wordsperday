@@ -2,4 +2,4 @@
 
 **2023-05-30**
 
-what are called the Tertiary formations seem the connecting, or at any rate intercepted links, between the antichronical creatures, and those whose remote posterity are said to have entered the Ark; all
+what are called the Tertiary formations seem the connecting, or at any rate intercepted links, between the antichronical creatures, and those whose remote posterity are said to have entered the Ark; all the
