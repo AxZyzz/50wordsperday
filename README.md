@@ -2,4 +2,4 @@
 
 **2023-05-31**
 
-And though none of them precisely answer to any known species of the present time, they are yet sufficiently akin to them in general
+And though none of them precisely answer to any known species of the present time, they are yet sufficiently akin to them in general respects,
