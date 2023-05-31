@@ -2,4 +2,4 @@
 
 **2023-05-31**
 
-And though none of
+And though none of them
