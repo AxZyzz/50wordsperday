@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-05-31**
+**2023-06-01**
 
-And though none of them precisely answer to any known species of the present time, they are yet sufficiently akin to them in general respects, to justify their taking rank as Cetacean fossils. Detached broken fossils of pre-adamite whales, fragments of their bones and skeletons, have within thirty years past,
+at
