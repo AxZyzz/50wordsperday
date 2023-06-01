@@ -2,4 +2,4 @@
 
 **2023-06-01**
 
-at various intervals, been found at the base of
+at various intervals, been found at the base of the
