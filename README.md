@@ -2,4 +2,4 @@
 
 **2023-06-01**
 
-at various
+at various intervals,
