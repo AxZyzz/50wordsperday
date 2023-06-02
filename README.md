@@ -2,4 +2,4 @@
 
 **2023-06-02**
 
-Dauphine in Paris, a short street opening almost directly upon the palace of the Tuileries; and bones disinterred in excavating the great docks of Antwerp, in Napoleon’s time. Cuvier pronounced these fragments to have
+Dauphine in Paris, a short street opening almost directly upon the palace of the Tuileries; and bones disinterred in excavating the great docks of Antwerp, in Napoleon’s time. Cuvier pronounced these fragments to have belonged
