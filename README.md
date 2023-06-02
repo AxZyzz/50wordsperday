@@ -2,4 +2,4 @@
 
 **2023-06-02**
 
-Dauphine in Paris, a short
+Dauphine in Paris, a short street
