@@ -2,4 +2,4 @@
 
 **2023-06-02**
 
-Dauphine in Paris, a short street opening almost directly upon the palace of the Tuileries; and bones
+Dauphine in Paris, a short street opening almost directly upon the palace of the Tuileries; and bones disinterred
