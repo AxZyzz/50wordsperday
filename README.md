@@ -2,4 +2,4 @@
 
 **2023-06-02**
 
-Dauphine in Paris, a short street opening almost directly upon the palace of the Tuileries; and bones disinterred in excavating the great docks of
+Dauphine in Paris, a short street opening almost directly upon the palace of the Tuileries; and bones disinterred in excavating the great docks of Antwerp,
