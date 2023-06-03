@@ -2,4 +2,4 @@
 
 **2023-06-03**
 
-relics was the almost complete vast skeleton of an extinct monster, found
+relics was the almost complete vast skeleton of an extinct monster, found in
