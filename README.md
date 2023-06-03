@@ -2,4 +2,4 @@
 
 **2023-06-03**
 
-relics was the almost complete vast skeleton of
+relics was the almost complete vast skeleton of an
