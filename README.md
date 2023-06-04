@@ -2,4 +2,4 @@
 
 **2023-06-04**
 
-and bestowed upon it the name of Basilosaurus. But some specimen
+and bestowed upon it the name of Basilosaurus. But some specimen bones
