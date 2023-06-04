@@ -2,4 +2,4 @@
 
 **2023-06-04**
 
-and
+and bestowed
