@@ -2,4 +2,4 @@
 
 **2023-06-05**
 
-this book, that the skeleton
+this book, that the skeleton of
