@@ -2,4 +2,4 @@
 
 **2023-06-05**
 
-this book, that the skeleton of the whale
+this book, that the skeleton of the whale furnishes
