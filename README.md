@@ -2,4 +2,4 @@
 
 **2023-06-06**
 
-the globe have blotted out of existence. When I stand among
+the globe have blotted out of existence. When I stand among these
