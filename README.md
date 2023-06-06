@@ -2,4 +2,4 @@
 
 **2023-06-06**
 
-the globe have
+the globe have blotted
