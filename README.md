@@ -2,4 +2,4 @@
 
 **2023-06-07**
 
-incalculable seniors; I am, by a flood, borne back to that wondrous period, ere time
+incalculable seniors; I am, by a flood, borne back to that wondrous period, ere time itself
