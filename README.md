@@ -2,4 +2,4 @@
 
 **2023-06-08**
 
-hard upon what are now the Tropics; and in all
+hard upon what are now the Tropics; and in all the
