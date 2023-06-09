@@ -2,4 +2,4 @@
 
 **2023-06-09**
 
-Himmalehs. Who can show a pedigree like Leviathan? Ahab’s harpoon had shed older blood than
+Himmalehs. Who can show a pedigree like Leviathan? Ahab’s harpoon had shed older blood than the
