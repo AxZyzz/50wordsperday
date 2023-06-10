@@ -2,4 +2,4 @@
 
 **2023-06-10**
 
-must needs exist after all humane ages are over. But not alone has this Leviathan left his
+must needs exist after all humane ages are over. But not alone has this Leviathan left his pre-adamite
