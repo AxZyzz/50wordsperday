@@ -2,4 +2,4 @@
 
 **2023-06-10**
 
-must needs exist after all humane ages are over. But not alone has this Leviathan left his pre-adamite traces in the stereotype plates of nature, and in limestone and marl bequeathed his
+must needs exist after all humane ages are over. But not alone has this Leviathan left his pre-adamite traces in the stereotype plates of nature, and in limestone and marl bequeathed his ancient
