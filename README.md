@@ -2,4 +2,4 @@
 
 **2023-06-11**
 
-find the unmistakable print of his fin. In an apartment of the great temple of Denderah, some fifty years ago, there was discovered upon the granite ceiling a sculptured and painted planisphere, abounding in centaurs, griffins, and dolphins, similar to the grotesque figures on the celestial
+find the unmistakable print of his fin. In an apartment of the great temple of Denderah, some fifty years ago, there was discovered upon the granite ceiling a sculptured and painted planisphere, abounding in centaurs, griffins, and dolphins, similar to the grotesque figures on the celestial globe
