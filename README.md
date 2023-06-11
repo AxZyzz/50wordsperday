@@ -2,4 +2,4 @@
 
 **2023-06-11**
 
-find the unmistakable print of his fin. In an apartment of the great temple
+find the unmistakable print of his fin. In an apartment of the great temple of
