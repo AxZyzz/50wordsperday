@@ -2,4 +2,4 @@
 
 **2023-06-12**
 
-Gliding among them, old Leviathan swam as of yore; was there swimming in that planisphere, centuries before Solomon was cradled. Nor must there be omitted another strange attestation of the antiquity of the whale, in his own osseous post-diluvian reality,
+Gliding among them, old Leviathan swam as of yore; was there swimming in that planisphere, centuries before Solomon was cradled. Nor must there be omitted another strange attestation of the antiquity of the whale, in his own osseous post-diluvian reality, as
