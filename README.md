@@ -2,4 +2,4 @@
 
 **2023-06-12**
 
-Gliding among them, old Leviathan swam as of yore; was there swimming in that
+Gliding among them, old Leviathan swam as of yore; was there swimming in that planisphere,
