@@ -2,4 +2,4 @@
 
 **2023-06-13**
 
-Barbary traveller. “Not far
+Barbary traveller. “Not far from
