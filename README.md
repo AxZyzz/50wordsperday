@@ -2,4 +2,4 @@
 
 **2023-06-13**
 
-Barbary traveller. “Not far from the Sea-side, they have a Temple, the Rafters and Beams of which are made of Whale-Bones; for Whales of a monstrous size
+Barbary traveller. “Not far from the Sea-side, they have a Temple, the Rafters and Beams of which are made of Whale-Bones; for Whales of a monstrous size are
