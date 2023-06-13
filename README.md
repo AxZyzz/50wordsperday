@@ -2,4 +2,4 @@
 
 **2023-06-13**
 
-Barbary traveller. “Not far from the Sea-side, they have a Temple, the Rafters and
+Barbary traveller. “Not far from the Sea-side, they have a Temple, the Rafters and Beams
