@@ -2,4 +2,4 @@
 
 **2023-06-14**
 
-no Whale can pass it without immediate death. But the
+no Whale can pass it without immediate death. But the truth
