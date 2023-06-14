@@ -2,4 +2,4 @@
 
 **2023-06-14**
 
-no Whale
+no Whale can
