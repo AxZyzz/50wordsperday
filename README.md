@@ -2,4 +2,4 @@
 
 **2023-06-14**
 
-no Whale can pass
+no Whale can pass it
