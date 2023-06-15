@@ -2,4 +2,4 @@
 
 **2023-06-15**
 
-for a Miracle, which lying upon the
+for a Miracle, which lying upon the Ground
