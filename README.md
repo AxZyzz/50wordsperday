@@ -2,4 +2,4 @@
 
 **2023-06-15**
 
-for a Miracle, which lying upon the Ground with its convex part uppermost, makes an Arch, the Head
+for a Miracle, which lying upon the Ground with its convex part uppermost, makes an Arch, the Head of
