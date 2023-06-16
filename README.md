@@ -2,4 +2,4 @@
 
 **2023-06-16**
 
-affirm, that a Prophet who prophesy’d of Mahomet, came from
+affirm, that a Prophet who prophesy’d of Mahomet, came from this
