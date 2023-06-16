@@ -2,4 +2,4 @@
 
 **2023-06-16**
 
-affirm, that a Prophet who prophesy’d of Mahomet, came from this Temple, and some do not stand to assert, that the Prophet Jonas was cast forth
+affirm, that a Prophet who prophesy’d of Mahomet, came from this Temple, and some do not stand to assert, that the Prophet Jonas was cast forth by
