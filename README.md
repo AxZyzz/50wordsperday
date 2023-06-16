@@ -2,4 +2,4 @@
 
 **2023-06-16**
 
-affirm, that a Prophet
+affirm, that a Prophet who
