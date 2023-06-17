@@ -2,4 +2,4 @@
 
 **2023-06-17**
 
-a Nantucketer, and a whaleman, you
+a Nantucketer, and a whaleman, you will
