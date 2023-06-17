@@ -2,4 +2,4 @@
 
 **2023-06-17**
 
-a Nantucketer, and a whaleman, you will silently worship there. CHAPTER 105. Does the Whale’s
+a Nantucketer, and a whaleman, you will silently worship there. CHAPTER 105. Does the Whale’s Magnitude
