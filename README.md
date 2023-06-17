@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-06-16**
+**2023-06-17**
 
-affirm, that a Prophet who prophesy’d of Mahomet, came from this Temple, and some do not stand to assert, that the Prophet Jonas was cast forth by the Whale at the Base of the Temple.” In this Afric Temple of the Whale I leave you, reader, and if you be
+a
