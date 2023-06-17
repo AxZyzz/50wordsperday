@@ -2,4 +2,4 @@
 
 **2023-06-17**
 
-a Nantucketer, and a
+a Nantucketer, and a whaleman,
