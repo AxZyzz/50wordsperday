@@ -2,4 +2,4 @@
 
 **2023-06-17**
 
-a Nantucketer, and a whaleman, you will silently worship there. CHAPTER 105. Does the Whale’s Magnitude Diminish?—Will He Perish? Inasmuch, then, as this Leviathan comes
+a Nantucketer, and a whaleman, you will silently worship there. CHAPTER 105. Does the Whale’s Magnitude Diminish?—Will He Perish? Inasmuch, then, as this Leviathan comes floundering
