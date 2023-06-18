@@ -2,4 +2,4 @@
 
 **2023-06-18**
 
-not degenerated from the
+not degenerated from the original
