@@ -2,4 +2,4 @@
 
 **2023-06-18**
 
-not degenerated from the original bulk of his sires. But upon investigation we find, that not only are the whales of the present
+not degenerated from the original bulk of his sires. But upon investigation we find, that not only are the whales of the present day
