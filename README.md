@@ -2,4 +2,4 @@
 
 **2023-06-18**
 
-not degenerated from the original bulk of
+not degenerated from the original bulk of his
