@@ -2,4 +2,4 @@
 
 **2023-06-19**
 
-found in that Tertiary system, those belonging to its latter formations
+found in that Tertiary system, those belonging to its latter formations exceed
