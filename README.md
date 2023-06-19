@@ -2,4 +2,4 @@
 
 **2023-06-19**
 
-found in that Tertiary system, those belonging to its latter formations exceed in size those
+found in that Tertiary system, those belonging to its latter formations exceed in size those of
