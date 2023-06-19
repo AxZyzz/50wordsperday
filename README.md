@@ -2,4 +2,4 @@
 
 **2023-06-19**
 
-found in that Tertiary system, those belonging to its latter formations exceed in size those of its earlier ones. Of all the pre-adamite whales yet exhumed, by far the
+found in that Tertiary system, those belonging to its latter formations exceed in size those of its earlier ones. Of all the pre-adamite whales yet exhumed, by far the largest
