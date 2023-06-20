@@ -2,4 +2,4 @@
 
 **2023-06-20**
 
-skeleton. Whereas,
+skeleton. Whereas, we
