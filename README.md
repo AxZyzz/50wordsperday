@@ -2,4 +2,4 @@
 
 **2023-06-20**
 
-skeleton. Whereas, we have already
+skeleton. Whereas, we have already seen,
