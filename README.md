@@ -2,4 +2,4 @@
 
 **2023-06-21**
 
-while the whales
+while the whales of
