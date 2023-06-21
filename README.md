@@ -2,4 +2,4 @@
 
 **2023-06-21**
 
-while the whales of the present hour are an advance in magnitude upon those of all previous
+while the whales of the present hour are an advance in magnitude upon those of all previous geological
