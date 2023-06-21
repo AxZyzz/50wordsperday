@@ -2,4 +2,4 @@
 
 **2023-06-21**
 
-while the whales of the present hour are an advance in magnitude upon those of all previous geological periods; may it not be, that since Adam’s
+while the whales of the present hour are an advance in magnitude upon those of all previous geological periods; may it not be, that since Adam’s time
