@@ -2,4 +2,4 @@
 
 **2023-06-21**
 
-while the whales of the present hour are
+while the whales of the present hour are an
