@@ -2,4 +2,4 @@
 
 **2023-06-22**
 
-naturalists generally. For Pliny tells
+naturalists generally. For Pliny tells us
