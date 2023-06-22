@@ -2,4 +2,4 @@
 
 **2023-06-22**
 
-naturalists generally. For Pliny tells us of whales that embraced acres of living bulk, and Aldrovandus
+naturalists generally. For Pliny tells us of whales that embraced acres of living bulk, and Aldrovandus of
