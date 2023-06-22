@@ -2,4 +2,4 @@
 
 **2023-06-22**
 
-naturalists generally. For Pliny tells us of whales that embraced acres of living bulk, and Aldrovandus of others which measured eight hundred feet in length—Rope Walks and Thames Tunnels of Whales! And even in the days of Banks and Solander,
+naturalists generally. For Pliny tells us of whales that embraced acres of living bulk, and Aldrovandus of others which measured eight hundred feet in length—Rope Walks and Thames Tunnels of Whales! And even in the days of Banks and Solander, Cooke’s
