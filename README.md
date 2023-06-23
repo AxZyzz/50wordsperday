@@ -2,4 +2,4 @@
 
 **2023-06-23**
 
-of Sciences setting down certain Iceland Whales (reydan-siskur, or Wrinkled Bellies) at one hundred and twenty yards; that is, three hundred and sixty feet. And Lacépède, the French naturalist,
+of Sciences setting down certain Iceland Whales (reydan-siskur, or Wrinkled Bellies) at one hundred and twenty yards; that is, three hundred and sixty feet. And Lacépède, the French naturalist, in
