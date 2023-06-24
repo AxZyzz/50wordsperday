@@ -2,4 +2,4 @@
 
 **2023-06-24**
 
-one hundred metres, three hundred and twenty-eight feet.
+one hundred metres, three hundred and twenty-eight feet. And
