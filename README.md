@@ -2,4 +2,4 @@
 
 **2023-06-24**
 
-one hundred metres, three hundred and twenty-eight feet. And this work was published so late as A.D. 1825. But will any whaleman believe these stories? No. The whale
+one hundred metres, three hundred and twenty-eight feet. And this work was published so late as A.D. 1825. But will any whaleman believe these stories? No. The whale of
