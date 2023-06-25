@@ -2,4 +2,4 @@
 
 **2023-06-25**
 
-(more than he was), will make bold to tell him so. Because I cannot understand how it is, that while the Egyptian mummies that
+(more than he was), will make bold to tell him so. Because I cannot understand how it is, that while the Egyptian mummies that were
