@@ -2,4 +2,4 @@
 
 **2023-06-25**
 
-(more than he was), will
+(more than he was), will make
