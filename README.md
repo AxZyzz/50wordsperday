@@ -2,4 +2,4 @@
 
 **2023-06-26**
 
-while the cattle and other
+while the cattle and other animals
