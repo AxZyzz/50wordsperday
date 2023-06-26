@@ -2,4 +2,4 @@
 
 **2023-06-26**
 
-while the cattle and other animals sculptured on the oldest Egyptian
+while the cattle and other animals sculptured on the oldest Egyptian and
