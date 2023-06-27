@@ -2,4 +2,4 @@
 
 **2023-06-27**
 
-the face of all this, I will not admit that of all animals the whale alone should have degenerated. But still another inquiry
+the face of all this, I will not admit that of all animals the whale alone should have degenerated. But still another inquiry remains;
