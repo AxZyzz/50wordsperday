@@ -2,4 +2,4 @@
 
 **2023-06-27**
 
-the face
+the face of
