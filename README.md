@@ -2,4 +2,4 @@
 
 **2023-06-27**
 
-the face of all this, I will not admit that
+the face of all this, I will not admit that of
