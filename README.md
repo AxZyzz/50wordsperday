@@ -2,4 +2,4 @@
 
 **2023-06-28**
 
-straits,
+straits, and
