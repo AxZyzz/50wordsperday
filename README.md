@@ -2,4 +2,4 @@
 
 **2023-06-28**
 
-straits, and into the
+straits, and into the remotest
