@@ -2,4 +2,4 @@
 
 **2023-06-29**
 
-the waters, and the last whale, like the last
+the waters, and the last whale, like the last man,
