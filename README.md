@@ -2,4 +2,4 @@
 
 **2023-06-29**
 
-the waters, and the last whale, like the last man, smoke his last pipe, and then himself evaporate in the final puff. Comparing the humped herds of whales with the humped herds of buffalo, which, not forty years ago, overspread by
+the waters, and the last whale, like the last man, smoke his last pipe, and then himself evaporate in the final puff. Comparing the humped herds of whales with the humped herds of buffalo, which, not forty years ago, overspread by tens
