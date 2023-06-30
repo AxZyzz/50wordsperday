@@ -2,4 +2,4 @@
 
 **2023-06-30**
 
-and shook their iron manes and scowled with their
+and shook their iron manes and scowled with their thunder-clotted
