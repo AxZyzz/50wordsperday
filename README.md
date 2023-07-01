@@ -2,4 +2,4 @@
 
 **2023-07-01**
 
-extinction. But you must look at this matter in every light. Though so
+extinction. But you must look at this matter in every light. Though so short
