@@ -2,4 +2,4 @@
 
 **2023-07-02**
 
-that region; and though the cause of this wondrous extermination was the spear of man; yet the
+that region; and though the cause of this wondrous extermination was the spear of man; yet the far
