@@ -2,4 +2,4 @@
 
 **2023-07-02**
 
-that region; and though the cause
+that region; and though the cause of
