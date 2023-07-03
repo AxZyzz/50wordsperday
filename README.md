@@ -2,4 +2,4 @@
 
 **2023-07-03**
 
-and thank God, if at last they carry
+and thank God, if at last they carry home
