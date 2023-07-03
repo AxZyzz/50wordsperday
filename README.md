@@ -2,4 +2,4 @@
 
 **2023-07-03**
 
-and thank
+and thank God,
