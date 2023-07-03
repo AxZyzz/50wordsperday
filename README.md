@@ -2,4 +2,4 @@
 
 **2023-07-03**
 
-and thank God, if at last they carry home the oil of forty fish. Whereas, in the
+and thank God, if at last they carry home the oil of forty fish. Whereas, in the days
