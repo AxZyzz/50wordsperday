@@ -2,4 +2,4 @@
 
 **2023-07-03**
 
-and thank God, if at last they carry home the oil of forty fish. Whereas, in the days of the old Canadian and Indian hunters and trappers of the West, when the far west (in whose sunset suns still
+and thank God, if at last they carry home the oil of forty fish. Whereas, in the days of the old Canadian and Indian hunters and trappers of the West, when the far west (in whose sunset suns still rise)
