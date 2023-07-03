@@ -2,4 +2,4 @@
 
 **2023-07-03**
 
-and thank God, if at last
+and thank God, if at last they
