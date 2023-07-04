@@ -2,4 +2,4 @@
 
 **2023-07-04**
 
-moccasined men, for the same number of months, mounted on horse instead of
+moccasined men, for the same number of months, mounted on horse instead of sailing
