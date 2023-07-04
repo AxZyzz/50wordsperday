@@ -2,4 +2,4 @@
 
 **2023-07-04**
 
-moccasined men, for the
+moccasined men, for the same
