@@ -2,4 +2,4 @@
 
 **2023-07-05**
 
-extinction of the Sperm Whale, for example, that in former years (the latter part of the last century, say) these Leviathans, in small pods, were encountered much oftener than at present, and, in consequence, the voyages
+extinction of the Sperm Whale, for example, that in former years (the latter part of the last century, say) these Leviathans, in small pods, were encountered much oftener than at present, and, in consequence, the voyages were
