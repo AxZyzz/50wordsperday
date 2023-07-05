@@ -2,4 +2,4 @@
 
 **2023-07-05**
 
-extinction of the Sperm Whale, for
+extinction of the Sperm Whale, for example,
