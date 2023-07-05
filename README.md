@@ -2,4 +2,4 @@
 
 **2023-07-05**
 
-extinction
+extinction of
