@@ -2,4 +2,4 @@
 
 **2023-07-06**
 
-elsewhere noticed, those whales,
+elsewhere noticed, those whales, influenced
