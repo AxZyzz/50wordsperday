@@ -2,4 +2,4 @@
 
 **2023-07-06**
 
-elsewhere noticed, those whales, influenced by some views to safety, now swim the seas in immense caravans, so that to a large degree the scattered solitaries,
+elsewhere noticed, those whales, influenced by some views to safety, now swim the seas in immense caravans, so that to a large degree the scattered solitaries, yokes,
