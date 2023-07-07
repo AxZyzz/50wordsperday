@@ -2,4 +2,4 @@
 
 **2023-07-07**
 
-seems the conceit, that because the so-called whale-bone whales no longer haunt many grounds in former years abounding with them,
+seems the conceit, that because the so-called whale-bone whales no longer haunt many grounds in former years abounding with them, hence
