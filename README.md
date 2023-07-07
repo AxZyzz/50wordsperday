@@ -2,4 +2,4 @@
 
 **2023-07-07**
 
-seems the conceit, that because the so-called whale-bone
+seems the conceit, that because the so-called whale-bone whales
