@@ -2,4 +2,4 @@
 
 **2023-07-08**
 
-some other and remoter strand has been very recently startled by the unfamiliar spectacle. Furthermore: concerning these last
+some other and remoter strand has been very recently startled by the unfamiliar spectacle. Furthermore: concerning these last mentioned
