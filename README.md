@@ -2,4 +2,4 @@
 
 **2023-07-08**
 
-some other and remoter strand has been very
+some other and remoter strand has been very recently
