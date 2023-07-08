@@ -2,4 +2,4 @@
 
 **2023-07-08**
 
-some other and remoter strand
+some other and remoter strand has
