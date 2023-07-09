@@ -2,4 +2,4 @@
 
 **2023-07-09**
 
-mountains; so, hunted from the savannas and
+mountains; so, hunted from the savannas and glades
