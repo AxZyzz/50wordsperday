@@ -2,4 +2,4 @@
 
 **2023-07-09**
 
-mountains; so, hunted from the savannas and glades of the middle seas, the whale-bone whales can at
+mountains; so, hunted from the savannas and glades of the middle seas, the whale-bone whales can at last
