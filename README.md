@@ -2,4 +2,4 @@
 
 **2023-07-10**
 
-to all pursuit from man.
+to all pursuit from man. But
