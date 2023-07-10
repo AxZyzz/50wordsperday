@@ -2,4 +2,4 @@
 
 **2023-07-10**
 
-to all pursuit from man. But as perhaps fifty of these whale-bone whales are harpooned for one cachalot, some philosophers of the forecastle have concluded that this
+to all pursuit from man. But as perhaps fifty of these whale-bone whales are harpooned for one cachalot, some philosophers of the forecastle have concluded that this positive
