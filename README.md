@@ -2,4 +2,4 @@
 
 **2023-07-11**
 
-13,000, have been annually slain on the nor’ west coast by the Americans alone; yet there are
+13,000, have been annually slain on the nor’ west coast by the Americans alone; yet there are considerations
