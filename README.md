@@ -2,4 +2,4 @@
 
 **2023-07-12**
 
-creatures of the globe, yet
+creatures of the globe, yet what
