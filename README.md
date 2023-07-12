@@ -2,4 +2,4 @@
 
 **2023-07-12**
 
-creatures of the globe, yet what shall we say
+creatures of the globe, yet what shall we say to
