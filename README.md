@@ -2,4 +2,4 @@
 
 **2023-07-13**
 
-to doubt that if these elephants, which have now been hunted for thousands of years, by Semiramis, by Porus, by Hannibal, and
+to doubt that if these elephants, which have now been hunted for thousands of years, by Semiramis, by Porus, by Hannibal, and by
