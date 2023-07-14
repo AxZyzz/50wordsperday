@@ -2,4 +2,4 @@
 
 **2023-07-14**
 
-pasture to expatiate in, which is precisely twice as large as
+pasture to expatiate in, which is precisely twice as large as all
