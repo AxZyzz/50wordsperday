@@ -2,4 +2,4 @@
 
 **2023-07-14**
 
-pasture to expatiate in, which is precisely twice as large as all Asia, both Americas, Europe and
+pasture to expatiate in, which is precisely twice as large as all Asia, both Americas, Europe and Africa,
