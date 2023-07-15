@@ -2,4 +2,4 @@
 
 **2023-07-15**
 
-more, therefore at any one
+more, therefore at any one period
