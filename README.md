@@ -2,4 +2,4 @@
 
 **2023-07-15**
 
-more, therefore at any one period of time, several distinct adult generations must
+more, therefore at any one period of time, several distinct adult generations must be
