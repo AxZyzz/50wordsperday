@@ -2,4 +2,4 @@
 
 **2023-07-16**
 
-were alive seventy-five years
+were alive seventy-five years ago;
