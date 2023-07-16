@@ -2,4 +2,4 @@
 
 **2023-07-16**
 
-were alive seventy-five years ago; and adding this countless host to the present human population of the globe. Wherefore, for all these things, we account the
+were alive seventy-five years ago; and adding this countless host to the present human population of the globe. Wherefore, for all these things, we account the whale
