@@ -2,4 +2,4 @@
 
 **2023-07-16**
 
-were alive seventy-five years ago; and adding this countless host to the present
+were alive seventy-five years ago; and adding this countless host to the present human
