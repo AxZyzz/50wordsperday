@@ -2,4 +2,4 @@
 
 **2023-07-16**
 
-were
+were alive
