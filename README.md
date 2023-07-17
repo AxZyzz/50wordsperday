@@ -2,4 +2,4 @@
 
 **2023-07-17**
 
-site of the Tuileries, and Windsor Castle, and the Kremlin. In Noah’s flood he despised Noah’s Ark;
+site of the Tuileries, and Windsor Castle, and the Kremlin. In Noah’s flood he despised Noah’s Ark; and
