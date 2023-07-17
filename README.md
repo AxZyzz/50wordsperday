@@ -2,4 +2,4 @@
 
 **2023-07-17**
 
-site of the Tuileries, and Windsor
+site of the Tuileries, and Windsor Castle,
