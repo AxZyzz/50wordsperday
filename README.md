@@ -2,4 +2,4 @@
 
 **2023-07-18**
 
-equatorial flood, spout his frothed defiance to the skies. CHAPTER 106. Ahab’s Leg. The precipitating manner in
+equatorial flood, spout his frothed defiance to the skies. CHAPTER 106. Ahab’s Leg. The precipitating manner in which
