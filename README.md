@@ -2,4 +2,4 @@
 
 **2023-07-18**
 
-equatorial flood, spout his frothed
+equatorial flood, spout his frothed defiance
