@@ -2,4 +2,4 @@
 
 **2023-07-19**
 
-boat that his ivory leg had received a half-splintering shock. And when after gaining
+boat that his ivory leg had received a half-splintering shock. And when after gaining his
