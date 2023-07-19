@@ -2,4 +2,4 @@
 
 **2023-07-19**
 
-boat that his ivory leg had received a
+boat that his ivory leg had received a half-splintering
