@@ -2,4 +2,4 @@
 
 **2023-07-20**
 
-received such an additional twist and wrench, that though it still remained
+received such an additional twist and wrench, that though it still remained entire,
