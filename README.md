@@ -2,4 +2,4 @@
 
 **2023-07-21**
 
-condition of that
+condition of that dead
