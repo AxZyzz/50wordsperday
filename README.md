@@ -2,4 +2,4 @@
 
 **2023-07-21**
 
-condition of that dead bone upon which he partly stood. For it
+condition of that dead bone upon which he partly stood. For it had
