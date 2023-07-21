@@ -2,4 +2,4 @@
 
 **2023-07-21**
 
-condition of that dead bone upon which he partly stood. For it had not been very long prior to
+condition of that dead bone upon which he partly stood. For it had not been very long prior to the
