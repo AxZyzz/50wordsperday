@@ -2,4 +2,4 @@
 
 **2023-07-21**
 
-condition of that dead bone
+condition of that dead bone upon
