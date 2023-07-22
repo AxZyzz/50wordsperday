@@ -2,4 +2,4 @@
 
 **2023-07-22**
 
-been so violently displaced,
+been so violently displaced, that
