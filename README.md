@@ -2,4 +2,4 @@
 
 **2023-07-22**
 
-been so violently displaced, that it had stake-wise smitten, and all but pierced his groin; nor was it
+been so violently displaced, that it had stake-wise smitten, and all but pierced his groin; nor was it without
