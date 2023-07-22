@@ -2,4 +2,4 @@
 
 **2023-07-22**
 
-been so violently displaced, that it had
+been so violently displaced, that it had stake-wise
