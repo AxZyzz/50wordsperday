@@ -2,4 +2,4 @@
 
 **2023-07-23**
 
-but the direct issue
+but the direct issue of
