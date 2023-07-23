@@ -2,4 +2,4 @@
 
 **2023-07-23**
 
-but the direct issue of a former woe; and he
+but the direct issue of a former woe; and he too
