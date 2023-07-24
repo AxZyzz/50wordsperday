@@ -2,4 +2,4 @@
 
 **2023-07-24**
 
-more than equally, thought Ahab; since both the ancestry and posterity
+more than equally, thought Ahab; since both the ancestry and posterity of
