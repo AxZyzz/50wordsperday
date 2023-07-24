@@ -2,4 +2,4 @@
 
 **2023-07-24**
 
-more than equally, thought Ahab; since both the ancestry and posterity of Grief go further than the ancestry and posterity of Joy. For, not to hint
+more than equally, thought Ahab; since both the ancestry and posterity of Grief go further than the ancestry and posterity of Joy. For, not to hint of
