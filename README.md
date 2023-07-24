@@ -2,4 +2,4 @@
 
 **2023-07-24**
 
-more than equally,
+more than equally, thought
