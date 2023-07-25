@@ -2,4 +2,4 @@
 
 **2023-07-25**
 
-for the other world, but, on the contrary, shall be
+for the other world, but, on the contrary, shall be followed
