@@ -2,4 +2,4 @@
 
 **2023-07-26**
 
-in the deeper analysis
+in the deeper analysis of
