@@ -2,4 +2,4 @@
 
 **2023-07-26**
 
-in the deeper analysis of the thing. For, thought
+in the deeper analysis of the thing. For, thought Ahab,
