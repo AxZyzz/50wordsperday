@@ -2,4 +2,4 @@
 
 **2023-07-27**
 
-To trail the genealogies of these high
+To trail the genealogies of these high mortal
