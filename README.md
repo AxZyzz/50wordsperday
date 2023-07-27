@@ -2,4 +2,4 @@
 
 **2023-07-27**
 
-To trail the
+To trail the genealogies
