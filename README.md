@@ -2,4 +2,4 @@
 
 **2023-07-27**
 
-To trail the genealogies of these high mortal miseries, carries us at last among the sourceless primogenitures of the
+To trail the genealogies of these high mortal miseries, carries us at last among the sourceless primogenitures of the gods;
