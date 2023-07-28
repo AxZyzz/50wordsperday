@@ -2,4 +2,4 @@
 
 **2023-07-28**
 
-ever glad. The ineffaceable, sad birth-mark in the brow of man, is but the stamp of sorrow in the signers. Unwittingly here a secret has been divulged, which perhaps might more properly, in set way,
+ever glad. The ineffaceable, sad birth-mark in the brow of man, is but the stamp of sorrow in the signers. Unwittingly here a secret has been divulged, which perhaps might more properly, in set way, have
