@@ -2,4 +2,4 @@
 
 **2023-07-28**
 
-ever glad. The ineffaceable, sad birth-mark in the brow of man, is but the
+ever glad. The ineffaceable, sad birth-mark in the brow of man, is but the stamp
