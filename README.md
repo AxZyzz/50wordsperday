@@ -2,4 +2,4 @@
 
 **2023-07-28**
 
-ever glad. The
+ever glad. The ineffaceable,
