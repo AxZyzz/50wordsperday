@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-07-27**
+**2023-07-28**
 
-To trail the genealogies of these high mortal miseries, carries us at last among the sourceless primogenitures of the gods; so that, in the face of all the glad, hay-making suns, and soft cymballing, round harvest-moons, we must needs give in to this: that the gods themselves are not for
+ever
