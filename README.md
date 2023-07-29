@@ -2,4 +2,4 @@
 
 **2023-07-29**
 
-mystery to some, why
+mystery to some, why it
