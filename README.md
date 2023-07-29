@@ -2,4 +2,4 @@
 
 **2023-07-29**
 
-mystery to some, why it was, that for a certain period,
+mystery to some, why it was, that for a certain period, both
