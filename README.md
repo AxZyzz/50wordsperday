@@ -2,4 +2,4 @@
 
 **2023-07-30**
 
-reason for this thing appeared by no means adequate; though, indeed,
+reason for this thing appeared by no means adequate; though, indeed, as
