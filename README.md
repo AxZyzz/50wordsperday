@@ -2,4 +2,4 @@
 
 **2023-07-30**
 
-reason for this thing appeared by no means adequate; though, indeed, as touching all Ahab’s
+reason for this thing appeared by no means adequate; though, indeed, as touching all Ahab’s deeper
