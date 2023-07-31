@@ -2,4 +2,4 @@
 
 **2023-07-31**
 
-his temporary recluseness. And not
+his temporary recluseness. And not only
