@@ -2,4 +2,4 @@
 
 **2023-08-01**
 
-from the land
+from the land of
