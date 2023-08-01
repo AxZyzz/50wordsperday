@@ -2,4 +2,4 @@
 
 **2023-08-01**
 
-from the land of spirits
+from the land of spirits and
