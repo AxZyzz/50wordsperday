@@ -2,4 +2,4 @@
 
 **2023-08-01**
 
-from the land of spirits and of wails. So that, through their zeal for
+from the land of spirits and of wails. So that, through their zeal for him,
