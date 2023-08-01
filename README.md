@@ -2,4 +2,4 @@
 
 **2023-08-01**
 
-from the land of spirits and of wails. So that, through their zeal for him, they had all conspired, so far
+from the land of spirits and of wails. So that, through their zeal for him, they had all conspired, so far as
