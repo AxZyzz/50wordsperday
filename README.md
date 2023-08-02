@@ -2,4 +2,4 @@
 
 **2023-08-02**
 
-upon the Pequod’s
+upon the Pequod’s decks.
