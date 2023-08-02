@@ -2,4 +2,4 @@
 
 **2023-08-02**
 
-upon the Pequod’s decks. But be all this as it may; let the unseen, ambiguous synod in the air, or the vindictive princes and potentates
+upon the Pequod’s decks. But be all this as it may; let the unseen, ambiguous synod in the air, or the vindictive princes and potentates of
