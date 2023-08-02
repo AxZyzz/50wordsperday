@@ -2,4 +2,4 @@
 
 **2023-08-02**
 
-upon the Pequod’s decks. But be all this as it may; let
+upon the Pequod’s decks. But be all this as it may; let the
