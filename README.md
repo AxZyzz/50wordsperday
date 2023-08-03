@@ -2,4 +2,4 @@
 
 **2023-08-03**
 
-carpenter. And when that functionary appeared before him,
+carpenter. And when that functionary appeared before him, he
