@@ -2,4 +2,4 @@
 
 **2023-08-03**
 
-carpenter. And when that functionary appeared before him, he bade him without delay set about
+carpenter. And when that functionary appeared before him, he bade him without delay set about making
