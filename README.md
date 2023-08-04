@@ -2,4 +2,4 @@
 
 **2023-08-04**
 
-careful selection of the stoutest, clearest-grained stuff might
+careful selection of the stoutest, clearest-grained stuff might be
