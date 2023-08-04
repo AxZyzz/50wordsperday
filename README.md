@@ -2,4 +2,4 @@
 
 **2023-08-04**
 
-careful selection of the stoutest, clearest-grained stuff might be secured. This done, the
+careful selection of the stoutest, clearest-grained stuff might be secured. This done, the carpenter
