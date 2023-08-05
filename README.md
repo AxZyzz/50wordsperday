@@ -2,4 +2,4 @@
 
 **2023-08-05**
 
-out of its temporary idleness in
+out of its temporary idleness in the
