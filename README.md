@@ -2,4 +2,4 @@
 
 **2023-08-05**
 
-out of its
+out of its temporary
