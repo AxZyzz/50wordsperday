@@ -2,4 +2,4 @@
 
 **2023-08-06**
 
-he seems a wonder, a grandeur, and
+he seems a wonder, a grandeur, and a
