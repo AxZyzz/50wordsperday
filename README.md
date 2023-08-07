@@ -2,4 +2,4 @@
 
 **2023-08-07**
 
-abstraction; the Pequod’s carpenter was no duplicate; hence,
+abstraction; the Pequod’s carpenter was no duplicate; hence, he
