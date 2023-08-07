@@ -2,4 +2,4 @@
 
 **2023-08-07**
 
-abstraction; the Pequod’s carpenter was
+abstraction; the Pequod’s carpenter was no
