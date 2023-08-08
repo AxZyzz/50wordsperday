@@ -2,4 +2,4 @@
 
 **2023-08-08**
 
-pursuit being the ancient and outbranching trunk of all those
+pursuit being the ancient and outbranching trunk of all those numerous
