@@ -2,4 +2,4 @@
 
 **2023-08-08**
 
-pursuit being the ancient
+pursuit being the ancient and
