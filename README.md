@@ -2,4 +2,4 @@
 
 **2023-08-08**
 
-pursuit being the ancient and outbranching trunk of all those numerous handicrafts which more or less have to do with
+pursuit being the ancient and outbranching trunk of all those numerous handicrafts which more or less have to do with wood
