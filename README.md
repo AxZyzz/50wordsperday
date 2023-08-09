@@ -2,4 +2,4 @@
 
 **2023-08-09**
 
-continually recurring in a large ship, upon a three
+continually recurring in a large ship, upon a three or
