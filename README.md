@@ -2,4 +2,4 @@
 
 **2023-08-09**
 
-continually recurring in
+continually recurring in a
