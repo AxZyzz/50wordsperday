@@ -2,4 +2,4 @@
 
 **2023-08-09**
 
-continually recurring in a large ship, upon a three or four years’ voyage, in uncivilized and far-distant seas. For
+continually recurring in a large ship, upon a three or four years’ voyage, in uncivilized and far-distant seas. For not
