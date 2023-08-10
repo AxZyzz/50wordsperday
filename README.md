@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-08-09**
+**2023-08-10**
 
-continually recurring in a large ship, upon a three or four years’ voyage, in uncivilized and far-distant seas. For not to speak of his readiness in ordinary duties:—repairing stove boats, sprung spars, reforming the shape of clumsy-bladed oars, inserting bull’s eyes in the deck, or new tree-nails in the side
+planks,
