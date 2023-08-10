@@ -2,4 +2,4 @@
 
 **2023-08-10**
 
-planks, and other miscellaneous
+planks, and other miscellaneous matters
