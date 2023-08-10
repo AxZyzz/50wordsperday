@@ -2,4 +2,4 @@
 
 **2023-08-10**
 
-planks, and other miscellaneous matters more directly pertaining to his special business; he was moreover unhesitatingly expert in
+planks, and other miscellaneous matters more directly pertaining to his special business; he was moreover unhesitatingly expert in all
