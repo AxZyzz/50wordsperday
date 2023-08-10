@@ -2,4 +2,4 @@
 
 **2023-08-10**
 
-planks, and other miscellaneous matters more directly pertaining
+planks, and other miscellaneous matters more directly pertaining to
