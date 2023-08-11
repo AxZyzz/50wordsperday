@@ -2,4 +2,4 @@
 
 **2023-08-11**
 
-several vices, of different
+several vices, of different sizes,
