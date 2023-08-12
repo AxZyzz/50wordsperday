@@ -2,4 +2,4 @@
 
 **2023-08-12**
 
-into one of
+into one of his
