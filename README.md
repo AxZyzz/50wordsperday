@@ -2,4 +2,4 @@
 
 **2023-08-12**
 
-into one of his ever-ready vices, and straightway files it smaller. A lost land-bird of strange plumage strays on board, and is made a captive: out of clean shaved rods of right-whale
+into one of his ever-ready vices, and straightway files it smaller. A lost land-bird of strange plumage strays on board, and is made a captive: out of clean shaved rods of right-whale bone,
