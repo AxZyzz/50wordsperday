@@ -2,4 +2,4 @@
 
 **2023-08-13**
 
-his wrist: the
+his wrist: the carpenter
