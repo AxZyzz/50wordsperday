@@ -2,4 +2,4 @@
 
 **2023-08-15**
 
-if he would have him draw
+if he would have him draw the
