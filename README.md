@@ -2,4 +2,4 @@
 
 **2023-08-16**
 
-thus
+thus variously
