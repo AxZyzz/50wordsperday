@@ -2,4 +2,4 @@
 
 **2023-08-16**
 
-thus variously accomplished
+thus variously accomplished and
