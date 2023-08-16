@@ -2,4 +2,4 @@
 
 **2023-08-16**
 
-thus variously accomplished and with such liveliness of expertness in him, too; all this would seem to argue some uncommon vivacity
+thus variously accomplished and with such liveliness of expertness in him, too; all this would seem to argue some uncommon vivacity of
