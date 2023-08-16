@@ -2,4 +2,4 @@
 
 **2023-08-16**
 
-thus variously accomplished and with such liveliness of expertness in him, too; all this would
+thus variously accomplished and with such liveliness of expertness in him, too; all this would seem
