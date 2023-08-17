@@ -2,4 +2,4 @@
 
 **2023-08-17**
 
-off into the surrounding infinite of things, that it seemed one with the general stolidity discernible in the whole visible world; which while pauselessly
+off into the surrounding infinite of things, that it seemed one with the general stolidity discernible in the whole visible world; which while pauselessly active
