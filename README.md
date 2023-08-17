@@ -2,4 +2,4 @@
 
 **2023-08-17**
 
-off into the surrounding infinite of
+off into the surrounding infinite of things,
