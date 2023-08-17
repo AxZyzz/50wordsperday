@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-08-16**
+**2023-08-17**
 
-thus variously accomplished and with such liveliness of expertness in him, too; all this would seem to argue some uncommon vivacity of intelligence. But not precisely so. For nothing was this man more remarkable, than for a certain impersonal stolidity as it were; impersonal, I say; for it so shaded
+off
