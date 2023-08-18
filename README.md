@@ -2,4 +2,4 @@
 
 **2023-08-18**
 
-too, as it appeared, an all-ramifying heartlessness;—yet was
+too, as it appeared, an all-ramifying heartlessness;—yet was it
