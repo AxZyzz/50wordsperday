@@ -2,4 +2,4 @@
 
 **2023-08-18**
 
-too, as it appeared, an all-ramifying heartlessness;—yet was it oddly dashed at times, with an old, crutch-like, antediluvian, wheezing humorousness, not unstreaked now
+too, as it appeared, an all-ramifying heartlessness;—yet was it oddly dashed at times, with an old, crutch-like, antediluvian, wheezing humorousness, not unstreaked now and
