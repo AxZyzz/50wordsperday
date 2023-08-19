@@ -2,4 +2,4 @@
 
 **2023-08-19**
 
-Was it
+Was it that
