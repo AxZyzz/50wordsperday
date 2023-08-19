@@ -2,4 +2,4 @@
 
 **2023-08-19**
 
-Was it that this old carpenter had been
+Was it that this old carpenter had been a
