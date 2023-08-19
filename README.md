@@ -2,4 +2,4 @@
 
 **2023-08-19**
 
-Was it that this old carpenter had been a life-long wanderer, whose much rolling, to and fro, not only had gathered no
+Was it that this old carpenter had been a life-long wanderer, whose much rolling, to and fro, not only had gathered no moss;
