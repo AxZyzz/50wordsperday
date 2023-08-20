@@ -2,4 +2,4 @@
 
 **2023-08-20**
 
-a new-born babe; living without premeditated reference to this world or the
+a new-born babe; living without premeditated reference to this world or the next.
