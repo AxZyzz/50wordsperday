@@ -2,4 +2,4 @@
 
 **2023-08-20**
 
-a new-born babe; living
+a new-born babe; living without
