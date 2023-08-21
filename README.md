@@ -2,4 +2,4 @@
 
 **2023-08-21**
 
-had been tutored to it, or by any intermixture of
+had been tutored to it, or by any intermixture of all
