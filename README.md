@@ -2,4 +2,4 @@
 
 **2023-08-21**
 
-had been tutored to it,
+had been tutored to it, or
