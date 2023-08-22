@@ -2,4 +2,4 @@
 
 **2023-08-22**
 
-fingers. He was like one of
+fingers. He was like one of those
