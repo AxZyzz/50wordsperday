@@ -2,4 +2,4 @@
 
 **2023-08-22**
 
-fingers. He was like one of those unreasoning but still highly
+fingers. He was like one of those unreasoning but still highly useful,
