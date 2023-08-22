@@ -2,4 +2,4 @@
 
 **2023-08-22**
 
-fingers. He was like one of those unreasoning but still highly useful, _multum in parvo_, Sheffield contrivances, assuming
+fingers. He was like one of those unreasoning but still highly useful, _multum in parvo_, Sheffield contrivances, assuming the
