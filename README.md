@@ -2,4 +2,4 @@
 
 **2023-08-22**
 
-fingers. He
+fingers. He was
