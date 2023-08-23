@@ -2,4 +2,4 @@
 
 **2023-08-23**
 
-to use the carpenter for a screw-driver, all they had to do was
+to use the carpenter for a screw-driver, all they had to do was to
