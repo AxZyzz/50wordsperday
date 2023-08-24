@@ -2,4 +2,4 @@
 
 **2023-08-24**
 
-mere machine of an
+mere machine of an automaton.
