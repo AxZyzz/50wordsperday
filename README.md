@@ -2,4 +2,4 @@
 
 **2023-08-24**
 
-mere machine of an automaton. If he did not have a common soul in him, he had a subtle something
+mere machine of an automaton. If he did not have a common soul in him, he had a subtle something that
