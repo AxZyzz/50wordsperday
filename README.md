@@ -2,4 +2,4 @@
 
 **2023-08-25**
 
-had abided for now
+had abided for now some
