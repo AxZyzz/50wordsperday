@@ -2,4 +2,4 @@
 
 **2023-08-25**
 
-had abided
+had abided for
