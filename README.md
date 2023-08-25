@@ -2,4 +2,4 @@
 
 **2023-08-25**
 
-had abided for now some sixty years or
+had abided for now some sixty years or more.
