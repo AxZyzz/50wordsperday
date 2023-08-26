@@ -2,4 +2,4 @@
 
 **2023-08-26**
 
-and this soliloquizer on guard there, and talking all
+and this soliloquizer on guard there, and talking all the
