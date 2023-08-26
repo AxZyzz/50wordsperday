@@ -2,4 +2,4 @@
 
 **2023-08-26**
 
-and this soliloquizer on guard there, and talking all the time to keep himself awake. CHAPTER 108. Ahab and the Carpenter. The Deck—First Night Watch. (_Carpenter standing before his
+and this soliloquizer on guard there, and talking all the time to keep himself awake. CHAPTER 108. Ahab and the Carpenter. The Deck—First Night Watch. (_Carpenter standing before his vice-bench,
