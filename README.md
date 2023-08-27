@@ -2,4 +2,4 @@
 
 **2023-08-27**
 
-in the vice. Slabs of ivory, leather straps,
+in the vice. Slabs of ivory, leather straps, pads,
