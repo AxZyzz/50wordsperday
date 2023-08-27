@@ -2,4 +2,4 @@
 
 **2023-08-27**
 
-in the vice. Slabs of ivory, leather straps, pads, screws, and various tools of all sorts lying about the
+in the vice. Slabs of ivory, leather straps, pads, screws, and various tools of all sorts lying about the bench.
