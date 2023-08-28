@@ -2,4 +2,4 @@
 
 **2023-08-28**
 
-that is soft which should be hard. So we go,
+that is soft which should be hard. So we go, who
