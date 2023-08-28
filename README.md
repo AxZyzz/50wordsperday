@@ -2,4 +2,4 @@
 
 **2023-08-28**
 
-that is soft which should be
+that is soft which should be hard.
