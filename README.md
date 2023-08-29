@@ -2,4 +2,4 @@
 
 **2023-08-29**
 
-for working in dead lumber. Saw a live tree, and you don’t get this dust; amputate a live bone, and you don’t get it (_sneezes_). Come, come, you old
+for working in dead lumber. Saw a live tree, and you don’t get this dust; amputate a live bone, and you don’t get it (_sneezes_). Come, come, you old Smut,
