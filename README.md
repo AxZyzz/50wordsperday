@@ -2,4 +2,4 @@
 
 **2023-08-29**
 
-for working in dead lumber. Saw a live tree, and you don’t
+for working in dead lumber. Saw a live tree, and you don’t get
