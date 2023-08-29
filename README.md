@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-08-28**
+**2023-08-29**
 
-that is soft which should be hard. So we go, who file old jaws and shinbones. Let’s try another. Aye, now, this works better (_sneezes_). Halloa, this bone dust is (_sneezes_)—why it’s (_sneezes_)—yes it’s (_sneezes_)—bless my soul, it won’t let me speak! This is what an old fellow gets now
+for
