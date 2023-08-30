@@ -2,4 +2,4 @@
 
 **2023-08-30**
 
-there’s no knee-joint to make; that might puzzle a little;
+there’s no knee-joint to make; that might puzzle a little; but
