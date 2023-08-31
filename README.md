@@ -2,4 +2,4 @@
 
 **2023-08-31**
 
-(_sneezes_) scraped to a lady in a parlor. Those buckskin legs
+(_sneezes_) scraped to a lady in a parlor. Those buckskin legs and
