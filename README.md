@@ -2,4 +2,4 @@
 
 **2023-09-02**
 
-carpenter continues sneezing at times._) Well, manmaker! Just in time,
+carpenter continues sneezing at times._) Well, manmaker! Just in time, sir.
