@@ -2,4 +2,4 @@
 
 **2023-09-04**
 
-about? He must be forging the buckle-screw, sir, now. Right. It’s a partnership; he supplies the muscle part. He makes a fierce red
+about? He must be forging the buckle-screw, sir, now. Right. It’s a partnership; he supplies the muscle part. He makes a fierce red flame
