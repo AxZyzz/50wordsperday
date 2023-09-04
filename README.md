@@ -2,4 +2,4 @@
 
 **2023-09-04**
 
-about? He must be forging the buckle-screw, sir, now. Right. It’s a partnership; he supplies the muscle part.
+about? He must be forging the buckle-screw, sir, now. Right. It’s a partnership; he supplies the muscle part. He
