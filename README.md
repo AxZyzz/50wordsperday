@@ -2,4 +2,4 @@
 
 **2023-09-05**
 
-meaning thing,
+meaning thing, that
