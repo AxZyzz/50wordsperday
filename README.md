@@ -2,4 +2,4 @@
 
 **2023-09-05**
 
-meaning thing, that that old Greek, Prometheus, who
+meaning thing, that that old Greek, Prometheus, who made
