@@ -2,4 +2,4 @@
 
 **2023-09-05**
 
-meaning thing, that that old Greek,
+meaning thing, that that old Greek, Prometheus,
