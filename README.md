@@ -2,4 +2,4 @@
 
 **2023-09-06**
 
-of. Carpenter, when he’s through with that buckle, tell
+of. Carpenter, when he’s through with that buckle, tell him
