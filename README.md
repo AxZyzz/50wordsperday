@@ -2,4 +2,4 @@
 
 **2023-09-07**
 
-modelled after the Thames Tunnel; then, legs with roots to ’em, to stay in one place; then, arms three feet
+modelled after the Thames Tunnel; then, legs with roots to ’em, to stay in one place; then, arms three feet through
