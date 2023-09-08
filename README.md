@@ -2,4 +2,4 @@
 
 **2023-09-08**
 
-but put a sky-light on top of his head to illuminate inwards. There, take the order, and away. Now, what’s he speaking about,
+but put a sky-light on top of his head to illuminate inwards. There, take the order, and away. Now, what’s he speaking about, and
