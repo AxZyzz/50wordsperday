@@ -2,4 +2,4 @@
 
 **2023-09-08**
 
-but put a sky-light on top of
+but put a sky-light on top of his
