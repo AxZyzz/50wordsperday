@@ -2,4 +2,4 @@
 
 **2023-09-09**
 
-No, no, no; I must have a
+No, no, no; I must have a lantern.
