@@ -2,4 +2,4 @@
 
 **2023-09-10**
 
-that’s—but no;—a very tidy, and, I may say, an extremely gentlemanlike sort of
+that’s—but no;—a very tidy, and, I may say, an extremely gentlemanlike sort of business
