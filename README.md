@@ -2,4 +2,4 @@
 
 **2023-09-11**
 
-the hint, then; and when thou
+the hint, then; and when thou art
