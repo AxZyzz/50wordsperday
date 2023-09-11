@@ -2,4 +2,4 @@
 
 **2023-09-11**
 
-the hint, then; and when thou art dead, never bury thyself under
+the hint, then; and when thou art dead, never bury thyself under living
