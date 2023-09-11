@@ -2,4 +2,4 @@
 
 **2023-09-11**
 
-the hint, then;
+the hint, then; and
