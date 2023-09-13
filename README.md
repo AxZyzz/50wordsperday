@@ -2,4 +2,4 @@
 
 **2023-09-13**
 
-have heard something curious on that
+have heard something curious on that score,
