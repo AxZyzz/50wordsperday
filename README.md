@@ -2,4 +2,4 @@
 
 **2023-09-13**
 
-have heard something curious on that score, sir; how that a dismasted man never entirely loses the
+have heard something curious on that score, sir; how that a dismasted man never entirely loses the feeling
