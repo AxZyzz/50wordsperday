@@ -2,4 +2,4 @@
 
 **2023-09-13**
 
-have heard something curious on that score, sir; how
+have heard something curious on that score, sir; how that
