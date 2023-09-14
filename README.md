@@ -2,4 +2,4 @@
 
 **2023-09-14**
 
-in the place where
+in the place where mine
