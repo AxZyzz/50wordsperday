@@ -2,4 +2,4 @@
 
 **2023-09-14**
 
-in the place where mine once was;
+in the place where mine once was; so,
