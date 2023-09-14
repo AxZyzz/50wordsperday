@@ -2,4 +2,4 @@
 
 **2023-09-14**
 
-in the place where mine once was; so, now, here is only one distinct leg to the eye, yet two to the soul. Where thou feelest tingling life; there, exactly
+in the place where mine once was; so, now, here is only one distinct leg to the eye, yet two to the soul. Where thou feelest tingling life; there, exactly there,
