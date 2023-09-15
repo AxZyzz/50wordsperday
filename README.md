@@ -2,4 +2,4 @@
 
 **2023-09-15**
 
-How dost thou know that some entire, living,
+How dost thou know that some entire, living, thinking
