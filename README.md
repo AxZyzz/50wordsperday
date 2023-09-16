@@ -2,4 +2,4 @@
 
 **2023-09-16**
 
-of my crushed leg, though it be now so long dissolved; then, why mayst not thou,
+of my crushed leg, though it be now so long dissolved; then, why mayst not thou, carpenter,
