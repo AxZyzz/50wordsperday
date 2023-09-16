@@ -2,4 +2,4 @@
 
 **2023-09-16**
 
-of my crushed leg, though
+of my crushed leg, though it
