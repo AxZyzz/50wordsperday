@@ -2,4 +2,4 @@
 
 **2023-09-18**
 
-a bone to stand on! Cursed
+a bone to stand on! Cursed be
