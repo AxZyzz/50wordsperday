@@ -2,4 +2,4 @@
 
 **2023-09-18**
 
-a bone to stand on! Cursed be that mortal inter-indebtedness which will not do away with ledgers. I
+a bone to stand on! Cursed be that mortal inter-indebtedness which will not do away with ledgers. I would
