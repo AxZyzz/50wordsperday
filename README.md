@@ -2,4 +2,4 @@
 
 **2023-09-19**
 
-the Roman empire (which was the world’s);
+the Roman empire (which was the world’s); and
