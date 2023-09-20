@@ -2,4 +2,4 @@
 
 **2023-09-20**
 
-of all, and Stubb always
+of all, and Stubb always says
