@@ -2,4 +2,4 @@
 
 **2023-09-20**
 
-of all, and Stubb always says he’s queer; says nothing
+of all, and Stubb always says he’s queer; says nothing but
