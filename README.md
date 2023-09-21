@@ -2,4 +2,4 @@
 
 **2023-09-21**
 
-bedfellow! has a stick of whale’s jaw-bone
+bedfellow! has a stick of whale’s jaw-bone for
