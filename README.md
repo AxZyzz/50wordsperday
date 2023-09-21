@@ -2,4 +2,4 @@
 
 **2023-09-21**
 
-bedfellow! has a
+bedfellow! has a stick
