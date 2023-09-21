@@ -2,4 +2,4 @@
 
 **2023-09-21**
 
-bedfellow! has a stick of whale’s jaw-bone for a wife! And this
+bedfellow! has a stick of whale’s jaw-bone for a wife! And this is
