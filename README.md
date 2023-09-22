@@ -2,4 +2,4 @@
 
 **2023-09-22**
 
-I’m a sort of strange-thoughted sometimes, they
+I’m a sort of strange-thoughted sometimes, they say;
