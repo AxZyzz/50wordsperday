@@ -2,4 +2,4 @@
 
 **2023-09-22**
 
-I’m a sort of strange-thoughted sometimes, they say; but that’s only haphazard-like. Then, a short, little
+I’m a sort of strange-thoughted sometimes, they say; but that’s only haphazard-like. Then, a short, little old
