@@ -2,4 +2,4 @@
 
 **2023-09-23**
 
-here’s the heron’s leg! long and slim, sure enough! Now, for most folks one pair of legs
+here’s the heron’s leg! long and slim, sure enough! Now, for most folks one pair of legs lasts
