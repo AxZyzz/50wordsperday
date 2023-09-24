@@ -2,4 +2,4 @@
 
 **2023-09-24**
 
-to death, and spavined the other for life, and now wears out bone legs by the cord. Halloa, there, you Smut! bear a hand there
+to death, and spavined the other for life, and now wears out bone legs by the cord. Halloa, there, you Smut! bear a hand there with
