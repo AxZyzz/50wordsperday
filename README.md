@@ -2,4 +2,4 @@
 
 **2023-09-24**
 
-to death, and
+to death, and spavined
