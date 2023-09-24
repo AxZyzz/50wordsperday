@@ -2,4 +2,4 @@
 
 **2023-09-24**
 
-to death, and spavined the other for life, and now wears out bone
+to death, and spavined the other for life, and now wears out bone legs
