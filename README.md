@@ -2,4 +2,4 @@
 
 **2023-09-24**
 
-to death, and spavined the other for
+to death, and spavined the other for life,
