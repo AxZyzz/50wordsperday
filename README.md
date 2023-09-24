@@ -2,4 +2,4 @@
 
 **2023-09-24**
 
-to death,
+to death, and
