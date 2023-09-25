@@ -2,4 +2,4 @@
 
 **2023-09-25**
 
-round collecting old beer barrels, to fill ’em up again. What a leg this is! It looks like a real live leg,
+round collecting old beer barrels, to fill ’em up again. What a leg this is! It looks like a real live leg, filed
