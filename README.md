@@ -2,4 +2,4 @@
 
 **2023-09-25**
 
-round collecting old beer barrels, to fill ’em up again. What
+round collecting old beer barrels, to fill ’em up again. What a
