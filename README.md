@@ -2,4 +2,4 @@
 
 **2023-09-26**
 
-ivory, where
+ivory, where he
