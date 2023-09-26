@@ -2,4 +2,4 @@
 
 **2023-09-26**
 
-ivory, where he figures up the
+ivory, where he figures up the latitude.
