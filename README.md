@@ -2,4 +2,4 @@
 
 **2023-09-26**
 
-ivory, where he figures up the latitude. So, so; chisel, file, and
+ivory, where he figures up the latitude. So, so; chisel, file, and sand-paper,
