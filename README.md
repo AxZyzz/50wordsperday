@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-09-26**
+**2023-09-27**
 
-ivory, where he figures up the latitude. So, so; chisel, file, and sand-paper, now! CHAPTER 109. Ahab and Starbuck in the Cabin. According to usage they were pumping the ship next morning; and lo! no inconsiderable oil came up with the water; the casks below must have sprung a bad
+leak.
