@@ -2,4 +2,4 @@
 
 **2023-09-27**
 
-leak. Much concern was shown;
+leak. Much concern was shown; and
