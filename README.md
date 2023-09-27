@@ -2,4 +2,4 @@
 
 **2023-09-27**
 
-leak. Much concern was shown; and Starbuck went down into the
+leak. Much concern was shown; and Starbuck went down into the cabin
