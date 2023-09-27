@@ -2,4 +2,4 @@
 
 **2023-09-27**
 
-leak. Much concern was shown; and Starbuck went down into the cabin to report this unfavourable affair.* *In Sperm-whalemen with any considerable quantity of oil on board,
+leak. Much concern was shown; and Starbuck went down into the cabin to report this unfavourable affair.* *In Sperm-whalemen with any considerable quantity of oil on board, it
