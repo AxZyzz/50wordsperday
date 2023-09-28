@@ -2,4 +2,4 @@
 
 **2023-09-28**
 
-intervals, is removed
+intervals, is removed by
