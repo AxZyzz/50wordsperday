@@ -2,4 +2,4 @@
 
 **2023-09-28**
 
-intervals,
+intervals, is
