@@ -2,4 +2,4 @@
 
 **2023-09-28**
 
-intervals, is removed by the ship’s pumps. Hereby
+intervals, is removed by the ship’s pumps. Hereby the
