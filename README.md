@@ -2,4 +2,4 @@
 
 **2023-09-29**
 
-and the Bashee Isles, between which lies one of the tropical outlets from
+and the Bashee Isles, between which lies one of the tropical outlets from the
