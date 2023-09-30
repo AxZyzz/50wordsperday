@@ -2,4 +2,4 @@
 
 **2023-09-30**
 
-Sikoke. With his snow-white new ivory leg braced against the screwed leg of his table, and with a long
+Sikoke. With his snow-white new ivory leg braced against the screwed leg of his table, and with a long pruning-hook
