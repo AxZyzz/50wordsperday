@@ -2,4 +2,4 @@
 
 **2023-09-30**
 
-Sikoke. With his snow-white new ivory
+Sikoke. With his snow-white new ivory leg
