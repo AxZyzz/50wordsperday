@@ -2,4 +2,4 @@
 
 **2023-09-30**
 
-Sikoke. With
+Sikoke. With his
