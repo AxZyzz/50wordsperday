@@ -2,4 +2,4 @@
 
 **2023-10-01**
 
-the footstep at the door,
+the footstep at the door, but
