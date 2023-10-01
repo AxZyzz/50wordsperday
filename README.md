@@ -2,4 +2,4 @@
 
 **2023-10-01**
 
-the footstep at the door, but not turning round to it. “On deck! Begone!” “Captain Ahab mistakes; it
+the footstep at the door, but not turning round to it. “On deck! Begone!” “Captain Ahab mistakes; it is
