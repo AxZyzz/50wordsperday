@@ -2,4 +2,4 @@
 
 **2023-10-02**
 
-week to
+week to tinker
