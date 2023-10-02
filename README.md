@@ -2,4 +2,4 @@
 
 **2023-10-02**
 
-week to tinker a parcel of old hoops?” “Either do that, sir, or waste in one day more oil than we may make good in a year. What we come twenty thousand miles to get is worth saving, sir.” “So it is, so it is; if we get
+week to tinker a parcel of old hoops?” “Either do that, sir, or waste in one day more oil than we may make good in a year. What we come twenty thousand miles to get is worth saving, sir.” “So it is, so it is; if we get it.”
