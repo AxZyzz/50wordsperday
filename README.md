@@ -2,4 +2,4 @@
 
 **2023-10-03**
 
-was speaking
+was speaking of
