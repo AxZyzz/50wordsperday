@@ -2,4 +2,4 @@
 
 **2023-10-04**
 
-far worse
+far worse plight
