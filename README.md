@@ -2,4 +2,4 @@
 
 **2023-10-04**
 
-far worse plight than the Pequod’s,
+far worse plight than the Pequod’s, man.
