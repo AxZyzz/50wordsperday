@@ -2,4 +2,4 @@
 
 **2023-10-04**
 
-far worse plight than the Pequod’s, man. Yet I don’t stop to plug my leak; for who can
+far worse plight than the Pequod’s, man. Yet I don’t stop to plug my leak; for who can find
