@@ -2,4 +2,4 @@
 
 **2023-10-05**
 
-sir?” “Let the owners stand
+sir?” “Let the owners stand on
