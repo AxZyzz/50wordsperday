@@ -2,4 +2,4 @@
 
 **2023-10-05**
 
-sir?” “Let the owners stand on Nantucket beach and outyell the Typhoons. What cares Ahab? Owners, owners?
+sir?” “Let the owners stand on Nantucket beach and outyell the Typhoons. What cares Ahab? Owners, owners? Thou
