@@ -2,4 +2,4 @@
 
 **2023-10-06**
 
-my conscience is in this
+my conscience is in this ship’s
