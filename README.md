@@ -2,4 +2,4 @@
 
 **2023-10-06**
 
-my conscience is in this ship’s keel.—On deck!” “Captain Ahab,” said the reddening mate, moving further into the cabin, with a
+my conscience is in this ship’s keel.—On deck!” “Captain Ahab,” said the reddening mate, moving further into the cabin, with a daring
