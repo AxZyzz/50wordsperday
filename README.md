@@ -2,4 +2,4 @@
 
 **2023-10-06**
 
-my conscience
+my conscience is
