@@ -2,4 +2,4 @@
 
 **2023-10-07**
 
-half distrustful of itself; “A better man
+half distrustful of itself; “A better man than
