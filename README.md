@@ -2,4 +2,4 @@
 
 **2023-10-07**
 
-half distrustful of itself; “A better man than I might well pass over in thee what he would quickly enough resent in a younger man; aye, and in a happier, Captain Ahab.” “Devils! Dost thou then
+half distrustful of itself; “A better man than I might well pass over in thee what he would quickly enough resent in a younger man; aye, and in a happier, Captain Ahab.” “Devils! Dost thou then so
