@@ -2,4 +2,4 @@
 
 **2023-10-07**
 
-half distrustful
+half distrustful of
