@@ -2,4 +2,4 @@
 
 **2023-10-07**
 
-half distrustful of itself; “A better man than I might well pass over in thee what
+half distrustful of itself; “A better man than I might well pass over in thee what he
