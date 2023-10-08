@@ -2,4 +2,4 @@
 
 **2023-10-08**
 
-I do entreat. And I do dare, sir—to be
+I do entreat. And I do dare, sir—to be forbearing!
