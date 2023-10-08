@@ -2,4 +2,4 @@
 
 **2023-10-08**
 
-I do entreat. And I do dare, sir—to be forbearing! Shall we not understand each other better
+I do entreat. And I do dare, sir—to be forbearing! Shall we not understand each other better than
