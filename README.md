@@ -2,4 +2,4 @@
 
 **2023-10-09**
 
-the earth, and one Captain that is lord over the Pequod.—On deck!” For an instant in the flashing eyes
+the earth, and one Captain that is lord over the Pequod.—On deck!” For an instant in the flashing eyes of
