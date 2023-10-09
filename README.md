@@ -2,4 +2,4 @@
 
 **2023-10-09**
 
-the earth, and one Captain that is
+the earth, and one Captain that is lord
