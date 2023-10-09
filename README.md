@@ -2,4 +2,4 @@
 
 **2023-10-09**
 
-the earth, and one
+the earth, and one Captain
