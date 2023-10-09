@@ -2,4 +2,4 @@
 
 **2023-10-09**
 
-the earth, and
+the earth, and one
