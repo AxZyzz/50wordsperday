@@ -2,4 +2,4 @@
 
 **2023-10-09**
 
-the earth, and one Captain that is lord over the
+the earth, and one Captain that is lord over the Pequod.—On
