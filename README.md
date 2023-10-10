@@ -2,4 +2,4 @@
 
 **2023-10-10**
 
-and as he
+and as he quitted
