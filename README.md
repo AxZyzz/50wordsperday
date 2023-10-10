@@ -2,4 +2,4 @@
 
 **2023-10-10**
 
-and as he quitted the cabin, paused for an
+and as he quitted the cabin, paused for an instant
