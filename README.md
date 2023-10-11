@@ -2,4 +2,4 @@
 
 **2023-10-11**
 
-obeys; most careful bravery that!” murmured Ahab, as Starbuck disappeared. “What’s that he said—Ahab beware of Ahab—there’s something there!” Then unconsciously using the musket for a staff, with an iron brow he paced to and fro in the little
+obeys; most careful bravery that!” murmured Ahab, as Starbuck disappeared. “What’s that he said—Ahab beware of Ahab—there’s something there!” Then unconsciously using the musket for a staff, with an iron brow he paced to and fro in the little cabin;
