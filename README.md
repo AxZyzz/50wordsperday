@@ -2,4 +2,4 @@
 
 **2023-10-11**
 
-obeys; most careful bravery that!” murmured Ahab, as Starbuck disappeared. “What’s
+obeys; most careful bravery that!” murmured Ahab, as Starbuck disappeared. “What’s that
