@@ -2,4 +2,4 @@
 
 **2023-10-11**
 
-obeys; most careful
+obeys; most careful bravery
