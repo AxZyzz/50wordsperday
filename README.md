@@ -2,4 +2,4 @@
 
 **2023-10-12**
 
-returning the gun to the rack, he went to the deck. “Thou art but too good a fellow, Starbuck,”
+returning the gun to the rack, he went to the deck. “Thou art but too good a fellow, Starbuck,” he
