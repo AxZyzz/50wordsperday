@@ -2,4 +2,4 @@
 
 **2023-10-12**
 
-returning the gun to the rack, he went to the deck.
+returning the gun to the rack, he went to the deck. “Thou
