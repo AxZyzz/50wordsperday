@@ -2,4 +2,4 @@
 
 **2023-10-12**
 
-returning the gun to
+returning the gun to the
