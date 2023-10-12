@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-10-11**
+**2023-10-12**
 
-obeys; most careful bravery that!” murmured Ahab, as Starbuck disappeared. “What’s that he said—Ahab beware of Ahab—there’s something there!” Then unconsciously using the musket for a staff, with an iron brow he paced to and fro in the little cabin; but presently the thick plaits of his forehead relaxed, and
+returning
