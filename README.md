@@ -2,4 +2,4 @@
 
 **2023-10-14**
 
-important chief officer of his ship. However it was, his orders were executed; and the Burtons were hoisted. CHAPTER 110.
+important chief officer of his ship. However it was, his orders were executed; and the Burtons were hoisted. CHAPTER 110. Queequeg
