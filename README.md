@@ -2,4 +2,4 @@
 
 **2023-10-14**
 
-important chief
+important chief officer
