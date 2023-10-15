@@ -2,4 +2,4 @@
 
 **2023-10-15**
 
-being calm weather, they broke out deeper and deeper, disturbing the slumbers of the huge ground-tier butts;
+being calm weather, they broke out deeper and deeper, disturbing the slumbers of the huge ground-tier butts; and
