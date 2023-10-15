@@ -2,4 +2,4 @@
 
 **2023-10-15**
 
-being calm weather,
+being calm weather, they
