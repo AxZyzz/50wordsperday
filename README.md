@@ -2,4 +2,4 @@
 
 **2023-10-15**
 
-being calm weather, they broke out deeper and
+being calm weather, they broke out deeper and deeper,
