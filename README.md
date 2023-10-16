@@ -2,4 +2,4 @@
 
 **2023-10-16**
 
-almost looked next for some mouldy
+almost looked next for some mouldy corner-stone
