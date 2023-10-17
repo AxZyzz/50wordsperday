@@ -2,4 +2,4 @@
 
 **2023-10-17**
 
-till at last the piled decks were hard
+till at last the piled decks were hard to
