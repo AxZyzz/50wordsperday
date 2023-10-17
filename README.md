@@ -2,4 +2,4 @@
 
 **2023-10-17**
 
-till at last the piled decks
+till at last the piled decks were
