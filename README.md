@@ -2,4 +2,4 @@
 
 **2023-10-18**
 
-head. Well was it that the Typhoons did not visit them then. Now, at this time it was that my poor pagan companion, and fast bosom-friend, Queequeg, was seized with a
+head. Well was it that the Typhoons did not visit them then. Now, at this time it was that my poor pagan companion, and fast bosom-friend, Queequeg, was seized with a fever,
