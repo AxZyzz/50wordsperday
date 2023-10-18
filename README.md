@@ -2,4 +2,4 @@
 
 **2023-10-18**
 
-head. Well was it that the Typhoons did not visit them then. Now, at this time it was
+head. Well was it that the Typhoons did not visit them then. Now, at this time it was that
