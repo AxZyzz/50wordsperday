@@ -2,4 +2,4 @@
 
 **2023-10-19**
 
-are unknown; dignity
+are unknown; dignity and
