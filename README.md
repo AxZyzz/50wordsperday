@@ -2,4 +2,4 @@
 
 **2023-10-19**
 
-are unknown; dignity and danger go hand in hand; till you get to be Captain, the higher you rise
+are unknown; dignity and danger go hand in hand; till you get to be Captain, the higher you rise the
