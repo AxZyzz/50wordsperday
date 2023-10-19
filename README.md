@@ -2,4 +2,4 @@
 
 **2023-10-19**
 
-are unknown; dignity and danger
+are unknown; dignity and danger go
