@@ -2,4 +2,4 @@
 
 **2023-10-20**
 
-a rolling sea; and finally descend into the gloom of the hold, and bitterly sweating all day in
+a rolling sea; and finally descend into the gloom of the hold, and bitterly sweating all day in that
