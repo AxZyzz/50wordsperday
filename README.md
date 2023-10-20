@@ -2,4 +2,4 @@
 
 **2023-10-20**
 
-a rolling sea; and finally descend into
+a rolling sea; and finally descend into the
