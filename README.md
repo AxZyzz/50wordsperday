@@ -2,4 +2,4 @@
 
 **2023-10-21**
 
-half disembowelled, you should have stooped over the hatchway, and peered down upon him there;
+half disembowelled, you should have stooped over the hatchway, and peered down upon him there; where,
