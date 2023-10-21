@@ -2,4 +2,4 @@
 
 **2023-10-21**
 
-half disembowelled, you should have stooped over the hatchway, and
+half disembowelled, you should have stooped over the hatchway, and peered
