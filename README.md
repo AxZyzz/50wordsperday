@@ -2,4 +2,4 @@
 
 **2023-10-21**
 
-half disembowelled, you should
+half disembowelled, you should have
