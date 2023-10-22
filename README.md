@@ -2,4 +2,4 @@
 
 **2023-10-22**
 
-somehow proved to him, poor pagan; where, strange to say, for all
+somehow proved to him, poor pagan; where, strange to say, for all the
