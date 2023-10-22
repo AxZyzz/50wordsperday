@@ -2,4 +2,4 @@
 
 **2023-10-22**
 
-somehow proved to him,
+somehow proved to him, poor
