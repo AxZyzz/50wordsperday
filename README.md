@@ -2,4 +2,4 @@
 
 **2023-10-22**
 
-somehow proved to
+somehow proved to him,
