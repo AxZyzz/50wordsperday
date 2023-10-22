@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-10-21**
+**2023-10-22**
 
-half disembowelled, you should have stooped over the hatchway, and peered down upon him there; where, stripped to his woollen drawers, the tattooed savage was crawling about amid that dampness and slime, like a green spotted lizard at the bottom of a well. And a well, or an ice-house, it
+somehow
