@@ -2,4 +2,4 @@
 
 **2023-10-22**
 
-somehow proved to him, poor pagan; where, strange
+somehow proved to him, poor pagan; where, strange to
