@@ -2,4 +2,4 @@
 
 **2023-10-23**
 
-he wasted
+he wasted and
