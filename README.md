@@ -2,4 +2,4 @@
 
 **2023-10-24**
 
-lustre; and mildly but deeply looked out at
+lustre; and mildly but deeply looked out at you
