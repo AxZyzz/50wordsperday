@@ -2,4 +2,4 @@
 
 **2023-10-24**
 
-lustre; and mildly but deeply looked out at you there from his sickness, a wondrous testimony to that immortal health in
+lustre; and mildly but deeply looked out at you there from his sickness, a wondrous testimony to that immortal health in him
