@@ -2,4 +2,4 @@
 
 **2023-10-25**
 
-rings of
+rings of Eternity.
