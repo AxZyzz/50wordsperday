@@ -2,4 +2,4 @@
 
 **2023-10-25**
 
-rings of Eternity. An awe that cannot
+rings of Eternity. An awe that cannot be
