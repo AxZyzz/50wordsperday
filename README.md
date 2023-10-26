@@ -2,4 +2,4 @@
 
 **2023-10-26**
 
-yet was put into words
+yet was put into words or
