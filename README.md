@@ -2,4 +2,4 @@
 
 **2023-10-27**
 
-those, whose mysterious shades you saw creeping over the
+those, whose mysterious shades you saw creeping over the face
