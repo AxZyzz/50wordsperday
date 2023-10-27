@@ -2,4 +2,4 @@
 
 **2023-10-27**
 
-those, whose mysterious shades you saw creeping over the face of poor Queequeg, as he quietly lay in his swaying hammock,
+those, whose mysterious shades you saw creeping over the face of poor Queequeg, as he quietly lay in his swaying hammock, and
