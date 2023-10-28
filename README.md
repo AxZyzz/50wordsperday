@@ -2,4 +2,4 @@
 
 **2023-10-28**
 
-of the crew but gave
+of the crew but gave him
