@@ -2,4 +2,4 @@
 
 **2023-10-28**
 
-of the crew but gave him up; and, as for Queequeg himself, what he thought of his case was forcibly shown by
+of the crew but gave him up; and, as for Queequeg himself, what he thought of his case was forcibly shown by a
