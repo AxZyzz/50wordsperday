@@ -2,4 +2,4 @@
 
 **2023-10-28**
 
-of the crew but gave him up; and, as for
+of the crew but gave him up; and, as for Queequeg
