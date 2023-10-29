@@ -2,4 +2,4 @@
 
 **2023-10-29**
 
-in Nantucket he
+in Nantucket he had
