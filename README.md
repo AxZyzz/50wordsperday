@@ -2,4 +2,4 @@
 
 **2023-10-29**
 
-in Nantucket he had chanced to see certain little canoes of dark
+in Nantucket he had chanced to see certain little canoes of dark wood,
