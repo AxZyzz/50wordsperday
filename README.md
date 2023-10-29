@@ -2,4 +2,4 @@
 
 **2023-10-29**
 
-in Nantucket he had chanced
+in Nantucket he had chanced to
