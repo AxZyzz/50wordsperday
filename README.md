@@ -2,4 +2,4 @@
 
 **2023-10-30**
 
-much pleased him; for it was
+much pleased him; for it was not
