@@ -2,4 +2,4 @@
 
 **2023-10-30**
 
-much pleased him; for it was not unlike the custom of his own race, who, after embalming a
+much pleased him; for it was not unlike the custom of his own race, who, after embalming a dead
