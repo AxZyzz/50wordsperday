@@ -2,4 +2,4 @@
 
 **2023-10-30**
 
-much pleased him; for it was not unlike the custom of
+much pleased him; for it was not unlike the custom of his
