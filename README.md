@@ -2,4 +2,4 @@
 
 **2023-10-31**
 
-that far beyond all visible horizons, their own mild, uncontinented seas, interflow with the blue heavens; and so form
+that far beyond all visible horizons, their own mild, uncontinented seas, interflow with the blue heavens; and so form the
