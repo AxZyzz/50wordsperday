@@ -2,4 +2,4 @@
 
 **2023-10-31**
 
-that far beyond all visible horizons, their
+that far beyond all visible horizons, their own
