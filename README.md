@@ -2,4 +2,4 @@
 
 **2023-11-01**
 
-the death-devouring sharks. No: he desired a canoe like those
+the death-devouring sharks. No: he desired a canoe like those of
