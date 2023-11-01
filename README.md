@@ -2,4 +2,4 @@
 
 **2023-11-01**
 
-the death-devouring sharks. No: he desired a canoe like those of Nantucket, all the more congenial to him, being a whaleman, that like a whale-boat these coffin-canoes were without a keel; though
+the death-devouring sharks. No: he desired a canoe like those of Nantucket, all the more congenial to him, being a whaleman, that like a whale-boat these coffin-canoes were without a keel; though that
