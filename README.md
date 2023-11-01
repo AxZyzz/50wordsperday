@@ -2,4 +2,4 @@
 
 **2023-11-01**
 
-the death-devouring sharks. No: he desired a canoe like those of Nantucket,
+the death-devouring sharks. No: he desired a canoe like those of Nantucket, all
