@@ -2,4 +2,4 @@
 
 **2023-11-02**
 
-made known aft, the carpenter was at once commanded to do
+made known aft, the carpenter was at once commanded to do Queequeg’s
