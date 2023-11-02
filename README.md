@@ -2,4 +2,4 @@
 
 **2023-11-02**
 
-made known aft,
+made known aft, the
