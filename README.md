@@ -2,4 +2,4 @@
 
 **2023-11-03**
 
-recommended to be made. No sooner was the carpenter apprised
+recommended to be made. No sooner was the carpenter apprised of
