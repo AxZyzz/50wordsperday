@@ -2,4 +2,4 @@
 
 **2023-11-05**
 
-he marshalled the planks and his tools, and to work. When the last nail
+he marshalled the planks and his tools, and to work. When the last nail was
