@@ -2,4 +2,4 @@
 
 **2023-11-05**
 
-he marshalled the planks and his tools, and
+he marshalled the planks and his tools, and to
