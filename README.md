@@ -2,4 +2,4 @@
 
 **2023-11-06**
 
-with which the people on deck began to drive the
+with which the people on deck began to drive the coffin
