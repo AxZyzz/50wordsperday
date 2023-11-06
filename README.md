@@ -2,4 +2,4 @@
 
 **2023-11-06**
 
-with which the
+with which the people
