@@ -2,4 +2,4 @@
 
 **2023-11-06**
 
-with which the people on deck began to drive
+with which the people on deck began to drive the
