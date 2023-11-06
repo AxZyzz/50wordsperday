@@ -2,4 +2,4 @@
 
 **2023-11-06**
 
-with which the people on
+with which the people on deck
