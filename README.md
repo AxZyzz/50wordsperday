@@ -2,4 +2,4 @@
 
 **2023-11-06**
 
-with which the people on deck began to drive the coffin away, Queequeg, to every one’s consternation, commanded that the thing should be instantly
+with which the people on deck began to drive the coffin away, Queequeg, to every one’s consternation, commanded that the thing should be instantly brought
