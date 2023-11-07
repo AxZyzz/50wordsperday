@@ -2,4 +2,4 @@
 
 **2023-11-07**
 
-shortly trouble us so little for evermore, the poor fellows ought to be indulged. Leaning over in his
+shortly trouble us so little for evermore, the poor fellows ought to be indulged. Leaning over in his hammock,
