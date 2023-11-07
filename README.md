@@ -2,4 +2,4 @@
 
 **2023-11-07**
 
-shortly trouble us so little for
+shortly trouble us so little for evermore,
