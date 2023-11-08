@@ -2,4 +2,4 @@
 
 **2023-11-08**
 
-coffin along with one of the paddles
+coffin along with one of the paddles of
