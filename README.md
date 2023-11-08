@@ -2,4 +2,4 @@
 
 **2023-11-08**
 
-coffin along with one of the paddles of his boat. All by his own request, also, biscuits were then
+coffin along with one of the paddles of his boat. All by his own request, also, biscuits were then ranged
