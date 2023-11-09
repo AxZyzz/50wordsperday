@@ -2,4 +2,4 @@
 
 **2023-11-09**
 
-a piece of sail-cloth being rolled up
+a piece of sail-cloth being rolled up for
