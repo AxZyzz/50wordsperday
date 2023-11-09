@@ -2,4 +2,4 @@
 
 **2023-11-09**
 
-a piece of sail-cloth
+a piece of sail-cloth being
