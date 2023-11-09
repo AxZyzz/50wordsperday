@@ -2,4 +2,4 @@
 
 **2023-11-09**
 
-a piece
+a piece of
