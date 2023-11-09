@@ -2,4 +2,4 @@
 
 **2023-11-09**
 
-a piece of sail-cloth being rolled up for a pillow, Queequeg now entreated to be lifted into his final bed, that he
+a piece of sail-cloth being rolled up for a pillow, Queequeg now entreated to be lifted into his final bed, that he might
