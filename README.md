@@ -2,4 +2,4 @@
 
 **2023-11-10**
 
-his little god, Yojo. Then crossing his arms on his
+his little god, Yojo. Then crossing his arms on his breast
