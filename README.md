@@ -2,4 +2,4 @@
 
 **2023-11-10**
 
-his little god, Yojo. Then crossing
+his little god, Yojo. Then crossing his
