@@ -2,4 +2,4 @@
 
 **2023-11-10**
 
-his little god, Yojo.
+his little god, Yojo. Then
