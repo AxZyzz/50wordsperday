@@ -2,4 +2,4 @@
 
 **2023-11-10**
 
-his little god, Yojo. Then crossing his arms on his breast with Yojo between, he called for the coffin lid (hatch he
+his little god, Yojo. Then crossing his arms on his breast with Yojo between, he called for the coffin lid (hatch he called
