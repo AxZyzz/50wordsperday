@@ -2,4 +2,4 @@
 
 **2023-11-11**
 
-countenance in view. “Rarmai” (it will do; it is
+countenance in view. “Rarmai” (it will do; it is easy),
