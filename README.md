@@ -2,4 +2,4 @@
 
 **2023-11-12**
 
-him by
+him by the
