@@ -2,4 +2,4 @@
 
 **2023-11-12**
 
-him by the hand; in the other, holding his tambourine. “Poor rover! will ye never have done with all this weary roving? where go
+him by the hand; in the other, holding his tambourine. “Poor rover! will ye never have done with all this weary roving? where go ye
