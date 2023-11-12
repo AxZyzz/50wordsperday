@@ -2,4 +2,4 @@
 
 **2023-11-12**
 
-him by the hand; in the other, holding his tambourine. “Poor rover! will
+him by the hand; in the other, holding his tambourine. “Poor rover! will ye
