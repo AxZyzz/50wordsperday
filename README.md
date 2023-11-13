@@ -2,4 +2,4 @@
 
 **2023-11-13**
 
-for me? Seek out one Pip, who’s now been
+for me? Seek out one Pip, who’s now been missing
