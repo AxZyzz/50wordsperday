@@ -2,4 +2,4 @@
 
 **2023-11-14**
 
-your dying march.” “I have heard,” murmured Starbuck, gazing down the scuttle, “that in violent fevers, men, all
+your dying march.” “I have heard,” murmured Starbuck, gazing down the scuttle, “that in violent fevers, men, all ignorance,
