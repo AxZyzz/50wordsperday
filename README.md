@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-11-14**
+**2023-11-15**
 
-your dying march.” “I have heard,” murmured Starbuck, gazing down the scuttle, “that in violent fevers, men, all ignorance, have talked in ancient tongues; and that when the mystery is probed, it turns out always that in their wholly forgotten childhood those ancient tongues had been really spoken in their
+hearing
