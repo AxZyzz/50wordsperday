@@ -2,4 +2,4 @@
 
 **2023-11-15**
 
-hearing by some lofty scholars.
+hearing by some lofty scholars. So,
