@@ -2,4 +2,4 @@
 
 **2023-11-16**
 
-Ho, where’s his harpoon? Lay
+Ho, where’s his harpoon? Lay it
