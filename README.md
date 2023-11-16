@@ -2,4 +2,4 @@
 
 **2023-11-16**
 
-Ho, where’s his harpoon? Lay it across here.—Rig-a-dig,
+Ho, where’s his harpoon? Lay it across here.—Rig-a-dig, dig,
