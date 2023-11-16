@@ -2,4 +2,4 @@
 
 **2023-11-16**
 
-Ho, where’s his harpoon? Lay it across here.—Rig-a-dig, dig, dig! huzza! Oh for a game cock
+Ho, where’s his harpoon? Lay it across here.—Rig-a-dig, dig, dig! huzza! Oh for a game cock now
