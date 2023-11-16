@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-11-15**
+**2023-11-16**
 
-hearing by some lofty scholars. So, to my fond faith, poor Pip, in this strange sweetness of his lunacy, brings heavenly vouchers of all our heavenly homes. Where learned he that, but there?—Hark! he speaks again: but more wildly now.” “Form two and two! Let’s make a General of him!
+Ho,
