@@ -2,4 +2,4 @@
 
 **2023-11-17**
 
-died a coward;
+died a coward; died
