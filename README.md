@@ -2,4 +2,4 @@
 
 **2023-11-17**
 
-died a coward; died all
+died a coward; died all a’shiver;—out
