@@ -2,4 +2,4 @@
 
 **2023-11-18**
 
-more dying here. No, no! shame upon all
+more dying here. No, no! shame upon all cowards—shame
