@@ -2,4 +2,4 @@
 
 **2023-11-19**
 
-But now that he had apparently made every preparation for death; now that
+But now that he had apparently made every preparation for death; now that his
