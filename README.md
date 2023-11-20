@@ -2,4 +2,4 @@
 
 **2023-11-20**
 
-convalescence was this;—at a critical moment, he
+convalescence was this;—at a critical moment, he had
