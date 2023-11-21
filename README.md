@@ -2,4 +2,4 @@
 
 **2023-11-21**
 
-will and pleasure. He answered, certainly. In a word, it was Queequeg’s conceit, that if a man made up his mind to live, mere sickness could not kill him: nothing but a whale, or a gale, or some violent, ungovernable, unintelligent destroyer of that sort. Now, there is this
+will and pleasure. He answered, certainly. In a word, it was Queequeg’s conceit, that if a man made up his mind to live, mere sickness could not kill him: nothing but a whale, or a gale, or some violent, ungovernable, unintelligent destroyer of that sort. Now, there is this noteworthy
