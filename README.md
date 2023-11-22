@@ -2,4 +2,4 @@
 
 **2023-11-22**
 
-difference between savage and civilized; that while a sick, civilized man may be six
+difference between savage and civilized; that while a sick, civilized man may be six months
