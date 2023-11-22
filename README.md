@@ -2,4 +2,4 @@
 
 **2023-11-22**
 
-difference between savage and civilized; that while
+difference between savage and civilized; that while a
