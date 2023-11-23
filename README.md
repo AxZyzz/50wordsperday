@@ -2,4 +2,4 @@
 
 **2023-11-23**
 
-eating with a vigorous appetite) he suddenly leaped to his feet, threw out his arms and legs, gave himself a good stretching, yawned a little bit, and then springing into the head of his hoisted
+eating with a vigorous appetite) he suddenly leaped to his feet, threw out his arms and legs, gave himself a good stretching, yawned a little bit, and then springing into the head of his hoisted boat,
