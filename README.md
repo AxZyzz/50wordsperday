@@ -2,4 +2,4 @@
 
 **2023-11-23**
 
-eating with a vigorous appetite) he suddenly
+eating with a vigorous appetite) he suddenly leaped
