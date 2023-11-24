@@ -2,4 +2,4 @@
 
 **2023-11-24**
 
-he now used
+he now used his
