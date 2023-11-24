@@ -2,4 +2,4 @@
 
 **2023-11-24**
 
-he now used his coffin for a
+he now used his coffin for a sea-chest;
