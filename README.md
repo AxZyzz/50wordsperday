@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-11-24**
+**2023-11-25**
 
-he now used his coffin for a sea-chest; and emptying into it his canvas bag of clothes, set them in order there. Many spare hours he spent, in carving the lid with all manner of grotesque figures and drawings; and it seemed that hereby he was striving, in his rude
+way,
