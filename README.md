@@ -2,4 +2,4 @@
 
 **2023-11-25**
 
-way, to copy parts
+way, to copy parts of
