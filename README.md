@@ -2,4 +2,4 @@
 
 **2023-11-25**
 
-way, to copy parts of the twisted tattooing on his body. And this tattooing had been the work of a departed prophet and
+way, to copy parts of the twisted tattooing on his body. And this tattooing had been the work of a departed prophet and seer
