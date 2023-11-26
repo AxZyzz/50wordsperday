@@ -2,4 +2,4 @@
 
 **2023-11-26**
 
-treatise on the art of attaining truth; so that Queequeg in his own proper
+treatise on the art of attaining truth; so that Queequeg in his own proper person
