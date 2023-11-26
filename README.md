@@ -2,4 +2,4 @@
 
 **2023-11-26**
 
-treatise on the art of
+treatise on the art of attaining
