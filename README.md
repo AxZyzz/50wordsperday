@@ -2,4 +2,4 @@
 
 **2023-11-26**
 
-treatise on the
+treatise on the art
