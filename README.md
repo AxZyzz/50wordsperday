@@ -2,4 +2,4 @@
 
 **2023-11-26**
 
-treatise on the art of attaining truth; so that Queequeg in his own proper person was a riddle to unfold; a wondrous work in
+treatise on the art of attaining truth; so that Queequeg in his own proper person was a riddle to unfold; a wondrous work in one
