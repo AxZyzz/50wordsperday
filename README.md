@@ -2,4 +2,4 @@
 
 **2023-11-26**
 
-treatise
+treatise on
