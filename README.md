@@ -2,4 +2,4 @@
 
 **2023-11-28**
 
-111. The Pacific. When gliding by the Bashee isles we emerged at last
+111. The Pacific. When gliding by the Bashee isles we emerged at last upon
