@@ -2,4 +2,4 @@
 
 **2023-11-28**
 
-111. The Pacific. When gliding by the Bashee isles we emerged at last upon the great South Sea; were it not for other things, I could have greeted my dear Pacific with uncounted
+111. The Pacific. When gliding by the Bashee isles we emerged at last upon the great South Sea; were it not for other things, I could have greeted my dear Pacific with uncounted thanks,
