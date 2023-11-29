@@ -2,4 +2,4 @@
 
 **2023-11-29**
 
-me a thousand leagues of blue. There is, one knows not what sweet mystery about this sea, whose gently awful stirrings seem to speak of some hidden soul
+me a thousand leagues of blue. There is, one knows not what sweet mystery about this sea, whose gently awful stirrings seem to speak of some hidden soul beneath;
