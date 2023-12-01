@@ -2,4 +2,4 @@
 
 **2023-12-01**
 
-beds; the ever-rolling waves but made so by their restlessness. To any meditative Magian rover, this serene Pacific, once beheld,
+beds; the ever-rolling waves but made so by their restlessness. To any meditative Magian rover, this serene Pacific, once beheld, must
