@@ -2,4 +2,4 @@
 
 **2023-12-02**
 
-the moles of the new-built Californian towns, but yesterday planted
+the moles of the new-built Californian towns, but yesterday planted by
