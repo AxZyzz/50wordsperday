@@ -2,4 +2,4 @@
 
 **2023-12-04**
 
-statue at his accustomed place beside the
+statue at his accustomed place beside the mizen
