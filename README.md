@@ -2,4 +2,4 @@
 
 **2023-12-04**
 
-statue at
+statue at his
