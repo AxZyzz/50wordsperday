@@ -2,4 +2,4 @@
 
 **2023-12-05**
 
-hated White Whale must even then be swimming. Launched at length upon these almost final waters, and
+hated White Whale must even then be swimming. Launched at length upon these almost final waters, and gliding
