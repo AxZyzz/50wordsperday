@@ -2,4 +2,4 @@
 
 **2023-12-05**
 
-hated White Whale must even then be
+hated White Whale must even then be swimming.
