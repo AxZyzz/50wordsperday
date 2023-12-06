@@ -2,4 +2,4 @@
 
 **2023-12-06**
 
-very sleep, his ringing cry ran through the vaulted hull, “Stern all! the White Whale
+very sleep, his ringing cry ran through the vaulted hull, “Stern all! the White Whale spouts
