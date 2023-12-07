@@ -2,4 +2,4 @@
 
 **2023-12-07**
 
-blistered old blacksmith, had
+blistered old blacksmith, had not
