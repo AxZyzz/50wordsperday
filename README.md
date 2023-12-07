@@ -2,4 +2,4 @@
 
 **2023-12-07**
 
-blistered old blacksmith, had not removed his portable
+blistered old blacksmith, had not removed his portable forge
