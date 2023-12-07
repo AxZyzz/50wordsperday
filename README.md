@@ -2,4 +2,4 @@
 
 **2023-12-07**
 
-blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory
+blistered old blacksmith, had not removed his portable forge to the hold again, after concluding his contributory work
