@@ -2,4 +2,4 @@
 
 **2023-12-08**
 
-job for them; altering, or
+job for them; altering, or repairing,
