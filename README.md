@@ -2,4 +2,4 @@
 
 **2023-12-08**
 
-job for them; altering, or repairing, or new shaping
+job for them; altering, or repairing, or new shaping their
