@@ -2,4 +2,4 @@
 
 **2023-12-09**
 
-a patient hammer wielded by a patient arm. No murmur, no impatience, no petulance did come from him. Silent,
+a patient hammer wielded by a patient arm. No murmur, no impatience, no petulance did come from him. Silent, slow,
