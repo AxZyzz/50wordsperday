@@ -2,4 +2,4 @@
 
 **2023-12-09**
 
-a patient hammer wielded by a patient arm. No murmur, no
+a patient hammer wielded by a patient arm. No murmur, no impatience,
