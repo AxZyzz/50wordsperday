@@ -2,4 +2,4 @@
 
 **2023-12-09**
 
-a patient hammer wielded by a
+a patient hammer wielded by a patient
