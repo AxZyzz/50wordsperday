@@ -2,4 +2,4 @@
 
 **2023-12-10**
 
-his heart. And so it was.—Most
+his heart. And so it was.—Most miserable!
