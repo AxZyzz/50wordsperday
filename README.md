@@ -2,4 +2,4 @@
 
 **2023-12-11**
 
-in; and so it came to pass that every one now knew the shameful
+in; and so it came to pass that every one now knew the shameful story
