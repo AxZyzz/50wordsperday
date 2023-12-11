@@ -2,4 +2,4 @@
 
 **2023-12-11**
 
-in; and so
+in; and so it
