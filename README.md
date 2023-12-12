@@ -2,4 +2,4 @@
 
 **2023-12-12**
 
-leaning, dilapidated barn.
+leaning, dilapidated barn. The
