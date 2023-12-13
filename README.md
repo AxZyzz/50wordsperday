@@ -2,4 +2,4 @@
 
 **2023-12-13**
 
-an old man, who, at the age of nearly sixty, had postponedly encountered that
+an old man, who, at the age of nearly sixty, had postponedly encountered that thing
