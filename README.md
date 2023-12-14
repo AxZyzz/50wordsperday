@@ -2,4 +2,4 @@
 
 **2023-12-14**
 
-Sunday went to
+Sunday went to a
