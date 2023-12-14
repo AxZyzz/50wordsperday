@@ -2,4 +2,4 @@
 
 **2023-12-14**
 
-Sunday went to a cheerful-looking
+Sunday went to a cheerful-looking church,
