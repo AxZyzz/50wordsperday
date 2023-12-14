@@ -2,4 +2,4 @@
 
 **2023-12-14**
 
-Sunday went to a cheerful-looking church, planted in a grove.
+Sunday went to a cheerful-looking church, planted in a grove. But
