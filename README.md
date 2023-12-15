@@ -2,4 +2,4 @@
 
 **2023-12-15**
 
-this burglar into
+this burglar into his
