@@ -2,4 +2,4 @@
 
 **2023-12-17**
 
-and so, to stout
+and so, to stout Labor’s
