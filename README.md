@@ -2,4 +2,4 @@
 
 **2023-12-17**
 
-and so, to stout Labor’s iron lullaby, the blacksmith’s infants were rocked
+and so, to stout Labor’s iron lullaby, the blacksmith’s infants were rocked to
