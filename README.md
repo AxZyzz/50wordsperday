@@ -2,4 +2,4 @@
 
 **2023-12-18**
 
-grief, and her orphans a truly venerable, legendary sire to dream of in
+grief, and her orphans a truly venerable, legendary sire to dream of in their
