@@ -2,4 +2,4 @@
 
 **2023-12-19**
 
-old man standing, till the hideous rot of life should make him
+old man standing, till the hideous rot of life should make him easier
