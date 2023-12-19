@@ -2,4 +2,4 @@
 
 **2023-12-19**
 
-old man standing, till the hideous rot of life should make him easier to harvest. Why tell
+old man standing, till the hideous rot of life should make him easier to harvest. Why tell the
