@@ -2,4 +2,4 @@
 
 **2023-12-20**
 
-tearless eyes, glitteringly gazing into the weeping faces of
+tearless eyes, glitteringly gazing into the weeping faces of her
