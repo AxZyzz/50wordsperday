@@ -2,4 +2,4 @@
 
 **2023-12-20**
 
-tearless eyes,
+tearless eyes, glitteringly
