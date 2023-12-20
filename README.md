@@ -2,4 +2,4 @@
 
 **2023-12-20**
 
-tearless eyes, glitteringly gazing into the weeping faces of her children; the bellows fell;
+tearless eyes, glitteringly gazing into the weeping faces of her children; the bellows fell; the
