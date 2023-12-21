@@ -2,4 +2,4 @@
 
 **2023-12-21**
 
-crape; his every woe unreverenced; his grey head a scorn to flaxen curls!
+crape; his every woe unreverenced; his grey head a scorn to flaxen curls! Death
