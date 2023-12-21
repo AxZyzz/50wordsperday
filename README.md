@@ -2,4 +2,4 @@
 
 **2023-12-21**
 
-crape; his every woe
+crape; his every woe unreverenced;
