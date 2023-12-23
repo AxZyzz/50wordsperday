@@ -2,4 +2,4 @@
 
 **2023-12-23**
 
-infinite Pacifics, the thousand mermaids sing to them—“Come hither,
+infinite Pacifics, the thousand mermaids sing to them—“Come hither, broken-hearted;
