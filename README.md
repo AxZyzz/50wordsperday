@@ -2,4 +2,4 @@
 
 **2023-12-24**
 
-Come hither! put up _thy_
+Come hither! put up _thy_ gravestone,
