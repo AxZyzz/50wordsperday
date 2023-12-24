@@ -2,4 +2,4 @@
 
 **2023-12-24**
 
-Come hither! put up _thy_ gravestone, too, within the churchyard,
+Come hither! put up _thy_ gravestone, too, within the churchyard, and
