@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-12-23**
+**2023-12-24**
 
-infinite Pacifics, the thousand mermaids sing to them—“Come hither, broken-hearted; here is another life without the guilt of intermediate death; here are wonders supernatural, without dying for them. Come hither! bury thyself in a life which, to your now equally abhorred and abhorring, landed world, is more oblivious than death.
+Come
