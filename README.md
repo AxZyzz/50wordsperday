@@ -2,4 +2,4 @@
 
 **2023-12-25**
 
-beard, and swathed in a bristling shark-skin apron, about
+beard, and swathed in a bristling shark-skin apron, about mid-day,
