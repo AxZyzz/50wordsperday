@@ -2,4 +2,4 @@
 
 **2023-12-25**
 
-beard, and swathed in a
+beard, and swathed in a bristling
