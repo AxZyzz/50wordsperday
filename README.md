@@ -2,4 +2,4 @@
 
 **2023-12-26**
 
-hand a small rusty-looking leathern bag.
+hand a small rusty-looking leathern bag. While
