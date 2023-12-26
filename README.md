@@ -2,4 +2,4 @@
 
 **2023-12-26**
 
-hand a small
+hand a small rusty-looking
