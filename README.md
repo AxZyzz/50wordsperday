@@ -2,4 +2,4 @@
 
 **2023-12-26**
 
-hand a small rusty-looking leathern bag. While yet a little distance from the forge, moody Ahab
+hand a small rusty-looking leathern bag. While yet a little distance from the forge, moody Ahab paused;
