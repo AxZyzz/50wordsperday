@@ -2,4 +2,4 @@
 
 **2023-12-26**
 
-hand a small rusty-looking
+hand a small rusty-looking leathern
