@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2023-12-26**
+**2023-12-27**
 
-hand a small rusty-looking leathern bag. While yet a little distance from the forge, moody Ahab paused; till at last, Perth, withdrawing his iron from the fire, began hammering it upon the anvil—the red mass sending off the sparks in thick hovering flights, some of which flew close to Ahab.
+“Are
