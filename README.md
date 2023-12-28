@@ -2,4 +2,4 @@
 
 **2023-12-28**
 
-hammer; “I am past scorching; not easily
+hammer; “I am past scorching; not easily can’st
