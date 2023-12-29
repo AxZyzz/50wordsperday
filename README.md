@@ -2,4 +2,4 @@
 
 **2023-12-29**
 
-thou not go mad? How
+thou not go mad? How can’st
