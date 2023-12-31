@@ -2,4 +2,4 @@
 
 **2023-12-31**
 
-both
+both hands
