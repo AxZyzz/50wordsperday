@@ -2,4 +2,4 @@
 
 **2023-12-31**
 
-both hands on Perth’s shoulders; “look ye here—_here_—can ye smoothe out
+both hands on Perth’s shoulders; “look ye here—_here_—can ye smoothe out a
