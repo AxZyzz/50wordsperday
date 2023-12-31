@@ -2,4 +2,4 @@
 
 **2023-12-31**
 
-both hands on Perth’s shoulders; “look ye here—_here_—can ye smoothe out a seam like this, blacksmith,” sweeping one hand across his ribbed brow; “if thou could’st, blacksmith, glad enough
+both hands on Perth’s shoulders; “look ye here—_here_—can ye smoothe out a seam like this, blacksmith,” sweeping one hand across his ribbed brow; “if thou could’st, blacksmith, glad enough would
