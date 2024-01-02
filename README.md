@@ -2,4 +2,4 @@
 
 **2024-01-02**
 
-But, away with child’s play; no more gaffs and
+But, away with child’s play; no more gaffs and pikes
