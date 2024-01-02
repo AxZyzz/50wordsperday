@@ -2,4 +2,4 @@
 
 **2024-01-02**
 
-But, away
+But, away with
