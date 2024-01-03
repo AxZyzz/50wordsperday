@@ -2,4 +2,4 @@
 
 **2024-01-03**
 
-like his
+like his own
