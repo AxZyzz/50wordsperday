@@ -2,4 +2,4 @@
 
 **2024-01-04**
 
-old man; these stubbs will weld together like glue from the melted bones of murderers. Quick! forge me
+old man; these stubbs will weld together like glue from the melted bones of murderers. Quick! forge me the
