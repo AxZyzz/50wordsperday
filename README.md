@@ -2,4 +2,4 @@
 
 **2024-01-05**
 
-fire.” When at last the twelve rods
+fire.” When at last the twelve rods were
