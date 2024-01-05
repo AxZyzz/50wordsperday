@@ -2,4 +2,4 @@
 
 **2024-01-05**
 
-fire.” When at last the twelve rods were made, Ahab tried them,
+fire.” When at last the twelve rods were made, Ahab tried them, one
