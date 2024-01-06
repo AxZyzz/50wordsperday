@@ -2,4 +2,4 @@
 
 **2024-01-06**
 
-one, when Ahab
+one, when Ahab stayed
