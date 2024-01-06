@@ -2,4 +2,4 @@
 
 **2024-01-06**
 
-one, when Ahab stayed his hand, and said
+one, when Ahab stayed his hand, and said he
