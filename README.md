@@ -2,4 +2,4 @@
 
 **2024-01-07**
 
-silently, and bowing over his head towards the fire,
+silently, and bowing over his head towards the fire, seemed
