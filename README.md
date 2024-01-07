@@ -2,4 +2,4 @@
 
 **2024-01-07**
 
-silently, and bowing over his head towards the fire, seemed invoking some curse or some
+silently, and bowing over his head towards the fire, seemed invoking some curse or some blessing
