@@ -2,4 +2,4 @@
 
 **2024-01-08**
 
-and smells of it himself, like a hot musket’s powder-pan.” At last the shank, in one complete
+and smells of it himself, like a hot musket’s powder-pan.” At last the shank, in one complete rod,
