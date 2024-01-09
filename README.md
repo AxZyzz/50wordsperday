@@ -2,4 +2,4 @@
 
 **2024-01-09**
 
-brand me, Perth?” wincing for a moment with the pain; “have I been but forging my own
+brand me, Perth?” wincing for a moment with the pain; “have I been but forging my own branding-iron,
