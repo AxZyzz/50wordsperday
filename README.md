@@ -2,4 +2,4 @@
 
 **2024-01-10**
 
-thyself, man. Here are my razors—the best
+thyself, man. Here are my razors—the best of
