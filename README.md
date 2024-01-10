@@ -2,4 +2,4 @@
 
 **2024-01-10**
 
-thyself, man. Here are my razors—the best of steel; here, and make the barbs sharp
+thyself, man. Here are my razors—the best of steel; here, and make the barbs sharp as
