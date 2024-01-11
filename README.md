@@ -2,4 +2,4 @@
 
 **2024-01-11**
 
-now neither shave, sup, nor pray till—but here—to work!” Fashioned at last
+now neither shave, sup, nor pray till—but here—to work!” Fashioned at last into
