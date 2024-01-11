@@ -2,4 +2,4 @@
 
 **2024-01-11**
 
-now neither shave, sup, nor pray till—but here—to work!” Fashioned at last into an arrowy shape, and welded by Perth to the shank, the steel soon
+now neither shave, sup, nor pray till—but here—to work!” Fashioned at last into an arrowy shape, and welded by Perth to the shank, the steel soon pointed
