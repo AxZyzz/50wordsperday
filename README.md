@@ -2,4 +2,4 @@
 
 **2024-01-11**
 
-now neither shave, sup,
+now neither shave, sup, nor
