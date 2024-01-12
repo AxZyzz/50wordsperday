@@ -2,4 +2,4 @@
 
 **2024-01-12**
 
-to Ahab to place the water-cask near. “No, no—no water for that; I want it of the true death-temper. Ahoy, there! Tashtego, Queequeg,
+to Ahab to place the water-cask near. “No, no—no water for that; I want it of the true death-temper. Ahoy, there! Tashtego, Queequeg, Daggoo!
