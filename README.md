@@ -2,4 +2,4 @@
 
 **2024-01-12**
 
-to Ahab to place the water-cask near. “No, no—no water for that; I
+to Ahab to place the water-cask near. “No, no—no water for that; I want
