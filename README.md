@@ -2,4 +2,4 @@
 
 **2024-01-13**
 
-Yes. Three punctures were
+Yes. Three punctures were made
