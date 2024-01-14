@@ -2,4 +2,4 @@
 
 **2024-01-14**
 
-of hickory, with the bark still investing it, Ahab fitted the end to the
+of hickory, with the bark still investing it, Ahab fitted the end to the socket
