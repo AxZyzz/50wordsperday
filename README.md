@@ -2,4 +2,4 @@
 
 **2024-01-14**
 
-of hickory, with the
+of hickory, with the bark
