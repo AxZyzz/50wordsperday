@@ -2,4 +2,4 @@
 
 **2024-01-15**
 
-like a harp-string, then
+like a harp-string, then eagerly
