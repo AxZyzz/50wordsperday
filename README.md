@@ -2,4 +2,4 @@
 
 **2024-01-15**
 
-like a harp-string, then eagerly bending over it, and seeing no strandings, Ahab
+like a harp-string, then eagerly bending over it, and seeing no strandings, Ahab exclaimed,
