@@ -2,4 +2,4 @@
 
 **2024-01-16**
 
-into the socket; from the lower end the rope was traced half-way
+into the socket; from the lower end the rope was traced half-way along
