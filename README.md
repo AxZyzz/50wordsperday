@@ -2,4 +2,4 @@
 
 **2024-01-16**
 
-into the socket; from the lower end
+into the socket; from the lower end the
