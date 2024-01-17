@@ -2,4 +2,4 @@
 
 **2024-01-17**
 
-sound of the hickory pole, both
+sound of the hickory pole, both hollowly
