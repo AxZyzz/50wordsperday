@@ -2,4 +2,4 @@
 
 **2024-01-18**
 
-ship, and mocked it! CHAPTER 114. The Gilder. Penetrating
+ship, and mocked it! CHAPTER 114. The Gilder. Penetrating further
