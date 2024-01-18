@@ -2,4 +2,4 @@
 
 **2024-01-18**
 
-ship, and mocked it! CHAPTER 114. The Gilder. Penetrating further and further into the heart of the Japanese cruising ground, the Pequod was soon all astir in the fishery. Often, in mild, pleasant
+ship, and mocked it! CHAPTER 114. The Gilder. Penetrating further and further into the heart of the Japanese cruising ground, the Pequod was soon all astir in the fishery. Often, in mild, pleasant weather,
