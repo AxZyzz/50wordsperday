@@ -2,4 +2,4 @@
 
 **2024-01-19**
 
-steadily pulling, or sailing, or
+steadily pulling, or sailing, or paddling
