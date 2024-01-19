@@ -2,4 +2,4 @@
 
 **2024-01-19**
 
-steadily pulling, or sailing, or paddling after the whales, or for an interlude of sixty or seventy minutes
+steadily pulling, or sailing, or paddling after the whales, or for an interlude of sixty or seventy minutes calmly
