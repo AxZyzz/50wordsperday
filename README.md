@@ -2,4 +2,4 @@
 
 **2024-01-20**
 
-as a birch canoe; and so sociably mixing with the soft waves themselves, that like hearth-stone cats they purr against the
+as a birch canoe; and so sociably mixing with the soft waves themselves, that like hearth-stone cats they purr against the gunwale;
