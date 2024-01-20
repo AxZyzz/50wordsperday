@@ -2,4 +2,4 @@
 
 **2024-01-20**
 
-as a birch canoe; and
+as a birch canoe; and so
