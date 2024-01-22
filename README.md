@@ -2,4 +2,4 @@
 
 **2024-01-22**
 
-tops of her masts, seems
+tops of her masts, seems struggling
