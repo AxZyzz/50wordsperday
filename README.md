@@ -2,4 +2,4 @@
 
 **2024-01-22**
 
-tops of her masts, seems struggling forward, not through high rolling waves, but through the tall grass
+tops of her masts, seems struggling forward, not through high rolling waves, but through the tall grass of
