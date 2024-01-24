@@ -2,4 +2,4 @@
 
 **2024-01-24**
 
-form one seamless whole. Nor did
+form one seamless whole. Nor did such
