@@ -2,4 +2,4 @@
 
 **2024-01-25**
 
-oh, ever vernal endless landscapes in the soul; in ye,—though long parched by the dead drought of the earthy
+oh, ever vernal endless landscapes in the soul; in ye,—though long parched by the dead drought of the earthy life,—in
