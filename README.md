@@ -2,4 +2,4 @@
 
 **2024-01-26**
 
-God these blessed calms would last. But the mingled, mingling threads
+God these blessed calms would last. But the mingled, mingling threads of
