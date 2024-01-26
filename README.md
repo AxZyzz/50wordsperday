@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-01-25**
+**2024-01-26**
 
-oh, ever vernal endless landscapes in the soul; in ye,—though long parched by the dead drought of the earthy life,—in ye, men yet may roll, like young horses in new morning clover; and for some few fleeting moments, feel the cool dew of the life immortal on them. Would to
+God
