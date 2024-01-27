@@ -2,4 +2,4 @@
 
 **2024-01-27**
 
-infancy’s unconscious spell, boyhood’s
+infancy’s unconscious spell, boyhood’s thoughtless
