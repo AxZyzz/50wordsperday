@@ -2,4 +2,4 @@
 
 **2024-01-27**
 
-infancy’s unconscious spell, boyhood’s thoughtless faith, adolescence’ doubt (the common doom),
+infancy’s unconscious spell, boyhood’s thoughtless faith, adolescence’ doubt (the common doom), then
