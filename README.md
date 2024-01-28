@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-01-27**
+**2024-01-28**
 
-infancy’s unconscious spell, boyhood’s thoughtless faith, adolescence’ doubt (the common doom), then scepticism, then disbelief, resting at last in manhood’s pondering repose of If. But once gone through, we trace the round again; and are infants, boys, and men, and Ifs eternally. Where lies the final harbor, whence we unmoor
+no
