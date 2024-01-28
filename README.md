@@ -2,4 +2,4 @@
 
 **2024-01-28**
 
-no more? In what rapt ether sails the world, of which the weariest
+no more? In what rapt ether sails the world, of which the weariest will
