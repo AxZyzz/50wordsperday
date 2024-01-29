@@ -2,4 +2,4 @@
 
 **2024-01-29**
 
-it. And that same day, too, gazing far down from
+it. And that same day, too, gazing far down from his
