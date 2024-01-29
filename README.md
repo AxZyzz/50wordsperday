@@ -2,4 +2,4 @@
 
 **2024-01-29**
 
-it. And that same day, too, gazing far down from his boat’s side into that same golden sea, Starbuck
+it. And that same day, too, gazing far down from his boat’s side into that same golden sea, Starbuck lowly
