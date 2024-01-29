@@ -2,4 +2,4 @@
 
 **2024-01-29**
 
-it. And that same day,
+it. And that same day, too,
