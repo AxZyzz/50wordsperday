@@ -2,4 +2,4 @@
 
 **2024-01-30**
 
-memory; I look deep
+memory; I look deep down
