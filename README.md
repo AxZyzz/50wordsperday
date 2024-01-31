@@ -2,4 +2,4 @@
 
 **2024-01-31**
 
-were the sights
+were the sights and
