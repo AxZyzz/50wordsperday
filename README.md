@@ -2,4 +2,4 @@
 
 **2024-01-31**
 
-were the sights and the sounds that came bearing down before the wind, some few weeks after Ahab’s harpoon had been welded. It was a Nantucket
+were the sights and the sounds that came bearing down before the wind, some few weeks after Ahab’s harpoon had been welded. It was a Nantucket ship,
