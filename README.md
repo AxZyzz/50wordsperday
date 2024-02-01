@@ -2,4 +2,4 @@
 
 **2024-02-01**
 
-apparel, was joyously, though somewhat vain-gloriously, sailing round among the widely-separated ships on the ground, previous to pointing her prow for home. The three men at her mast-head wore long streamers of narrow red bunting at their hats; from
+apparel, was joyously, though somewhat vain-gloriously, sailing round among the widely-separated ships on the ground, previous to pointing her prow for home. The three men at her mast-head wore long streamers of narrow red bunting at their hats; from the
