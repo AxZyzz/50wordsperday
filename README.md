@@ -2,4 +2,4 @@
 
 **2024-02-01**
 
-apparel,
+apparel, was
