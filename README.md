@@ -2,4 +2,4 @@
 
 **2024-02-01**
 
-apparel, was joyously, though somewhat
+apparel, was joyously, though somewhat vain-gloriously,
