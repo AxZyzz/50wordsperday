@@ -2,4 +2,4 @@
 
 **2024-02-02**
 
-from the bowsprit was seen the long lower jaw of the last
+from the bowsprit was seen the long lower jaw of the last whale
