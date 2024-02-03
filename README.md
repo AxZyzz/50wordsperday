@@ -2,4 +2,4 @@
 
 **2024-02-03**
 
-cross-trees, you saw slender breakers of the same precious fluid; and nailed to her main truck was a brazen lamp. As was afterwards learned, the Bachelor had met with
+cross-trees, you saw slender breakers of the same precious fluid; and nailed to her main truck was a brazen lamp. As was afterwards learned, the Bachelor had met with the
