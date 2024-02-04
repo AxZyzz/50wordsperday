@@ -2,4 +2,4 @@
 
 **2024-02-04**
 
-entire months without
+entire months without securing
