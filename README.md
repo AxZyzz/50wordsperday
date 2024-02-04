@@ -2,4 +2,4 @@
 
 **2024-02-04**
 
-entire months without securing a single fish. Not only had barrels of beef and bread been given away to make
+entire months without securing a single fish. Not only had barrels of beef and bread been given away to make room
