@@ -2,4 +2,4 @@
 
 **2024-02-05**
 
-the captain’s and officers’
+the captain’s and officers’ state-rooms.
