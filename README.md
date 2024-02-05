@@ -2,4 +2,4 @@
 
 **2024-02-05**
 
-the captain’s and officers’ state-rooms. Even the cabin table itself had been knocked into kindling-wood; and the cabin mess dined off the broad head of an oil-butt,
+the captain’s and officers’ state-rooms. Even the cabin table itself had been knocked into kindling-wood; and the cabin mess dined off the broad head of an oil-butt, lashed
