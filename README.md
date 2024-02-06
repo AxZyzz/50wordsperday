@@ -2,4 +2,4 @@
 
 **2024-02-06**
 
-it was humorously added, that
+it was humorously added, that the
