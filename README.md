@@ -2,4 +2,4 @@
 
 **2024-02-06**
 
-it was humorously added, that the cook had clapped a head on
+it was humorously added, that the cook had clapped a head on his
