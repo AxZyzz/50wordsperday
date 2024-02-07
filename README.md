@@ -2,4 +2,4 @@
 
 **2024-02-07**
 
-the captain’s pantaloons pockets,
+the captain’s pantaloons pockets, and
