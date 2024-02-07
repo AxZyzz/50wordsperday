@@ -2,4 +2,4 @@
 
 **2024-02-07**
 
-the captain’s pantaloons pockets, and those he reserved to thrust his hands into, in self-complacent testimony of his entire
+the captain’s pantaloons pockets, and those he reserved to thrust his hands into, in self-complacent testimony of his entire satisfaction.
