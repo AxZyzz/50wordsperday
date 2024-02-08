@@ -2,4 +2,4 @@
 
 **2024-02-08**
 
-her men were seen standing round her huge try-pots, which, covered with
+her men were seen standing round her huge try-pots, which, covered with the
