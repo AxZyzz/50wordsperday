@@ -2,4 +2,4 @@
 
 **2024-02-09**
 
-who had eloped with them from the Polynesian Isles;
+who had eloped with them from the Polynesian Isles; while
