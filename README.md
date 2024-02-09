@@ -2,4 +2,4 @@
 
 **2024-02-09**
 
-who had eloped with them from the Polynesian Isles; while suspended in an ornamented boat, firmly
+who had eloped with them from the Polynesian Isles; while suspended in an ornamented boat, firmly secured
