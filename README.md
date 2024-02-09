@@ -2,4 +2,4 @@
 
 **2024-02-09**
 
-who had eloped with
+who had eloped with them
