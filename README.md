@@ -2,4 +2,4 @@
 
 **2024-02-10**
 
-masonry of the try-works, from which the huge pots had been removed. You would have almost thought they were pulling down the cursed Bastille, such wild cries they raised, as the now useless brick and mortar
+masonry of the try-works, from which the huge pots had been removed. You would have almost thought they were pulling down the cursed Bastille, such wild cries they raised, as the now useless brick and mortar were
