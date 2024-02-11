@@ -2,4 +2,4 @@
 
 **2024-02-11**
 
-captain stood
+captain stood erect
