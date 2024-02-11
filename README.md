@@ -2,4 +2,4 @@
 
 **2024-02-11**
 
-captain stood erect on the ship’s elevated quarter-deck, so that the whole rejoicing drama was full before him, and seemed
+captain stood erect on the ship’s elevated quarter-deck, so that the whole rejoicing drama was full before him, and seemed merely
