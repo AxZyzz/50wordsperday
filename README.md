@@ -2,4 +2,4 @@
 
 **2024-02-11**
 
-captain stood erect on the ship’s elevated quarter-deck,
+captain stood erect on the ship’s elevated quarter-deck, so
