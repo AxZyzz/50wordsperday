@@ -2,4 +2,4 @@
 
 **2024-02-12**
 
-other’s wakes—one all
+other’s wakes—one all jubilations
