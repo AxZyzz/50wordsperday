@@ -2,4 +2,4 @@
 
 **2024-02-12**
 
-other’s wakes—one all jubilations for things passed, the other all forebodings as to things
+other’s wakes—one all jubilations for things passed, the other all forebodings as to things to
