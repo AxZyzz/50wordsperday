@@ -2,4 +2,4 @@
 
 **2024-02-13**
 
-Whale?” gritted Ahab in
+Whale?” gritted Ahab in reply.
