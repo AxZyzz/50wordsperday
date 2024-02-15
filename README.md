@@ -2,4 +2,4 @@
 
 **2024-02-15**
 
-ways, and I will mine. Forward there! Set all sail, and
+ways, and I will mine. Forward there! Set all sail, and keep
