@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-02-14**
+**2024-02-15**
 
-take that black from your brow. Come along, will ye (merry’s the play); a full ship and homeward-bound.” “How wondrous familiar is a fool!” muttered Ahab; then aloud, “Thou art a full ship and homeward bound, thou sayst; well, then, call me an empty ship, and outward-bound. So go thy
+ways,
