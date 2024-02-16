@@ -2,4 +2,4 @@
 
 **2024-02-16**
 
-the receding Bachelor;
+the receding Bachelor; but
