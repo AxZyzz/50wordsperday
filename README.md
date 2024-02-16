@@ -2,4 +2,4 @@
 
 **2024-02-16**
 
-the receding Bachelor; but the Bachelor’s
+the receding Bachelor; but the Bachelor’s men
