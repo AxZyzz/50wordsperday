@@ -2,4 +2,4 @@
 
 **2024-02-16**
 
-the receding Bachelor; but the Bachelor’s men never heeding their gaze for the lively revelry
+the receding Bachelor; but the Bachelor’s men never heeding their gaze for the lively revelry they
