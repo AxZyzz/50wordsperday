@@ -2,4 +2,4 @@
 
 **2024-02-17**
 
-bringing two remote associations together, for
+bringing two remote associations together, for that
