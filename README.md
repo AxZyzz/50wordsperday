@@ -2,4 +2,4 @@
 
 **2024-02-18**
 
-sails fill out. So seemed it with the
+sails fill out. So seemed it with the Pequod.
