@@ -2,4 +2,4 @@
 
 **2024-02-19**
 
-the lovely sunset sea and sky, sun and whale
+the lovely sunset sea and sky, sun and whale both
