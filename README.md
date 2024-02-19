@@ -2,4 +2,4 @@
 
 **2024-02-19**
 
-the lovely sunset sea and sky, sun and whale both stilly died together; then, such
+the lovely sunset sea and sky, sun and whale both stilly died together; then, such a
