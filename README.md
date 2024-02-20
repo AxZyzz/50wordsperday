@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-02-19**
+**2024-02-20**
 
-the lovely sunset sea and sky, sun and whale both stilly died together; then, such a sweetness and such plaintiveness, such inwreathing orisons curled up in that rosy air, that it almost seemed as if far over from the deep green convent valleys of the Manilla isles, the Spanish land-breeze,
+wantonly
