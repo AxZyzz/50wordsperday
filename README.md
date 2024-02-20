@@ -2,4 +2,4 @@
 
 **2024-02-20**
 
-wantonly turned sailor, had
+wantonly turned sailor, had gone
