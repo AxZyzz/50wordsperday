@@ -2,4 +2,4 @@
 
 **2024-02-21**
 
-sunwards
+sunwards of
