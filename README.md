@@ -2,4 +2,4 @@
 
 **2024-02-21**
 
-sunwards of the head, and so expiring—that strange spectacle, beheld of such a placid evening, somehow
+sunwards of the head, and so expiring—that strange spectacle, beheld of such a placid evening, somehow to
