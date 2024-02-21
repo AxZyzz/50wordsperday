@@ -2,4 +2,4 @@
 
 **2024-02-21**
 
-sunwards of the head, and
+sunwards of the head, and so
