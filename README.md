@@ -2,4 +2,4 @@
 
 **2024-02-22**
 
-broad, baronial vassal of the sun!—Oh that these too-favouring eyes should see these too-favouring sights.
+broad, baronial vassal of the sun!—Oh that these too-favouring eyes should see these too-favouring sights. Look!
