@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-02-21**
+**2024-02-22**
 
-sunwards of the head, and so expiring—that strange spectacle, beheld of such a placid evening, somehow to Ahab conveyed a wondrousness unknown before. “He turns and turns him to it,—how slowly, but how steadfastly, his homage-rendering and invoking brow, with his last dying motions. He too worships fire; most faithful,
+broad,
