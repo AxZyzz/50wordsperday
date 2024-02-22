@@ -2,4 +2,4 @@
 
 **2024-02-22**
 
-broad, baronial vassal of
+broad, baronial vassal of the
