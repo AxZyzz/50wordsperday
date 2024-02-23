@@ -2,4 +2,4 @@
 
 **2024-02-23**
 
-rolled on speechless and unspoken to, as stars that shine upon the
+rolled on speechless and unspoken to, as stars that shine upon the Niger’s
