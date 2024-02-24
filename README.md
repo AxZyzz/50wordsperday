@@ -2,4 +2,4 @@
 
 **2024-02-24**
 
-bones hast builded thy separate throne
+bones hast builded thy separate throne somewhere
