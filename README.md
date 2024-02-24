@@ -2,4 +2,4 @@
 
 **2024-02-24**
 
-bones hast builded thy separate throne somewhere in the heart of these unverdured seas; thou art an
+bones hast builded thy separate throne somewhere in the heart of these unverdured seas; thou art an infidel,
