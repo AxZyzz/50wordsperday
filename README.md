@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-02-24**
+**2024-02-25**
 
-bones hast builded thy separate throne somewhere in the heart of these unverdured seas; thou art an infidel, thou queen, and too truly speakest to me in the wide-slaughtering Typhoon, and the hushed burial of its after calm. Nor has this thy whale sunwards turned his dying head, and then
+gone
