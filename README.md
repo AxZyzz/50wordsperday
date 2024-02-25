@@ -2,4 +2,4 @@
 
 **2024-02-25**
 
-gone round again, without a lesson to me. “Oh, trebly hooped and welded hip of power! Oh, high
+gone round again, without a lesson to me. “Oh, trebly hooped and welded hip of power! Oh, high aspiring,
