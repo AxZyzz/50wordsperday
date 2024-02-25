@@ -2,4 +2,4 @@
 
 **2024-02-25**
 
-gone round again, without a lesson to
+gone round again, without a lesson to me.
