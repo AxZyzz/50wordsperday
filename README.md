@@ -2,4 +2,4 @@
 
 **2024-02-26**
 
-again. Yet dost thou, darker half,
+again. Yet dost thou, darker half, rock
