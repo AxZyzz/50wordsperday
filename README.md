@@ -2,4 +2,4 @@
 
 **2024-02-26**
 
-again. Yet dost thou, darker half, rock me with a prouder, if
+again. Yet dost thou, darker half, rock me with a prouder, if a
