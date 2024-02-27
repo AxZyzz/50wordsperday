@@ -2,4 +2,4 @@
 
 **2024-02-27**
 
-wild fowl finds his only rest. Born of earth, yet suckled by the sea; though hill and valley mothered me,
+wild fowl finds his only rest. Born of earth, yet suckled by the sea; though hill and valley mothered me, ye
