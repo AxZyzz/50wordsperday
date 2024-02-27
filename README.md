@@ -2,4 +2,4 @@
 
 **2024-02-27**
 
-wild fowl finds his
+wild fowl finds his only
