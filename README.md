@@ -2,4 +2,4 @@
 
 **2024-02-27**
 
-wild fowl finds his only rest. Born of earth, yet
+wild fowl finds his only rest. Born of earth, yet suckled
