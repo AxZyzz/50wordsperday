@@ -2,4 +2,4 @@
 
 **2024-02-28**
 
-ahead; one astern. These last three were brought
+ahead; one astern. These last three were brought alongside
