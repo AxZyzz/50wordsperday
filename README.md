@@ -2,4 +2,4 @@
 
 **2024-02-28**
 
-ahead; one astern. These last three were brought alongside ere
+ahead; one astern. These last three were brought alongside ere nightfall;
