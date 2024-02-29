@@ -2,4 +2,4 @@
 
 **2024-02-29**
 
-the lantern hanging from its top, cast a troubled flickering glare upon the black, glossy
+the lantern hanging from its top, cast a troubled flickering glare upon the black, glossy back,
