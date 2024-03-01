@@ -2,4 +2,4 @@
 
 **2024-03-01**
 
-the bow, sat watching the sharks, that spectrally played round the
+the bow, sat watching the sharks, that spectrally played round the whale,
