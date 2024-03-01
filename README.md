@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-02-29**
+**2024-03-01**
 
-the lantern hanging from its top, cast a troubled flickering glare upon the black, glossy back, and far out upon the midnight waves, which gently chafed the whale’s broad flank, like soft surf upon a beach. Ahab and all his boat’s crew seemed asleep but the Parsee; who crouching in
+the
