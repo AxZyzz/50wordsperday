@@ -2,4 +2,4 @@
 
 **2024-03-02**
 
-Parsee; and hooped round by the gloom of the night they seemed
+Parsee; and hooped round by the gloom of the night they seemed the
