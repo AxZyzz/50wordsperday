@@ -2,4 +2,4 @@
 
 **2024-03-03**
 
-the sea?” “But I said, old man, that ere thou couldst die on this voyage, two hearses must verily be seen by thee on the sea; the first not made by mortal hands; and the
+the sea?” “But I said, old man, that ere thou couldst die on this voyage, two hearses must verily be seen by thee on the sea; the first not made by mortal hands; and the visible
