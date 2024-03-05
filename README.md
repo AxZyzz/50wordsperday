@@ -2,4 +2,4 @@
 
 **2024-03-05**
 
-to the last, I shall still go before thee thy
+to the last, I shall still go before thee thy pilot.”
