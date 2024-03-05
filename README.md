@@ -2,4 +2,4 @@
 
 **2024-03-05**
 
-to the last, I shall still go before thee thy pilot.” “And when thou art so gone before—if that ever befall—then ere I can follow, thou must still appear to me, to pilot
+to the last, I shall still go before thee thy pilot.” “And when thou art so gone before—if that ever befall—then ere I can follow, thou must still appear to me, to pilot me
