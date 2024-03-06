@@ -2,4 +2,4 @@
 
 **2024-03-06**
 
-have here two pledges
+have here two pledges that
