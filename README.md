@@ -2,4 +2,4 @@
 
 **2024-03-07**
 
-with a laugh
+with a laugh of
