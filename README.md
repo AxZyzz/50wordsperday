@@ -2,4 +2,4 @@
 
 **2024-03-07**
 
-with a laugh of derision;—“Immortal on land and on sea!” Both
+with a laugh of derision;—“Immortal on land and on sea!” Both were
