@@ -2,4 +2,4 @@
 
 **2024-03-07**
 
-with a laugh of
+with a laugh of derision;—“Immortal
