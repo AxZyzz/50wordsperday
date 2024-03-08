@@ -2,4 +2,4 @@
 
 **2024-03-08**
 
-Line at length drew near; and every day when Ahab,
+Line at length drew near; and every day when Ahab, coming
