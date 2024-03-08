@@ -2,4 +2,4 @@
 
 **2024-03-08**
 
-Line at length drew near; and every day
+Line at length drew near; and every day when
