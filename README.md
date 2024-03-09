@@ -2,4 +2,4 @@
 
 **2024-03-09**
 
-for the order to point the ship’s prow for the equator. In good time the order came. It was hard upon high noon; and Ahab, seated in the
+for the order to point the ship’s prow for the equator. In good time the order came. It was hard upon high noon; and Ahab, seated in the bows
