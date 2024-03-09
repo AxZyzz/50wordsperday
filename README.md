@@ -2,4 +2,4 @@
 
 **2024-03-09**
 
-for the order to point the ship’s prow for the equator. In
+for the order to point the ship’s prow for the equator. In good
