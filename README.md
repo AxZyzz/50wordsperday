@@ -2,4 +2,4 @@
 
 **2024-03-11**
 
-throne. Well that Ahab’s quadrant was
+throne. Well that Ahab’s quadrant was furnished
