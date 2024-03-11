@@ -2,4 +2,4 @@
 
 **2024-03-11**
 
-throne. Well that Ahab’s quadrant was furnished with coloured glasses, through which to take sight of that solar fire. So, swinging his seated form to the
+throne. Well that Ahab’s quadrant was furnished with coloured glasses, through which to take sight of that solar fire. So, swinging his seated form to the roll
