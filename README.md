@@ -2,4 +2,4 @@
 
 **2024-03-12**
 
-precise instant when the sun should
+precise instant when the sun should gain
