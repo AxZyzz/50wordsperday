@@ -2,4 +2,4 @@
 
 **2024-03-12**
 
-precise instant when the sun should gain its precise meridian. Meantime while his whole attention was absorbed, the
+precise instant when the sun should gain its precise meridian. Meantime while his whole attention was absorbed, the Parsee
