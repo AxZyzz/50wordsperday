@@ -2,4 +2,4 @@
 
 **2024-03-12**
 
-precise instant when the sun should gain its precise
+precise instant when the sun should gain its precise meridian.
