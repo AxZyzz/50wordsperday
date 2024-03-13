@@ -2,4 +2,4 @@
 
 **2024-03-13**
 
-orbs, and his wild face was subdued to an earthly passionlessness. At length the desired observation
+orbs, and his wild face was subdued to an earthly passionlessness. At length the desired observation was
