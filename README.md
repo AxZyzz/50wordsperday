@@ -2,4 +2,4 @@
 
 **2024-03-13**
 
-orbs, and his wild face
+orbs, and his wild face was
