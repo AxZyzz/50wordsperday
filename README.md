@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-03-12**
+**2024-03-13**
 
-precise instant when the sun should gain its precise meridian. Meantime while his whole attention was absorbed, the Parsee was kneeling beneath him on the ship’s deck, and with face thrown up like Ahab’s, was eyeing the same sun with him; only the lids of his eyes half hooded their
+orbs,
