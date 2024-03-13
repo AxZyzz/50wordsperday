@@ -2,4 +2,4 @@
 
 **2024-03-13**
 
-orbs, and his wild face was
+orbs, and his wild face was subdued
