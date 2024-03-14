@@ -2,4 +2,4 @@
 
 **2024-03-14**
 
-sun and murmured to
+sun and murmured to himself:
