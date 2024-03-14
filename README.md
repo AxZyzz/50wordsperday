@@ -2,4 +2,4 @@
 
 **2024-03-14**
 
-sun and murmured to himself: “Thou sea-mark! thou high and
+sun and murmured to himself: “Thou sea-mark! thou high and mighty
