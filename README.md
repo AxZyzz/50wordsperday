@@ -2,4 +2,4 @@
 
 **2024-03-14**
 
-sun and murmured to himself: “Thou sea-mark! thou high and mighty Pilot! thou tellest me truly where I
+sun and murmured to himself: “Thou sea-mark! thou high and mighty Pilot! thou tellest me truly where I _am_—but
