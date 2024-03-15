@@ -2,4 +2,4 @@
 
 **2024-03-15**
 
-must be eyeing him. These eyes of mine look
+must be eyeing him. These eyes of mine look into
