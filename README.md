@@ -2,4 +2,4 @@
 
 **2024-03-16**
 
-the other, its numerous cabalistical contrivances, he pondered
+the other, its numerous cabalistical contrivances, he pondered again,
