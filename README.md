@@ -2,4 +2,4 @@
 
 **2024-03-16**
 
-the other, its numerous cabalistical
+the other, its numerous cabalistical contrivances,
