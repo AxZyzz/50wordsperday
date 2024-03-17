@@ -2,4 +2,4 @@
 
 **2024-03-17**
 
-be on this wide planet, and the hand that holds thee: no!
+be on this wide planet, and the hand that holds thee: no! not
