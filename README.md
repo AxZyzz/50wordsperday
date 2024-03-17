@@ -2,4 +2,4 @@
 
 **2024-03-17**
 
-be on this wide planet,
+be on this wide planet, and
