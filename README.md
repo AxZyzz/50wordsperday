@@ -2,4 +2,4 @@
 
 **2024-03-18**
 
-cursed be all the things
+cursed be all the things that
