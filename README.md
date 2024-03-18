@@ -2,4 +2,4 @@
 
 **2024-03-18**
 
-cursed be
+cursed be all
