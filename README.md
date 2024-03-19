@@ -2,4 +2,4 @@
 
 **2024-03-19**
 
-of his head, as if God had meant him to gaze on his firmament. Curse thee, thou quadrant!” dashing
+of his head, as if God had meant him to gaze on his firmament. Curse thee, thou quadrant!” dashing it
