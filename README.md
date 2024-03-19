@@ -2,4 +2,4 @@
 
 **2024-03-19**
 
-of his head, as if God had meant him to gaze on his firmament. Curse thee, thou quadrant!” dashing it to the deck, “no longer will I guide my earthly way
+of his head, as if God had meant him to gaze on his firmament. Curse thee, thou quadrant!” dashing it to the deck, “no longer will I guide my earthly way by
