@@ -2,4 +2,4 @@
 
 **2024-03-19**
 
-of his head, as if God had
+of his head, as if God had meant
