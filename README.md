@@ -2,4 +2,4 @@
 
 **2024-03-20**
 
-and show me my place on the sea. Aye,” lighting from the boat to the deck,
+and show me my place on the sea. Aye,” lighting from the boat to the deck, “thus
