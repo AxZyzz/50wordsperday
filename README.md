@@ -2,4 +2,4 @@
 
 **2024-03-20**
 
-and show me my place on the sea. Aye,” lighting from the boat to the deck, “thus I trample on thee, thou paltry thing that feebly pointest on high; thus I split and
+and show me my place on the sea. Aye,” lighting from the boat to the deck, “thus I trample on thee, thou paltry thing that feebly pointest on high; thus I split and destroy
