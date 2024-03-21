@@ -2,4 +2,4 @@
 
 **2024-03-21**
 
-feet, a sneering triumph that seemed meant for Ahab, and a fatalistic despair that seemed meant for himself—these
+feet, a sneering triumph that seemed meant for Ahab, and a fatalistic despair that seemed meant for himself—these passed
