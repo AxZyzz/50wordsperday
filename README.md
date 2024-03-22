@@ -2,4 +2,4 @@
 
 **2024-03-22**
 
-the deck, shouted out—“To the braces! Up helm!—square in!” In an instant the yards swung
+the deck, shouted out—“To the braces! Up helm!—square in!” In an instant the yards swung round;
