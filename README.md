@@ -2,4 +2,4 @@
 
 **2024-03-23**
 
-Starbuck watched the Pequod’s tumultuous way,
+Starbuck watched the Pequod’s tumultuous way, and
