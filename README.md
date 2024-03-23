@@ -2,4 +2,4 @@
 
 **2024-03-23**
 
-Starbuck watched the Pequod’s tumultuous way, and Ahab’s also, as he went lurching along the deck. “I have
+Starbuck watched the Pequod’s tumultuous way, and Ahab’s also, as he went lurching along the deck. “I have sat
