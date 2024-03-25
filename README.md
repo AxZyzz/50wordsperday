@@ -2,4 +2,4 @@
 
 **2024-03-25**
 
-of mine; swears that I must play
+of mine; swears that I must play them,
