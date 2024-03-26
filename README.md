@@ -2,4 +2,4 @@
 
 **2024-03-26**
 
-the most effulgent but basket the
+the most effulgent but basket the deadliest
