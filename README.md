@@ -2,4 +2,4 @@
 
 **2024-03-27**
 
-bomb upon a dazed and sleepy town.
+bomb upon a dazed and sleepy town. Towards
