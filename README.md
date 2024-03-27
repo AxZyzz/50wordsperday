@@ -2,4 +2,4 @@
 
 **2024-03-27**
 
-bomb upon a dazed and sleepy town. Towards evening of that day, the
+bomb upon a dazed and sleepy town. Towards evening of that day, the Pequod
