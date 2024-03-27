@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-03-26**
+**2024-03-27**
 
-the most effulgent but basket the deadliest thunders: gorgeous Cuba knows tornadoes that never swept tame northern lands. So, too, it is, that in these resplendent Japanese seas the mariner encounters the direst of all storms, the Typhoon. It will sometimes burst from out that cloudless sky, like an exploding
+bomb
