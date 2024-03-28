@@ -2,4 +2,4 @@
 
 **2024-03-28**
 
-lightning, that showed the
+lightning, that showed the disabled
