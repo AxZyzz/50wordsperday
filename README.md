@@ -2,4 +2,4 @@
 
 **2024-03-28**
 
-lightning,
+lightning, that
