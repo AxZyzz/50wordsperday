@@ -2,4 +2,4 @@
 
 **2024-03-28**
 
-lightning, that showed the disabled masts
+lightning, that showed the disabled masts fluttering
