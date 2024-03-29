@@ -2,4 +2,4 @@
 
 **2024-03-29**
 
-have befallen
+have befallen the
