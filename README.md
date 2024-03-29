@@ -2,4 +2,4 @@
 
 **2024-03-29**
 
-have befallen the intricate hamper there; while Stubb and Flask were
+have befallen the intricate hamper there; while Stubb and Flask were directing
