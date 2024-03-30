@@ -2,4 +2,4 @@
 
 **2024-03-30**
 
-sea, dashing high up against the reeling ship’s high teetering side, stove in the boat’s bottom at the stern,
+sea, dashing high up against the reeling ship’s high teetering side, stove in the boat’s bottom at the stern, and
