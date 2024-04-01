@@ -2,4 +2,4 @@
 
 **2024-04-01**
 
-it’s all in fun:
+it’s all in fun: so
