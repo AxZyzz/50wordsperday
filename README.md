@@ -2,4 +2,4 @@
 
 **2024-04-01**
 
-it’s all
+it’s all in
