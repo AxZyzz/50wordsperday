@@ -2,4 +2,4 @@
 
 **2024-04-02**
 
-in the spicin’,— Such a funny, sporty, gamy,
+in the spicin’,— Such a funny, sporty, gamy, jesty,
