@@ -2,4 +2,4 @@
 
 **2024-04-02**
 
-in the spicin’,— Such a funny, sporty, gamy, jesty, joky, hoky-poky lad, is
+in the spicin’,— Such a funny, sporty, gamy, jesty, joky, hoky-poky lad, is the
