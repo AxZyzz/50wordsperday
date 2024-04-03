@@ -2,4 +2,4 @@
 
 **2024-04-03**
 
-Typhoon sing, and strike his harp here in our rigging; but if thou art a
+Typhoon sing, and strike his harp here in our rigging; but if thou art a brave
