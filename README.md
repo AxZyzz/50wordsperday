@@ -2,4 +2,4 @@
 
 **2024-04-03**
 
-Typhoon sing, and
+Typhoon sing, and strike
