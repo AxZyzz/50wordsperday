@@ -2,4 +2,4 @@
 
 **2024-04-04**
 
-tell you what
+tell you what it
