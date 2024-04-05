@@ -2,4 +2,4 @@
 
 **2024-04-05**
 
-how can you see better of a dark night than anybody else, never mind how foolish?” “Here!” cried Starbuck, seizing Stubb by the shoulder, and
+how can you see better of a dark night than anybody else, never mind how foolish?” “Here!” cried Starbuck, seizing Stubb by the shoulder, and pointing
