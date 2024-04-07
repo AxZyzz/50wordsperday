@@ -2,4 +2,4 @@
 
 **2024-04-07**
 
-the wind?” “Yes, yes, round the Cape of Good Hope is the shortest way to Nantucket,”
+the wind?” “Yes, yes, round the Cape of Good Hope is the shortest way to Nantucket,” soliloquized
