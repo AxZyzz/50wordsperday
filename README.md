@@ -2,4 +2,4 @@
 
 **2024-04-07**
 
-the wind?” “Yes, yes, round the
+the wind?” “Yes, yes, round the Cape
