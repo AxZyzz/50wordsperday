@@ -2,4 +2,4 @@
 
 **2024-04-08**
 
-all is blackness of doom; but to leeward, homeward—I see it lightens up there; but not
+all is blackness of doom; but to leeward, homeward—I see it lightens up there; but not with
