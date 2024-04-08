@@ -2,4 +2,4 @@
 
 **2024-04-08**
 
-all is blackness
+all is blackness of
