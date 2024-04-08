@@ -2,4 +2,4 @@
 
 **2024-04-08**
 
-all is blackness of
+all is blackness of doom;
