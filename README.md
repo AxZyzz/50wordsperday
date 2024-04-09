@@ -2,4 +2,4 @@
 
 **2024-04-09**
 
-peals rolled overhead. “Who’s there?” “Old
+peals rolled overhead. “Who’s there?” “Old Thunder!”
