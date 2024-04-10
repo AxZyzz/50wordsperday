@@ -2,4 +2,4 @@
 
 **2024-04-10**
 
-into the soil;
+into the soil; so
