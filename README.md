@@ -2,4 +2,4 @@
 
 **2024-04-12**
 
-slender links, so as to be the more readily hauled
+slender links, so as to be the more readily hauled up
