@@ -2,4 +2,4 @@
 
 **2024-04-12**
 
-slender links, so as to be the more
+slender links, so as to be the more readily
