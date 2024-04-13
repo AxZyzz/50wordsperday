@@ -2,4 +2,4 @@
 
 **2024-04-13**
 
-Ahab to his post. “Are they overboard? drop them over, fore and aft. Quick!” “Avast!”
+Ahab to his post. “Are they overboard? drop them over, fore and aft. Quick!” “Avast!” cried
