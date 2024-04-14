@@ -2,4 +2,4 @@
 
 **2024-04-14**
 
-Let them be, sir.” “Look aloft!” cried Starbuck. “The corpusants! the corpusants!” All the yard-arms were tipped
+Let them be, sir.” “Look aloft!” cried Starbuck. “The corpusants! the corpusants!” All the yard-arms were tipped with
