@@ -2,4 +2,4 @@
 
 **2024-04-15**
 
-before an altar.
+before an altar. “Blast
