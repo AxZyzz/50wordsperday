@@ -2,4 +2,4 @@
 
 **2024-04-15**
 
-before an altar. “Blast the boat! let it
+before an altar. “Blast the boat! let it go!”
