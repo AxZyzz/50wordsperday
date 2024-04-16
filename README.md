@@ -2,4 +2,4 @@
 
 **2024-04-16**
 
-the flames; and immediately shifting his tone
+the flames; and immediately shifting his tone he
