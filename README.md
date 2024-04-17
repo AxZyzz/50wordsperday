@@ -2,4 +2,4 @@
 
 **2024-04-17**
 
-a seething sea;
+a seething sea; but
