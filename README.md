@@ -2,4 +2,4 @@
 
 **2024-04-17**
 
-a seething sea; but in all my voyagings, seldom have I heard a common oath
+a seething sea; but in all my voyagings, seldom have I heard a common oath when
