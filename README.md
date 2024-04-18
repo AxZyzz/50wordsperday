@@ -2,4 +2,4 @@
 
 **2024-04-18**
 
-from the enchanted crew; who in one thick cluster stood on the forecastle, all their
+from the enchanted crew; who in one thick cluster stood on the forecastle, all their eyes
