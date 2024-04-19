@@ -2,4 +2,4 @@
 
 **2024-04-19**
 
-from which the thunder had come. The parted mouth of Tashtego revealed his shark-white
+from which the thunder had come. The parted mouth of Tashtego revealed his shark-white teeth,
