@@ -2,4 +2,4 @@
 
 **2024-04-19**
 
-from which the thunder had
+from which the thunder had come.
