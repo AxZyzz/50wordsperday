@@ -2,4 +2,4 @@
 
 **2024-04-20**
 
-with the pallidness aloft; and once more the Pequod and every soul on her decks
+with the pallidness aloft; and once more the Pequod and every soul on her decks were
