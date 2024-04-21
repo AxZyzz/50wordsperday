@@ -2,4 +2,4 @@
 
 **2024-04-21**
 
-in the song.” “No, no, it wasn’t; I said the corpusants have mercy on us all; and I hope they will, still. But do they only have mercy on long faces?—have they no bowels
+in the song.” “No, no, it wasn’t; I said the corpusants have mercy on us all; and I hope they will, still. But do they only have mercy on long faces?—have they no bowels for
