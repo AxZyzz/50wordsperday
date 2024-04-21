@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-04-20**
+**2024-04-21**
 
-with the pallidness aloft; and once more the Pequod and every soul on her decks were wrapped in a pall. A moment or two passed, when Starbuck, going forward, pushed against some one. It was Stubb. “What thinkest thou now, man; I heard thy cry; it was not the same
+in
