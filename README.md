@@ -2,4 +2,4 @@
 
 **2024-04-22**
 
-I take that mast-head flame we saw for a sign of good luck; for those masts are rooted in a hold that
+I take that mast-head flame we saw for a sign of good luck; for those masts are rooted in a hold that is
