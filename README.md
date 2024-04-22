@@ -2,4 +2,4 @@
 
 **2024-04-22**
 
-I take that mast-head flame we saw for
+I take that mast-head flame we saw for a
