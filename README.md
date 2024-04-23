@@ -2,4 +2,4 @@
 
 **2024-04-23**
 
-our three masts will yet be as three spermaceti candles—that’s the good promise we saw.” At that moment Starbuck caught sight of Stubb’s face slowly beginning to glimmer into sight. Glancing upwards, he cried: “See! see!” and once more the high tapering flames
+our three masts will yet be as three spermaceti candles—that’s the good promise we saw.” At that moment Starbuck caught sight of Stubb’s face slowly beginning to glimmer into sight. Glancing upwards, he cried: “See! see!” and once more the high tapering flames were
