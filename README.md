@@ -2,4 +2,4 @@
 
 **2024-04-23**
 
-our three masts will yet be as three spermaceti candles—that’s
+our three masts will yet be as three spermaceti candles—that’s the
