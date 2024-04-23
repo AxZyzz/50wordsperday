@@ -2,4 +2,4 @@
 
 **2024-04-23**
 
-our three masts will yet be as three
+our three masts will yet be as three spermaceti
