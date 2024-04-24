@@ -2,4 +2,4 @@
 
 **2024-04-24**
 
-in their pallor. “The corpusants have mercy on us all,” cried Stubb, again. At
+in their pallor. “The corpusants have mercy on us all,” cried Stubb, again. At the
