@@ -2,4 +2,4 @@
 
 **2024-04-24**
 
-in their pallor. “The corpusants have
+in their pallor. “The corpusants have mercy
