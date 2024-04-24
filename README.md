@@ -2,4 +2,4 @@
 
 **2024-04-24**
 
-in their
+in their pallor.
