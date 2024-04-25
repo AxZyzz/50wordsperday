@@ -2,4 +2,4 @@
 
 **2024-04-25**
 
-where they had just been engaged securing a
+where they had just been engaged securing a spar,
