@@ -2,4 +2,4 @@
 
 **2024-04-25**
 
-where they had just been engaged
+where they had just been engaged securing
