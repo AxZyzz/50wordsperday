@@ -2,4 +2,4 @@
 
 **2024-04-25**
 
-where they had just been engaged securing a spar, a number of the seamen, arrested by the glare, now cohered
+where they had just been engaged securing a spar, a number of the seamen, arrested by the glare, now cohered together,
