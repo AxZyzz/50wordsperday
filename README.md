@@ -2,4 +2,4 @@
 
 **2024-04-26**
 
-remained rooted to the deck; but all their
+remained rooted to the deck; but all their eyes
