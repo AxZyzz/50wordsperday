@@ -2,4 +2,4 @@
 
 **2024-04-26**
 
-remained rooted to the deck;
+remained rooted to the deck; but
