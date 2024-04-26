@@ -2,4 +2,4 @@
 
 **2024-04-26**
 
-remained rooted to the deck; but all their eyes upcast. “Aye, aye, men!” cried Ahab. “Look up at it;
+remained rooted to the deck; but all their eyes upcast. “Aye, aye, men!” cried Ahab. “Look up at it; mark
