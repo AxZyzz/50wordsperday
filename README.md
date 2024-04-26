@@ -2,4 +2,4 @@
 
 **2024-04-26**
 
-remained rooted to
+remained rooted to the
