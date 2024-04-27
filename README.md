@@ -2,4 +2,4 @@
 
 **2024-04-27**
 
-it; blood
+it; blood against
