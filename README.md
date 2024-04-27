@@ -2,4 +2,4 @@
 
 **2024-04-27**
 
-it; blood against fire! So.” Then turning—the last link held fast in his left hand, he
+it; blood against fire! So.” Then turning—the last link held fast in his left hand, he put
