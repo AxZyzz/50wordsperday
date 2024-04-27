@@ -2,4 +2,4 @@
 
 **2024-04-27**
 
-it; blood against fire! So.”
+it; blood against fire! So.” Then
