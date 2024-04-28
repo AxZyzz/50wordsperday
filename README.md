@@ -2,4 +2,4 @@
 
 **2024-04-28**
 
-these seas I as Persian once did worship, till in the sacramental act
+these seas I as Persian once did worship, till in the sacramental act so
