@@ -2,4 +2,4 @@
 
 **2024-04-28**
 
-these seas I as
+these seas I as Persian
