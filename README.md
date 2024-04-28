@@ -2,4 +2,4 @@
 
 **2024-04-28**
 
-these seas I as Persian once did worship, till in the sacramental act so burned by thee, that to this hour I bear
+these seas I as Persian once did worship, till in the sacramental act so burned by thee, that to this hour I bear the
