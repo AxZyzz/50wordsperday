@@ -2,4 +2,4 @@
 
 **2024-04-29**
 
-kind; and e’en for hate thou canst but kill; and all are killed. No fearless fool now fronts thee. I own thy speechless,
+kind; and e’en for hate thou canst but kill; and all are killed. No fearless fool now fronts thee. I own thy speechless, placeless
