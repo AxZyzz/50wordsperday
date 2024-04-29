@@ -2,4 +2,4 @@
 
 **2024-04-29**
 
-kind; and e’en for hate thou canst
+kind; and e’en for hate thou canst but
