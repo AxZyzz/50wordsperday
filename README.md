@@ -2,4 +2,4 @@
 
 **2024-04-29**
 
-kind; and e’en for
+kind; and e’en for hate
