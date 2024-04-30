@@ -2,4 +2,4 @@
 
 **2024-04-30**
 
-personality stands here. Though but a point at best; whencesoe’er I came; wheresoe’er I
+personality stands here. Though but a point at best; whencesoe’er I came; wheresoe’er I go;
