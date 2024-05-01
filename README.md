@@ -2,4 +2,4 @@
 
 **2024-05-01**
 
-and kiss thee; but at thy highest, come as mere
+and kiss thee; but at thy highest, come as mere supernal
