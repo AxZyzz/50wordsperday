@@ -2,4 +2,4 @@
 
 **2024-05-01**
 
-and kiss thee;
+and kiss thee; but
