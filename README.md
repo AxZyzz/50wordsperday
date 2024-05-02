@@ -2,4 +2,4 @@
 
 **2024-05-02**
 
-thee.” [_Sudden, repeated flashes of lightning; the nine flames leap lengthwise
+thee.” [_Sudden, repeated flashes of lightning; the nine flames leap lengthwise to
