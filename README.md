@@ -2,4 +2,4 @@
 
 **2024-05-02**
 
-thee.” [_Sudden, repeated flashes of
+thee.” [_Sudden, repeated flashes of lightning;
