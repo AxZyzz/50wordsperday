@@ -2,4 +2,4 @@
 
 **2024-05-03**
 
-drop these links. Thou canst blind; but I
+drop these links. Thou canst blind; but I can
