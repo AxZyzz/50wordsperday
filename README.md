@@ -2,4 +2,4 @@
 
 **2024-05-03**
 
-drop these links. Thou canst blind; but I can then grope. Thou canst consume; but I can then be ashes. Take the homage of these
+drop these links. Thou canst blind; but I can then grope. Thou canst consume; but I can then be ashes. Take the homage of these poor
