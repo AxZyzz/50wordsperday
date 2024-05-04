@@ -2,4 +2,4 @@
 
 **2024-05-04**
 
-as beheaded,
+as beheaded, and
