@@ -2,4 +2,4 @@
 
 **2024-05-04**
 
-as beheaded, and rolling on some stunning ground. Oh, oh! Yet
+as beheaded, and rolling on some stunning ground. Oh, oh! Yet blindfold,
