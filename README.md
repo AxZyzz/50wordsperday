@@ -2,4 +2,4 @@
 
 **2024-05-04**
 
-as beheaded, and rolling on some stunning ground. Oh, oh! Yet blindfold, yet will I talk to thee.
+as beheaded, and rolling on some stunning ground. Oh, oh! Yet blindfold, yet will I talk to thee. Light
