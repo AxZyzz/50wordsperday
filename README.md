@@ -2,4 +2,4 @@
 
 **2024-05-05**
 
-flames! Oh, thou
+flames! Oh, thou magnanimous!
