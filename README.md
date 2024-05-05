@@ -2,4 +2,4 @@
 
 **2024-05-05**
 
-flames! Oh, thou magnanimous! now I do glory in my genealogy. But thou art but my fiery father; my sweet mother, I know not. Oh, cruel! what hast thou
+flames! Oh, thou magnanimous! now I do glory in my genealogy. But thou art but my fiery father; my sweet mother, I know not. Oh, cruel! what hast thou done
