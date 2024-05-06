@@ -2,4 +2,4 @@
 
 **2024-05-06**
 
-certainly knowest not thy beginning, hence callest thyself unbegun. I
+certainly knowest not thy beginning, hence callest thyself unbegun. I know
