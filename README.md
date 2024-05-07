@@ -2,4 +2,4 @@
 
 **2024-05-07**
 
-my scorched
+my scorched eyes
