@@ -2,4 +2,4 @@
 
 **2024-05-07**
 
-my scorched eyes do dimly
+my scorched eyes do dimly see
