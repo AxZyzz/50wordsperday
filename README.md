@@ -2,4 +2,4 @@
 
 **2024-05-08**
 
-welded with thee; defyingly I worship thee!” “The boat! the boat!” cried Starbuck, “look at
+welded with thee; defyingly I worship thee!” “The boat! the boat!” cried Starbuck, “look at thy
