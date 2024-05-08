@@ -2,4 +2,4 @@
 
 **2024-05-08**
 
-welded with thee; defyingly I worship thee!” “The boat! the boat!” cried Starbuck, “look at thy boat, old man!” Ahab’s harpoon,
+welded with thee; defyingly I worship thee!” “The boat! the boat!” cried Starbuck, “look at thy boat, old man!” Ahab’s harpoon, the
