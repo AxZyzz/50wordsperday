@@ -2,4 +2,4 @@
 
 **2024-05-08**
 
-welded with thee; defyingly I
+welded with thee; defyingly I worship
