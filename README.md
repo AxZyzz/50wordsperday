@@ -2,4 +2,4 @@
 
 **2024-05-09**
 
-had caused the loose leather sheath to drop off; and from the keen steel barb
+had caused the loose leather sheath to drop off; and from the keen steel barb there
