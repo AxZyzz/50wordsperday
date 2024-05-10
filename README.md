@@ -2,4 +2,4 @@
 
 **2024-05-10**
 
-ill voyage! ill begun, ill continued;
+ill voyage! ill begun, ill continued; let
