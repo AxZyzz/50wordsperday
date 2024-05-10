@@ -2,4 +2,4 @@
 
 **2024-05-10**
 
-ill voyage! ill begun, ill continued; let me square the yards,
+ill voyage! ill begun, ill continued; let me square the yards, while
