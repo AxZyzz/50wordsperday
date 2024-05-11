@@ -2,4 +2,4 @@
 
 **2024-05-11**
 
-moment all the aghast mate’s thoughts seemed theirs; they raised a half mutinous cry.
+moment all the aghast mate’s thoughts seemed theirs; they raised a half mutinous cry. But
