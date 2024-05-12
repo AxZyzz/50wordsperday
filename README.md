@@ -2,4 +2,4 @@
 
 **2024-05-12**
 
-end. Petrified by his aspect, and still more shrinking from the fiery dart that he held, the men fell back in dismay, and Ahab again spoke:— “All your oaths to hunt the White Whale are
+end. Petrified by his aspect, and still more shrinking from the fiery dart that he held, the men fell back in dismay, and Ahab again spoke:— “All your oaths to hunt the White Whale are as
