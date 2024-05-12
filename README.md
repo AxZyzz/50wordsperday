@@ -2,4 +2,4 @@
 
 **2024-05-12**
 
-end. Petrified by his
+end. Petrified by his aspect,
