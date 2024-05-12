@@ -2,4 +2,4 @@
 
 **2024-05-12**
 
-end. Petrified by his aspect, and still more shrinking from
+end. Petrified by his aspect, and still more shrinking from the
