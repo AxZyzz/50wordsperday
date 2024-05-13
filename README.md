@@ -2,4 +2,4 @@
 
 **2024-05-13**
 
-bound. And that ye may know to
+bound. And that ye may know to what
