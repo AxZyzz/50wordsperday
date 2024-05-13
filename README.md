@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-05-12**
+**2024-05-13**
 
-end. Petrified by his aspect, and still more shrinking from the fiery dart that he held, the men fell back in dismay, and Ahab again spoke:— “All your oaths to hunt the White Whale are as binding as mine; and heart, soul, and body, lungs and life, old Ahab is
+bound.
