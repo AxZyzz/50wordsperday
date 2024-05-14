@@ -2,4 +2,4 @@
 
 **2024-05-14**
 
-whose very height and strength but render it so much the more unsafe, because so much the more a mark for
+whose very height and strength but render it so much the more unsafe, because so much the more a mark for thunderbolts;
