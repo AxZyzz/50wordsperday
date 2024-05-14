@@ -2,4 +2,4 @@
 
 **2024-05-14**
 
-whose very height and
+whose very height and strength
