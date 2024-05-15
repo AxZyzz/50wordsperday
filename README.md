@@ -2,4 +2,4 @@
 
 **2024-05-15**
 
-the First Night Watch. (_Ahab standing by the helm.
+the First Night Watch. (_Ahab standing by the helm. Starbuck
