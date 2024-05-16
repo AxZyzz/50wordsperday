@@ -2,4 +2,4 @@
 
 **2024-05-16**
 
-“Sir!—in God’s name!—sir?” “Well.” “The anchors are working, sir. Shall I get them inboard?” “Strike nothing, and stir nothing, but lash everything. The
+“Sir!—in God’s name!—sir?” “Well.” “The anchors are working, sir. Shall I get them inboard?” “Strike nothing, and stir nothing, but lash everything. The wind
