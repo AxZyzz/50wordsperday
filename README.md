@@ -2,4 +2,4 @@
 
 **2024-05-18**
 
-e’en take
+e’en take it
