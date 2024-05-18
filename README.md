@@ -2,4 +2,4 @@
 
 **2024-05-18**
 
-e’en take it for sublime, did I not know
+e’en take it for sublime, did I not know that
