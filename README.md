@@ -2,4 +2,4 @@
 
 **2024-05-20**
 
-as though it were loaded with powder
+as though it were loaded with powder barrels
