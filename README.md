@@ -2,4 +2,4 @@
 
 **2024-05-20**
 
-as though it were loaded with powder barrels aft and boxes of lucifers forward?
+as though it were loaded with powder barrels aft and boxes of lucifers forward? Stop,
