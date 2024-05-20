@@ -2,4 +2,4 @@
 
 **2024-05-20**
 
-as though it
+as though it were
