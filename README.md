@@ -2,4 +2,4 @@
 
 **2024-05-20**
 
-as though it were loaded with
+as though it were loaded with powder
