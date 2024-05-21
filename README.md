@@ -2,4 +2,4 @@
 
 **2024-05-21**
 
-how the devil
+how the devil could
