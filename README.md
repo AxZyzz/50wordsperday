@@ -2,4 +2,4 @@
 
 **2024-05-23**
 
-a mast’s lightning-rod in the storm,
+a mast’s lightning-rod in the storm, and
