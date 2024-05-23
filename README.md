@@ -2,4 +2,4 @@
 
 **2024-05-23**
 
-a mast’s lightning-rod in the storm, and standing close by a mast that hasn’t got
+a mast’s lightning-rod in the storm, and standing close by a mast that hasn’t got any
