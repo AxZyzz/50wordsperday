@@ -2,4 +2,4 @@
 
 **2024-05-23**
 
-a mast’s
+a mast’s lightning-rod
