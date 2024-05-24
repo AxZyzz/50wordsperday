@@ -2,4 +2,4 @@
 
 **2024-05-24**
 
-Not one ship in a hundred carries rods, and Ahab,—aye, man, and
+Not one ship in a hundred carries rods, and Ahab,—aye, man, and all
