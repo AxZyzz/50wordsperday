@@ -2,4 +2,4 @@
 
 **2024-05-25**
 
-go about with a small lightning-rod running up the corner of his
+go about with a small lightning-rod running up the corner of his hat,
