@@ -2,4 +2,4 @@
 
 **2024-05-25**
 
-go about
+go about with
