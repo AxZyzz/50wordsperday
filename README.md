@@ -2,4 +2,4 @@
 
 **2024-05-26**
 
-don’t know that, Stubb. You sometimes find it rather hard.” “Yes, when a fellow’s soaked through, it’s hard to be sensible, that’s a fact. And I
+don’t know that, Stubb. You sometimes find it rather hard.” “Yes, when a fellow’s soaked through, it’s hard to be sensible, that’s a fact. And I am
