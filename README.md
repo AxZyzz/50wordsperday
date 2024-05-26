@@ -2,4 +2,4 @@
 
 **2024-05-26**
 
-don’t know that, Stubb. You sometimes find it rather
+don’t know that, Stubb. You sometimes find it rather hard.”
