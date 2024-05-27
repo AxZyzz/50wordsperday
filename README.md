@@ -2,4 +2,4 @@
 
 **2024-05-27**
 
-now as if they were never going to be used again. Tying these two
+now as if they were never going to be used again. Tying these two anchors
