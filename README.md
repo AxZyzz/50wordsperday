@@ -2,4 +2,4 @@
 
 **2024-05-27**
 
-now as if they were
+now as if they were never
