@@ -2,4 +2,4 @@
 
 **2024-05-28**
 
-whether the world is anchored anywhere; if she is, she swings with an uncommon long cable, though. There, hammer that knot down, and we’ve done. So; next to touching land, lighting on deck is the most satisfactory. I
+whether the world is anchored anywhere; if she is, she swings with an uncommon long cable, though. There, hammer that knot down, and we’ve done. So; next to touching land, lighting on deck is the most satisfactory. I say,
