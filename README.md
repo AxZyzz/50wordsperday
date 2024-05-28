@@ -2,4 +2,4 @@
 
 **2024-05-28**
 
-whether the world
+whether the world is
