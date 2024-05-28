@@ -2,4 +2,4 @@
 
 **2024-05-28**
 
-whether the world is
+whether the world is anchored
