@@ -2,4 +2,4 @@
 
 **2024-05-30**
 
-tarpaulins for me; I must mount a swallow-tail, and drive down a beaver; so.
+tarpaulins for me; I must mount a swallow-tail, and drive down a beaver; so. Halloa!
