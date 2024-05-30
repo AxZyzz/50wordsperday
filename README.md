@@ -2,4 +2,4 @@
 
 **2024-05-30**
 
-tarpaulins for me; I must mount a
+tarpaulins for me; I must mount a swallow-tail,
