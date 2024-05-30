@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-05-29**
+**2024-05-30**
 
-laugh at long-togs so, Flask; but seems to me, a long tailed coat ought always to be worn in all storms afloat. The tails tapering down that way, serve to carry off the water, d’ye see. Same with cocked hats; the cocks form gable-end eave-troughs, Flask. No more monkey-jackets and
+tarpaulins
