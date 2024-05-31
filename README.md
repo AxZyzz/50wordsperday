@@ -2,4 +2,4 @@
 
 **2024-05-31**
 
-new
+new lashings
