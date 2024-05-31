@@ -2,4 +2,4 @@
 
 **2024-05-31**
 
-new lashings around it_.) “Um, um, um. Stop that
+new lashings around it_.) “Um, um, um. Stop that thunder!
