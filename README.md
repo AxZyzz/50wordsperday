@@ -2,4 +2,4 @@
 
 **2024-06-01**
 
-the Typhoon, the man at the Pequod’s jaw-bone
+the Typhoon, the man at the Pequod’s jaw-bone tiller
