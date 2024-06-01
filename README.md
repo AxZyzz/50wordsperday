@@ -2,4 +2,4 @@
 
 **2024-06-01**
 
-the Typhoon, the man at the
+the Typhoon, the man at the Pequod’s
