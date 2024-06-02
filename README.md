@@ -2,4 +2,4 @@
 
 **2024-06-02**
 
-is but a tossed shuttlecock to the blast, it
+is but a tossed shuttlecock to the blast, it is
