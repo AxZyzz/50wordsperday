@@ -2,4 +2,4 @@
 
 **2024-06-03**
 
-revolved upon the cards; it
+revolved upon the cards; it is
