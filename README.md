@@ -2,4 +2,4 @@
 
 **2024-06-03**
 
-revolved upon the cards; it is a sight that hardly anyone can behold
+revolved upon the cards; it is a sight that hardly anyone can behold without
