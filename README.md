@@ -2,4 +2,4 @@
 
 **2024-06-04**
 
-and main-top-sails were cut adrift from the spars,
+and main-top-sails were cut adrift from the spars, and
