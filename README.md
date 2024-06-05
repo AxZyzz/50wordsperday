@@ -2,4 +2,4 @@
 
 **2024-06-05**
 
-further aft; so that the ship soon went through the water
+further aft; so that the ship soon went through the water with
