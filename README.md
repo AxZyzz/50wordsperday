@@ -2,4 +2,4 @@
 
 **2024-06-06**
 
-as he was now bringing the ship as near her course as possible, watching
+as he was now bringing the ship as near her course as possible, watching the
