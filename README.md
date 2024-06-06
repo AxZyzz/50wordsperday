@@ -2,4 +2,4 @@
 
 **2024-06-06**
 
-as he was now
+as he was now bringing
