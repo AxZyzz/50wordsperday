@@ -2,4 +2,4 @@
 
 **2024-06-07**
 
-the crew singing for joy, that so promising
+the crew singing for joy, that so promising an
