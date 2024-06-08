@@ -2,4 +2,4 @@
 
 **2024-06-08**
 
-sooner trimmed the yards to the breeze—however reluctantly and gloomily,—than he mechanically went below to apprise Captain Ahab of the circumstance. Ere knocking at his state-room, he involuntarily paused before it a moment. The cabin lamp—taking long swings this way and that—was burning fitfully, and casting fitful shadows upon
+sooner trimmed the yards to the breeze—however reluctantly and gloomily,—than he mechanically went below to apprise Captain Ahab of the circumstance. Ere knocking at his state-room, he involuntarily paused before it a moment. The cabin lamp—taking long swings this way and that—was burning fitfully, and casting fitful shadows upon the
