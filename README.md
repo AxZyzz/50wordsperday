@@ -2,4 +2,4 @@
 
 **2024-06-08**
 
-sooner trimmed the yards to the breeze—however reluctantly and gloomily,—than he
+sooner trimmed the yards to the breeze—however reluctantly and gloomily,—than he mechanically
