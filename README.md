@@ -2,4 +2,4 @@
 
 **2024-06-08**
 
-sooner
+sooner trimmed
