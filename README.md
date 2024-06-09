@@ -2,4 +2,4 @@
 
 **2024-06-09**
 
-old man’s bolted door,—a thin one, with fixed blinds inserted, in place of upper panels. The isolated subterraneousness of the cabin made a certain humming
+old man’s bolted door,—a thin one, with fixed blinds inserted, in place of upper panels. The isolated subterraneousness of the cabin made a certain humming silence
