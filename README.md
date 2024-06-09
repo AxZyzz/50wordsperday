@@ -2,4 +2,4 @@
 
 **2024-06-09**
 
-old man’s bolted door,—a thin one, with fixed blinds
+old man’s bolted door,—a thin one, with fixed blinds inserted,
