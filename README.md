@@ -2,4 +2,4 @@
 
 **2024-06-09**
 
-old man’s bolted
+old man’s bolted door,—a
