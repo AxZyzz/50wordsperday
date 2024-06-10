@@ -2,4 +2,4 @@
 
 **2024-06-10**
 
-as they stood upright against the forward
+as they stood upright against the forward bulkhead.
