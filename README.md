@@ -2,4 +2,4 @@
 
 **2024-06-10**
 
-as they stood upright against the forward bulkhead. Starbuck was an honest, upright man; but out of Starbuck’s heart, at that instant when he saw the muskets, there strangely evolved an evil thought;
+as they stood upright against the forward bulkhead. Starbuck was an honest, upright man; but out of Starbuck’s heart, at that instant when he saw the muskets, there strangely evolved an evil thought; but
