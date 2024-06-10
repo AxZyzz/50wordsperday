@@ -2,4 +2,4 @@
 
 **2024-06-10**
 
-as they stood upright
+as they stood upright against
