@@ -2,4 +2,4 @@
 
 **2024-06-10**
 
-as they stood upright against the forward bulkhead. Starbuck was an honest, upright man; but out of Starbuck’s heart, at
+as they stood upright against the forward bulkhead. Starbuck was an honest, upright man; but out of Starbuck’s heart, at that
