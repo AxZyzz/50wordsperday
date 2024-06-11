@@ -2,4 +2,4 @@
 
 **2024-06-11**
 
-for itself. “He would have shot
+for itself. “He would have shot me
