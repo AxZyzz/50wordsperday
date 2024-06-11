@@ -2,4 +2,4 @@
 
 **2024-06-11**
 
-for itself. “He would have shot me once,” he
+for itself. “He would have shot me once,” he murmured,
