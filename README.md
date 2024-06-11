@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-06-10**
+**2024-06-11**
 
-as they stood upright against the forward bulkhead. Starbuck was an honest, upright man; but out of Starbuck’s heart, at that instant when he saw the muskets, there strangely evolved an evil thought; but so blent with its neutral or good accompaniments that for the instant he hardly knew it
+for
