@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-06-11**
+**2024-06-12**
 
-for itself. “He would have shot me once,” he murmured, “yes, there’s the very musket that he pointed at me;—that one with the studded stock; let me touch it—lift it. Strange, that I, who have handled so many deadly lances, strange, that I should shake so now. Loaded? I must
+see.
