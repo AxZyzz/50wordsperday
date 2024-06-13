@@ -2,4 +2,4 @@
 
 **2024-06-13**
 
-that’s only fair for that
+that’s only fair for that accursed
