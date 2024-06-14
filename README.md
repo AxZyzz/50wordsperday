@@ -2,4 +2,4 @@
 
 **2024-06-14**
 
-to any gale? Has he not dashed his heavenly quadrant? and in these same perilous
+to any gale? Has he not dashed his heavenly quadrant? and in these same perilous seas,
