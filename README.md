@@ -2,4 +2,4 @@
 
 **2024-06-14**
 
-to any gale? Has
+to any gale? Has he
