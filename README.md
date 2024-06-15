@@ -2,4 +2,4 @@
 
 **2024-06-15**
 
-be tamely suffered
+be tamely suffered to
