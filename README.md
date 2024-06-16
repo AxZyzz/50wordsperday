@@ -2,4 +2,4 @@
 
 **2024-06-16**
 
-If, then, he
+If, then, he were
