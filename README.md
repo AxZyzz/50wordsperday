@@ -2,4 +2,4 @@
 
 **2024-06-16**
 
-If, then, he were this instant—put aside,
+If, then, he were this instant—put aside, that
