@@ -2,4 +2,4 @@
 
 **2024-06-17**
 
-hearken to; all this thou scornest. Flat
+hearken to; all this thou scornest. Flat obedience
