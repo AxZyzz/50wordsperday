@@ -2,4 +2,4 @@
 
 **2024-06-17**
 
-hearken
+hearken to;
