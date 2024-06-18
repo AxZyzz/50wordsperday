@@ -2,4 +2,4 @@
 
 **2024-06-18**
 
-home? What! hope to wrest this old man’s living power from his own living hands? Only a fool would try
+home? What! hope to wrest this old man’s living power from his own living hands? Only a fool would try it.
