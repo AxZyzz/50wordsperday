@@ -2,4 +2,4 @@
 
 **2024-06-18**
 
-home? What! hope to wrest this old man’s living power
+home? What! hope to wrest this old man’s living power from
