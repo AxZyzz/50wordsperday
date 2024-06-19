@@ -2,4 +2,4 @@
 
 **2024-06-19**
 
-then. I could not endure the sight; could not
+then. I could not endure the sight; could not possibly
