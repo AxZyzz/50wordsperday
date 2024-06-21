@@ -2,4 +2,4 @@
 
 **2024-06-21**
 
-end against
+end against the
