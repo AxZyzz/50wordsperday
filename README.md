@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-06-20**
+**2024-06-21**
 
-with two oceans and a whole continent between me and law.—Aye, aye, ’tis so.—Is heaven a murderer when its lightning strikes a would-be murderer in his bed, tindering sheets and skin together?—And would I be a murderer, then, if”—and slowly, stealthily, and half sideways looking, he placed the loaded musket’s
+end
