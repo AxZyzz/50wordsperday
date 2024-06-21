@@ -2,4 +2,4 @@
 
 **2024-06-21**
 
-end against the door. “On this level, Ahab’s hammock
+end against the door. “On this level, Ahab’s hammock swings
