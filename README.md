@@ -2,4 +2,4 @@
 
 **2024-06-22**
 
-this day week may sink, with all
+this day week may sink, with all the
