@@ -2,4 +2,4 @@
 
 **2024-06-22**
 
-this day
+this day week
