@@ -2,4 +2,4 @@
 
 **2024-06-23**
 
-were the sounds that now came hurtling from out the old man’s tormented sleep, as if Starbuck’s
+were the sounds that now came hurtling from out the old man’s tormented sleep, as if Starbuck’s voice
