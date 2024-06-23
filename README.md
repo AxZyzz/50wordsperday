@@ -2,4 +2,4 @@
 
 **2024-06-23**
 
-were the sounds that now came hurtling from out
+were the sounds that now came hurtling from out the
