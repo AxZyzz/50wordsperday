@@ -2,4 +2,4 @@
 
 **2024-06-24**
 
-placed the death-tube in its rack, and left the place. “He’s too sound asleep, Mr. Stubb; go thou down, and wake him, and tell him. I must see to
+placed the death-tube in its rack, and left the place. “He’s too sound asleep, Mr. Stubb; go thou down, and wake him, and tell him. I must see to the
