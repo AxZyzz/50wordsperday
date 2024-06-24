@@ -2,4 +2,4 @@
 
 **2024-06-24**
 
-placed the death-tube in its rack,
+placed the death-tube in its rack, and
