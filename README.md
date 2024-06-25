@@ -2,4 +2,4 @@
 
 **2024-06-25**
 
-billows of mighty bulk, and striving in the
+billows of mighty bulk, and striving in the Pequod’s
