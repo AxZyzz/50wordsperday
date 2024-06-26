@@ -2,4 +2,4 @@
 
 **2024-06-26**
 
-known by the spread intensity
+known by the spread intensity of
