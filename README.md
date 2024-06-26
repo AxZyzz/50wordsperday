@@ -2,4 +2,4 @@
 
 **2024-06-26**
 
-known by the spread intensity of his place;
+known by the spread intensity of his place; where
