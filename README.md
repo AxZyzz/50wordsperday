@@ -2,4 +2,4 @@
 
 **2024-06-27**
 
-apart; and every time the tetering ship loweringly pitched down her bowsprit, he turned to
+apart; and every time the tetering ship loweringly pitched down her bowsprit, he turned to eye
