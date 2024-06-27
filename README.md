@@ -2,4 +2,4 @@
 
 **2024-06-27**
 
-apart; and every time the tetering ship loweringly pitched down her bowsprit,
+apart; and every time the tetering ship loweringly pitched down her bowsprit, he
