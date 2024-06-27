@@ -2,4 +2,4 @@
 
 **2024-06-27**
 
-apart; and every time
+apart; and every time the
