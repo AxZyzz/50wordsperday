@@ -2,4 +2,4 @@
 
 **2024-06-28**
 
-wake. “Ha, ha, my ship! thou mightest well be taken now for the sea-chariot of the sun. Ho, ho! all ye nations
+wake. “Ha, ha, my ship! thou mightest well be taken now for the sea-chariot of the sun. Ho, ho! all ye nations before
