@@ -2,4 +2,4 @@
 
 **2024-06-28**
 
-wake. “Ha, ha, my ship! thou mightest well be
+wake. “Ha, ha, my ship! thou mightest well be taken
