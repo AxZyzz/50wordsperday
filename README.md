@@ -2,4 +2,4 @@
 
 **2024-06-29**
 
-thought, he hurried towards the helm, huskily demanding how the ship was heading. “East-sou-east, sir,” said the frightened steersman. “Thou liest!”
+thought, he hurried towards the helm, huskily demanding how the ship was heading. “East-sou-east, sir,” said the frightened steersman. “Thou liest!” smiting
