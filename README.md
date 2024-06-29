@@ -2,4 +2,4 @@
 
 **2024-06-29**
 
-thought, he hurried towards
+thought, he hurried towards the
