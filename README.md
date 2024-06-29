@@ -2,4 +2,4 @@
 
 **2024-06-29**
 
-thought, he hurried towards the helm, huskily demanding
+thought, he hurried towards the helm, huskily demanding how
