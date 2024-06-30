@@ -2,4 +2,4 @@
 
 **2024-06-30**
 
-observed by Ahab had unaccountably escaped every one else; but its
+observed by Ahab had unaccountably escaped every one else; but its very
