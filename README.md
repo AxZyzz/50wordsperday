@@ -2,4 +2,4 @@
 
 **2024-06-30**
 
-observed by Ahab had
+observed by Ahab had unaccountably
