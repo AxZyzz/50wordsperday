@@ -2,4 +2,4 @@
 
 **2024-07-01**
 
-Starbuck looked, and lo! the two compasses pointed
+Starbuck looked, and lo! the two compasses pointed East,
