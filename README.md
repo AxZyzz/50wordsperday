@@ -2,4 +2,4 @@
 
 **2024-07-01**
 
-Starbuck looked, and lo! the two compasses pointed East, and the Pequod was as infallibly going West.
+Starbuck looked, and lo! the two compasses pointed East, and the Pequod was as infallibly going West. But
