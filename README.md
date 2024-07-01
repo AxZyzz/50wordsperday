@@ -2,4 +2,4 @@
 
 **2024-07-01**
 
-Starbuck looked, and
+Starbuck looked, and lo!
