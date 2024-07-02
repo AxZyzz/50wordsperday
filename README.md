@@ -2,4 +2,4 @@
 
 **2024-07-02**
 
-turned our compasses—that’s all.
+turned our compasses—that’s all. Thou
