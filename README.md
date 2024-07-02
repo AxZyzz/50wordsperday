@@ -2,4 +2,4 @@
 
 **2024-07-02**
 
-turned our compasses—that’s all. Thou hast before now heard
+turned our compasses—that’s all. Thou hast before now heard of
