@@ -2,4 +2,4 @@
 
 **2024-07-02**
 
-turned our compasses—that’s all. Thou hast before now heard of such a thing, I take it.” “Aye; but
+turned our compasses—that’s all. Thou hast before now heard of such a thing, I take it.” “Aye; but never
