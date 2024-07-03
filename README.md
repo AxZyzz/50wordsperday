@@ -2,4 +2,4 @@
 
 **2024-07-03**
 
-in violent storms. The magnetic energy, as developed in the mariner’s needle, is, as all know, essentially one with the electricity beheld
+in violent storms. The magnetic energy, as developed in the mariner’s needle, is, as all know, essentially one with the electricity beheld in
