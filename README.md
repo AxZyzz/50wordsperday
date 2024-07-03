@@ -2,4 +2,4 @@
 
 **2024-07-03**
 
-in violent storms. The
+in violent storms. The magnetic
