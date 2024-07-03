@@ -2,4 +2,4 @@
 
 **2024-07-03**
 
-in violent storms. The magnetic energy, as developed in
+in violent storms. The magnetic energy, as developed in the
