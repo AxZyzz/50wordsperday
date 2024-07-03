@@ -2,4 +2,4 @@
 
 **2024-07-03**
 
-in violent storms. The magnetic energy,
+in violent storms. The magnetic energy, as
