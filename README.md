@@ -2,4 +2,4 @@
 
 **2024-07-04**
 
-smite down some of the spars and rigging,
+smite down some of the spars and rigging, the
