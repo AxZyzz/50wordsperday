@@ -2,4 +2,4 @@
 
 **2024-07-04**
 
-smite down some
+smite down some of
