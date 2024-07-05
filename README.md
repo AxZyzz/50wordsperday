@@ -2,4 +2,4 @@
 
 **2024-07-05**
 
-again, of itself, recovers
+again, of itself, recovers the
