@@ -2,4 +2,4 @@
 
 **2024-07-05**
 
-again, of itself, recovers the original virtue thus marred or lost; and if the
+again, of itself, recovers the original virtue thus marred or lost; and if the binnacle
