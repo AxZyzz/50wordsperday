@@ -2,4 +2,4 @@
 
 **2024-07-06**
 
-the old man, with the sharp of his extended hand, now
+the old man, with the sharp of his extended hand, now took
