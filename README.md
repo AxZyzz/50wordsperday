@@ -2,4 +2,4 @@
 
 **2024-07-06**
 
-the old man, with the sharp of his extended hand, now took the precise bearing of the sun, and satisfied that the needles were
+the old man, with the sharp of his extended hand, now took the precise bearing of the sun, and satisfied that the needles were exactly
