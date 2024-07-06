@@ -2,4 +2,4 @@
 
 **2024-07-06**
 
-the old man, with the
+the old man, with the sharp
