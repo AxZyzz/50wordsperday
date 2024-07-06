@@ -2,4 +2,4 @@
 
 **2024-07-06**
 
-the old man, with the sharp of his extended
+the old man, with the sharp of his extended hand,
