@@ -2,4 +2,4 @@
 
 **2024-07-07**
 
-undaunted bows into
+undaunted bows into the
