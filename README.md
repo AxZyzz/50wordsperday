@@ -2,4 +2,4 @@
 
 **2024-07-07**
 
-undaunted bows into the opposing wind,
+undaunted bows into the opposing wind, for
