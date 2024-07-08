@@ -2,4 +2,4 @@
 
 **2024-07-08**
 
-As for the men, though
+As for the men, though some
