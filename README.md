@@ -2,4 +2,4 @@
 
 **2024-07-08**
 
-As for
+As for the
