@@ -2,4 +2,4 @@
 
 **2024-07-08**
 
-As for the men, though some of them lowly rumbled, their fear of Ahab was
+As for the men, though some of them lowly rumbled, their fear of Ahab was greater
