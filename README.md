@@ -2,4 +2,4 @@
 
 **2024-07-09**
 
-For a space the old man walked the deck in rolling reveries. But chancing to slip with his ivory heel, he saw the crushed copper sight-tubes of the quadrant he had the day before dashed to the deck. “Thou poor, proud heaven-gazer and sun’s
+For a space the old man walked the deck in rolling reveries. But chancing to slip with his ivory heel, he saw the crushed copper sight-tubes of the quadrant he had the day before dashed to the deck. “Thou poor, proud heaven-gazer and sun’s pilot!
