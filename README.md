@@ -2,4 +2,4 @@
 
 **2024-07-09**
 
-For a space the old man walked the deck in rolling reveries. But chancing to slip with his ivory heel, he saw the
+For a space the old man walked the deck in rolling reveries. But chancing to slip with his ivory heel, he saw the crushed
