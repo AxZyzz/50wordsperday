@@ -2,4 +2,4 @@
 
 **2024-07-10**
 
-to-day the
+to-day the compasses
