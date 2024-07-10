@@ -2,4 +2,4 @@
 
 **2024-07-10**
 
-to-day the compasses would fain have
+to-day the compasses would fain have wrecked
