@@ -2,4 +2,4 @@
 
 **2024-07-10**
 
-to-day the compasses would fain have wrecked me. So, so. But Ahab is lord over the level
+to-day the compasses would fain have wrecked me. So, so. But Ahab is lord over the level loadstone
