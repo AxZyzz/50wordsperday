@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-07-09**
+**2024-07-10**
 
-For a space the old man walked the deck in rolling reveries. But chancing to slip with his ivory heel, he saw the crushed copper sight-tubes of the quadrant he had the day before dashed to the deck. “Thou poor, proud heaven-gazer and sun’s pilot! yesterday I wrecked thee, and
+to-day
