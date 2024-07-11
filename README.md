@@ -2,4 +2,4 @@
 
 **2024-07-11**
 
-certain prudential motives, whose object might have been to revive the spirits of his crew by
+certain prudential motives, whose object might have been to revive the spirits of his crew by a
