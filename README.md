@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-07-10**
+**2024-07-11**
 
-to-day the compasses would fain have wrecked me. So, so. But Ahab is lord over the level loadstone yet. Mr. Starbuck—a lance without a pole; a top-maul, and the smallest of the sail-maker’s needles. Quick!” Accessory, perhaps, to the impulse dictating the thing he was now about to do, were
+certain
