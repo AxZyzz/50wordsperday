@@ -2,4 +2,4 @@
 
 **2024-07-12**
 
-a thing to be passed over by superstitious sailors, without some shudderings and evil portents.
+a thing to be passed over by superstitious sailors, without some shudderings and evil portents. “Men,”
