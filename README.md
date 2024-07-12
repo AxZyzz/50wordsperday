@@ -2,4 +2,4 @@
 
 **2024-07-12**
 
-a thing to be passed over
+a thing to be passed over by
