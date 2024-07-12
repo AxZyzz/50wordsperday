@@ -2,4 +2,4 @@
 
 **2024-07-12**
 
-a thing to be passed over by
+a thing to be passed over by superstitious
