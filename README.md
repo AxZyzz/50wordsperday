@@ -2,4 +2,4 @@
 
 **2024-07-12**
 
-a thing
+a thing to
