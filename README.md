@@ -2,4 +2,4 @@
 
 **2024-07-13**
 
-make one of his own, that will point as true
+make one of his own, that will point as true as
