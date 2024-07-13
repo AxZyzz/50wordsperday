@@ -2,4 +2,4 @@
 
 **2024-07-13**
 
-make one of his own, that will point as true as any.” Abashed glances of servile wonder were exchanged by the sailors, as this was said; and with fascinated eyes
+make one of his own, that will point as true as any.” Abashed glances of servile wonder were exchanged by the sailors, as this was said; and with fascinated eyes they
