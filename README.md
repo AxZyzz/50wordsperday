@@ -2,4 +2,4 @@
 
 **2024-07-14**
 
-steel head of the lance, and then handing to the mate the long iron
+steel head of the lance, and then handing to the mate the long iron rod
