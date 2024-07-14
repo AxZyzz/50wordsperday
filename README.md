@@ -2,4 +2,4 @@
 
 **2024-07-14**
 
-steel head of the
+steel head of the lance,
