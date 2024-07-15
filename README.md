@@ -2,4 +2,4 @@
 
 **2024-07-15**
 
-it, and
+it, and less
