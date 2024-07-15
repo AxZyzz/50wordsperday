@@ -2,4 +2,4 @@
 
 **2024-07-15**
 
-it, and less strongly hammered
+it, and less strongly hammered that,
