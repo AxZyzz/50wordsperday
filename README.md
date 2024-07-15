@@ -2,4 +2,4 @@
 
 **2024-07-15**
 
-it, and less strongly hammered that, several times, the mate still
+it, and less strongly hammered that, several times, the mate still holding
