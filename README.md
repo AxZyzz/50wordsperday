@@ -2,4 +2,4 @@
 
 **2024-07-15**
 
-it, and less
+it, and less strongly
