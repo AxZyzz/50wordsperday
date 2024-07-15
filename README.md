@@ -2,4 +2,4 @@
 
 **2024-07-15**
 
-it, and less strongly hammered that, several times, the mate still holding the rod as before. Then going through some small strange motions with
+it, and less strongly hammered that, several times, the mate still holding the rod as before. Then going through some small strange motions with it—whether
