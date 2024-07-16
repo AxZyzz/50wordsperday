@@ -2,4 +2,4 @@
 
 **2024-07-16**
 
-to the binnacle,
+to the binnacle, slipped
