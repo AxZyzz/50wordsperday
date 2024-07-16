@@ -2,4 +2,4 @@
 
 **2024-07-16**
 
-to the binnacle, slipped out the two reversed needles there, and horizontally suspended the sail-needle by its middle, over one
+to the binnacle, slipped out the two reversed needles there, and horizontally suspended the sail-needle by its middle, over one of
