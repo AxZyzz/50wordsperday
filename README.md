@@ -2,4 +2,4 @@
 
 **2024-07-16**
 
-to the binnacle, slipped out the two reversed needles there, and horizontally
+to the binnacle, slipped out the two reversed needles there, and horizontally suspended
