@@ -2,4 +2,4 @@
 
 **2024-07-17**
 
-intently watching for this result, stepped frankly back from the binnacle, and pointing
+intently watching for this result, stepped frankly back from the binnacle, and pointing his
