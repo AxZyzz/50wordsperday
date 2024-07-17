@@ -2,4 +2,4 @@
 
 **2024-07-17**
 
-intently watching for this result, stepped
+intently watching for this result, stepped frankly
