@@ -2,4 +2,4 @@
 
 **2024-07-17**
 
-intently watching for this result, stepped frankly back from the binnacle, and pointing his stretched arm towards it, exclaimed,—“Look ye, for yourselves, if Ahab
+intently watching for this result, stepped frankly back from the binnacle, and pointing his stretched arm towards it, exclaimed,—“Look ye, for yourselves, if Ahab be
