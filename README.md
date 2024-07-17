@@ -2,4 +2,4 @@
 
 **2024-07-17**
 
-intently watching for this result, stepped frankly back from the binnacle, and pointing his stretched arm towards
+intently watching for this result, stepped frankly back from the binnacle, and pointing his stretched arm towards it,
