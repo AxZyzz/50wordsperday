@@ -2,4 +2,4 @@
 
 **2024-07-18**
 
-own eyes could persuade such ignorance as theirs, and one after another
+own eyes could persuade such ignorance as theirs, and one after another they
