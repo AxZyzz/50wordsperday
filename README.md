@@ -2,4 +2,4 @@
 
 **2024-07-18**
 
-own eyes could persuade such ignorance as theirs, and one after another they slunk away. In his fiery
+own eyes could persuade such ignorance as theirs, and one after another they slunk away. In his fiery eyes
