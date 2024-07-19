@@ -2,4 +2,4 @@
 
 **2024-07-19**
 
-the log and line had but very seldom
+the log and line had but very seldom been
