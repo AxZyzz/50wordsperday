@@ -2,4 +2,4 @@
 
 **2024-07-19**
 
-the log and line had but very seldom been in use. Owing to a confident
+the log and line had but very seldom been in use. Owing to a confident reliance
