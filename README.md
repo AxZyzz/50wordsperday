@@ -2,4 +2,4 @@
 
 **2024-07-20**
 
-anything else, regularly putting down upon the customary
+anything else, regularly putting down upon the customary slate
