@@ -2,4 +2,4 @@
 
 **2024-07-21**
 
-bulwarks. Rains and spray had damped
+bulwarks. Rains and spray had damped it;
