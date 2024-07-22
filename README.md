@@ -2,4 +2,4 @@
 
 **2024-07-22**
 
-and he remembered how
+and he remembered how his
