@@ -2,4 +2,4 @@
 
 **2024-07-22**
 
-and he remembered how his quadrant was no more, and recalled his frantic oath about the level log and line. The ship
+and he remembered how his quadrant was no more, and recalled his frantic oath about the level log and line. The ship was
