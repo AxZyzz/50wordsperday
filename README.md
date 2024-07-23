@@ -2,4 +2,4 @@
 
 **2024-07-23**
 
-of ye, I’ll heave.” They went towards the extreme
+of ye, I’ll heave.” They went towards the extreme stern,
