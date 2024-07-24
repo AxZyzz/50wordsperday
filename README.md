@@ -2,4 +2,4 @@
 
 **2024-07-24**
 
-spindle, round which the spool of line revolved, so
+spindle, round which the spool of line revolved, so stood
