@@ -2,4 +2,4 @@
 
 **2024-07-24**
 
-spindle, round which the
+spindle, round which the spool
