@@ -2,4 +2,4 @@
 
 **2024-07-24**
 
-spindle, round which the spool of line revolved, so stood with the angular log hanging downwards, till Ahab
+spindle, round which the spool of line revolved, so stood with the angular log hanging downwards, till Ahab advanced
