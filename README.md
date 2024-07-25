@@ -2,4 +2,4 @@
 
 **2024-07-25**
 
-both him and
+both him and the
