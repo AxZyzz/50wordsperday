@@ -2,4 +2,4 @@
 
 **2024-07-25**
 
-both him and the line, made bold to speak. “Sir, I mistrust it; this line looks far gone, long heat and wet
+both him and the line, made bold to speak. “Sir, I mistrust it; this line looks far gone, long heat and wet have
