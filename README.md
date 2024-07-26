@@ -2,4 +2,4 @@
 
 **2024-07-26**
 
-“I hold the spool, sir.
+“I hold the spool, sir. But
