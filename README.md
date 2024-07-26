@@ -2,4 +2,4 @@
 
 **2024-07-26**
 
-“I hold the spool, sir. But just as my captain says. With these grey hairs of mine ’tis not
+“I hold the spool, sir. But just as my captain says. With these grey hairs of mine ’tis not worth
