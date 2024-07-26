@@ -2,4 +2,4 @@
 
 **2024-07-26**
 
-“I hold the spool, sir. But just as
+“I hold the spool, sir. But just as my
