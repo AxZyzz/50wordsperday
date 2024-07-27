@@ -2,4 +2,4 @@
 
 **2024-07-27**
 
-“In the little rocky Isle of Man, sir.” “Excellent! Thou’st hit the world by that.” “I know not, sir, but I was born there.” “In the
+“In the little rocky Isle of Man, sir.” “Excellent! Thou’st hit the world by that.” “I know not, sir, but I was born there.” “In the Isle
