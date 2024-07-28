@@ -2,4 +2,4 @@
 
 **2024-07-28**
 
-unmanned of Man; which
+unmanned of Man; which is
