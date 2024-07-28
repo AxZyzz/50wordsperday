@@ -2,4 +2,4 @@
 
 **2024-07-28**
 
-unmanned of Man; which is sucked in—by what? Up with the reel! The dead, blind wall butts all
+unmanned of Man; which is sucked in—by what? Up with the reel! The dead, blind wall butts all inquiring
