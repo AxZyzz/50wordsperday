@@ -2,4 +2,4 @@
 
 **2024-07-29**
 
-In turn,
+In turn, jerkingly
