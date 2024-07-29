@@ -2,4 +2,4 @@
 
 **2024-07-29**
 
-In turn, jerkingly raised and lowered by the rolling billows, the towing resistance of the log caused the old reelman to stagger strangely. “Hold hard!” Snap! the overstrained line sagged down in one long
+In turn, jerkingly raised and lowered by the rolling billows, the towing resistance of the log caused the old reelman to stagger strangely. “Hold hard!” Snap! the overstrained line sagged down in one long festoon;
