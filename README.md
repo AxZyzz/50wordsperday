@@ -2,4 +2,4 @@
 
 **2024-07-29**
 
-In turn, jerkingly raised and
+In turn, jerkingly raised and lowered
