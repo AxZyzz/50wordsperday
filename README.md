@@ -2,4 +2,4 @@
 
 **2024-07-29**
 
-In turn, jerkingly raised and lowered by the rolling billows, the towing resistance of the log caused the old reelman to
+In turn, jerkingly raised and lowered by the rolling billows, the towing resistance of the log caused the old reelman to stagger
