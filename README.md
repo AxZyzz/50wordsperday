@@ -2,4 +2,4 @@
 
 **2024-07-30**
 
-now the mad sea
+now the mad sea parts
