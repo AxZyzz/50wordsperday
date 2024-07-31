@@ -2,4 +2,4 @@
 
 **2024-07-31**
 
-loosening out
+loosening out of
