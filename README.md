@@ -2,4 +2,4 @@
 
 **2024-07-31**
 
-loosening out of the middle of
+loosening out of the middle of the
