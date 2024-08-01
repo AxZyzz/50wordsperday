@@ -2,4 +2,4 @@
 
 **2024-08-01**
 
-haven’t fished him up here, fisherman. It drags hard; I guess he’s holding on. Jerk
+haven’t fished him up here, fisherman. It drags hard; I guess he’s holding on. Jerk him,
