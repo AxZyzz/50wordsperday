@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-07-31**
+**2024-08-01**
 
-loosening out of the middle of the world. Haul in, haul in, Tahitian! These lines run whole, and whirling out: come in broken, and dragging slow. Ha, Pip? come to help; eh, Pip?” “Pip? whom call ye Pip? Pip jumped from the whale-boat. Pip’s missing. Let’s see now if ye
+haven’t
