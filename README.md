@@ -2,4 +2,4 @@
 
 **2024-08-02**
 
-Pip, trying
+Pip, trying to
