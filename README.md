@@ -2,4 +2,4 @@
 
 **2024-08-05**
 
-be Pip’s home henceforth, while Ahab lives. Thou touchest my
+be Pip’s home henceforth, while Ahab lives. Thou touchest my inmost
