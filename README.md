@@ -2,4 +2,4 @@
 
 **2024-08-05**
 
-be Pip’s home henceforth,
+be Pip’s home henceforth, while
