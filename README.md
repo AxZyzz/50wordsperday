@@ -2,4 +2,4 @@
 
 **2024-08-05**
 
-be Pip’s home henceforth, while Ahab lives. Thou touchest my inmost centre, boy; thou art tied to me by
+be Pip’s home henceforth, while Ahab lives. Thou touchest my inmost centre, boy; thou art tied to me by cords
