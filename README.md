@@ -2,4 +2,4 @@
 
 **2024-08-06**
 
-thing as this, perhaps he
+thing as this, perhaps he had
