@@ -2,4 +2,4 @@
 
 **2024-08-06**
 
-thing as this, perhaps he had ne’er
+thing as this, perhaps he had ne’er been
