@@ -2,4 +2,4 @@
 
 **2024-08-08**
 
-knowing not
+knowing not what
