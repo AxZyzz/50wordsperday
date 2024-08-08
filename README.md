@@ -2,4 +2,4 @@
 
 **2024-08-08**
 
-knowing not what he does, yet full of the sweet things of love and gratitude. Come!
+knowing not what he does, yet full of the sweet things of love and gratitude. Come! I
