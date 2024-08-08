@@ -2,4 +2,4 @@
 
 **2024-08-08**
 
-knowing not what he does, yet full of
+knowing not what he does, yet full of the
