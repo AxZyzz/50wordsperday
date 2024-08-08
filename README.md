@@ -2,4 +2,4 @@
 
 **2024-08-08**
 
-knowing not what
+knowing not what he
