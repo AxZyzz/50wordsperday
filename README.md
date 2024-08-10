@@ -2,4 +2,4 @@
 
 **2024-08-10**
 
-line; the Pequod held on
+line; the Pequod held on her
