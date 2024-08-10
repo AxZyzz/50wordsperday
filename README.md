@@ -2,4 +2,4 @@
 
 **2024-08-10**
 
-line; the Pequod held on her path towards the Equator. Making
+line; the Pequod held on her path towards the Equator. Making so
