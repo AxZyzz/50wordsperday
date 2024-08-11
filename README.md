@@ -2,4 +2,4 @@
 
 **2024-08-11**
 
-when the ship drew
+when the ship drew near
