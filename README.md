@@ -2,4 +2,4 @@
 
 **2024-08-12**
 
-the ghosts of all Herod’s murdered Innocents—that one
+the ghosts of all Herod’s murdered Innocents—that one and
