@@ -2,4 +2,4 @@
 
 **2024-08-12**
 
-the ghosts of
+the ghosts of all
