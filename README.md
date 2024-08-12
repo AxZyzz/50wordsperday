@@ -2,4 +2,4 @@
 
 **2024-08-12**
 
-the ghosts of all Herod’s
+the ghosts of all Herod’s murdered
