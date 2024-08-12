@@ -2,4 +2,4 @@
 
 **2024-08-12**
 
-the ghosts of all Herod’s murdered Innocents—that one and all, they started from their reveries, and for the space of some moments stood, or sat, or leaned all transfixedly listening, like the carved Roman slave,
+the ghosts of all Herod’s murdered Innocents—that one and all, they started from their reveries, and for the space of some moments stood, or sat, or leaned all transfixedly listening, like the carved Roman slave, while
