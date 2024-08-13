@@ -2,4 +2,4 @@
 
 **2024-08-13**
 
-said it was mermaids, and shuddered; but the pagan harpooneers remained unappalled. Yet the grey
+said it was mermaids, and shuddered; but the pagan harpooneers remained unappalled. Yet the grey Manxman—the
