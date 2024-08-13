@@ -2,4 +2,4 @@
 
 **2024-08-13**
 
-said it was mermaids,
+said it was mermaids, and
