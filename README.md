@@ -2,4 +2,4 @@
 
 **2024-08-14**
 
-dawn, when he came to the deck; it was then recounted to him by Flask, not unaccompanied with hinted
+dawn, when he came to the deck; it was then recounted to him by Flask, not unaccompanied with hinted dark
