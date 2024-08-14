@@ -2,4 +2,4 @@
 
 **2024-08-14**
 
-dawn, when he came to the deck;
+dawn, when he came to the deck; it
