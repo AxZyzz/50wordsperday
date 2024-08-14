@@ -2,4 +2,4 @@
 
 **2024-08-14**
 
-dawn, when he
+dawn, when he came
