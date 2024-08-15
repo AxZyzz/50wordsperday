@@ -2,4 +2,4 @@
 
 **2024-08-15**
 
-lost their dams, or some dams that had lost
+lost their dams, or some dams that had lost their
