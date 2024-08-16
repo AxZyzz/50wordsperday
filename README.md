@@ -2,4 +2,4 @@
 
 **2024-08-16**
 
-arising not only from their peculiar tones when in distress, but also from the human look
+arising not only from their peculiar tones when in distress, but also from the human look of
