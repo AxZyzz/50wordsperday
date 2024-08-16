@@ -2,4 +2,4 @@
 
 **2024-08-16**
 
-arising not
+arising not only
