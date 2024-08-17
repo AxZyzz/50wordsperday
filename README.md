@@ -2,4 +2,4 @@
 
 **2024-08-17**
 
-crew were destined to receive a most plausible
+crew were destined to receive a most plausible confirmation
