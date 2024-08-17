@@ -2,4 +2,4 @@
 
 **2024-08-17**
 
-crew were destined to
+crew were destined to receive
