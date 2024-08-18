@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-08-17**
+**2024-08-18**
 
-crew were destined to receive a most plausible confirmation in the fate of one of their number that morning. At sun-rise this man went from his hammock to his mast-head at the fore; and whether it was that he was not yet half waked from his sleep (for sailors sometimes
+go
