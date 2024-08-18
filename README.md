@@ -2,4 +2,4 @@
 
 **2024-08-18**
 
-go aloft in a transition state), whether
+go aloft in a transition state), whether it
