@@ -2,4 +2,4 @@
 
 **2024-08-18**
 
-go aloft in a transition state), whether it was thus with the man, there is now no telling; but, be that as it may, he had not been
+go aloft in a transition state), whether it was thus with the man, there is now no telling; but, be that as it may, he had not been long
