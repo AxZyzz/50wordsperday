@@ -2,4 +2,4 @@
 
 **2024-08-19**
 
-air; and looking down, a little tossed heap of white bubbles in the blue of the
+air; and looking down, a little tossed heap of white bubbles in the blue of the sea.
