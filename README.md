@@ -2,4 +2,4 @@
 
 **2024-08-20**
 
-cask it had shrunken, so that it slowly
+cask it had shrunken, so that it slowly filled,
