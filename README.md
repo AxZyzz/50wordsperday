@@ -2,4 +2,4 @@
 
 **2024-08-20**
 
-cask it had shrunken, so that it slowly filled, and that parched wood also filled at its every pore; and the studded iron-bound cask followed the sailor to
+cask it had shrunken, so that it slowly filled, and that parched wood also filled at its every pore; and the studded iron-bound cask followed the sailor to the
