@@ -2,4 +2,4 @@
 
 **2024-08-21**
 
-the Pequod that mounted the mast to look out for the White Whale, on the White Whale’s own peculiar
+the Pequod that mounted the mast to look out for the White Whale, on the White Whale’s own peculiar ground;
