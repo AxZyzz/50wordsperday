@@ -2,4 +2,4 @@
 
 **2024-08-21**
 
-the Pequod that
+the Pequod that mounted
