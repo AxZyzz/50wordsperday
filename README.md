@@ -2,4 +2,4 @@
 
 **2024-08-21**
 
-the Pequod that mounted the mast to look out for the White
+the Pequod that mounted the mast to look out for the White Whale,
