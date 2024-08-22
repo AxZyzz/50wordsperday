@@ -2,4 +2,4 @@
 
 **2024-08-22**
 
-as a portent; for
+as a portent; for they
