@@ -2,4 +2,4 @@
 
 **2024-08-23**
 
-The lost life-buoy was now to be replaced; Starbuck was
+The lost life-buoy was now to be replaced; Starbuck was directed
