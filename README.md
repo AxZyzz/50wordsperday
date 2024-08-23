@@ -2,4 +2,4 @@
 
 **2024-08-23**
 
-The lost life-buoy was now to
+The lost life-buoy was now to be
