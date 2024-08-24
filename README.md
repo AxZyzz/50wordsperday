@@ -2,4 +2,4 @@
 
 **2024-08-24**
 
-directly connected with its final end, whatever that might prove to be; therefore, they were
+directly connected with its final end, whatever that might prove to be; therefore, they were going
