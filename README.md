@@ -2,4 +2,4 @@
 
 **2024-08-24**
 
-directly connected with its final
+directly connected with its final end,
