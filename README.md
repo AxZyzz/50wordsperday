@@ -2,4 +2,4 @@
 
 **2024-08-25**
 
-I should say,” said Stubb. “It will make a good enough
+I should say,” said Stubb. “It will make a good enough one,”
