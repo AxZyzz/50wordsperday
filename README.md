@@ -2,4 +2,4 @@
 
 **2024-08-25**
 
-I should say,” said
+I should say,” said Stubb.
