@@ -2,4 +2,4 @@
 
 **2024-08-26**
 
-me? Rig it.”
+me? Rig it.” “And
