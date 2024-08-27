@@ -2,4 +2,4 @@
 
 **2024-08-27**
 
-a pitch-pot. “Away! what
+a pitch-pot. “Away! what possesses
