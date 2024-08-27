@@ -2,4 +2,4 @@
 
 **2024-08-27**
 
-a pitch-pot.
+a pitch-pot. “Away!
