@@ -2,4 +2,4 @@
 
 **2024-08-28**
 
-Captain Ahab, and he
+Captain Ahab, and he wears
