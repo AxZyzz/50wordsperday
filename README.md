@@ -2,4 +2,4 @@
 
 **2024-08-28**
 
-Captain Ahab, and he wears it like a gentleman; but I make a bandbox for Queequeg,
+Captain Ahab, and he wears it like a gentleman; but I make a bandbox for Queequeg, and
