@@ -2,4 +2,4 @@
 
 **2024-08-28**
 
-Captain Ahab, and
+Captain Ahab, and he
