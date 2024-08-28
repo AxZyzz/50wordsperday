@@ -2,4 +2,4 @@
 
 **2024-08-28**
 
-Captain Ahab, and he wears it like
+Captain Ahab, and he wears it like a
