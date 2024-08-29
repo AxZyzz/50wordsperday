@@ -2,4 +2,4 @@
 
 **2024-08-29**
 
-coat; going to bring the flesh on the other side now. I don’t like this cobbling sort of business—I don’t like it at all; it’s undignified; it’s
+coat; going to bring the flesh on the other side now. I don’t like this cobbling sort of business—I don’t like it at all; it’s undignified; it’s not
