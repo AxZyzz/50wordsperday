@@ -2,4 +2,4 @@
 
 **2024-08-29**
 
-coat; going to
+coat; going to bring
