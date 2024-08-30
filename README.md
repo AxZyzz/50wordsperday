@@ -2,4 +2,4 @@
 
 **2024-08-30**
 
-mathematical jobs, something that regularly begins at the beginning, and is at the middle when midway, and comes to an end at the conclusion;
+mathematical jobs, something that regularly begins at the beginning, and is at the middle when midway, and comes to an end at the conclusion; not
