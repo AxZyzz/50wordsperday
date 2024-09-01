@@ -2,4 +2,4 @@
 
 **2024-09-01**
 
-they might have
+they might have taken
