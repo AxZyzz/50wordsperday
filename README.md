@@ -2,4 +2,4 @@
 
 **2024-09-02**
 
-snap-spring over the ship’s stern. Were ever
+snap-spring over the ship’s stern. Were ever such
