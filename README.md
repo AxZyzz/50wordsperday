@@ -2,4 +2,4 @@
 
 **2024-09-02**
 
-snap-spring over the ship’s stern. Were ever such things done before with a coffin? Some superstitious old carpenters, now, would be tied up in the rigging, ere
+snap-spring over the ship’s stern. Were ever such things done before with a coffin? Some superstitious old carpenters, now, would be tied up in the rigging, ere they
