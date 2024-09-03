@@ -2,4 +2,4 @@
 
 **2024-09-03**
 
-grave-yard tray! But never mind. We workers in woods make bridal-bedsteads and card-tables,
+grave-yard tray! But never mind. We workers in woods make bridal-bedsteads and card-tables, as
