@@ -2,4 +2,4 @@
 
 **2024-09-04**
 
-and then we stash it if we can. Hem! I’ll do the job,
+and then we stash it if we can. Hem! I’ll do the job, now,
