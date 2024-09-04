@@ -2,4 +2,4 @@
 
 **2024-09-04**
 
-and then
+and then we
