@@ -2,4 +2,4 @@
 
 **2024-09-05**
 
-the hull go down, there’ll be thirty lively
+the hull go down, there’ll be thirty lively fellows
