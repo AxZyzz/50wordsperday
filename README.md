@@ -2,4 +2,4 @@
 
 **2024-09-06**
 
-Carpenter caulking its seams; the string of twisted
+Carpenter caulking its seams; the string of twisted oakum
