@@ -2,4 +2,4 @@
 
 **2024-09-06**
 
-Carpenter caulking its
+Carpenter caulking its seams;
