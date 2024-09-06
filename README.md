@@ -2,4 +2,4 @@
 
 **2024-09-06**
 
-Carpenter caulking its seams; the string of twisted oakum slowly unwinding from a large roll of it placed
+Carpenter caulking its seams; the string of twisted oakum slowly unwinding from a large roll of it placed in
