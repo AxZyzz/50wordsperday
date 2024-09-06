@@ -2,4 +2,4 @@
 
 **2024-09-06**
 
-Carpenter caulking its seams; the string
+Carpenter caulking its seams; the string of
