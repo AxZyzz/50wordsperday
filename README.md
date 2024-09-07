@@ -2,4 +2,4 @@
 
 **2024-09-07**
 
-my humor more genially than that boy.—Middle aisle of a
+my humor more genially than that boy.—Middle aisle of a church!
