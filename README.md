@@ -2,4 +2,4 @@
 
 **2024-09-07**
 
-my humor more genially
+my humor more genially than
