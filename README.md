@@ -2,4 +2,4 @@
 
 **2024-09-08**
 
-Look, did not this stump come from thy
+Look, did not this stump come from thy shop?”
