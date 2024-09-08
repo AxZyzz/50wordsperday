@@ -2,4 +2,4 @@
 
 **2024-09-08**
 
-Look, did not this stump come
+Look, did not this stump come from
