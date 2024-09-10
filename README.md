@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-09-09**
+**2024-09-10**
 
-something else.” “Then tell me; art thou not an arrant, all-grasping, intermeddling, monopolising, heathenish old scamp, to be one day making legs, and the next day coffins to clap them in, and yet again life-buoys out of those same coffins? Thou art as unprincipled as the gods, and as much
+of
