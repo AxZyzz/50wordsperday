@@ -2,4 +2,4 @@
 
 **2024-09-10**
 
-of a
+of a jack-of-all-trades.”
