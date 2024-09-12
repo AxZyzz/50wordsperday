@@ -2,4 +2,4 @@
 
 **2024-09-12**
 
-because the lid there’s a sounding-board; and what in all things makes
+because the lid there’s a sounding-board; and what in all things makes the
