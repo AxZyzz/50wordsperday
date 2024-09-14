@@ -2,4 +2,4 @@
 
 **2024-09-14**
 
-traps out of sight.” “He goes aft. That was sudden, now;
+traps out of sight.” “He goes aft. That was sudden, now; but
