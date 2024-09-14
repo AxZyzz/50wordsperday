@@ -2,4 +2,4 @@
 
 **2024-09-14**
 
-traps out
+traps out of
