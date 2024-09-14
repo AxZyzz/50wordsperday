@@ -2,4 +2,4 @@
 
 **2024-09-14**
 
-traps out of
+traps out of sight.”
