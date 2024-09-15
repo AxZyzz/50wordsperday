@@ -2,4 +2,4 @@
 
 **2024-09-15**
 
-right in his middle. He’s
+right in his middle. He’s always
