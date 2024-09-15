@@ -2,4 +2,4 @@
 
 **2024-09-15**
 
-right in his middle. He’s always under the Line—fiery hot, I
+right in his middle. He’s always under the Line—fiery hot, I tell
