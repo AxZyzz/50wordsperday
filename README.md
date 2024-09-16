@@ -2,4 +2,4 @@
 
 **2024-09-16**
 
-the hollow tree! Blind and dumb might well be envied now. See! that thing rests on
+the hollow tree! Blind and dumb might well be envied now. See! that thing rests on two
