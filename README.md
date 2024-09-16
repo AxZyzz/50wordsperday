@@ -2,4 +2,4 @@
 
 **2024-09-16**
 
-the hollow tree!
+the hollow tree! Blind
