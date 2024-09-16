@@ -2,4 +2,4 @@
 
 **2024-09-16**
 
-the hollow tree! Blind and
+the hollow tree! Blind and dumb
