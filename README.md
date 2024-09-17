@@ -2,4 +2,4 @@
 
 **2024-09-17**
 
-dreaded symbol of grim
+dreaded symbol of grim death,
