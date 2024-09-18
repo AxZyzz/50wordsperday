@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-09-17**
+**2024-09-18**
 
-dreaded symbol of grim death, by a mere hap, made the expressive sign of the help and hope of most endangered life. A life-buoy of a coffin! Does it go further? Can it be that in some spiritual sense the coffin is, after all, but an immortality-preserver! I’ll think of
+that.
