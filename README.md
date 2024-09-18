@@ -2,4 +2,4 @@
 
 **2024-09-18**
 
-that. But no. So far
+that. But no. So far gone
