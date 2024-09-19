@@ -2,4 +2,4 @@
 
 **2024-09-19**
 
-return again. Now, then, Pip, we’ll talk this over; I do suck most wondrous philosophies from thee! Some unknown conduits
+return again. Now, then, Pip, we’ll talk this over; I do suck most wondrous philosophies from thee! Some unknown conduits from
