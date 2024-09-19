@@ -2,4 +2,4 @@
 
 **2024-09-19**
 
-return again. Now,
+return again. Now, then,
