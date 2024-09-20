@@ -2,4 +2,4 @@
 
 **2024-09-20**
 
-all her spars thickly clustering with men. At the time the Pequod was making good speed
+all her spars thickly clustering with men. At the time the Pequod was making good speed through
