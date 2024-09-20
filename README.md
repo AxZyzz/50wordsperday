@@ -2,4 +2,4 @@
 
 **2024-09-20**
 
-all her spars thickly clustering with
+all her spars thickly clustering with men.
