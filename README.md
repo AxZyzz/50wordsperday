@@ -2,4 +2,4 @@
 
 **2024-09-23**
 
-Ahab for a Nantucketer he knew. But no formal
+Ahab for a Nantucketer he knew. But no formal salutation
