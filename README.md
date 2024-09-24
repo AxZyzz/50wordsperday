@@ -2,4 +2,4 @@
 
 **2024-09-24**
 
-had led them some four or five miles from
+had led them some four or five miles from the
