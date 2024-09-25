@@ -2,4 +2,4 @@
 
 **2024-09-25**
 
-instantly lowered in chase. After a keen sail before the
+instantly lowered in chase. After a keen sail before the wind,
