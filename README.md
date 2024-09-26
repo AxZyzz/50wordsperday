@@ -2,4 +2,4 @@
 
 **2024-09-26**
 
-gleam of bubbling
+gleam of bubbling white
