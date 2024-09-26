@@ -2,4 +2,4 @@
 
 **2024-09-26**
 
-gleam of bubbling white water; and after that nothing more; whence it was concluded that the stricken whale must have indefinitely run
+gleam of bubbling white water; and after that nothing more; whence it was concluded that the stricken whale must have indefinitely run away
