@@ -2,4 +2,4 @@
 
 **2024-09-27**
 
-and forced
+and forced to
