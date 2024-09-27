@@ -2,4 +2,4 @@
 
 **2024-09-27**
 
-and forced to pick up her three far to windward boats—ere going in
+and forced to pick up her three far to windward boats—ere going in quest
