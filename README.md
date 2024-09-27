@@ -2,4 +2,4 @@
 
 **2024-09-27**
 
-and forced to pick
+and forced to pick up
