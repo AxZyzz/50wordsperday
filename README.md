@@ -2,4 +2,4 @@
 
 **2024-09-28**
 
-the rest of her crew being at
+the rest of her crew being at last
