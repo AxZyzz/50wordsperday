@@ -2,4 +2,4 @@
 
 **2024-09-28**
 
-the rest
+the rest of
