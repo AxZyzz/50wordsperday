@@ -2,4 +2,4 @@
 
 **2024-09-29**
 
-place of the absent ones when last seen; though she then paused to lower her spare boats to pull all around her; and not finding anything,
+place of the absent ones when last seen; though she then paused to lower her spare boats to pull all around her; and not finding anything, had
