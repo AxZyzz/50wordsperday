@@ -2,4 +2,4 @@
 
 **2024-09-29**
 
-place of the absent ones when last
+place of the absent ones when last seen;
