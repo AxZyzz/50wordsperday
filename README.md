@@ -2,4 +2,4 @@
 
 **2024-09-29**
 
-place of the absent ones when last seen; though she then paused
+place of the absent ones when last seen; though she then paused to
