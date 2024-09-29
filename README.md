@@ -2,4 +2,4 @@
 
 **2024-09-29**
 
-place of the
+place of the absent
