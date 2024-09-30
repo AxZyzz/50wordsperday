@@ -2,4 +2,4 @@
 
 **2024-09-30**
 
-of the missing keel had been seen. The story
+of the missing keel had been seen. The story told,
