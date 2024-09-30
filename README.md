@@ -2,4 +2,4 @@
 
 **2024-09-30**
 
-of the missing keel had been seen. The story told, the stranger Captain immediately went on
+of the missing keel had been seen. The story told, the stranger Captain immediately went on to
