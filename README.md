@@ -2,4 +2,4 @@
 
 **2024-10-01**
 
-and so sweeping a double horizon, as it were. “I
+and so sweeping a double horizon, as it were. “I will
