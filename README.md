@@ -2,4 +2,4 @@
 
 **2024-10-01**
 
-and so sweeping a double horizon, as it were. “I will wager something now,” whispered Stubb to
+and so sweeping a double horizon, as it were. “I will wager something now,” whispered Stubb to Flask,
