@@ -2,4 +2,4 @@
 
 **2024-10-02**
 
-one missing whale-boat in
+one missing whale-boat in the
