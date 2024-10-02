@@ -2,4 +2,4 @@
 
 **2024-10-02**
 
-one missing whale-boat in the height of the whaling season? See, Flask, only see
+one missing whale-boat in the height of the whaling season? See, Flask, only see how
