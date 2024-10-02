@@ -2,4 +2,4 @@
 
 **2024-10-02**
 
-one missing whale-boat in the height of the whaling season? See, Flask, only see how pale he looks—pale in the very buttons of his eyes—look—it wasn’t the coat—it must
+one missing whale-boat in the height of the whaling season? See, Flask, only see how pale he looks—pale in the very buttons of his eyes—look—it wasn’t the coat—it must have
