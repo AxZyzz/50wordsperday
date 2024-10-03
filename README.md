@@ -2,4 +2,4 @@
 
 **2024-10-03**
 
-to Ahab, who
+to Ahab, who thus
