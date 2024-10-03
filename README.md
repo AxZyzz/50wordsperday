@@ -2,4 +2,4 @@
 
 **2024-10-03**
 
-to Ahab, who thus far had but icily received his petition. “For eight-and-forty hours let me charter
+to Ahab, who thus far had but icily received his petition. “For eight-and-forty hours let me charter your
