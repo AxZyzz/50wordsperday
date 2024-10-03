@@ -2,4 +2,4 @@
 
 **2024-10-03**
 
-to Ahab, who thus far had
+to Ahab, who thus far had but
