@@ -2,4 +2,4 @@
 
 **2024-10-04**
 
-cried Stubb,
+cried Stubb, “oh,
