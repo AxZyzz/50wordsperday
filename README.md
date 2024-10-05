@@ -2,4 +2,4 @@
 
 **2024-10-05**
 
-shortly turned out, what made this incident of the
+shortly turned out, what made this incident of the Rachel’s
