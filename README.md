@@ -2,4 +2,4 @@
 
 **2024-10-05**
 
-shortly turned out, what made this incident of the Rachel’s the more melancholy, was the circumstance, that not only
+shortly turned out, what made this incident of the Rachel’s the more melancholy, was the circumstance, that not only was
