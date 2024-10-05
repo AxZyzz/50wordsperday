@@ -2,4 +2,4 @@
 
 **2024-10-05**
 
-shortly turned out,
+shortly turned out, what
