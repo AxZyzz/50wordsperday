@@ -2,4 +2,4 @@
 
 **2024-10-06**
 
-hand, separated from the
+hand, separated from the ship
