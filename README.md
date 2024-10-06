@@ -2,4 +2,4 @@
 
 **2024-10-06**
 
-hand, separated from the ship during the dark vicissitudes of the chase, there had been
+hand, separated from the ship during the dark vicissitudes of the chase, there had been still
