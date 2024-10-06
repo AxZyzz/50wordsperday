@@ -2,4 +2,4 @@
 
 **2024-10-06**
 
-hand, separated
+hand, separated from
