@@ -2,4 +2,4 @@
 
 **2024-10-07**
 
-of a whale-ship in such
+of a whale-ship in such emergencies,
