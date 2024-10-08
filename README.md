@@ -2,4 +2,4 @@
 
 **2024-10-08**
 
-one yet missing boy; a little lad,
+one yet missing boy; a little lad, but
