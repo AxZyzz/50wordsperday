@@ -2,4 +2,4 @@
 
 **2024-10-08**
 
-one yet missing boy; a little lad, but twelve years old, whose father with
+one yet missing boy; a little lad, but twelve years old, whose father with the
