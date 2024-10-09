@@ -2,4 +2,4 @@
 
 **2024-10-09**
 
-unfrequently occur, that Nantucket captains will send a son of such tender age away from them,
+unfrequently occur, that Nantucket captains will send a son of such tender age away from them, for
