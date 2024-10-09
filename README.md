@@ -2,4 +2,4 @@
 
 **2024-10-09**
 
-unfrequently occur, that Nantucket captains will send a son
+unfrequently occur, that Nantucket captains will send a son of
