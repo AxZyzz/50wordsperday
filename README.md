@@ -2,4 +2,4 @@
 
 **2024-10-09**
 
-unfrequently occur, that Nantucket captains will send
+unfrequently occur, that Nantucket captains will send a
