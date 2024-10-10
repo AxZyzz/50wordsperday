@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-10-09**
+**2024-10-10**
 
-unfrequently occur, that Nantucket captains will send a son of such tender age away from them, for a protracted three or four years’ voyage in some other ship than their own; so that their first knowledge of a whaleman’s career shall be unenervated by any chance display of a father’s
+natural
