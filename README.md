@@ -2,4 +2,4 @@
 
 **2024-10-10**
 
-natural but untimely partiality, or undue apprehensiveness
+natural but untimely partiality, or undue apprehensiveness and
