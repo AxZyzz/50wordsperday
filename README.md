@@ -2,4 +2,4 @@
 
 **2024-10-10**
 
-natural but untimely
+natural but untimely partiality,
