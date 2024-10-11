@@ -2,4 +2,4 @@
 
 **2024-10-11**
 
-to me. Do to me as you would have me do to you
+to me. Do to me as you would have me do to you in
