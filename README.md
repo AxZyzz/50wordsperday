@@ -2,4 +2,4 @@
 
 **2024-10-12**
 
-stand by
+stand by to
