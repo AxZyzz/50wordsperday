@@ -2,4 +2,4 @@
 
 **2024-10-12**
 
-stand by to square in the yards.” “Avast,” cried Ahab—“touch
+stand by to square in the yards.” “Avast,” cried Ahab—“touch not
