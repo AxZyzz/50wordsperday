@@ -2,4 +2,4 @@
 
 **2024-10-13**
 
-look at the binnacle watch, and in three minutes from
+look at the binnacle watch, and in three minutes from this
