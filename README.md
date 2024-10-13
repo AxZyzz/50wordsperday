@@ -2,4 +2,4 @@
 
 **2024-10-13**
 
-look at the binnacle watch, and in three minutes from this present instant warn off all strangers: then brace forward again, and let the ship sail as
+look at the binnacle watch, and in three minutes from this present instant warn off all strangers: then brace forward again, and let the ship sail as before.”
