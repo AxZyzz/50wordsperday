@@ -2,4 +2,4 @@
 
 **2024-10-13**
 
-look at
+look at the
