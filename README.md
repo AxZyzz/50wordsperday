@@ -2,4 +2,4 @@
 
 **2024-10-14**
 
-his so earnest suit. But starting from his enchantment, Gardiner silently hurried
+his so earnest suit. But starting from his enchantment, Gardiner silently hurried to
