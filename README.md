@@ -2,4 +2,4 @@
 
 **2024-10-14**
 
-his so
+his so earnest
