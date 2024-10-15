@@ -2,4 +2,4 @@
 
 **2024-10-15**
 
-thither at every dark spot, however
+thither at every dark spot, however small,
