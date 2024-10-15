@@ -2,4 +2,4 @@
 
 **2024-10-15**
 
-thither at every dark spot, however small, on the
+thither at every dark spot, however small, on the sea.
