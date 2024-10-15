@@ -2,4 +2,4 @@
 
 **2024-10-15**
 
-thither at every dark spot, however small, on the sea. This way and that her yards were swung round; starboard and larboard, she
+thither at every dark spot, however small, on the sea. This way and that her yards were swung round; starboard and larboard, she continued
