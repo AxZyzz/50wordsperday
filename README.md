@@ -2,4 +2,4 @@
 
 **2024-10-16**
 
-clustered with men, as three tall cherry trees, when the boys
+clustered with men, as three tall cherry trees, when the boys are
