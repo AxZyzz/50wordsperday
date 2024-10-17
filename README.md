@@ -2,4 +2,4 @@
 
 **2024-10-17**
 
-were not. CHAPTER 129. The Cabin. (_Ahab moving to go on deck; Pip catches him by the hand to follow._) “Lad, lad, I tell thee thou must not follow
+were not. CHAPTER 129. The Cabin. (_Ahab moving to go on deck; Pip catches him by the hand to follow._) “Lad, lad, I tell thee thou must not follow Ahab
