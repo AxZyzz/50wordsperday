@@ -2,4 +2,4 @@
 
 **2024-10-18**
 
-There is that in thee, poor lad, which I feel
+There is that in thee, poor lad, which I feel too
