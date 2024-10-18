@@ -2,4 +2,4 @@
 
 **2024-10-18**
 
-There is that in thee, poor lad, which I feel too curing to my malady. Like cures like; and for this hunt, my
+There is that in thee, poor lad, which I feel too curing to my malady. Like cures like; and for this hunt, my malady
