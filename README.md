@@ -2,4 +2,4 @@
 
 **2024-10-19**
 
-here in my own screwed chair; another screw to it, thou
+here in my own screwed chair; another screw to it, thou must
