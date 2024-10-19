@@ -2,4 +2,4 @@
 
 **2024-10-19**
 
-here in my own screwed chair; another screw to it, thou must be.” “No, no, no! ye have not a whole body, sir; do ye but use poor me for your one lost leg; only tread upon me, sir; I ask no more, so I remain a
+here in my own screwed chair; another screw to it, thou must be.” “No, no, no! ye have not a whole body, sir; do ye but use poor me for your one lost leg; only tread upon me, sir; I ask no more, so I remain a part
