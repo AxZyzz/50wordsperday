@@ -2,4 +2,4 @@
 
 **2024-10-19**
 
-here in my own screwed chair; another
+here in my own screwed chair; another screw
