@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-10-19**
+**2024-10-20**
 
-here in my own screwed chair; another screw to it, thou must be.” “No, no, no! ye have not a whole body, sir; do ye but use poor me for your one lost leg; only tread upon me, sir; I ask no more, so I remain a part of ye.”
+“Oh!
