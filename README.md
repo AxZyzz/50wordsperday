@@ -2,4 +2,4 @@
 
 **2024-10-20**
 
-“Oh! spite of million villains, this makes me a
+“Oh! spite of million villains, this makes me a bigot
