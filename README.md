@@ -2,4 +2,4 @@
 
 **2024-10-20**
 
-“Oh! spite
+“Oh! spite of
