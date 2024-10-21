@@ -2,4 +2,4 @@
 
 **2024-10-21**
 
-all the blackness
+all the blackness of
