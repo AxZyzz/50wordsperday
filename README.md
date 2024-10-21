@@ -2,4 +2,4 @@
 
 **2024-10-21**
 
-all the blackness of his living skin. But I will
+all the blackness of his living skin. But I will never
