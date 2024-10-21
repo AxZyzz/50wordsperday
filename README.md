@@ -2,4 +2,4 @@
 
 **2024-10-21**
 
-all the blackness of his living skin. But I will never desert ye, sir, as Stubb did him. Sir, I must go with ye.” “If thou speakest thus to me much more, Ahab’s purpose keels up in him. I tell thee
+all the blackness of his living skin. But I will never desert ye, sir, as Stubb did him. Sir, I must go with ye.” “If thou speakest thus to me much more, Ahab’s purpose keels up in him. I tell thee no;
