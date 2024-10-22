@@ -2,4 +2,4 @@
 
 **2024-10-22**
 
-“Weep so, and I will murder thee! have a care, for Ahab too is
+“Weep so, and I will murder thee! have a care, for Ahab too is mad.
