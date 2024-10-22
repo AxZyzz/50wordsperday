@@ -2,4 +2,4 @@
 
 **2024-10-22**
 
-“Weep so, and I will murder
+“Weep so, and I will murder thee!
