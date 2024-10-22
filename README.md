@@ -2,4 +2,4 @@
 
 **2024-10-22**
 
-“Weep so,
+“Weep so, and
