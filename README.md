@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-10-21**
+**2024-10-22**
 
-all the blackness of his living skin. But I will never desert ye, sir, as Stubb did him. Sir, I must go with ye.” “If thou speakest thus to me much more, Ahab’s purpose keels up in him. I tell thee no; it cannot be.” “Oh good master, master, master!”
+“Weep
