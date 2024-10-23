@@ -2,4 +2,4 @@
 
 **2024-10-23**
 
-centre. So: God for ever bless thee; and if it come to
+centre. So: God for ever bless thee; and if it come to that,—God
