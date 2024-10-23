@@ -2,4 +2,4 @@
 
 **2024-10-23**
 
-centre. So: God
+centre. So: God for
