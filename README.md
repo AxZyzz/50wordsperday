@@ -2,4 +2,4 @@
 
 **2024-10-23**
 
-centre. So: God for ever bless thee; and if it come to that,—God for ever save thee, let what will befall.” (_Ahab
+centre. So: God for ever bless thee; and if it come to that,—God for ever save thee, let what will befall.” (_Ahab goes;
