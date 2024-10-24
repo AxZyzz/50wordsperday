@@ -2,4 +2,4 @@
 
 **2024-10-24**
 
-but he’s missing. Pip! Pip! Ding, dong, ding! Who’s seen Pip? He must be up here; let’s try the door. What? neither lock, nor bolt, nor
+but he’s missing. Pip! Pip! Ding, dong, ding! Who’s seen Pip? He must be up here; let’s try the door. What? neither lock, nor bolt, nor bar;
