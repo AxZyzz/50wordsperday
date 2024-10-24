@@ -2,4 +2,4 @@
 
 **2024-10-24**
 
-but he’s
+but he’s missing.
