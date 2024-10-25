@@ -2,4 +2,4 @@
 
 **2024-10-25**
 
-chair was mine. Here, then, I’ll seat me, against the transom, in the ship’s
+chair was mine. Here, then, I’ll seat me, against the transom, in the ship’s full
