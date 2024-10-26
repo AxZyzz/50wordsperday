@@ -2,4 +2,4 @@
 
 **2024-10-26**
 
-what’s this? epaulets! epaulets! the epaulets all come crowding! Pass
+what’s this? epaulets! epaulets! the epaulets all come crowding! Pass round
