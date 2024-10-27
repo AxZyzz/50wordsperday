@@ -2,4 +2,4 @@
 
 **2024-10-27**
 
-hang-dog look, and cowardly! Jumped from a whale-boat once;—seen
+hang-dog look, and cowardly! Jumped from a whale-boat once;—seen him?
