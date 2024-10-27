@@ -2,4 +2,4 @@
 
 **2024-10-27**
 
-hang-dog look, and
+hang-dog look, and cowardly!
