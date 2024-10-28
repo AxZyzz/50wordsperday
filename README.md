@@ -2,4 +2,4 @@
 
 **2024-10-28**
 
-indeed down-hearted
+indeed down-hearted when
