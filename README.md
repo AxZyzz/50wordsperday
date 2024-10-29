@@ -2,4 +2,4 @@
 
 **2024-10-29**
 
-waters swept—seemed to have chased his foe
+waters swept—seemed to have chased his foe into
