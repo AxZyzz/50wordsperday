@@ -2,4 +2,4 @@
 
 **2024-10-30**
 
-actually encountered Moby Dick;—and now that
+actually encountered Moby Dick;—and now that all
