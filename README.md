@@ -2,4 +2,4 @@
 
 **2024-10-31**
 
-sufferable for feeble souls to see. As
+sufferable for feeble souls to see. As the
