@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-10-30**
+**2024-10-31**
 
-actually encountered Moby Dick;—and now that all his successive meetings with various ships contrastingly concurred to show the demoniac indifference with which the white whale tore his hunters, whether sinning or sinned against; now it was that there lurked a something in the old man’s eyes, which it was hardly
+sufferable
