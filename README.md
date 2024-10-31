@@ -2,4 +2,4 @@
 
 **2024-10-31**
 
-sufferable for
+sufferable for feeble
