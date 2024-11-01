@@ -2,4 +2,4 @@
 
 **2024-11-01**
 
-misgivings, fears, were fain to hide beneath their souls,
+misgivings, fears, were fain to hide beneath their souls, and
