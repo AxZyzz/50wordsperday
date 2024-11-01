@@ -2,4 +2,4 @@
 
 **2024-11-01**
 
-misgivings, fears, were
+misgivings, fears, were fain
