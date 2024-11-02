@@ -2,4 +2,4 @@
 
 **2024-11-02**
 
-fear, seemed ground to finest dust, and powdered, for the time, in the clamped mortar of Ahab’s iron soul. Like machines, they dumbly moved about the deck,
+fear, seemed ground to finest dust, and powdered, for the time, in the clamped mortar of Ahab’s iron soul. Like machines, they dumbly moved about the deck, ever
