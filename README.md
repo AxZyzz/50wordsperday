@@ -2,4 +2,4 @@
 
 **2024-11-02**
 
-fear, seemed ground to finest dust, and powdered, for the
+fear, seemed ground to finest dust, and powdered, for the time,
