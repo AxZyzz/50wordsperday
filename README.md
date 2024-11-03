@@ -2,4 +2,4 @@
 
 **2024-11-03**
 
-when he thought no glance but one was on him; then you would have seen that even as Ahab’s eyes so
+when he thought no glance but one was on him; then you would have seen that even as Ahab’s eyes so awed
