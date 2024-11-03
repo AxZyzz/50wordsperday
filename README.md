@@ -2,4 +2,4 @@
 
 **2024-11-03**
 
-when he
+when he thought
