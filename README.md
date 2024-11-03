@@ -2,4 +2,4 @@
 
 **2024-11-03**
 
-when he thought no
+when he thought no glance
