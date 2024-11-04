@@ -2,4 +2,4 @@
 
 **2024-11-04**
 
-the thin Fedallah now; such ceaseless shudderings shook
+the thin Fedallah now; such ceaseless shudderings shook him;
