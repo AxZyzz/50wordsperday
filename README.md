@@ -2,4 +2,4 @@
 
 **2024-11-05**
 
-not by night, even, had Fedallah ever certainly been known to slumber, or go below. He would stand still for hours:
+not by night, even, had Fedallah ever certainly been known to slumber, or go below. He would stand still for hours: but
