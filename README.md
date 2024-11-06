@@ -2,4 +2,4 @@
 
 **2024-11-06**
 
-step upon the deck, unless Ahab was
+step upon the deck, unless Ahab was before
