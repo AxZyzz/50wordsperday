@@ -2,4 +2,4 @@
 
 **2024-11-06**
 
-step upon the deck, unless Ahab was before them; either standing in his pivot-hole, or exactly pacing the planks between two undeviating limits,—the main-mast and the mizen; or else they saw
+step upon the deck, unless Ahab was before them; either standing in his pivot-hole, or exactly pacing the planks between two undeviating limits,—the main-mast and the mizen; or else they saw him
