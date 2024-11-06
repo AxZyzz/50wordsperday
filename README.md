@@ -2,4 +2,4 @@
 
 **2024-11-06**
 
-step upon the deck, unless Ahab was before them; either
+step upon the deck, unless Ahab was before them; either standing
