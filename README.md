@@ -2,4 +2,4 @@
 
 **2024-11-07**
 
-over his eyes; so that however motionless
+over his eyes; so that however motionless he
