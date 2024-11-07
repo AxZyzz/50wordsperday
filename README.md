@@ -2,4 +2,4 @@
 
 **2024-11-07**
 
-over his eyes; so that however motionless he stood, however the days
+over his eyes; so that however motionless he stood, however the days and
