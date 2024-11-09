@@ -2,4 +2,4 @@
 
 **2024-11-09**
 
-and so, day after day, and night after night; he went no more beneath the planks; whatever
+and so, day after day, and night after night; he went no more beneath the planks; whatever he
