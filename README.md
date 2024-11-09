@@ -2,4 +2,4 @@
 
 **2024-11-09**
 
-and so, day after day,
+and so, day after day, and
