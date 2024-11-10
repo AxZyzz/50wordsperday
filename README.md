@@ -2,4 +2,4 @@
 
 **2024-11-10**
 
-which darkly grew all gnarled, as unearthed roots of trees blown over, which
+which darkly grew all gnarled, as unearthed roots of trees blown over, which still
