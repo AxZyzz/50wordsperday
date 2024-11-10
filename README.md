@@ -2,4 +2,4 @@
 
 **2024-11-10**
 
-which darkly grew all gnarled, as
+which darkly grew all gnarled, as unearthed
