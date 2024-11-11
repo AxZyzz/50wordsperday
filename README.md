@@ -2,4 +2,4 @@
 
 **2024-11-11**
 
-yet these two never seemed to speak—one man
+yet these two never seemed to speak—one man to
