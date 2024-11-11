@@ -2,4 +2,4 @@
 
 **2024-11-11**
 
-yet these two never seemed to speak—one man to the other—unless at long intervals
+yet these two never seemed to speak—one man to the other—unless at long intervals some
