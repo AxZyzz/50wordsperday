@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-11-10**
+**2024-11-11**
 
-which darkly grew all gnarled, as unearthed roots of trees blown over, which still grow idly on at naked base, though perished in the upper verdure. But though his whole life was now become one watch on deck; and though the Parsee’s mystic watch was without intermission as his own;
+yet
