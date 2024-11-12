@@ -2,4 +2,4 @@
 
 **2024-11-12**
 
-word; by night, dumb men were both, so far as concerned the slightest verbal interchange. At
+word; by night, dumb men were both, so far as concerned the slightest verbal interchange. At times,
