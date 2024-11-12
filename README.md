@@ -2,4 +2,4 @@
 
 **2024-11-12**
 
-word; by night, dumb
+word; by night, dumb men
