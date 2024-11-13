@@ -2,4 +2,4 @@
 
 **2024-11-13**
 
-the Parsee Ahab saw his forethrown shadow, in Ahab the Parsee his abandoned
+the Parsee Ahab saw his forethrown shadow, in Ahab the Parsee his abandoned substance.
