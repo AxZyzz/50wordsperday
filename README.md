@@ -2,4 +2,4 @@
 
 **2024-11-13**
 
-the Parsee Ahab saw his forethrown shadow, in Ahab the Parsee his abandoned substance. And yet, somehow, did Ahab—in his own proper self,
+the Parsee Ahab saw his forethrown shadow, in Ahab the Parsee his abandoned substance. And yet, somehow, did Ahab—in his own proper self, as
