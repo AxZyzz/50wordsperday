@@ -2,4 +2,4 @@
 
 **2024-11-13**
 
-the Parsee Ahab saw his forethrown
+the Parsee Ahab saw his forethrown shadow,
