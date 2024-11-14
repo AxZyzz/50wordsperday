@@ -2,4 +2,4 @@
 
 **2024-11-14**
 
-an unseen tyrant driving them; the lean shade siding the solid rib. For be this Parsee what he may, all rib and keel was solid Ahab. At the first faintest glimmering of the dawn, his iron voice was heard from aft,—“Man the mast-heads!”—and all through the
+an unseen tyrant driving them; the lean shade siding the solid rib. For be this Parsee what he may, all rib and keel was solid Ahab. At the first faintest glimmering of the dawn, his iron voice was heard from aft,—“Man the mast-heads!”—and all through the day,
