@@ -2,4 +2,4 @@
 
 **2024-11-14**
 
-an unseen tyrant driving them; the
+an unseen tyrant driving them; the lean
