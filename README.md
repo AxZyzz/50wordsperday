@@ -2,4 +2,4 @@
 
 **2024-11-14**
 
-an unseen tyrant driving them; the lean shade
+an unseen tyrant driving them; the lean shade siding
