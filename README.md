@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-11-13**
+**2024-11-14**
 
-the Parsee Ahab saw his forethrown shadow, in Ahab the Parsee his abandoned substance. And yet, somehow, did Ahab—in his own proper self, as daily, hourly, and every instant, commandingly revealed to his subordinates,—Ahab seemed an independent lord; the Parsee but his slave. Still again both seemed yoked together, and
+an
