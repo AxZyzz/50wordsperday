@@ -2,4 +2,4 @@
 
 **2024-11-15**
 
-and after twilight, the same voice every hour, at the
+and after twilight, the same voice every hour, at the striking
