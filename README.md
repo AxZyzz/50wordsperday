@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-11-14**
+**2024-11-15**
 
-an unseen tyrant driving them; the lean shade siding the solid rib. For be this Parsee what he may, all rib and keel was solid Ahab. At the first faintest glimmering of the dawn, his iron voice was heard from aft,—“Man the mast-heads!”—and all through the day, till after sunset
+and
