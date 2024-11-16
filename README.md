@@ -2,4 +2,4 @@
 
 **2024-11-16**
 
-fidelity; at least, of nearly all except the Pagan harpooneers; he
+fidelity; at least, of nearly all except the Pagan harpooneers; he seemed
