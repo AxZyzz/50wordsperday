@@ -2,4 +2,4 @@
 
 **2024-11-16**
 
-fidelity; at least, of nearly all
+fidelity; at least, of nearly all except
