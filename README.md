@@ -2,4 +2,4 @@
 
 **2024-11-16**
 
-fidelity; at least, of
+fidelity; at least, of nearly
