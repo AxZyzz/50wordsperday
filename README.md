@@ -2,4 +2,4 @@
 
 **2024-11-17**
 
-will have the first sight of the whale myself,”—he said. “Aye! Ahab
+will have the first sight of the whale myself,”—he said. “Aye! Ahab must
