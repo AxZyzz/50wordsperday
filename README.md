@@ -2,4 +2,4 @@
 
 **2024-11-17**
 
-will have the first sight of the whale myself,”—he said. “Aye! Ahab must have the doubloon!” and with his own hands
+will have the first sight of the whale myself,”—he said. “Aye! Ahab must have the doubloon!” and with his own hands he
