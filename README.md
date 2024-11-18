@@ -2,4 +2,4 @@
 
 **2024-11-18**
 
-the downward-reeved rope; and attaching one to his
+the downward-reeved rope; and attaching one to his basket
