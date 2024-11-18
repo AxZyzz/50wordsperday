@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-11-17**
+**2024-11-18**
 
-will have the first sight of the whale myself,”—he said. “Aye! Ahab must have the doubloon!” and with his own hands he rigged a nest of basketed bowlines; and sending a hand aloft, with a single sheaved block, to secure to the main-mast head, he received the two ends of
+the
