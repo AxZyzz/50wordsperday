@@ -2,4 +2,4 @@
 
 **2024-11-18**
 
-the downward-reeved rope; and attaching one to his basket prepared a pin for the other end, in order to fasten it at the rail. This done, with that
+the downward-reeved rope; and attaching one to his basket prepared a pin for the other end, in order to fasten it at the rail. This done, with that end
