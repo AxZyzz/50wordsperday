@@ -2,4 +2,4 @@
 
 **2024-11-19**
 
-pausing his
+pausing his glance
