@@ -2,4 +2,4 @@
 
 **2024-11-19**
 
-pausing his glance long upon Daggoo, Queequeg, Tashtego; but shunning Fedallah;
+pausing his glance long upon Daggoo, Queequeg, Tashtego; but shunning Fedallah; and
