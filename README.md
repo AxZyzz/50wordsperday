@@ -2,4 +2,4 @@
 
 **2024-11-20**
 
-perch, Starbuck being the one who secured the rope at last; and afterwards stood near it. And
+perch, Starbuck being the one who secured the rope at last; and afterwards stood near it. And thus,
