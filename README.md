@@ -2,4 +2,4 @@
 
 **2024-11-20**
 
-perch, Starbuck being the one who
+perch, Starbuck being the one who secured
