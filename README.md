@@ -2,4 +2,4 @@
 
 **2024-11-21**
 
-height. When in working with his hands at some lofty almost isolated place in the rigging, which chances to afford no foothold,
+height. When in working with his hands at some lofty almost isolated place in the rigging, which chances to afford no foothold, the
