@@ -2,4 +2,4 @@
 
 **2024-11-22**
 
-strict charge to
+strict charge to some
