@@ -2,4 +2,4 @@
 
 **2024-11-22**
 
-strict charge to some one man who has the special watch of it. Because in
+strict charge to some one man who has the special watch of it. Because in such
