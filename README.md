@@ -2,4 +2,4 @@
 
 **2024-11-22**
 
-strict charge to some one man
+strict charge to some one man who
