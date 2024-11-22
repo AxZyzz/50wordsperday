@@ -2,4 +2,4 @@
 
 **2024-11-22**
 
-strict charge to some one man who has the special watch of it. Because in such a wilderness of running rigging, whose various different relations aloft
+strict charge to some one man who has the special watch of it. Because in such a wilderness of running rigging, whose various different relations aloft cannot
