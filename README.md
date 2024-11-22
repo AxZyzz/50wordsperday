@@ -2,4 +2,4 @@
 
 **2024-11-22**
 
-strict charge
+strict charge to
