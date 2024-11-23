@@ -2,4 +2,4 @@
 
 **2024-11-23**
 
-few minutes cast down
+few minutes cast down from
