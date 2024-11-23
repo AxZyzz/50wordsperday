@@ -2,4 +2,4 @@
 
 **2024-11-23**
 
-few minutes cast down from the fastenings, it would be but a natural fatality, if, unprovided
+few minutes cast down from the fastenings, it would be but a natural fatality, if, unprovided with
