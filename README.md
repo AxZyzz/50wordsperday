@@ -2,4 +2,4 @@
 
 **2024-11-24**
 
-only strange thing about them seemed to be, that Starbuck, almost the one only man who had ever ventured to oppose him with anything in
+only strange thing about them seemed to be, that Starbuck, almost the one only man who had ever ventured to oppose him with anything in the
