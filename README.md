@@ -2,4 +2,4 @@
 
 **2024-11-24**
 
-only strange
+only strange thing
