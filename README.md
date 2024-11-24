@@ -2,4 +2,4 @@
 
 **2024-11-24**
 
-only strange thing about them seemed
+only strange thing about them seemed to
