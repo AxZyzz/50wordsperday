@@ -2,4 +2,4 @@
 
 **2024-11-25**
 
-the very man
+the very man he
