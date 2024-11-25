@@ -2,4 +2,4 @@
 
 **2024-11-25**
 
-the very man he should select for his watchman; freely giving his whole life into such an otherwise distrusted person’s
+the very man he should select for his watchman; freely giving his whole life into such an otherwise distrusted person’s hands.
