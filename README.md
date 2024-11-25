@@ -2,4 +2,4 @@
 
 **2024-11-25**
 
-the very man he should select for his watchman;
+the very man he should select for his watchman; freely
