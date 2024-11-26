@@ -2,4 +2,4 @@
 
 **2024-11-26**
 
-manned mast-heads of whalemen in these latitudes; one of these birds came wheeling and screaming
+manned mast-heads of whalemen in these latitudes; one of these birds came wheeling and screaming round
