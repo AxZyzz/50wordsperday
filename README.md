@@ -2,4 +2,4 @@
 
 **2024-11-27**
 
-fixed upon the dim and distant horizon, Ahab seemed not to mark this wild bird; nor, indeed,
+fixed upon the dim and distant horizon, Ahab seemed not to mark this wild bird; nor, indeed, would
