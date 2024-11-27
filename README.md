@@ -2,4 +2,4 @@
 
 **2024-11-27**
 
-fixed upon the dim and
+fixed upon the dim and distant
