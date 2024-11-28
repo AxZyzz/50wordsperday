@@ -2,4 +2,4 @@
 
 **2024-11-28**
 
-hat, your hat, sir!” suddenly cried the Sicilian seaman, who being posted at the mizen-mast-head, stood directly behind Ahab, though somewhat lower than his level,
+hat, your hat, sir!” suddenly cried the Sicilian seaman, who being posted at the mizen-mast-head, stood directly behind Ahab, though somewhat lower than his level, and
