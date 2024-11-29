@@ -2,4 +2,4 @@
 
 **2024-11-29**
 
-his head: with a scream, the black hawk darted
+his head: with a scream, the black hawk darted away
