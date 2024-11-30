@@ -2,4 +2,4 @@
 
 **2024-11-30**
 
-accounted good. Ahab’s hat was never restored; the
+accounted good. Ahab’s hat was never restored; the wild
