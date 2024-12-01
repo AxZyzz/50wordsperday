@@ -2,4 +2,4 @@
 
 **2024-12-01**
 
-The Pequod Meets The Delight. The intense Pequod sailed
+The Pequod Meets The Delight. The intense Pequod sailed on;
