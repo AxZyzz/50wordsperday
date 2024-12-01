@@ -2,4 +2,4 @@
 
 **2024-12-01**
 
-The Pequod Meets The Delight. The intense Pequod sailed on; the rolling waves and days went by; the life-buoy-coffin still lightly swung; and another ship, most miserably misnamed
+The Pequod Meets The Delight. The intense Pequod sailed on; the rolling waves and days went by; the life-buoy-coffin still lightly swung; and another ship, most miserably misnamed the
