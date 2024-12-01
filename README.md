@@ -2,4 +2,4 @@
 
 **2024-12-01**
 
-The Pequod
+The Pequod Meets
