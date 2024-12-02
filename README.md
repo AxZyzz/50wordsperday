@@ -2,4 +2,4 @@
 
 **2024-12-02**
 
-cross the quarter-deck at the height of eight or nine feet; serving to carry the
+cross the quarter-deck at the height of eight or nine feet; serving to carry the spare,
