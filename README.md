@@ -2,4 +2,4 @@
 
 **2024-12-02**
 
-cross the quarter-deck at the height of eight or nine feet; serving to carry the spare, unrigged, or disabled boats. Upon the stranger’s shears were beheld the shattered,
+cross the quarter-deck at the height of eight or nine feet; serving to carry the spare, unrigged, or disabled boats. Upon the stranger’s shears were beheld the shattered, white
