@@ -2,4 +2,4 @@
 
 **2024-12-02**
 
-cross the quarter-deck at the height
+cross the quarter-deck at the height of
