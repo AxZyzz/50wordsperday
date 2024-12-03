@@ -2,4 +2,4 @@
 
 **2024-12-03**
 
-plainly as you see through the peeled, half-unhinged, and bleaching skeleton of a horse. “Hast seen the White Whale?” “Look!” replied the hollow-cheeked captain from his taffrail; and with his trumpet he pointed to
+plainly as you see through the peeled, half-unhinged, and bleaching skeleton of a horse. “Hast seen the White Whale?” “Look!” replied the hollow-cheeked captain from his taffrail; and with his trumpet he pointed to the
