@@ -2,4 +2,4 @@
 
 **2024-12-03**
 
-plainly as you see through the peeled, half-unhinged, and bleaching skeleton of a horse. “Hast seen the
+plainly as you see through the peeled, half-unhinged, and bleaching skeleton of a horse. “Hast seen the White
