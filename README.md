@@ -2,4 +2,4 @@
 
 **2024-12-03**
 
-plainly as you see
+plainly as you see through
