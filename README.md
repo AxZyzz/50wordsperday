@@ -2,4 +2,4 @@
 
 **2024-12-03**
 
-plainly as you see through the peeled, half-unhinged, and bleaching skeleton of
+plainly as you see through the peeled, half-unhinged, and bleaching skeleton of a
