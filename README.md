@@ -2,4 +2,4 @@
 
 **2024-12-03**
 
-plainly
+plainly as
