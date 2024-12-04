@@ -2,4 +2,4 @@
 
 **2024-12-04**
 
-answered the other, sadly glancing
+answered the other, sadly glancing upon
