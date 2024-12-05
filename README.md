@@ -2,4 +2,4 @@
 
 **2024-12-05**
 
-blood, and tempered by lightning are these barbs; and
+blood, and tempered by lightning are these barbs; and I
