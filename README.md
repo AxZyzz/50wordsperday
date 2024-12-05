@@ -2,4 +2,4 @@
 
 **2024-12-05**
 
-blood, and tempered by lightning are
+blood, and tempered by lightning are these
