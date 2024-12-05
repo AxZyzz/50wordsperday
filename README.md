@@ -2,4 +2,4 @@
 
 **2024-12-05**
 
-blood, and tempered
+blood, and tempered by
