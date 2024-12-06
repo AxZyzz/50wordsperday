@@ -2,4 +2,4 @@
 
 **2024-12-06**
 
-were alive
+were alive only
