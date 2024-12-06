@@ -2,4 +2,4 @@
 
 **2024-12-06**
 
-were alive only yesterday; but were dead ere
+were alive only yesterday; but were dead ere night.
