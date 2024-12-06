@@ -2,4 +2,4 @@
 
 **2024-12-06**
 
-were alive only yesterday; but were dead ere night. Only _that_ one I bury; the rest were
+were alive only yesterday; but were dead ere night. Only _that_ one I bury; the rest were buried
