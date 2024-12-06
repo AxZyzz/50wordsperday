@@ -2,4 +2,4 @@
 
 **2024-12-06**
 
-were alive only yesterday; but
+were alive only yesterday; but were
