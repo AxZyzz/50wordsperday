@@ -2,4 +2,4 @@
 
 **2024-12-07**
 
-hammock with uplifted hands—“may the resurrection
+hammock with uplifted hands—“may the resurrection and
