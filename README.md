@@ -2,4 +2,4 @@
 
 **2024-12-08**
 
-but that some of the flying bubbles might have sprinkled her hull with their ghostly baptism. As Ahab now glided from the
+but that some of the flying bubbles might have sprinkled her hull with their ghostly baptism. As Ahab now glided from the dejected
