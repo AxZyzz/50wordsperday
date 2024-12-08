@@ -2,4 +2,4 @@
 
 **2024-12-08**
 
-but that some of the flying bubbles might have sprinkled
+but that some of the flying bubbles might have sprinkled her
