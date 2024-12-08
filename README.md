@@ -2,4 +2,4 @@
 
 **2024-12-08**
 
-but that some
+but that some of
