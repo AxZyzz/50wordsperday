@@ -2,4 +2,4 @@
 
 **2024-12-09**
 
-oh, ye strangers, ye fly our sad
+oh, ye strangers, ye fly our sad burial;
