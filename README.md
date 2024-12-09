@@ -2,4 +2,4 @@
 
 **2024-12-09**
 
-oh, ye strangers, ye fly our sad burial; ye but turn us
+oh, ye strangers, ye fly our sad burial; ye but turn us your
