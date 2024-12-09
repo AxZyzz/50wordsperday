@@ -2,4 +2,4 @@
 
 **2024-12-09**
 
-oh, ye strangers,
+oh, ye strangers, ye
