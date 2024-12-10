@@ -2,4 +2,4 @@
 
 **2024-12-10**
 
-soft, with a woman’s look, and the robust and
+soft, with a woman’s look, and the robust and man-like
