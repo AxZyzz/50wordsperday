@@ -2,4 +2,4 @@
 
 **2024-12-12**
 
-it were, that distinguished them. Aloft, like a royal
+it were, that distinguished them. Aloft, like a royal czar
