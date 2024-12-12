@@ -2,4 +2,4 @@
 
 **2024-12-12**
 
-it were, that distinguished
+it were, that distinguished them.
