@@ -2,4 +2,4 @@
 
 **2024-12-12**
 
-it were, that distinguished them. Aloft, like a royal czar and king, the sun seemed giving this gentle air to this
+it were, that distinguished them. Aloft, like a royal czar and king, the sun seemed giving this gentle air to this bold
