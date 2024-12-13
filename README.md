@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-12-12**
+**2024-12-13**
 
-it were, that distinguished them. Aloft, like a royal czar and king, the sun seemed giving this gentle air to this bold and rolling sea; even as bride to groom. And at the girdling line of the horizon, a soft and tremulous motion—most seen here at the equator—denoted the fond,
+throbbing
