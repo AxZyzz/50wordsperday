@@ -2,4 +2,4 @@
 
 **2024-12-13**
 
-throbbing trust,
+throbbing trust, the
