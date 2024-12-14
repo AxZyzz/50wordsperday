@@ -2,4 +2,4 @@
 
 **2024-12-14**
 
-lifting his splintered helmet of a brow to the fair
+lifting his splintered helmet of a brow to the fair girl’s
