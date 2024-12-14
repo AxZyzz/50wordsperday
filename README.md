@@ -2,4 +2,4 @@
 
 **2024-12-14**
 
-lifting his splintered helmet
+lifting his splintered helmet of
