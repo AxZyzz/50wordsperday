@@ -2,4 +2,4 @@
 
 **2024-12-14**
 
-lifting his
+lifting his splintered
