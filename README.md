@@ -2,4 +2,4 @@
 
 **2024-12-14**
 
-lifting his splintered helmet of a brow to the fair girl’s forehead of heaven. Oh, immortal
+lifting his splintered helmet of a brow to the fair girl’s forehead of heaven. Oh, immortal infancy,
