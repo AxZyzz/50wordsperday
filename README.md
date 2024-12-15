@@ -2,4 +2,4 @@
 
 **2024-12-15**
 
-little Miriam and Martha,
+little Miriam and Martha, laughing-eyed
