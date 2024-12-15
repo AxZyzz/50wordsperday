@@ -2,4 +2,4 @@
 
 **2024-12-15**
 
-little Miriam and Martha, laughing-eyed elves, heedlessly gambol around their old sire; sporting
+little Miriam and Martha, laughing-eyed elves, heedlessly gambol around their old sire; sporting with
