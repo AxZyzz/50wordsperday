@@ -2,4 +2,4 @@
 
 **2024-12-16**
 
-water sank and sank to his gaze, the more and the
+water sank and sank to his gaze, the more and the more
