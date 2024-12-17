@@ -2,4 +2,4 @@
 
 **2024-12-17**
 
-at last stroke
+at last stroke and
