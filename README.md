@@ -2,4 +2,4 @@
 
 **2024-12-17**
 
-at last stroke and caress him; the step-mother world, so long cruel—forbidding—now threw affectionate arms round his
+at last stroke and caress him; the step-mother world, so long cruel—forbidding—now threw affectionate arms round his stubborn
