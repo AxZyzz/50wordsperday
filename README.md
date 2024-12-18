@@ -2,4 +2,4 @@
 
 **2024-12-18**
 
-beneath his slouched hat Ahab
+beneath his slouched hat Ahab dropped
