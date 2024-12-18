@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-12-17**
+**2024-12-18**
 
-at last stroke and caress him; the step-mother world, so long cruel—forbidding—now threw affectionate arms round his stubborn neck, and did seem to joyously sob over him, as if over one, that however wilful and erring, she could yet find it in her heart to save and to bless. From
+beneath
