@@ -2,4 +2,4 @@
 
 **2024-12-18**
 
-beneath his slouched hat Ahab dropped a tear into the sea; nor did
+beneath his slouched hat Ahab dropped a tear into the sea; nor did all
