@@ -2,4 +2,4 @@
 
 **2024-12-18**
 
-beneath his slouched
+beneath his slouched hat
