@@ -2,4 +2,4 @@
 
 **2024-12-20**
 
-day—very much such a sweetness as this—I struck my first whale—a boy-harpooneer of
+day—very much such a sweetness as this—I struck my first whale—a boy-harpooneer of eighteen!
