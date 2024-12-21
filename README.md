@@ -2,4 +2,4 @@
 
 **2024-12-21**
 
-war on the horrors of the deep! Aye and yes, Starbuck,
+war on the horrors of the deep! Aye and yes, Starbuck, out
