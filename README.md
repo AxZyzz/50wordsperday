@@ -2,4 +2,4 @@
 
 **2024-12-22**
 
-to any sympathy
+to any sympathy from
