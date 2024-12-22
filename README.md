@@ -2,4 +2,4 @@
 
 **2024-12-22**
 
-to any sympathy from the green country without—oh, weariness! heaviness! Guinea-coast slavery of solitary command!—when I think of all this; only half-suspected, not so keenly known to me before—and how for forty years I have fed upon dry salted fare—fit emblem of the dry nourishment of my soul!—when
+to any sympathy from the green country without—oh, weariness! heaviness! Guinea-coast slavery of solitary command!—when I think of all this; only half-suspected, not so keenly known to me before—and how for forty years I have fed upon dry salted fare—fit emblem of the dry nourishment of my soul!—when the
