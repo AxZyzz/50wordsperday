@@ -2,4 +2,4 @@
 
 **2024-12-23**
 
-landsman has had fresh fruit to his daily hand, and broken
+landsman has had fresh fruit to his daily hand, and broken the
