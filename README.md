@@ -2,4 +2,4 @@
 
 **2024-12-24**
 
-her husband alive! Aye, I widowed that poor girl when I
+her husband alive! Aye, I widowed that poor girl when I married
