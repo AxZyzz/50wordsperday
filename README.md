@@ -2,4 +2,4 @@
 
 **2024-12-25**
 
-years’ fool—fool—old fool, has old Ahab been!
+years’ fool—fool—old fool, has old Ahab been! Why
