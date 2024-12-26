@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-12-25**
+**2024-12-26**
 
-years’ fool—fool—old fool, has old Ahab been! Why this strife of the chase? why weary, and palsy the arm at the oar, and the iron, and the lance? how the richer or better is Ahab now? Behold. Oh, Starbuck! is it not hard, that with this weary load I bear,
+one
