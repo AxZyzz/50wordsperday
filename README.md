@@ -2,4 +2,4 @@
 
 **2024-12-26**
 
-one poor leg should have been snatched
+one poor leg should have been snatched from
