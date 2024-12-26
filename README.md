@@ -2,4 +2,4 @@
 
 **2024-12-26**
 
-one poor leg
+one poor leg should
