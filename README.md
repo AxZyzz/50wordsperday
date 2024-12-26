@@ -2,4 +2,4 @@
 
 **2024-12-26**
 
-one poor leg should have
+one poor leg should have been
