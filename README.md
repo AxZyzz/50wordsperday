@@ -2,4 +2,4 @@
 
 **2024-12-27**
 
-bowed, and humped, as
+bowed, and humped, as though
