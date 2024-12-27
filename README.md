@@ -2,4 +2,4 @@
 
 **2024-12-27**
 
-bowed, and humped, as though I were Adam, staggering beneath the
+bowed, and humped, as though I were Adam, staggering beneath the piled
