@@ -2,4 +2,4 @@
 
 **2024-12-28**
 
-let me look into a human eye; it is better than to gaze into sea or sky; better than to gaze upon
+let me look into a human eye; it is better than to gaze into sea or sky; better than to gaze upon God.
