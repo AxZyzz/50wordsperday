@@ -2,4 +2,4 @@
 
 **2024-12-29**
 
-on board, on board!—lower not when I do; when branded Ahab
+on board, on board!—lower not when I do; when branded Ahab gives
