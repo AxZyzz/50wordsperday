@@ -2,4 +2,4 @@
 
 **2024-12-29**
 
-on board, on board!—lower not when I do; when branded Ahab gives chase to Moby Dick. That hazard shall not be thine. No, no! not with the far away home I see in that eye!” “Oh, my Captain! my Captain! noble soul! grand old heart, after all! why should
+on board, on board!—lower not when I do; when branded Ahab gives chase to Moby Dick. That hazard shall not be thine. No, no! not with the far away home I see in that eye!” “Oh, my Captain! my Captain! noble soul! grand old heart, after all! why should any
