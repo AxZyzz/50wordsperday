@@ -2,4 +2,4 @@
 
 **2024-12-30**
 
-one give chase to that
+one give chase to that hated
