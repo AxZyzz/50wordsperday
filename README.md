@@ -2,4 +2,4 @@
 
 **2024-12-31**
 
-let us
+let us away!—this
