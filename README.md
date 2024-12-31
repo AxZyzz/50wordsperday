@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2024-12-30**
+**2024-12-31**
 
-one give chase to that hated fish! Away with me! let us fly these deadly waters! let us home! Wife and child, too, are Starbuck’s—wife and child of his brotherly, sisterly, play-fellow youth; even as thine, sir, are the wife and child of thy loving, longing, paternal old age! Away!
+let
