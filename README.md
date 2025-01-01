@@ -2,4 +2,4 @@
 
 **2025-01-01**
 
-summer days in the morning. About this time—yes, it is his noon nap now—the boy vivaciously wakes;
+summer days in the morning. About this time—yes, it is his noon nap now—the boy vivaciously wakes; sits
