@@ -2,4 +2,4 @@
 
 **2025-01-02**
 
-Mary, my Mary herself! She promised
+Mary, my Mary herself! She promised that
