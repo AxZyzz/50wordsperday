@@ -2,4 +2,4 @@
 
 **2025-01-03**
 
-the boy’s face from the window! the boy’s hand on the hill!” But Ahab’s glance was averted; like a
+the boy’s face from the window! the boy’s hand on the hill!” But Ahab’s glance was averted; like a blighted
