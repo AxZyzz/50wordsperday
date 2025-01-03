@@ -2,4 +2,4 @@
 
 **2025-01-03**
 
-the boy’s face from the
+the boy’s face from the window!
