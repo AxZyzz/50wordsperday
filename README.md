@@ -2,4 +2,4 @@
 
 **2025-01-04**
 
-cruel, remorseless emperor commands me; that against all natural lovings and longings, I
+cruel, remorseless emperor commands me; that against all natural lovings and longings, I so
