@@ -2,4 +2,4 @@
 
 **2025-01-04**
 
-cruel, remorseless emperor
+cruel, remorseless emperor commands
