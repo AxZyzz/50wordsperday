@@ -2,4 +2,4 @@
 
 **2025-01-05**
 
-I, God, or who, that lifts this arm? But if the great sun move
+I, God, or who, that lifts this arm? But if the great sun move not
