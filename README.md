@@ -2,4 +2,4 @@
 
 **2025-01-05**
 
-I, God, or
+I, God, or who,
