@@ -2,4 +2,4 @@
 
 **2025-01-05**
 
-I, God, or who, that lifts this
+I, God, or who, that lifts this arm?
