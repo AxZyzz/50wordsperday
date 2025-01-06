@@ -2,4 +2,4 @@
 
 **2025-01-06**
 
-God does that beating, does that thinking, does that living, and not I. By heaven, man, we
+God does that beating, does that thinking, does that living, and not I. By heaven, man, we are
