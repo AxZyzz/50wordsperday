@@ -2,4 +2,4 @@
 
 **2025-01-06**
 
-God does that beating, does that thinking, does
+God does that beating, does that thinking, does that
