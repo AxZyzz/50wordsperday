@@ -2,4 +2,4 @@
 
 **2025-01-09**
 
-down, and left in the half-cut swaths—Starbuck!” But blanched to a corpse’s hue with despair, the Mate had stolen away. Ahab crossed the deck to gaze over on
+down, and left in the half-cut swaths—Starbuck!” But blanched to a corpse’s hue with despair, the Mate had stolen away. Ahab crossed the deck to gaze over on the
