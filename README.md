@@ -2,4 +2,4 @@
 
 **2025-01-09**
 
-down, and left in the
+down, and left in the half-cut
