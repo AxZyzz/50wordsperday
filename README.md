@@ -2,4 +2,4 @@
 
 **2025-01-11**
 
-drawing nigh to some barbarous isle. He declared
+drawing nigh to some barbarous isle. He declared that
