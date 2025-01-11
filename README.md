@@ -2,4 +2,4 @@
 
 **2025-01-11**
 
-drawing nigh to some barbarous isle. He declared that a whale must be near. Soon that
+drawing nigh to some barbarous isle. He declared that a whale must be near. Soon that peculiar
