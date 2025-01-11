@@ -2,4 +2,4 @@
 
 **2025-01-11**
 
-drawing nigh to some barbarous isle. He declared that a
+drawing nigh to some barbarous isle. He declared that a whale
