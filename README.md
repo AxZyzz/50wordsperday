@@ -2,4 +2,4 @@
 
 **2025-01-11**
 
-drawing nigh to
+drawing nigh to some
