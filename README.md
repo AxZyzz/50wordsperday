@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-01-10**
+**2025-01-11**
 
-CHAPTER 133. The Chase—First Day. That night, in the mid-watch, when the old man—as his wont at intervals—stepped forth from the scuttle in which he leaned, and went to his pivot-hole, he suddenly thrust out his face fiercely, snuffing up the sea air as a sagacious ship’s dog will, in
+drawing
