@@ -2,4 +2,4 @@
 
 **2025-01-12**
 
-and then ascertaining the precise bearing of
+and then ascertaining the precise bearing of the
