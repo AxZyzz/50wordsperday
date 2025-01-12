@@ -2,4 +2,4 @@
 
 **2025-01-12**
 
-and then ascertaining the
+and then ascertaining the precise
