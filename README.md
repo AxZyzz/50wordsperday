@@ -2,4 +2,4 @@
 
 **2025-01-13**
 
-directly and lengthwise ahead, smooth as oil,
+directly and lengthwise ahead, smooth as oil, and
