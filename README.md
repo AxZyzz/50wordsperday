@@ -2,4 +2,4 @@
 
 **2025-01-14**
 
-Daggoo roused the sleepers with such judgment claps that they seemed to
+Daggoo roused the sleepers with such judgment claps that they seemed to exhale
