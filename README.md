@@ -2,4 +2,4 @@
 
 **2025-01-15**
 
-alow and aloft, and on both sides!” All sail being set, he now cast
+alow and aloft, and on both sides!” All sail being set, he now cast loose
