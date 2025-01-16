@@ -2,4 +2,4 @@
 
 **2025-01-16**
 
-the horizontal vacancy between the main-top-sail and top-gallant-sail, he raised
+the horizontal vacancy between the main-top-sail and top-gallant-sail, he raised a
