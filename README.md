@@ -2,4 +2,4 @@
 
 **2025-01-16**
 
-the horizontal vacancy between the main-top-sail and top-gallant-sail, he raised a gull-like cry in the air. “There she blows!—there she blows! A hump like a snow-hill! It is Moby Dick!” Fired by the cry which
+the horizontal vacancy between the main-top-sail and top-gallant-sail, he raised a gull-like cry in the air. “There she blows!—there she blows! A hump like a snow-hill! It is Moby Dick!” Fired by the cry which seemed
