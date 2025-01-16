@@ -2,4 +2,4 @@
 
 **2025-01-16**
 
-the horizontal vacancy between
+the horizontal vacancy between the
