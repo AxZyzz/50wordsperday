@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-01-16**
+**2025-01-17**
 
-the horizontal vacancy between the main-top-sail and top-gallant-sail, he raised a gull-like cry in the air. “There she blows!—there she blows! A hump like a snow-hill! It is Moby Dick!” Fired by the cry which seemed simultaneously taken up by the three look-outs, the men on deck rushed to the
+rigging
