@@ -2,4 +2,4 @@
 
 **2025-01-17**
 
-rigging to behold the famous whale they had so long
+rigging to behold the famous whale they had so long been
