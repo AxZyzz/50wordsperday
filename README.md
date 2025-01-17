@@ -2,4 +2,4 @@
 
 **2025-01-17**
 
-rigging to behold
+rigging to behold the
