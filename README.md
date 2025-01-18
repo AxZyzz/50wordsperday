@@ -2,4 +2,4 @@
 
 **2025-01-18**
 
-this height the whale was now seen some mile or so ahead, at every roll of the sea
+this height the whale was now seen some mile or so ahead, at every roll of the sea revealing
