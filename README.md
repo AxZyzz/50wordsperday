@@ -2,4 +2,4 @@
 
 **2025-01-18**
 
-this height the whale was now seen some
+this height the whale was now seen some mile
