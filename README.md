@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-01-17**
+**2025-01-18**
 
-rigging to behold the famous whale they had so long been pursuing. Ahab had now gained his final perch, some feet above the other look-outs, Tashtego standing just beneath him on the cap of the top-gallant-mast, so that the Indian’s head was almost on a level with Ahab’s heel. From
+this
