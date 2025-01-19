@@ -2,4 +2,4 @@
 
 **2025-01-19**
 
-moonlit Atlantic and Indian Oceans. “And did none of ye see it before?” cried Ahab, hailing the perched men
+moonlit Atlantic and Indian Oceans. “And did none of ye see it before?” cried Ahab, hailing the perched men all
