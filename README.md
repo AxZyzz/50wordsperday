@@ -2,4 +2,4 @@
 
 **2025-01-20**
 
-mine, Fate reserved the doubloon for me. _I_ only; none of ye
+mine, Fate reserved the doubloon for me. _I_ only; none of ye could
