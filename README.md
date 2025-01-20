@@ -2,4 +2,4 @@
 
 **2025-01-20**
 
-mine, Fate reserved the doubloon for me. _I_ only; none of ye could have raised the White Whale first. There she blows!—there she blows!—there she blows! There again!—there again!” he
+mine, Fate reserved the doubloon for me. _I_ only; none of ye could have raised the White Whale first. There she blows!—there she blows!—there she blows! There again!—there again!” he cried,
