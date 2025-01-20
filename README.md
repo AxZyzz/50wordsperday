@@ -2,4 +2,4 @@
 
 **2025-01-20**
 
-mine, Fate reserved the doubloon for me. _I_ only; none of ye could have raised the
+mine, Fate reserved the doubloon for me. _I_ only; none of ye could have raised the White
