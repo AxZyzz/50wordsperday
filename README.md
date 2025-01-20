@@ -2,4 +2,4 @@
 
 **2025-01-20**
 
-mine, Fate
+mine, Fate reserved
