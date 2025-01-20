@@ -2,4 +2,4 @@
 
 **2025-01-20**
 
-mine, Fate reserved the
+mine, Fate reserved the doubloon
