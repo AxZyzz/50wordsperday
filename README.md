@@ -2,4 +2,4 @@
 
 **2025-01-21**
 
-In stunsails! Down top-gallant-sails! Stand
+In stunsails! Down top-gallant-sails! Stand by
