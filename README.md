@@ -2,4 +2,4 @@
 
 **2025-01-21**
 
-In stunsails! Down top-gallant-sails! Stand by three boats. Mr. Starbuck, remember,
+In stunsails! Down top-gallant-sails! Stand by three boats. Mr. Starbuck, remember, stay
