@@ -2,4 +2,4 @@
 
 **2025-01-23**
 
-all the boats but Starbuck’s were dropped; all the boat-sails set—all
+all the boats but Starbuck’s were dropped; all the boat-sails set—all the
