@@ -2,4 +2,4 @@
 
 **2025-01-24**
 
-but only slowly they neared the foe. As
+but only slowly they neared the foe. As they
