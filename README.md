@@ -2,4 +2,4 @@
 
 **2025-01-24**
 
-but only slowly they neared the foe. As they neared him, the ocean grew still more smooth;
+but only slowly they neared the foe. As they neared him, the ocean grew still more smooth; seemed
