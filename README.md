@@ -2,4 +2,4 @@
 
 **2025-01-25**
 
-visible, sliding along
+visible, sliding along the
