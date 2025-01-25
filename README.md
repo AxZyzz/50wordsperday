@@ -2,4 +2,4 @@
 
 **2025-01-25**
 
-visible, sliding along the sea as
+visible, sliding along the sea as if
