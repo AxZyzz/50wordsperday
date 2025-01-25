@@ -2,4 +2,4 @@
 
 **2025-01-25**
 
-visible,
+visible, sliding
