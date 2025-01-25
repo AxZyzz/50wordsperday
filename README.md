@@ -2,4 +2,4 @@
 
 **2025-01-25**
 
-visible, sliding along the sea as if an isolated thing, and
+visible, sliding along the sea as if an isolated thing, and continually
