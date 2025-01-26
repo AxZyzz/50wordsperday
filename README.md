@@ -2,4 +2,4 @@
 
 **2025-01-26**
 
-broad, milky forehead, a musical rippling playfully accompanying the
+broad, milky forehead, a musical rippling playfully accompanying the shade;
