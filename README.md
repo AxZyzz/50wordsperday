@@ -2,4 +2,4 @@
 
 **2025-01-26**
 
-broad, milky
+broad, milky forehead,
