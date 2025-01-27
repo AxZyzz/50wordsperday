@@ -2,4 +2,4 @@
 
 **2025-01-27**
 
-gay fowl softly feathering the sea, alternate with their fitful flight;
+gay fowl softly feathering the sea, alternate with their fitful flight; and
