@@ -2,4 +2,4 @@
 
 **2025-01-28**
 
-and to and fro skimming like a canopy
+and to and fro skimming like a canopy over
