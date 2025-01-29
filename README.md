@@ -2,4 +2,4 @@
 
 **2025-01-29**
 
-his graceful horns; his lovely, leering eyes sideways intent upon the
+his graceful horns; his lovely, leering eyes sideways intent upon the maid;
