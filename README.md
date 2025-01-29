@@ -2,4 +2,4 @@
 
 **2025-01-29**
 
-his graceful horns; his lovely, leering eyes sideways intent upon the maid; with smooth bewitching fleetness,
+his graceful horns; his lovely, leering eyes sideways intent upon the maid; with smooth bewitching fleetness, rippling
