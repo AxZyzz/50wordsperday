@@ -2,4 +2,4 @@
 
 **2025-01-30**
 
-that but once leaving him, then flowed so wide away—on each
+that but once leaving him, then flowed so wide away—on each bright
