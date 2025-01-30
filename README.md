@@ -2,4 +2,4 @@
 
 **2025-01-30**
 
-that but once leaving him, then flowed so wide away—on each bright side, the whale shed
+that but once leaving him, then flowed so wide away—on each bright side, the whale shed off
