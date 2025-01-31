@@ -2,4 +2,4 @@
 
 **2025-01-31**
 
-of tornadoes. Yet calm,
+of tornadoes. Yet calm, enticing
