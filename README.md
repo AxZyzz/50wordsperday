@@ -2,4 +2,4 @@
 
 **2025-01-31**
 
-of tornadoes. Yet calm, enticing calm, oh, whale! thou
+of tornadoes. Yet calm, enticing calm, oh, whale! thou glidest
