@@ -2,4 +2,4 @@
 
 **2025-02-01**
 
-suspended by exceeding rapture, Moby Dick moved on, still withholding from sight the full terrors of his
+suspended by exceeding rapture, Moby Dick moved on, still withholding from sight the full terrors of his submerged
