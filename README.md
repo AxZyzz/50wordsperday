@@ -2,4 +2,4 @@
 
 **2025-02-02**
 
-like Virginia’s Natural Bridge, and warningly
+like Virginia’s Natural Bridge, and warningly waving
