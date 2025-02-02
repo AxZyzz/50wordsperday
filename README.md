@@ -2,4 +2,4 @@
 
 **2025-02-02**
 
-like Virginia’s Natural Bridge, and warningly waving his bannered flukes in the air, the grand god revealed himself, sounded, and went out of
+like Virginia’s Natural Bridge, and warningly waving his bannered flukes in the air, the grand god revealed himself, sounded, and went out of sight.
