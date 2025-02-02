@@ -2,4 +2,4 @@
 
 **2025-02-02**
 
-like Virginia’s Natural Bridge, and warningly waving his bannered flukes in
+like Virginia’s Natural Bridge, and warningly waving his bannered flukes in the
