@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-02-01**
+**2025-02-02**
 
-suspended by exceeding rapture, Moby Dick moved on, still withholding from sight the full terrors of his submerged trunk, entirely hiding the wrenched hideousness of his jaw. But soon the fore part of him slowly rose from the water; for an instant his whole marbleized body formed a high arch,
+like
