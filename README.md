@@ -2,4 +2,4 @@
 
 **2025-02-03**
 
-sheets of their sails adrift,
+sheets of their sails adrift, the
