@@ -2,4 +2,4 @@
 
 **2025-02-04**
 
-his eyes seemed whirling round in his head as he swept the watery circle.
+his eyes seemed whirling round in his head as he swept the watery circle. The
