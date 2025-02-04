@@ -2,4 +2,4 @@
 
 **2025-02-04**
 
-his eyes seemed
+his eyes seemed whirling
