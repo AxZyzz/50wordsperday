@@ -2,4 +2,4 @@
 
 **2025-02-05**
 
-a few yards began fluttering over the water there, wheeling round
+a few yards began fluttering over the water there, wheeling round and
