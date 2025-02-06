@@ -2,4 +2,4 @@
 
 **2025-02-06**
 
-bigger than a white weasel, with wonderful celerity uprising, and magnifying as it
+bigger than a white weasel, with wonderful celerity uprising, and magnifying as it rose,
