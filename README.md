@@ -2,4 +2,4 @@
 
 **2025-02-07**
 
-still half blending with the blue of the sea. The glittering mouth yawned beneath the boat like an open-doored
+still half blending with the blue of the sea. The glittering mouth yawned beneath the boat like an open-doored marble
