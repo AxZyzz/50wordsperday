@@ -2,4 +2,4 @@
 
 **2025-02-07**
 
-still half blending with the blue of the sea. The glittering mouth yawned beneath the boat like
+still half blending with the blue of the sea. The glittering mouth yawned beneath the boat like an
