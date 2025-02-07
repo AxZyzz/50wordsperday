@@ -2,4 +2,4 @@
 
 **2025-02-07**
 
-still half
+still half blending
