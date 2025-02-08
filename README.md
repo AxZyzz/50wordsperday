@@ -2,4 +2,4 @@
 
 **2025-02-08**
 
-to the bows, and
+to the bows, and seizing
