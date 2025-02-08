@@ -2,4 +2,4 @@
 
 **2025-02-08**
 
-to the bows, and seizing Perth’s harpoon, commanded his crew to grasp their oars and stand
+to the bows, and seizing Perth’s harpoon, commanded his crew to grasp their oars and stand by
