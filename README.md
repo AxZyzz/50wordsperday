@@ -2,4 +2,4 @@
 
 **2025-02-08**
 
-to the bows,
+to the bows, and
