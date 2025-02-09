@@ -2,4 +2,4 @@
 
 **2025-02-09**
 
-perceiving this stratagem, Moby Dick, with that
+perceiving this stratagem, Moby Dick, with that malicious
