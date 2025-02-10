@@ -2,4 +2,4 @@
 
 **2025-02-10**
 
-in the manner of
+in the manner of a
