@@ -2,4 +2,4 @@
 
 **2025-02-11**
 
-was within six inches of
+was within six inches of Ahab’s
