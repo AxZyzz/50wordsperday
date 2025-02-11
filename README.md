@@ -2,4 +2,4 @@
 
 **2025-02-11**
 
-was within six inches of Ahab’s head, and reached higher than that. In this attitude
+was within six inches of Ahab’s head, and reached higher than that. In this attitude the
