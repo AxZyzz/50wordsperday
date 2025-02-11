@@ -2,4 +2,4 @@
 
 **2025-02-11**
 
-was within six
+was within six inches
