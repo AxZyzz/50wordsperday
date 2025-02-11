@@ -2,4 +2,4 @@
 
 **2025-02-11**
 
-was within six inches of Ahab’s head, and reached higher
+was within six inches of Ahab’s head, and reached higher than
