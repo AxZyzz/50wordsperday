@@ -2,4 +2,4 @@
 
 **2025-02-12**
 
-gain the uttermost stern. And now, while both elastic gunwales were springing in and out, as the whale dallied with the doomed craft in this devilish way; and from his
+gain the uttermost stern. And now, while both elastic gunwales were springing in and out, as the whale dallied with the doomed craft in this devilish way; and from his body
