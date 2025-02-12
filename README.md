@@ -2,4 +2,4 @@
 
 **2025-02-12**
 
-gain the uttermost
+gain the uttermost stern.
