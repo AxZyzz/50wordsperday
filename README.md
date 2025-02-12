@@ -2,4 +2,4 @@
 
 **2025-02-12**
 
-gain the uttermost stern. And now, while both elastic gunwales
+gain the uttermost stern. And now, while both elastic gunwales were
