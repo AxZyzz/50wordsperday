@@ -2,4 +2,4 @@
 
 **2025-02-13**
 
-inside of him, as it were;
+inside of him, as it were; and
