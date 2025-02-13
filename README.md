@@ -2,4 +2,4 @@
 
 **2025-02-13**
 
-inside of him, as it were; and while the other boats involuntarily paused, as before a quick crisis impossible to withstand, then it was
+inside of him, as it were; and while the other boats involuntarily paused, as before a quick crisis impossible to withstand, then it was that
