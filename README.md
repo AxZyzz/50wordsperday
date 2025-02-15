@@ -2,4 +2,4 @@
 
 **2025-02-15**
 
-the craft completely in twain, and locked themselves fast again
+the craft completely in twain, and locked themselves fast again in
