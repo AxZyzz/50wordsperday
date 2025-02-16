@@ -2,4 +2,4 @@
 
 **2025-02-16**
 
-moment, ere the boat was yet snapped, Ahab, the first to perceive the whale’s intent, by the crafty upraising of his head, a movement that loosed his hold for
+moment, ere the boat was yet snapped, Ahab, the first to perceive the whale’s intent, by the crafty upraising of his head, a movement that loosed his hold for the
