@@ -2,4 +2,4 @@
 
 **2025-02-17**
 
-only slipping further
+only slipping further into
