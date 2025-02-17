@@ -2,4 +2,4 @@
 
 **2025-02-17**
 
-only slipping further into the whale’s mouth, and tilting over sideways as it slipped, the boat had shaken off his hold on the jaw; spilled
+only slipping further into the whale’s mouth, and tilting over sideways as it slipped, the boat had shaken off his hold on the jaw; spilled him
