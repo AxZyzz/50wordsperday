@@ -2,4 +2,4 @@
 
 **2025-02-17**
 
-only slipping further into the whale’s mouth, and tilting
+only slipping further into the whale’s mouth, and tilting over
