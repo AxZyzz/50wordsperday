@@ -2,4 +2,4 @@
 
 **2025-02-18**
 
-now lay at a little distance, vertically thrusting his oblong white head up and
+now lay at a little distance, vertically thrusting his oblong white head up and down
