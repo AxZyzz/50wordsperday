@@ -2,4 +2,4 @@
 
 **2025-02-18**
 
-now lay at a little distance,
+now lay at a little distance, vertically
