@@ -2,4 +2,4 @@
 
 **2025-02-19**
 
-their confluent waves, dazzlingly broke against it; vindictively tossing their shivered spray still higher into the air.* So, in a gale, the but half baffled Channel billows only
+their confluent waves, dazzlingly broke against it; vindictively tossing their shivered spray still higher into the air.* So, in a gale, the but half baffled Channel billows only recoil
