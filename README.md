@@ -2,4 +2,4 @@
 
 **2025-02-19**
 
-their confluent waves, dazzlingly broke against it; vindictively tossing their shivered spray still
+their confluent waves, dazzlingly broke against it; vindictively tossing their shivered spray still higher
