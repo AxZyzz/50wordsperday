@@ -2,4 +2,4 @@
 
 **2025-02-19**
 
-their confluent waves, dazzlingly broke against it; vindictively
+their confluent waves, dazzlingly broke against it; vindictively tossing
