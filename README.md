@@ -2,4 +2,4 @@
 
 **2025-02-20**
 
-whale. It receives its designation (pitchpoling) from its being likened to that
+whale. It receives its designation (pitchpoling) from its being likened to that preliminary
