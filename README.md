@@ -2,4 +2,4 @@
 
 **2025-02-20**
 
-whale. It receives
+whale. It receives its
