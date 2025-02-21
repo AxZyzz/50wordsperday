@@ -2,4 +2,4 @@
 
 **2025-02-21**
 
-swam swiftly round and round the wrecked crew; sideways churning the water in his vengeful
+swam swiftly round and round the wrecked crew; sideways churning the water in his vengeful wake,
