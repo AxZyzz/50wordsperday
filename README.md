@@ -2,4 +2,4 @@
 
 **2025-02-21**
 
-swam swiftly round and round the wrecked crew;
+swam swiftly round and round the wrecked crew; sideways
