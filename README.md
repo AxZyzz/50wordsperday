@@ -2,4 +2,4 @@
 
 **2025-02-22**
 
-the book of Maccabees.
+the book of Maccabees. Meanwhile
