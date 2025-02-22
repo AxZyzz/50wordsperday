@@ -2,4 +2,4 @@
 
 **2025-02-22**
 
-the book of Maccabees. Meanwhile Ahab half smothered in the foam of the whale’s insolent tail, and too much of a cripple to swim,—though he
+the book of Maccabees. Meanwhile Ahab half smothered in the foam of the whale’s insolent tail, and too much of a cripple to swim,—though he could
