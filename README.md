@@ -2,4 +2,4 @@
 
 **2025-02-23**
 
-least chance shock might burst. From the boat’s fragmentary stern, Fedallah incuriously and mildly eyed him; the clinging crew, at the other drifting
+least chance shock might burst. From the boat’s fragmentary stern, Fedallah incuriously and mildly eyed him; the clinging crew, at the other drifting end,
