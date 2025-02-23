@@ -2,4 +2,4 @@
 
 **2025-02-23**
 
-least chance shock might burst. From the boat’s fragmentary stern, Fedallah incuriously and
+least chance shock might burst. From the boat’s fragmentary stern, Fedallah incuriously and mildly
