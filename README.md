@@ -2,4 +2,4 @@
 
 **2025-02-25**
 
-all; nor
+all; nor in
