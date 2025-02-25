@@ -2,4 +2,4 @@
 
 **2025-02-25**
 
-all; nor in that case could they themselves hope to escape. With straining eyes, then, they remained on
+all; nor in that case could they themselves hope to escape. With straining eyes, then, they remained on the
