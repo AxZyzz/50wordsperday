@@ -2,4 +2,4 @@
 
 **2025-02-25**
 
-all; nor in that case could they themselves
+all; nor in that case could they themselves hope
