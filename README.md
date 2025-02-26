@@ -2,4 +2,4 @@
 
 **2025-02-26**
 
-her yards,
+her yards, she
