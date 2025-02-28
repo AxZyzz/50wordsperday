@@ -2,4 +2,4 @@
 
 **2025-02-28**
 
-the white brine caking in his wrinkles; the long tension of
+the white brine caking in his wrinkles; the long tension of Ahab’s
