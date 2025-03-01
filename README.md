@@ -2,4 +2,4 @@
 
 **2025-03-01**
 
-from him, as desolate sounds from out
+from him, as desolate sounds from out ravines.
