@@ -2,4 +2,4 @@
 
 **2025-03-01**
 
-from him, as desolate sounds from out ravines. But this intensity of his physical prostration did but so much the more abbreviate it. In an instant’s compass, great hearts sometimes condense to one deep pang, the
+from him, as desolate sounds from out ravines. But this intensity of his physical prostration did but so much the more abbreviate it. In an instant’s compass, great hearts sometimes condense to one deep pang, the sum
