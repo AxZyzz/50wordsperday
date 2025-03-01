@@ -2,4 +2,4 @@
 
 **2025-03-01**
 
-from him, as
+from him, as desolate
