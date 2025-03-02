@@ -2,4 +2,4 @@
 
 **2025-03-02**
 
-so, such hearts, though summary in
+so, such hearts, though summary in each
