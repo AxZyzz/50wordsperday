@@ -2,4 +2,4 @@
 
 **2025-03-02**
 
-so, such hearts, though summary in each one suffering; still, if the gods decree it, in their life-time aggregate a whole age of
+so, such hearts, though summary in each one suffering; still, if the gods decree it, in their life-time aggregate a whole age of woe,
