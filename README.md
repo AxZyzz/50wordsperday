@@ -2,4 +2,4 @@
 
 **2025-03-02**
 
-so, such hearts, though summary in each one suffering;
+so, such hearts, though summary in each one suffering; still,
