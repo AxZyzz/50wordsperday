@@ -2,4 +2,4 @@
 
 **2025-03-03**
 
-half way rising, and
+half way rising, and draggingly
