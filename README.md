@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-03-02**
+**2025-03-03**
 
-so, such hearts, though summary in each one suffering; still, if the gods decree it, in their life-time aggregate a whole age of woe, wholly made up of instantaneous intensities; for even in their pointless centres, those noble natures contain the entire circumferences of inferior souls. “The harpoon,” said Ahab,
+half
