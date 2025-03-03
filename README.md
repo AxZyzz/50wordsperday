@@ -2,4 +2,4 @@
 
 **2025-03-03**
 
-half way rising, and draggingly leaning on one bended arm—“is
+half way rising, and draggingly leaning on one bended arm—“is it
