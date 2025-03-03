@@ -2,4 +2,4 @@
 
 **2025-03-03**
 
-half way rising, and draggingly leaning on one bended arm—“is it safe?” “Aye, sir,
+half way rising, and draggingly leaning on one bended arm—“is it safe?” “Aye, sir, for
