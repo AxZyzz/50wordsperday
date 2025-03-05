@@ -2,4 +2,4 @@
 
 **2025-03-05**
 
-crew, being
+crew, being picked
