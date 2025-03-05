@@ -2,4 +2,4 @@
 
 **2025-03-05**
 
-crew, being picked up by another boat, help to work that second boat; and the chase is thus continued with what is called double-banked
+crew, being picked up by another boat, help to work that second boat; and the chase is thus continued with what is called double-banked oars.
