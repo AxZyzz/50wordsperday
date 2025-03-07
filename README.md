@@ -2,4 +2,4 @@
 
 **2025-03-07**
 
-thing barely tolerable only in some one brief vicissitude. The ship
+thing barely tolerable only in some one brief vicissitude. The ship itself,
