@@ -2,4 +2,4 @@
 
 **2025-03-07**
 
-thing barely tolerable
+thing barely tolerable only
