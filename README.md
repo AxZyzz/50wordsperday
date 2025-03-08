@@ -2,4 +2,4 @@
 
 **2025-03-08**
 
-previously secured by her—and
+previously secured by her—and then
