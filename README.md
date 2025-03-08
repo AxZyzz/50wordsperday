@@ -2,4 +2,4 @@
 
 **2025-03-08**
 
-previously secured by her—and then hoisting everything to her side, and stacking her canvas high
+previously secured by her—and then hoisting everything to her side, and stacking her canvas high up,
