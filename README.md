@@ -2,4 +2,4 @@
 
 **2025-03-09**
 
-regularly announced
+regularly announced from
