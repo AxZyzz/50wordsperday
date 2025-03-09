@@ -2,4 +2,4 @@
 
 **2025-03-09**
 
-regularly announced from the manned mast-heads; and when he would be reported as just
+regularly announced from the manned mast-heads; and when he would be reported as just gone
