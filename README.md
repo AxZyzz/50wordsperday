@@ -2,4 +2,4 @@
 
 **2025-03-10**
 
-him?” and if the reply was, No, sir! straightway he commanded
+him?” and if the reply was, No, sir! straightway he commanded them
