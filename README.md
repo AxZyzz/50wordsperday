@@ -2,4 +2,4 @@
 
 **2025-03-11**
 
-to bid them hoist a sail still higher, or to spread one to a still greater breadth—thus to and fro
+to bid them hoist a sail still higher, or to spread one to a still greater breadth—thus to and fro pacing,
