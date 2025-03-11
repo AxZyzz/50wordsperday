@@ -2,4 +2,4 @@
 
 **2025-03-11**
 
-to bid
+to bid them
