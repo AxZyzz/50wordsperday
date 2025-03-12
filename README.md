@@ -2,4 +2,4 @@
 
 **2025-03-12**
 
-At last he paused before it; and as in an already over-clouded sky fresh troops of
+At last he paused before it; and as in an already over-clouded sky fresh troops of clouds
