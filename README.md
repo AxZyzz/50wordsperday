@@ -2,4 +2,4 @@
 
 **2025-03-12**
 
-At last he paused
+At last he paused before
