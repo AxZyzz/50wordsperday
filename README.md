@@ -2,4 +2,4 @@
 
 **2025-03-13**
 
-unabated fortitude, and thus keep up a valiant place in his Captain’s mind,
+unabated fortitude, and thus keep up a valiant place in his Captain’s mind, he
