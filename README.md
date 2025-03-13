@@ -2,4 +2,4 @@
 
 **2025-03-13**
 
-unabated fortitude, and thus
+unabated fortitude, and thus keep
