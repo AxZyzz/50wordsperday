@@ -2,4 +2,4 @@
 
 **2025-03-13**
 
-unabated fortitude,
+unabated fortitude, and
