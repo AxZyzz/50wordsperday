@@ -2,4 +2,4 @@
 
 **2025-03-14**
 
-brave as fearless fire (and as mechanical) I could swear thou wert a poltroon. Groan nor laugh should be heard before a wreck.” “Aye, sir,” said Starbuck drawing near,
+brave as fearless fire (and as mechanical) I could swear thou wert a poltroon. Groan nor laugh should be heard before a wreck.” “Aye, sir,” said Starbuck drawing near, “’tis
