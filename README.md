@@ -2,4 +2,4 @@
 
 **2025-03-15**
 
-man, they will honorably speak
+man, they will honorably speak outright;
