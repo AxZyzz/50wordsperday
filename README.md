@@ -2,4 +2,4 @@
 
 **2025-03-15**
 
-man, they will honorably speak outright; not shake their heads, and give an old wives’
+man, they will honorably speak outright; not shake their heads, and give an old wives’ darkling
