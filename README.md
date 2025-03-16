@@ -2,4 +2,4 @@
 
 **2025-03-16**
 
-earth, nor gods nor men
+earth, nor gods nor men his
