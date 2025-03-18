@@ -2,4 +2,4 @@
 
 **2025-03-18**
 
-making a passage now, and may
+making a passage now, and may heave-to
