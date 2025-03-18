@@ -2,4 +2,4 @@
 
 **2025-03-18**
 
-making a passage now, and may heave-to a while. Helm there! keep her full before the
+making a passage now, and may heave-to a while. Helm there! keep her full before the wind!—Aloft!
