@@ -2,4 +2,4 @@
 
 **2025-03-19**
 
-I shall let it
+I shall let it abide
