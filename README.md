@@ -2,4 +2,4 @@
 
 **2025-03-19**
 
-I shall let it abide here till the White Whale is dead; and then, whosoever of ye first raises him, upon
+I shall let it abide here till the White Whale is dead; and then, whosoever of ye first raises him, upon the
