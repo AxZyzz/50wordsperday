@@ -2,4 +2,4 @@
 
 **2025-03-20**
 
-among all
+among all of
