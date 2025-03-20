@@ -2,4 +2,4 @@
 
 **2025-03-20**
 
-among all of ye! Away now!—the deck is thine, sir!” And so saying, he placed himself half way within the scuttle, and slouching his hat, stood there till dawn, except when at intervals
+among all of ye! Away now!—the deck is thine, sir!” And so saying, he placed himself half way within the scuttle, and slouching his hat, stood there till dawn, except when at intervals rousing
