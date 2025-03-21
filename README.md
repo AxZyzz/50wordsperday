@@ -2,4 +2,4 @@
 
 **2025-03-21**
 
-three mast-heads were punctually manned afresh. “D’ye see him?” cried Ahab after allowing a little space
+three mast-heads were punctually manned afresh. “D’ye see him?” cried Ahab after allowing a little space for
