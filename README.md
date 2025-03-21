@@ -2,4 +2,4 @@
 
 **2025-03-21**
 
-three mast-heads were punctually
+three mast-heads were punctually manned
