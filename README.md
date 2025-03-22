@@ -2,4 +2,4 @@
 
 **2025-03-22**
 
-no matter—’tis but resting for the rush.” Here be it said, that this pertinacious pursuit of one particular whale, continued through day into night, and through night into day, is a thing by no means unprecedented in the South sea fishery. For such is the wonderful skill, prescience of
+no matter—’tis but resting for the rush.” Here be it said, that this pertinacious pursuit of one particular whale, continued through day into night, and through night into day, is a thing by no means unprecedented in the South sea fishery. For such is the wonderful skill, prescience of experience,
