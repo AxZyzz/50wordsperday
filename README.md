@@ -2,4 +2,4 @@
 
 **2025-03-22**
 
-no matter—’tis but resting for the rush.” Here be it said, that this pertinacious pursuit of one particular whale, continued through day into night, and through
+no matter—’tis but resting for the rush.” Here be it said, that this pertinacious pursuit of one particular whale, continued through day into night, and through night
