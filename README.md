@@ -2,4 +2,4 @@
 
 **2025-03-22**
 
-no matter—’tis but resting
+no matter—’tis but resting for
