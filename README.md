@@ -2,4 +2,4 @@
 
 **2025-03-23**
 
-and invincible confidence acquired by some
+and invincible confidence acquired by some great
