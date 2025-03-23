@@ -2,4 +2,4 @@
 
 **2025-03-23**
 
-and invincible confidence acquired by some great natural geniuses among the Nantucket commanders; that from the simple observation of a whale when last
+and invincible confidence acquired by some great natural geniuses among the Nantucket commanders; that from the simple observation of a whale when last descried,
