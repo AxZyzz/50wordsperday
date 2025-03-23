@@ -2,4 +2,4 @@
 
 **2025-03-23**
 
-and invincible confidence acquired by some great natural geniuses among the Nantucket
+and invincible confidence acquired by some great natural geniuses among the Nantucket commanders;
