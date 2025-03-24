@@ -2,4 +2,4 @@
 
 **2025-03-24**
 
-as well as his probable rate
+as well as his probable rate of
