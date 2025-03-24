@@ -2,4 +2,4 @@
 
 **2025-03-24**
 
-as well as his probable rate of progression
+as well as his probable rate of progression during
