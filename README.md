@@ -2,4 +2,4 @@
 
 **2025-03-25**
 
-stands by his compass, and takes the precise bearing of the cape at
+stands by his compass, and takes the precise bearing of the cape at present
