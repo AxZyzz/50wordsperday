@@ -2,4 +2,4 @@
 
 **2025-03-25**
 
-stands by his compass,
+stands by his compass, and
