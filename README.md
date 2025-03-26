@@ -2,4 +2,4 @@
 
 **2025-03-26**
 
-hours of daylight, then, when night
+hours of daylight, then, when night obscures
