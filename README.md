@@ -2,4 +2,4 @@
 
 **2025-03-26**
 
-hours of daylight,
+hours of daylight, then,
