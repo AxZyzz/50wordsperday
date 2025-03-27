@@ -2,4 +2,4 @@
 
 **2025-03-27**
 
-a wake, is to all desired
+a wake, is to all desired purposes
