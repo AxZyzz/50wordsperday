@@ -2,4 +2,4 @@
 
 **2025-03-27**
 
-a wake, is to all desired purposes well nigh as reliable as the steadfast land. And as the mighty iron Leviathan of the
+a wake, is to all desired purposes well nigh as reliable as the steadfast land. And as the mighty iron Leviathan of the modern
