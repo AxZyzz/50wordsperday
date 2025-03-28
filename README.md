@@ -2,4 +2,4 @@
 
 **2025-03-28**
 
-and lightly say
+and lightly say of
