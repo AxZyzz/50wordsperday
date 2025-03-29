@@ -2,4 +2,4 @@
 
 **2025-03-29**
 
-say to themselves,
+say to themselves, so
