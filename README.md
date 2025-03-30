@@ -2,4 +2,4 @@
 
 **2025-03-30**
 
-what present avail to the becalmed or windbound
+what present avail to the becalmed or windbound mariner
