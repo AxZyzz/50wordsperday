@@ -2,4 +2,4 @@
 
 **2025-03-30**
 
-what present avail
+what present avail to
