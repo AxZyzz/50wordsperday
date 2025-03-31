@@ -2,4 +2,4 @@
 
 **2025-03-31**
 
-sea as when a cannon-ball, missent, becomes a plough-share and turns up the
+sea as when a cannon-ball, missent, becomes a plough-share and turns up the level
