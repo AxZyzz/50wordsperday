@@ -2,4 +2,4 @@
 
 **2025-04-02**
 
-O whale! the mad fiend
+O whale! the mad fiend himself
