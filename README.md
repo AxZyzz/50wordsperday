@@ -2,4 +2,4 @@
 
 **2025-04-02**
 
-O whale! the mad fiend himself is after ye! blow
+O whale! the mad fiend himself is after ye! blow your
