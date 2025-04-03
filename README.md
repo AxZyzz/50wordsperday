@@ -2,4 +2,4 @@
 
 **2025-04-03**
 
-them bubblingly up, like old wine worked anew. Whatever pale fears
+them bubblingly up, like old wine worked anew. Whatever pale fears and
