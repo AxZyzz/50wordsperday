@@ -2,4 +2,4 @@
 
 **2025-04-04**
 
-scatter before the bounding bison. The hand
+scatter before the bounding bison. The hand of
