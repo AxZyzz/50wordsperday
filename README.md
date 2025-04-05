@@ -2,4 +2,4 @@
 
 **2025-04-05**
 
-things, their hearts
+things, their hearts were
