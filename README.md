@@ -2,4 +2,4 @@
 
 **2025-04-06**
 
-ship that held them all; though it
+ship that held them all; though it was
