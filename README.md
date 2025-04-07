@@ -2,4 +2,4 @@
 
 **2025-04-07**
 
-so, all the individualities of the crew, this man’s valor, that man’s
+so, all the individualities of the crew, this man’s valor, that man’s fear;
