@@ -2,4 +2,4 @@
 
 **2025-04-07**
 
-so, all the individualities
+so, all the individualities of
