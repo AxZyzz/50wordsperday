@@ -2,4 +2,4 @@
 
 **2025-04-08**
 
-palms, were outspreadingly tufted with arms and legs. Clinging to a spar with one hand, some reached
+palms, were outspreadingly tufted with arms and legs. Clinging to a spar with one hand, some reached forth
