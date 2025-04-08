@@ -2,4 +2,4 @@
 
 **2025-04-08**
 
-palms, were outspreadingly tufted
+palms, were outspreadingly tufted with
