@@ -2,4 +2,4 @@
 
 **2025-04-09**
 
-their fate. Ah! how
+their fate. Ah! how they
