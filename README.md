@@ -2,4 +2,4 @@
 
 **2025-04-09**
 
-their fate. Ah! how they still strove through that infinite blueness to seek out the
+their fate. Ah! how they still strove through that infinite blueness to seek out the thing
