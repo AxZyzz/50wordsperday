@@ -2,4 +2,4 @@
 
 **2025-04-09**
 
-their fate. Ah! how they still strove through that infinite blueness to seek out the thing that might destroy them! “Why sing ye not out for
+their fate. Ah! how they still strove through that infinite blueness to seek out the thing that might destroy them! “Why sing ye not out for him,
