@@ -2,4 +2,4 @@
 
 **2025-04-10**
 
-me up, men; ye have been deceived;
+me up, men; ye have been deceived; not
