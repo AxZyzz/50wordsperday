@@ -2,4 +2,4 @@
 
 **2025-04-11**
 
-hardly was the rope belayed to its
+hardly was the rope belayed to its pin
