@@ -2,4 +2,4 @@
 
 **2025-04-11**
 
-hardly was the rope belayed to its pin on deck, when he struck the key-note to
+hardly was the rope belayed to its pin on deck, when he struck the key-note to an
