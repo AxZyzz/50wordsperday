@@ -2,4 +2,4 @@
 
 **2025-04-12**
 
-jet, less than a mile ahead—Moby Dick bodily burst into view! For not by any calm and indolent
+jet, less than a mile ahead—Moby Dick bodily burst into view! For not by any calm and indolent spoutings;
