@@ -2,4 +2,4 @@
 
 **2025-04-12**
 
-jet, less than a mile ahead—Moby Dick bodily burst into view! For not by any calm and indolent spoutings; not by the peaceable gush of that mystic fountain in his head, did
+jet, less than a mile ahead—Moby Dick bodily burst into view! For not by any calm and indolent spoutings; not by the peaceable gush of that mystic fountain in his head, did the
