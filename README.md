@@ -2,4 +2,4 @@
 
 **2025-04-13**
 
-his utmost velocity from the
+his utmost velocity from the furthest
