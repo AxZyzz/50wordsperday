@@ -2,4 +2,4 @@
 
 **2025-04-13**
 
-his utmost velocity from the furthest depths, the Sperm Whale thus booms his entire bulk into the pure element
+his utmost velocity from the furthest depths, the Sperm Whale thus booms his entire bulk into the pure element of
