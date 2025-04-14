@@ -2,4 +2,4 @@
 
 **2025-04-14**
 
-seem his mane; in some
+seem his mane; in some cases,
