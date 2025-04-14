@@ -2,4 +2,4 @@
 
 **2025-04-14**
 
-seem his mane; in some cases, this breaching is his act of defiance. “There she breaches! there she breaches!” was the cry,
+seem his mane; in some cases, this breaching is his act of defiance. “There she breaches! there she breaches!” was the cry, as
