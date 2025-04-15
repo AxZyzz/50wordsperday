@@ -2,4 +2,4 @@
 
 **2025-04-15**
 
-bluer margin of the sky, the spray that he raised, for the
+bluer margin of the sky, the spray that he raised, for the moment,
