@@ -2,4 +2,4 @@
 
 **2025-04-16**
 
-sun, Moby Dick!” cried
+sun, Moby Dick!” cried Ahab,
