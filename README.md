@@ -2,4 +2,4 @@
 
 **2025-04-16**
 
-sun, Moby Dick!” cried Ahab, “thy hour and thy harpoon are at hand!—Down! down all of ye, but one man at the fore. The boats!—stand by!” Unmindful of
+sun, Moby Dick!” cried Ahab, “thy hour and thy harpoon are at hand!—Down! down all of ye, but one man at the fore. The boats!—stand by!” Unmindful of the
