@@ -2,4 +2,4 @@
 
 **2025-04-16**
 
-sun, Moby Dick!” cried Ahab, “thy hour and thy harpoon are at
+sun, Moby Dick!” cried Ahab, “thy hour and thy harpoon are at hand!—Down!
