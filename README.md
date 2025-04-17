@@ -2,4 +2,4 @@
 
 **2025-04-17**
 
-Ahab, less dartingly,
+Ahab, less dartingly, but
