@@ -2,4 +2,4 @@
 
 **2025-04-17**
 
-Ahab, less dartingly, but still rapidly was dropped from his perch.
+Ahab, less dartingly, but still rapidly was dropped from his perch. “Lower
