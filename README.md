@@ -2,4 +2,4 @@
 
 **2025-04-17**
 
-Ahab, less dartingly, but still rapidly was dropped from his perch. “Lower away,” he cried, so soon as he had reached his boat—a spare one,
+Ahab, less dartingly, but still rapidly was dropped from his perch. “Lower away,” he cried, so soon as he had reached his boat—a spare one, rigged
