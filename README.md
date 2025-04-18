@@ -2,4 +2,4 @@
 
 **2025-04-18**
 
-quick terror into them, by this time being the first assailant himself, Moby Dick had turned, and was now coming for the three crews. Ahab’s boat was central; and cheering his men,
+quick terror into them, by this time being the first assailant himself, Moby Dick had turned, and was now coming for the three crews. Ahab’s boat was central; and cheering his men, he
