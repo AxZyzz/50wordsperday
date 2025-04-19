@@ -2,4 +2,4 @@
 
 **2025-04-19**
 
-thing; for when within a certain limit, such a course excludes the coming onset from the whale’s sidelong vision. But ere that close limit
+thing; for when within a certain limit, such a course excludes the coming onset from the whale’s sidelong vision. But ere that close limit was
