@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-04-19**
+**2025-04-20**
 
-thing; for when within a certain limit, such a course excludes the coming onset from the whale’s sidelong vision. But ere that close limit was gained, and while yet all three boats were plain as the ship’s three masts to his eye; the White Whale churning himself into furious speed,
+almost
