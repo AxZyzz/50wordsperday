@@ -2,4 +2,4 @@
 
 **2025-04-20**
 
-almost in an instant as it were,
+almost in an instant as it were, rushing
