@@ -2,4 +2,4 @@
 
 **2025-04-21**
 
-skilfully manœuvred, incessantly wheeling
+skilfully manœuvred, incessantly wheeling like
