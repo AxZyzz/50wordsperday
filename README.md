@@ -2,4 +2,4 @@
 
 **2025-04-21**
 
-skilfully manœuvred, incessantly wheeling like trained chargers in the field; the boats for a while eluded him; though, at times, but by
+skilfully manœuvred, incessantly wheeling like trained chargers in the field; the boats for a while eluded him; though, at times, but by a
