@@ -2,4 +2,4 @@
 
 **2025-04-21**
 
-skilfully manœuvred,
+skilfully manœuvred, incessantly
