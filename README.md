@@ -2,4 +2,4 @@
 
 **2025-04-22**
 
-so crossed and recrossed,
+so crossed and recrossed, and
