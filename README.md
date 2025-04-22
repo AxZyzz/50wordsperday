@@ -2,4 +2,4 @@
 
 **2025-04-22**
 
-so crossed and recrossed, and in a thousand ways entangled the slack of the three lines now fast to
+so crossed and recrossed, and in a thousand ways entangled the slack of the three lines now fast to him,
