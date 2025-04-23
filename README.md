@@ -2,4 +2,4 @@
 
 **2025-04-23**
 
-rally for a more tremendous charge. Seizing that opportunity, Ahab
+rally for a more tremendous charge. Seizing that opportunity, Ahab first
