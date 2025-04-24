@@ -2,4 +2,4 @@
 
 **2025-04-24**
 
-of the line, loose harpoons
+of the line, loose harpoons and
