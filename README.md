@@ -2,4 +2,4 @@
 
 **2025-04-24**
 
-of the line, loose harpoons and lances, with all their bristling barbs and
+of the line, loose harpoons and lances, with all their bristling barbs and points,
