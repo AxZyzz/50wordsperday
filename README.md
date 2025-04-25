@@ -2,4 +2,4 @@
 
 **2025-04-25**
 
-beyond, passed it, inboard, to the bowsman,
+beyond, passed it, inboard, to the bowsman, and
