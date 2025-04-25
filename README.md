@@ -2,4 +2,4 @@
 
 **2025-04-25**
 
-beyond, passed it, inboard, to the bowsman, and then, twice sundering the rope near the chocks—dropped the intercepted fagot
+beyond, passed it, inboard, to the bowsman, and then, twice sundering the rope near the chocks—dropped the intercepted fagot of
