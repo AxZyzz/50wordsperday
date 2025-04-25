@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-04-24**
+**2025-04-25**
 
-of the line, loose harpoons and lances, with all their bristling barbs and points, came flashing and dripping up to the chocks in the bows of Ahab’s boat. Only one thing could be done. Seizing the boat-knife, he critically reached within—through—and then, without—the rays of steel; dragged in the line
+beyond,
