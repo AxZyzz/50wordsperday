@@ -2,4 +2,4 @@
 
 **2025-04-27**
 
-round, like the grated nutmeg in a swiftly
+round, like the grated nutmeg in a swiftly stirred
