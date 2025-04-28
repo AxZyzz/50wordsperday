@@ -2,4 +2,4 @@
 
 **2025-04-28**
 
-escape the dreaded jaws of sharks; and Stubb was lustily singing out for some one to ladle
+escape the dreaded jaws of sharks; and Stubb was lustily singing out for some one to ladle him
