@@ -2,4 +2,4 @@
 
 **2025-04-29**
 
-drawn up towards Heaven by invisible wires,—as,
+drawn up towards Heaven by invisible wires,—as, arrow-like,
