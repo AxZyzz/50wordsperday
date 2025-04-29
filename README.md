@@ -2,4 +2,4 @@
 
 **2025-04-29**
 
-drawn up towards Heaven by invisible wires,—as, arrow-like, shooting perpendicularly from the sea,
+drawn up towards Heaven by invisible wires,—as, arrow-like, shooting perpendicularly from the sea, the
