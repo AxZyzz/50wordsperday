@@ -2,4 +2,4 @@
 
 **2025-04-30**
 
-a sea-side cave. The first uprising momentum of the whale—modifying its direction as he struck the surface—involuntarily launched him along it, to a little distance from
+a sea-side cave. The first uprising momentum of the whale—modifying its direction as he struck the surface—involuntarily launched him along it, to a little distance from the
