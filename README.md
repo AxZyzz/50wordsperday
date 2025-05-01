@@ -2,4 +2,4 @@
 
 **2025-05-01**
 
-flukes from side to side; and whenever a stray oar, bit
+flukes from side to side; and whenever a stray oar, bit of
