@@ -2,4 +2,4 @@
 
 **2025-05-01**
 
-flukes from side to
+flukes from side to side;
