@@ -2,4 +2,4 @@
 
 **2025-05-01**
 
-flukes from side to side; and whenever
+flukes from side to side; and whenever a
