@@ -2,4 +2,4 @@
 
 **2025-05-01**
 
-flukes from side to side; and whenever a stray oar, bit of plank, the least
+flukes from side to side; and whenever a stray oar, bit of plank, the least chip
