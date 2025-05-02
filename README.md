@@ -2,4 +2,4 @@
 
 **2025-05-02**
 
-his pleated
+his pleated forehead
