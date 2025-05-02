@@ -2,4 +2,4 @@
 
 **2025-05-02**
 
-his pleated forehead through
+his pleated forehead through the
