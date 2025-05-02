@@ -2,4 +2,4 @@
 
 **2025-05-02**
 
-his pleated forehead through the ocean, and trailing after him the intertangled lines, continued his leeward way at
+his pleated forehead through the ocean, and trailing after him the intertangled lines, continued his leeward way at a
