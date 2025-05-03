@@ -2,4 +2,4 @@
 
 **2025-05-03**
 
-and whatever else could be caught at, and safely landed
+and whatever else could be caught at, and safely landed them
