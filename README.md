@@ -2,4 +2,4 @@
 
 **2025-05-03**
 
-and whatever else could
+and whatever else could be
