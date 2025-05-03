@@ -2,4 +2,4 @@
 
 **2025-05-03**
 
-and whatever else could be caught at, and safely landed them on her decks. Some sprained shoulders, wrists,
+and whatever else could be caught at, and safely landed them on her decks. Some sprained shoulders, wrists, and
