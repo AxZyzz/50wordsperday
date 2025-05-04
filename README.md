@@ -2,4 +2,4 @@
 
 **2025-05-04**
 
-one. As with Fedallah the day before, so Ahab was now found grimly clinging to his boat’s
+one. As with Fedallah the day before, so Ahab was now found grimly clinging to his boat’s broken
