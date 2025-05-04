@@ -2,4 +2,4 @@
 
 **2025-05-04**
 
-one. As with Fedallah the day before, so Ahab was now found grimly clinging to his boat’s broken half, which afforded a comparatively easy float;
+one. As with Fedallah the day before, so Ahab was now found grimly clinging to his boat’s broken half, which afforded a comparatively easy float; nor
