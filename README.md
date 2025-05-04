@@ -2,4 +2,4 @@
 
 **2025-05-04**
 
-one. As with Fedallah the
+one. As with Fedallah the day
