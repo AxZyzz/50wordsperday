@@ -2,4 +2,4 @@
 
 **2025-05-05**
 
-as instead of standing by himself he
+as instead of standing by himself he still
