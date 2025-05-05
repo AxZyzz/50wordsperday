@@ -2,4 +2,4 @@
 
 **2025-05-05**
 
-as instead of standing by himself he still half-hung upon the shoulder of
+as instead of standing by himself he still half-hung upon the shoulder of Starbuck,
