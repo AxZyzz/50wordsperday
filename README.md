@@ -2,4 +2,4 @@
 
 **2025-05-06**
 
-will; and would old Ahab had leaned oftener than
+will; and would old Ahab had leaned oftener than he
