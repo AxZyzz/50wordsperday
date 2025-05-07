@@ -2,4 +2,4 @@
 
 **2025-05-07**
 
-it.—But even with a broken bone, old Ahab is untouched; and I account no living
+it.—But even with a broken bone, old Ahab is untouched; and I account no living bone
