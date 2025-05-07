@@ -2,4 +2,4 @@
 
 **2025-05-07**
 
-it.—But even with a broken bone, old Ahab is untouched; and I account no living bone of mine one jot more me, than this dead
+it.—But even with a broken bone, old Ahab is untouched; and I account no living bone of mine one jot more me, than this dead one
