@@ -2,4 +2,4 @@
 
 **2025-05-08**
 
-any lead touch yonder floor, any mast scrape
+any lead touch yonder floor, any mast scrape yonder
