@@ -2,4 +2,4 @@
 
 **2025-05-08**
 
-any lead touch yonder floor, any mast scrape yonder roof?—Aloft there! which way?” “Dead to leeward, sir.” “Up
+any lead touch yonder floor, any mast scrape yonder roof?—Aloft there! which way?” “Dead to leeward, sir.” “Up helm,
