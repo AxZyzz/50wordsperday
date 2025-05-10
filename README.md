@@ -2,4 +2,4 @@
 
 **2025-05-10**
 
-not seen him yet. By heaven it cannot be!—missing?—quick! call them all.” The old man’s hinted thought was true. Upon mustering the company, the Parsee was not there. “The Parsee!” cried Stubb—“he must have been caught in——”
+not seen him yet. By heaven it cannot be!—missing?—quick! call them all.” The old man’s hinted thought was true. Upon mustering the company, the Parsee was not there. “The Parsee!” cried Stubb—“he must have been caught in——” “The
