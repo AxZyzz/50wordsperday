@@ -2,4 +2,4 @@
 
 **2025-05-11**
 
-gone—not gone!” But quickly they returned to
+gone—not gone!” But quickly they returned to him
