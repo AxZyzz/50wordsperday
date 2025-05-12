@@ -2,4 +2,4 @@
 
 **2025-05-12**
 
-old Ahab shakes as if
+old Ahab shakes as if he
