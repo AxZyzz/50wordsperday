@@ -2,4 +2,4 @@
 
 **2025-05-13**
 
-the irons!—hoist the royals higher—a pull on all the sheets!—helm there! steady, steady for your life! I’ll ten times girdle the unmeasured globe; yea and dive straight through it, but I’ll slay him yet!” “Great God! but for one single instant show thyself,” cried Starbuck; “never,
+the irons!—hoist the royals higher—a pull on all the sheets!—helm there! steady, steady for your life! I’ll ten times girdle the unmeasured globe; yea and dive straight through it, but I’ll slay him yet!” “Great God! but for one single instant show thyself,” cried Starbuck; “never, never
