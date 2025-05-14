@@ -2,4 +2,4 @@
 
 **2025-05-14**
 
-him, old man—In Jesus’ name no more of this, that’s worse than devil’s madness. Two days chased; twice stove to splinters; thy very leg once
+him, old man—In Jesus’ name no more of this, that’s worse than devil’s madness. Two days chased; twice stove to splinters; thy very leg once more
