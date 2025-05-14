@@ -2,4 +2,4 @@
 
 **2025-05-14**
 
-him, old man—In Jesus’ name
+him, old man—In Jesus’ name no
