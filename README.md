@@ -2,4 +2,4 @@
 
 **2025-05-16**
 
-both saw—thou know’st what, in one another’s eyes.
+both saw—thou know’st what, in one another’s eyes. But
