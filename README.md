@@ -2,4 +2,4 @@
 
 **2025-05-17**
 
-billion years before this ocean rolled. Fool! I am the Fates’ lieutenant; I
+billion years before this ocean rolled. Fool! I am the Fates’ lieutenant; I act
