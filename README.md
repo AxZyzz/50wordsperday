@@ -2,4 +2,4 @@
 
 **2025-05-18**
 
-part; but
+part; but Ahab’s
