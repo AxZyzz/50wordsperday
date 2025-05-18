@@ -2,4 +2,4 @@
 
 **2025-05-18**
 
-part; but Ahab’s
+part; but Ahab’s soul’s
