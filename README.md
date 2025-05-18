@@ -2,4 +2,4 @@
 
 **2025-05-18**
 
-part; but Ahab’s soul’s a centipede, that moves upon a hundred legs. I feel
+part; but Ahab’s soul’s a centipede, that moves upon a hundred legs. I feel strained,
