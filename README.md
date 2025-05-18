@@ -2,4 +2,4 @@
 
 **2025-05-18**
 
-part; but Ahab’s soul’s a centipede,
+part; but Ahab’s soul’s a centipede, that
