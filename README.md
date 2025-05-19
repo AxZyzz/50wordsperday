@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-05-18**
+**2025-05-19**
 
-part; but Ahab’s soul’s a centipede, that moves upon a hundred legs. I feel strained, half stranded, as ropes that tow dismasted frigates in a gale; and I may look so. But ere I break, ye’ll hear me crack; and till ye hear _that_, know that Ahab’s hawser tows his
+purpose
