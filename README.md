@@ -2,4 +2,4 @@
 
 **2025-05-19**
 
-purpose yet. Believe
+purpose yet. Believe ye,
