@@ -2,4 +2,4 @@
 
 **2025-05-20**
 
-once more,—but
+once more,—but only
