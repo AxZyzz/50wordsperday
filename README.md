@@ -2,4 +2,4 @@
 
 **2025-05-21**
 
-valiantly I seek to drive out of others’ hearts what’s clinched so fast in
+valiantly I seek to drive out of others’ hearts what’s clinched so fast in mine!—The
