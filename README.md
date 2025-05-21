@@ -2,4 +2,4 @@
 
 **2025-05-21**
 
-valiantly I seek to drive out of
+valiantly I seek to drive out of others’
