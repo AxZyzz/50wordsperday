@@ -2,4 +2,4 @@
 
 **2025-05-21**
 
-valiantly I seek
+valiantly I seek to
