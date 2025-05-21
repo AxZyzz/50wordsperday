@@ -2,4 +2,4 @@
 
 **2025-05-21**
 
-valiantly I seek to
+valiantly I seek to drive
