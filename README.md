@@ -2,4 +2,4 @@
 
 **2025-05-22**
 
-line of judges:—like a hawk’s beak it pecks my brain. _I’ll_, _I’ll_ solve it, though!” When dusk descended, the whale was
+line of judges:—like a hawk’s beak it pecks my brain. _I’ll_, _I’ll_ solve it, though!” When dusk descended, the whale was still
