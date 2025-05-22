@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-05-21**
+**2025-05-22**
 
-valiantly I seek to drive out of others’ hearts what’s clinched so fast in mine!—The Parsee—the Parsee!—gone, gone? and he was to go before:—but still was to be seen again ere I could perish—How’s that?—There’s a riddle now might baffle all the lawyers backed by the ghosts of the whole
+line
