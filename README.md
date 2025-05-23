@@ -2,4 +2,4 @@
 
 **2025-05-23**
 
-of the
+of the grindstone
