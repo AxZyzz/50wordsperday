@@ -2,4 +2,4 @@
 
 **2025-05-23**
 
-of the grindstone was heard till nearly daylight, as the men toiled
+of the grindstone was heard till nearly daylight, as the men toiled by
