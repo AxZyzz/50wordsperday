@@ -2,4 +2,4 @@
 
 **2025-05-23**
 
-of the grindstone was heard till nearly daylight, as the men toiled by lanterns in the complete and careful rigging of the spare
+of the grindstone was heard till nearly daylight, as the men toiled by lanterns in the complete and careful rigging of the spare boats
