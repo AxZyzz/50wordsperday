@@ -2,4 +2,4 @@
 
 **2025-05-24**
 
-on the night before, slouched Ahab stood
+on the night before, slouched Ahab stood fixed
