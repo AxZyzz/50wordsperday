@@ -2,4 +2,4 @@
 
 **2025-05-24**
 
-on the night before, slouched Ahab stood fixed within his scuttle; his hid, heliotrope glance anticipatingly gone backward on its dial; sat due eastward for the earliest sun. CHAPTER 135. The Chase.—Third Day. The morning of
+on the night before, slouched Ahab stood fixed within his scuttle; his hid, heliotrope glance anticipatingly gone backward on its dial; sat due eastward for the earliest sun. CHAPTER 135. The Chase.—Third Day. The morning of the
