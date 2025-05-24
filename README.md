@@ -2,4 +2,4 @@
 
 **2025-05-24**
 
-on the night before, slouched Ahab stood fixed within his scuttle; his hid,
+on the night before, slouched Ahab stood fixed within his scuttle; his hid, heliotrope
