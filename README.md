@@ -2,4 +2,4 @@
 
 **2025-05-25**
 
-the fore-mast-head was relieved by crowds of
+the fore-mast-head was relieved by crowds of the
