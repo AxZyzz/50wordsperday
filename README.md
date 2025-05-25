@@ -2,4 +2,4 @@
 
 **2025-05-25**
 
-the fore-mast-head was relieved
+the fore-mast-head was relieved by
