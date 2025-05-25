@@ -2,4 +2,4 @@
 
 **2025-05-25**
 
-the fore-mast-head was relieved by crowds of the daylight look-outs, who dotted every mast and almost every spar. “D’ye see him?” cried Ahab; but the whale was not yet in sight. “In his infallible
+the fore-mast-head was relieved by crowds of the daylight look-outs, who dotted every mast and almost every spar. “D’ye see him?” cried Ahab; but the whale was not yet in sight. “In his infallible wake,
