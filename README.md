@@ -2,4 +2,4 @@
 
 **2025-05-26**
 
-been going. What a lovely day again! were it a new-made world, and made for a summer-house
+been going. What a lovely day again! were it a new-made world, and made for a summer-house to
