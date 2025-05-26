@@ -2,4 +2,4 @@
 
 **2025-05-26**
 
-been going. What a lovely day again! were
+been going. What a lovely day again! were it
