@@ -2,4 +2,4 @@
 
 **2025-05-27**
 
-Ahab never thinks; he only feels, feels, feels;
+Ahab never thinks; he only feels, feels, feels; _that’s_
