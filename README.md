@@ -2,4 +2,4 @@
 
 **2025-05-27**
 
-Ahab never thinks; he only feels, feels, feels; _that’s_ tingling enough for mortal man! to think’s audacity. God only has that right
+Ahab never thinks; he only feels, feels, feels; _that’s_ tingling enough for mortal man! to think’s audacity. God only has that right and
