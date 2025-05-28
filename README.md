@@ -2,4 +2,4 @@
 
 **2025-05-28**
 
-yet, I’ve
+yet, I’ve sometimes
