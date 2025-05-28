@@ -2,4 +2,4 @@
 
 **2025-05-28**
 
-yet, I’ve sometimes thought my brain was very calm—frozen calm, this old skull cracks so, like a glass in which
+yet, I’ve sometimes thought my brain was very calm—frozen calm, this old skull cracks so, like a glass in which the
