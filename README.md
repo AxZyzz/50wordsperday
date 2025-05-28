@@ -2,4 +2,4 @@
 
 **2025-05-28**
 
-yet, I’ve sometimes thought my brain was very calm—frozen calm,
+yet, I’ve sometimes thought my brain was very calm—frozen calm, this
