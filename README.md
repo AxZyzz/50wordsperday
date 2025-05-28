@@ -2,4 +2,4 @@
 
 **2025-05-28**
 
-yet, I’ve sometimes thought my
+yet, I’ve sometimes thought my brain
