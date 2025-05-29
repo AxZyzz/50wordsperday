@@ -2,4 +2,4 @@
 
 **2025-05-29**
 
-common grass that will grow anywhere, between the earthy
+common grass that will grow anywhere, between the earthy clefts
