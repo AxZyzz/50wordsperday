@@ -2,4 +2,4 @@
 
 **2025-05-31**
 
-And yet, ’tis a noble and heroic thing, the
+And yet, ’tis a noble and heroic thing, the wind!
