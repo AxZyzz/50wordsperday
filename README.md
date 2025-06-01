@@ -2,4 +2,4 @@
 
 **2025-06-01**
 
-single blow. Even Ahab
+single blow. Even Ahab is
