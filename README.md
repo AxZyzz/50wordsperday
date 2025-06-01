@@ -2,4 +2,4 @@
 
 **2025-06-01**
 
-single blow. Even Ahab is a braver thing—a nobler thing than _that_.
+single blow. Even Ahab is a braver thing—a nobler thing than _that_. Would
