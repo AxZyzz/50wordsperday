@@ -2,4 +2,4 @@
 
 **2025-06-02**
 
-cunning, oh, a most malicious difference! And yet, I say again, and swear it now, that there’s something all glorious and gracious in the wind. These warm Trade
+cunning, oh, a most malicious difference! And yet, I say again, and swear it now, that there’s something all glorious and gracious in the wind. These warm Trade Winds,
