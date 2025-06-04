@@ -2,4 +2,4 @@
 
 **2025-06-04**
 
-so unchangeable, and full as strong, blow my keeled soul along! To it! Aloft there! What d’ye see?” “Nothing, sir.” “Nothing! and noon at hand! The doubloon
+so unchangeable, and full as strong, blow my keeled soul along! To it! Aloft there! What d’ye see?” “Nothing, sir.” “Nothing! and noon at hand! The doubloon goes
