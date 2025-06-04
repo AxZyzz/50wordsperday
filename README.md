@@ -2,4 +2,4 @@
 
 **2025-06-04**
 
-so unchangeable, and full as
+so unchangeable, and full as strong,
