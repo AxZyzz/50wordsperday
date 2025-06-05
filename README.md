@@ -2,4 +2,4 @@
 
 **2025-06-05**
 
-not I, _him_—that’s bad; I might have known it,
+not I, _him_—that’s bad; I might have known it, too.
