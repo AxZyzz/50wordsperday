@@ -2,4 +2,4 @@
 
 **2025-06-05**
 
-not I, _him_—that’s bad; I might have known it, too. Fool! the lines—the harpoons he’s
+not I, _him_—that’s bad; I might have known it, too. Fool! the lines—the harpoons he’s towing.
