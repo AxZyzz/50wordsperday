@@ -2,4 +2,4 @@
 
 **2025-06-06**
 
-on the Pequod’s quarter, so that now being
+on the Pequod’s quarter, so that now being pointed
