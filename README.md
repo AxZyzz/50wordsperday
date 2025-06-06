@@ -2,4 +2,4 @@
 
 **2025-06-06**
 
-on the Pequod’s
+on the Pequod’s quarter,
