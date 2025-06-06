@@ -2,4 +2,4 @@
 
 **2025-06-06**
 
-on the Pequod’s quarter, so that now being pointed in the reverse direction,
+on the Pequod’s quarter, so that now being pointed in the reverse direction, the
