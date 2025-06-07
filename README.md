@@ -2,4 +2,4 @@
 
 **2025-06-07**
 
-main-brace upon the rail. “God keep us, but already my bones feel damp within me, and from the inside wet my flesh. I misdoubt me that I disobey my God in obeying him!” “Stand by to sway me up!” cried Ahab, advancing to the hempen basket. “We
+main-brace upon the rail. “God keep us, but already my bones feel damp within me, and from the inside wet my flesh. I misdoubt me that I disobey my God in obeying him!” “Stand by to sway me up!” cried Ahab, advancing to the hempen basket. “We should
