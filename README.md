@@ -2,4 +2,4 @@
 
 **2025-06-08**
 
-soon.” “Aye, aye, sir,” and straightway Starbuck did Ahab’s bidding, and
+soon.” “Aye, aye, sir,” and straightway Starbuck did Ahab’s bidding, and once
