@@ -2,4 +2,4 @@
 
 **2025-06-09**
 
-and instantly from
+and instantly from the
