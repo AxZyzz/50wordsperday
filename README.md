@@ -2,4 +2,4 @@
 
 **2025-06-09**
 
-and instantly from the three
+and instantly from the three mast-heads
