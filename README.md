@@ -2,4 +2,4 @@
 
 **2025-06-09**
 
-and instantly from the three mast-heads three shrieks went up as if
+and instantly from the three mast-heads three shrieks went up as if the
