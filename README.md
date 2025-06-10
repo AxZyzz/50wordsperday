@@ -2,4 +2,4 @@
 
 **2025-06-10**
 
-The sails shake! Stand over
+The sails shake! Stand over that
