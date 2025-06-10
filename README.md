@@ -2,4 +2,4 @@
 
 **2025-06-10**
 
-The sails shake! Stand over that helmsman with a top-maul! So, so; he travels fast, and I must down. But
+The sails shake! Stand over that helmsman with a top-maul! So, so; he travels fast, and I must down. But let
