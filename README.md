@@ -2,4 +2,4 @@
 
 **2025-06-11**
 
-a wink since I first saw it, a boy, from the sand-hills
+a wink since I first saw it, a boy, from the sand-hills of
