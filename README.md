@@ -2,4 +2,4 @@
 
 **2025-06-11**
 
-a wink since I first saw it, a boy,
+a wink since I first saw it, a boy, from
