@@ -2,4 +2,4 @@
 
 **2025-06-12**
 
-goes that way; look to windward, then; the better if the bitterer quarter. But good bye, good bye, old mast-head! What’s this?—green? aye, tiny mosses in these warped cracks. No such green weather
+goes that way; look to windward, then; the better if the bitterer quarter. But good bye, good bye, old mast-head! What’s this?—green? aye, tiny mosses in these warped cracks. No such green weather stains
