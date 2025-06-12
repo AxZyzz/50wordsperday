@@ -2,4 +2,4 @@
 
 **2025-06-12**
 
-goes that way; look to windward,
+goes that way; look to windward, then;
