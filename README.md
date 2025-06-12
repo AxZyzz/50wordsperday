@@ -2,4 +2,4 @@
 
 **2025-06-12**
 
-goes that
+goes that way;
