@@ -2,4 +2,4 @@
 
 **2025-06-12**
 
-goes that way; look to windward, then; the better if
+goes that way; look to windward, then; the better if the
