@@ -2,4 +2,4 @@
 
 **2025-06-13**
 
-mast, we
+mast, we both
