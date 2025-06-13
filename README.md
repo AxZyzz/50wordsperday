@@ -2,4 +2,4 @@
 
 **2025-06-13**
 
-mast, we both grow
+mast, we both grow old
