@@ -2,4 +2,4 @@
 
 **2025-06-14**
 
-outlast the lives of men made of the most vital stuff of vital fathers. What’s that he said? he should still go before me, my
+outlast the lives of men made of the most vital stuff of vital fathers. What’s that he said? he should still go before me, my pilot;
