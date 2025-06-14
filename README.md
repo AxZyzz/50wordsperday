@@ -2,4 +2,4 @@
 
 **2025-06-14**
 
-outlast the lives of men made of the most
+outlast the lives of men made of the most vital
