@@ -2,4 +2,4 @@
 
 **2025-06-15**
 
-and all night I’ve been sailing
+and all night I’ve been sailing from
