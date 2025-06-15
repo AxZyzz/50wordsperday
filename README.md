@@ -2,4 +2,4 @@
 
 **2025-06-15**
 
-and all night I’ve been sailing from him, wherever he
+and all night I’ve been sailing from him, wherever he did
