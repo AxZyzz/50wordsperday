@@ -2,4 +2,4 @@
 
 **2025-06-15**
 
-and all night I’ve been sailing from him, wherever he did sink to. Aye, aye,
+and all night I’ve been sailing from him, wherever he did sink to. Aye, aye, like
