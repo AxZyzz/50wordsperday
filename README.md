@@ -2,4 +2,4 @@
 
 **2025-06-15**
 
-and all night I’ve
+and all night I’ve been
