@@ -2,4 +2,4 @@
 
 **2025-06-15**
 
-and all night I’ve been sailing from him, wherever he did sink to. Aye, aye, like many more thou told’st direful truth as touching thyself, O Parsee; but,
+and all night I’ve been sailing from him, wherever he did sink to. Aye, aye, like many more thou told’st direful truth as touching thyself, O Parsee; but, Ahab,
