@@ -2,4 +2,4 @@
 
 **2025-06-16**
 
-to-night, when the white whale lies down there, tied by head
+to-night, when the white whale lies down there, tied by head and
