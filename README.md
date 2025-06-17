@@ -2,4 +2,4 @@
 
 **2025-06-17**
 
-upon the point of the descent, he waved to the mate,—who held one
+upon the point of the descent, he waved to the mate,—who held one of
