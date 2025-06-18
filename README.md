@@ -2,4 +2,4 @@
 
 **2025-06-18**
 
-afterwards are missing, Starbuck!”
+afterwards are missing, Starbuck!” “Truth,
