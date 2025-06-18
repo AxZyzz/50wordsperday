@@ -2,4 +2,4 @@
 
 **2025-06-18**
 
-afterwards are missing, Starbuck!” “Truth, sir: saddest truth.” “Some men die at ebb tide; some at low water; some at the
+afterwards are missing, Starbuck!” “Truth, sir: saddest truth.” “Some men die at ebb tide; some at low water; some at the full
