@@ -2,4 +2,4 @@
 
 **2025-06-19**
 
-Starbuck’s tears the glue. “Oh, my captain, my
+Starbuck’s tears the glue. “Oh, my captain, my captain!—noble
