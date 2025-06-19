@@ -2,4 +2,4 @@
 
 **2025-06-19**
 
-Starbuck’s tears the glue. “Oh, my captain, my captain!—noble heart—go not—go not!—see, it’s a brave man that weeps;
+Starbuck’s tears the glue. “Oh, my captain, my captain!—noble heart—go not—go not!—see, it’s a brave man that weeps; how
