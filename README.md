@@ -2,4 +2,4 @@
 
 **2025-06-19**
 
-Starbuck’s tears the glue. “Oh, my captain, my captain!—noble heart—go not—go not!—see, it’s a brave man that weeps; how great the agony of the persuasion then!” “Lower away!”—cried Ahab, tossing the mate’s arm from him. “Stand by the crew!” In an instant the
+Starbuck’s tears the glue. “Oh, my captain, my captain!—noble heart—go not—go not!—see, it’s a brave man that weeps; how great the agony of the persuasion then!” “Lower away!”—cried Ahab, tossing the mate’s arm from him. “Stand by the crew!” In an instant the boat
