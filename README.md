@@ -2,4 +2,4 @@
 
 **2025-06-20**
 
-stern. “The sharks! the sharks!” cried a voice from the low cabin-window there; “O master, my master, come back!” But Ahab
+stern. “The sharks! the sharks!” cried a voice from the low cabin-window there; “O master, my master, come back!” But Ahab heard
