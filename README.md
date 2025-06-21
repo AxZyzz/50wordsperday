@@ -2,4 +2,4 @@
 
 **2025-06-21**
 
-of sharks, seemingly rising from out the dark waters beneath the hull, maliciously snapped at the blades of the
+of sharks, seemingly rising from out the dark waters beneath the hull, maliciously snapped at the blades of the oars,
