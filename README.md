@@ -2,4 +2,4 @@
 
 **2025-06-21**
 
-of sharks, seemingly rising from out the dark waters beneath the hull, maliciously snapped at the blades of the oars, every time they dipped in the water; and in this way accompanied the boat with their bites. It is a thing not uncommonly happening to the whale-boats in
+of sharks, seemingly rising from out the dark waters beneath the hull, maliciously snapped at the blades of the oars, every time they dipped in the water; and in this way accompanied the boat with their bites. It is a thing not uncommonly happening to the whale-boats in those
