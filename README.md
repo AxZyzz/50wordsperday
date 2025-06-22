@@ -2,4 +2,4 @@
 
 **2025-06-22**
 
-seas; the sharks at times apparently following
+seas; the sharks at times apparently following them
