@@ -2,4 +2,4 @@
 
 **2025-06-22**
 
-seas; the sharks at times apparently following them in the same prescient way that vultures hover over the banners of marching regiments in the east.
+seas; the sharks at times apparently following them in the same prescient way that vultures hover over the banners of marching regiments in the east. But
