@@ -2,4 +2,4 @@
 
 **2025-06-23**
 
-that Ahab’s crew
+that Ahab’s crew were
