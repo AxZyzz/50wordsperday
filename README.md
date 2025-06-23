@@ -2,4 +2,4 @@
 
 **2025-06-23**
 
-that Ahab’s crew were all such tiger-yellow barbarians, and
+that Ahab’s crew were all such tiger-yellow barbarians, and therefore
