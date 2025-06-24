@@ -2,4 +2,4 @@
 
 **2025-06-24**
 
-and following with his
+and following with his eyes
