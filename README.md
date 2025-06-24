@@ -2,4 +2,4 @@
 
 **2025-06-24**
 
-and following with his eyes the receding boat—“canst thou yet ring boldly
+and following with his eyes the receding boat—“canst thou yet ring boldly to
