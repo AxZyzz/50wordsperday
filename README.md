@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-06-24**
+**2025-06-25**
 
-and following with his eyes the receding boat—“canst thou yet ring boldly to that sight?—lowering thy keel among ravening sharks, and followed by them, open-mouthed to the chase; and this the critical third day?—For when three days flow together in one continuous intense pursuit; be sure the first is the
+morning,
