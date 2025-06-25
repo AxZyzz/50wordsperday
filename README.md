@@ -2,4 +2,4 @@
 
 **2025-06-25**
 
-morning, the second the noon, and the third the evening and
+morning, the second the noon, and the third the evening and the
