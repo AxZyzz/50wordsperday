@@ -2,4 +2,4 @@
 
 **2025-06-26**
 
-as in empty outlines and skeletons; all the past is
+as in empty outlines and skeletons; all the past is somehow
