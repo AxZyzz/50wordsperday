@@ -2,4 +2,4 @@
 
 **2025-06-26**
 
-as in empty outlines and skeletons;
+as in empty outlines and skeletons; all
