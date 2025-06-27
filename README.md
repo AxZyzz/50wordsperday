@@ -2,4 +2,4 @@
 
 **2025-06-27**
 
-faint; like his who has footed it all day. Feel thy heart,—beats it yet? Stir thyself, Starbuck!—stave it off—move, move! speak aloud!—Mast-head there! See ye my boy’s hand on the hill?—Crazed;—aloft there!—keep thy keenest eye upon the boats:—mark well the whale!—Ho!
+faint; like his who has footed it all day. Feel thy heart,—beats it yet? Stir thyself, Starbuck!—stave it off—move, move! speak aloud!—Mast-head there! See ye my boy’s hand on the hill?—Crazed;—aloft there!—keep thy keenest eye upon the boats:—mark well the whale!—Ho! again!—drive
