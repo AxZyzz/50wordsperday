@@ -2,4 +2,4 @@
 
 **2025-06-27**
 
-faint; like his who has footed it all
+faint; like his who has footed it all day.
