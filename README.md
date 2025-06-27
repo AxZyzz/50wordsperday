@@ -2,4 +2,4 @@
 
 **2025-06-27**
 
-faint; like his who has footed it all day. Feel thy heart,—beats it yet? Stir thyself, Starbuck!—stave it off—move, move!
+faint; like his who has footed it all day. Feel thy heart,—beats it yet? Stir thyself, Starbuck!—stave it off—move, move! speak
