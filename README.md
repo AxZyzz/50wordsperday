@@ -2,4 +2,4 @@
 
 **2025-06-27**
 
-faint; like his
+faint; like his who
