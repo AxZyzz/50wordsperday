@@ -2,4 +2,4 @@
 
 **2025-06-28**
 
-vane”—pointing to the red flag flying at the main-truck—“Ha! he soars away with it!—Where’s the old man now? see’st thou that sight, oh Ahab!—shudder, shudder!” The boats had
+vane”—pointing to the red flag flying at the main-truck—“Ha! he soars away with it!—Where’s the old man now? see’st thou that sight, oh Ahab!—shudder, shudder!” The boats had not
