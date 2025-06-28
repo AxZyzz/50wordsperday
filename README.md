@@ -2,4 +2,4 @@
 
 **2025-06-28**
 
-vane”—pointing to the red flag flying at the main-truck—“Ha!
+vane”—pointing to the red flag flying at the main-truck—“Ha! he
