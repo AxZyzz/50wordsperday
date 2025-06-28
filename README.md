@@ -2,4 +2,4 @@
 
 **2025-06-28**
 
-vane”—pointing to the red flag
+vane”—pointing to the red flag flying
