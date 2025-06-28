@@ -2,4 +2,4 @@
 
 **2025-06-28**
 
-vane”—pointing
+vane”—pointing to
