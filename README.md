@@ -2,4 +2,4 @@
 
 **2025-06-29**
 
-intending to be near him at the next rising, he held on his way a little sideways
+intending to be near him at the next rising, he held on his way a little sideways from
