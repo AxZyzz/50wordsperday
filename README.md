@@ -2,4 +2,4 @@
 
 **2025-06-29**
 
-intending to
+intending to be
