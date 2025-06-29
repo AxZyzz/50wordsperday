@@ -2,4 +2,4 @@
 
 **2025-06-29**
 
-intending to be near him at the next rising,
+intending to be near him at the next rising, he
