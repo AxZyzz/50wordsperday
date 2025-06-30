@@ -2,4 +2,4 @@
 
 **2025-06-30**
 
-drive them in! ye but strike a thing without a lid; and no coffin and no hearse can be mine:—and hemp only
+drive them in! ye but strike a thing without a lid; and no coffin and no hearse can be mine:—and hemp only can
