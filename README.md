@@ -2,4 +2,4 @@
 
 **2025-06-30**
 
-drive them in! ye but strike a thing
+drive them in! ye but strike a thing without
