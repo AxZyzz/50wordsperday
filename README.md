@@ -2,4 +2,4 @@
 
 **2025-07-01**
 
-swiftly rising to the surface. A low rumbling sound was
+swiftly rising to the surface. A low rumbling sound was heard;
