@@ -2,4 +2,4 @@
 
 **2025-07-01**
 
-swiftly rising to
+swiftly rising to the
