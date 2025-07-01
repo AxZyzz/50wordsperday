@@ -2,4 +2,4 @@
 
 **2025-07-01**
 
-swiftly rising to the surface. A low rumbling sound was heard; a subterraneous hum;
+swiftly rising to the surface. A low rumbling sound was heard; a subterraneous hum; and
