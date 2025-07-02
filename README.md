@@ -2,4 +2,4 @@
 
 **2025-07-02**
 
-a moment in the rainbowed
+a moment in the rainbowed air;
