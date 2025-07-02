@@ -2,4 +2,4 @@
 
 **2025-07-02**
 
-a moment
+a moment in
