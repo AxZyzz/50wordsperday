@@ -2,4 +2,4 @@
 
 **2025-07-02**
 
-a moment in the rainbowed air; and then fell swamping back
+a moment in the rainbowed air; and then fell swamping back into
