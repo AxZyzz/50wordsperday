@@ -2,4 +2,4 @@
 
 **2025-07-02**
 
-a moment in the rainbowed air; and then fell swamping back into the deep. Crushed thirty feet
+a moment in the rainbowed air; and then fell swamping back into the deep. Crushed thirty feet upwards,
