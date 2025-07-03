@@ -2,4 +2,4 @@
 
 **2025-07-03**
 
-whale. “Give way!”
+whale. “Give way!” cried
