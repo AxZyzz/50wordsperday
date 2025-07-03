@@ -2,4 +2,4 @@
 
 **2025-07-03**
 
-whale. “Give way!” cried Ahab to the oarsmen, and the boats darted forward to the attack;
+whale. “Give way!” cried Ahab to the oarsmen, and the boats darted forward to the attack; but
