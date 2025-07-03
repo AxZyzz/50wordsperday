@@ -2,4 +2,4 @@
 
 **2025-07-03**
 
-whale. “Give way!” cried
+whale. “Give way!” cried Ahab
