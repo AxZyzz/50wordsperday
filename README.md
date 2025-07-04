@@ -2,4 +2,4 @@
 
 **2025-07-04**
 
-beneath the transparent skin, looked
+beneath the transparent skin, looked knitted
