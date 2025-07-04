@@ -2,4 +2,4 @@
 
 **2025-07-04**
 
-beneath the transparent skin, looked knitted together; as head on, he
+beneath the transparent skin, looked knitted together; as head on, he came
