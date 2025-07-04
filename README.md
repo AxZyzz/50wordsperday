@@ -2,4 +2,4 @@
 
 **2025-07-04**
 
-beneath the transparent skin, looked knitted together; as head on, he came churning his tail among the boats; and once more flailed them
+beneath the transparent skin, looked knitted together; as head on, he came churning his tail among the boats; and once more flailed them apart;
