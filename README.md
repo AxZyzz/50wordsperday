@@ -2,4 +2,4 @@
 
 **2025-07-05**
 
-almost
+almost without
