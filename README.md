@@ -2,4 +2,4 @@
 
 **2025-07-05**
 
-almost without a scar. While Daggoo and Queequeg were stopping the strained planks; and as the whale swimming out from them, turned, and showed one entire flank as he shot by
+almost without a scar. While Daggoo and Queequeg were stopping the strained planks; and as the whale swimming out from them, turned, and showed one entire flank as he shot by them
