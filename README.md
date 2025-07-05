@@ -2,4 +2,4 @@
 
 **2025-07-05**
 
-almost without a scar. While Daggoo and Queequeg were stopping
+almost without a scar. While Daggoo and Queequeg were stopping the
