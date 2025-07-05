@@ -2,4 +2,4 @@
 
 **2025-07-05**
 
-almost without a scar. While Daggoo and Queequeg were stopping the strained planks; and as the whale
+almost without a scar. While Daggoo and Queequeg were stopping the strained planks; and as the whale swimming
