@@ -2,4 +2,4 @@
 
 **2025-07-06**
 
-in the turns upon turns in which, during the past night, the whale
+in the turns upon turns in which, during the past night, the whale had
