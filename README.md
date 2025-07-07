@@ -2,4 +2,4 @@
 
 **2025-07-07**
 
-hand. “Befooled, befooled!”—drawing in a long lean breath—“Aye,
+hand. “Befooled, befooled!”—drawing in a long lean breath—“Aye, Parsee!
