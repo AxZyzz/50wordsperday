@@ -2,4 +2,4 @@
 
 **2025-07-07**
 
-hand.
+hand. “Befooled,
