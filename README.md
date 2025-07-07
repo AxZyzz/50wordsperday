@@ -2,4 +2,4 @@
 
 **2025-07-07**
 
-hand. “Befooled, befooled!”—drawing in
+hand. “Befooled, befooled!”—drawing in a
