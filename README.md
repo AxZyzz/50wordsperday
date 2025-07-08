@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-07-07**
+**2025-07-08**
 
-hand. “Befooled, befooled!”—drawing in a long lean breath—“Aye, Parsee! I see thee again.—Aye, and thou goest before; and this, _this_ then is the hearse that thou didst promise. But I hold thee to the last letter of thy word. Where is the second hearse? Away, mates, to the ship! those
+boats
