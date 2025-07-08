@@ -2,4 +2,4 @@
 
 **2025-07-08**
 
-boats are useless now; repair them if ye can
+boats are useless now; repair them if ye can in
