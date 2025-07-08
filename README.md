@@ -2,4 +2,4 @@
 
 **2025-07-08**
 
-boats are useless now; repair them if ye can in time, and return to me; if not, Ahab is enough
+boats are useless now; repair them if ye can in time, and return to me; if not, Ahab is enough to
