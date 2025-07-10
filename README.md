@@ -2,4 +2,4 @@
 
 **2025-07-10**
 
-was now again steadily swimming forward; and had almost passed the ship,—which thus far had been sailing in the contrary
+was now again steadily swimming forward; and had almost passed the ship,—which thus far had been sailing in the contrary direction
