@@ -2,4 +2,4 @@
 
 **2025-07-10**
 
-was now again steadily swimming forward; and
+was now again steadily swimming forward; and had
