@@ -2,4 +2,4 @@
 
 **2025-07-11**
 
-the sea. “Oh! Ahab,” cried Starbuck,
+the sea. “Oh! Ahab,” cried Starbuck, “not
