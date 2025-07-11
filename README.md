@@ -2,4 +2,4 @@
 
 **2025-07-11**
 
-the sea. “Oh! Ahab,”
+the sea. “Oh! Ahab,” cried
