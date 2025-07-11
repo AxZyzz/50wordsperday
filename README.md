@@ -2,4 +2,4 @@
 
 **2025-07-11**
 
-the sea. “Oh! Ahab,” cried Starbuck, “not too late is it, even now, the third day, to desist. See! Moby
+the sea. “Oh! Ahab,” cried Starbuck, “not too late is it, even now, the third day, to desist. See! Moby Dick
