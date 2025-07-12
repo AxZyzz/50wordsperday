@@ -2,4 +2,4 @@
 
 **2025-07-12**
 
-canvas. And at last when Ahab was sliding by the vessel, so near as plainly to distinguish Starbuck’s face as he leaned over the rail, he
+canvas. And at last when Ahab was sliding by the vessel, so near as plainly to distinguish Starbuck’s face as he leaned over the rail, he hailed
