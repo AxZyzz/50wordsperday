@@ -2,4 +2,4 @@
 
 **2025-07-12**
 
-canvas. And at last when Ahab was sliding by the vessel, so near as plainly
+canvas. And at last when Ahab was sliding by the vessel, so near as plainly to
