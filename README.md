@@ -2,4 +2,4 @@
 
 **2025-07-13**
 
-Daggoo, eagerly mounting to
+Daggoo, eagerly mounting to the
