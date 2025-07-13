@@ -2,4 +2,4 @@
 
 **2025-07-13**
 
-Daggoo, eagerly mounting to the three mast-heads; while the
+Daggoo, eagerly mounting to the three mast-heads; while the oarsmen
