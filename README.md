@@ -2,4 +2,4 @@
 
 **2025-07-14**
 
-Stubb and Flask, busying themselves on deck among bundles of new irons and
+Stubb and Flask, busying themselves on deck among bundles of new irons and lances.
