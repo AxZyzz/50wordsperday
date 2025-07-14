@@ -2,4 +2,4 @@
 
 **2025-07-14**
 
-Stubb and Flask, busying
+Stubb and Flask, busying themselves
