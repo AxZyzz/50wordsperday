@@ -2,4 +2,4 @@
 
 **2025-07-15**
 
-gone from
+gone from the
