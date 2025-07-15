@@ -2,4 +2,4 @@
 
 **2025-07-15**
 
-gone from the main-mast-head, he shouted to
+gone from the main-mast-head, he shouted to Tashtego,
