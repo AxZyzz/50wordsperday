@@ -2,4 +2,4 @@
 
 **2025-07-16**
 
-he bore; or whether it was some
+he bore; or whether it was some latent
