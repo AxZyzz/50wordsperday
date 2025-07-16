@@ -2,4 +2,4 @@
 
 **2025-07-16**
 
-he bore; or whether it was some latent deceitfulness and malice in him: whichever was true, the White Whale’s way now
+he bore; or whether it was some latent deceitfulness and malice in him: whichever was true, the White Whale’s way now began
