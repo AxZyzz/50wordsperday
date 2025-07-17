@@ -2,4 +2,4 @@
 
 **2025-07-17**
 
-before. And still as Ahab glided over the waves the unpitying sharks accompanied
+before. And still as Ahab glided over the waves the unpitying sharks accompanied him;
