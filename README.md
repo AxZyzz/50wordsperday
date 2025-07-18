@@ -2,4 +2,4 @@
 
 **2025-07-18**
 
-those teeth but give new rowlocks to your oars. Pull on! ’tis the better rest, the
+those teeth but give new rowlocks to your oars. Pull on! ’tis the better rest, the shark’s
