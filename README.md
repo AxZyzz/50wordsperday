@@ -2,4 +2,4 @@
 
 **2025-07-18**
 
-those teeth but give new rowlocks to your
+those teeth but give new rowlocks to your oars.
