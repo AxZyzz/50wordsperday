@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-07-17**
+**2025-07-18**
 
-before. And still as Ahab glided over the waves the unpitying sharks accompanied him; and so pertinaciously stuck to the boat; and so continually bit at the plying oars, that the blades became jagged and crunched, and left small splinters in the sea, at almost every dip. “Heed them not!
+those
