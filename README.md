@@ -2,4 +2,4 @@
 
 **2025-07-19**
 
-on the whale or on Ahab?—But pull on! Aye, all alive,
+on the whale or on Ahab?—But pull on! Aye, all alive, now—we
