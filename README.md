@@ -2,4 +2,4 @@
 
 **2025-07-20**
 
-ran ranging along with the White Whale’s flank, he
+ran ranging along with the White Whale’s flank, he seemed
