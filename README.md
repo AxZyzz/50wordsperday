@@ -2,4 +2,4 @@
 
 **2025-07-20**
 
-ran ranging along with the White Whale’s flank, he seemed strangely oblivious of its advance—as the whale sometimes will—and
+ran ranging along with the White Whale’s flank, he seemed strangely oblivious of its advance—as the whale sometimes will—and Ahab
