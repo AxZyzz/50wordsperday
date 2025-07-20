@@ -2,4 +2,4 @@
 
 **2025-07-20**
 
-ran ranging along with the
+ran ranging along with the White
