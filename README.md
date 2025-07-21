@@ -2,4 +2,4 @@
 
 **2025-07-21**
 
-arched back, and both arms lengthwise high-lifted to the poise, he darted his fierce iron, and his far fiercer curse into the
+arched back, and both arms lengthwise high-lifted to the poise, he darted his fierce iron, and his far fiercer curse into the hated
