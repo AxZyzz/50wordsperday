@@ -2,4 +2,4 @@
 
 **2025-07-21**
 
-arched back, and both arms lengthwise high-lifted to the
+arched back, and both arms lengthwise high-lifted to the poise,
