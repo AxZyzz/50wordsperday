@@ -2,4 +2,4 @@
 
 **2025-07-21**
 
-arched back, and
+arched back, and both
