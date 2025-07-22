@@ -2,4 +2,4 @@
 
 **2025-07-22**
 
-bow, and, without staving a hole
+bow, and, without staving a hole in
