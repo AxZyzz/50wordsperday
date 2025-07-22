@@ -2,4 +2,4 @@
 
 **2025-07-22**
 
-bow, and,
+bow, and, without
