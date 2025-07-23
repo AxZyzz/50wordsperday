@@ -2,4 +2,4 @@
 
 **2025-07-23**
 
-the precise instant of
+the precise instant of the
