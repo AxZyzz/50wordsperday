@@ -2,4 +2,4 @@
 
 **2025-07-23**
 
-the precise instant of the dart,
+the precise instant of the dart, and
