@@ -2,4 +2,4 @@
 
 **2025-07-24**
 
-but still afloat and swimming. Almost simultaneously, with a mighty volition of ungraduated, instantaneous swiftness, the White Whale darted through
+but still afloat and swimming. Almost simultaneously, with a mighty volition of ungraduated, instantaneous swiftness, the White Whale darted through the
