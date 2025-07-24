@@ -2,4 +2,4 @@
 
 **2025-07-24**
 
-but still afloat and swimming. Almost simultaneously, with a mighty volition of ungraduated, instantaneous swiftness,
+but still afloat and swimming. Almost simultaneously, with a mighty volition of ungraduated, instantaneous swiftness, the
