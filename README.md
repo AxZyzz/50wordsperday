@@ -2,4 +2,4 @@
 
 **2025-07-25**
 
-their seats, and tow the boat up to the mark; the moment
+their seats, and tow the boat up to the mark; the moment the
