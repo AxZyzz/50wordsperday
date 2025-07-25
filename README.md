@@ -2,4 +2,4 @@
 
 **2025-07-25**
 
-their
+their seats,
