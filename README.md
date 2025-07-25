@@ -2,4 +2,4 @@
 
 **2025-07-25**
 
-their seats, and tow the boat up to
+their seats, and tow the boat up to the
