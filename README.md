@@ -2,4 +2,4 @@
 
 **2025-07-26**
 
-the whale wheeled round to present his blank forehead at bay; but in that evolution, catching sight of the
+the whale wheeled round to present his blank forehead at bay; but in that evolution, catching sight of the nearing
