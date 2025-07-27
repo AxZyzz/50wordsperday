@@ -2,4 +2,4 @@
 
 **2025-07-27**
 
-its advancing
+its advancing prow,
