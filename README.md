@@ -2,4 +2,4 @@
 
 **2025-07-27**
 
-its advancing prow,
+its advancing prow, smiting
