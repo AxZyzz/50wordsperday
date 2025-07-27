@@ -2,4 +2,4 @@
 
 **2025-07-27**
 
-its advancing prow, smiting his jaws amid fiery showers of foam. Ahab staggered; his
+its advancing prow, smiting his jaws amid fiery showers of foam. Ahab staggered; his hand
