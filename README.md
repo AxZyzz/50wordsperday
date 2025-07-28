@@ -2,4 +2,4 @@
 
 **2025-07-28**
 
-O sea, that ere
+O sea, that ere it
