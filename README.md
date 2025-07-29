@@ -2,4 +2,4 @@
 
 **2025-07-29**
 
-whale-smitten bow-ends of two
+whale-smitten bow-ends of two planks
