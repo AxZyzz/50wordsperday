@@ -2,4 +2,4 @@
 
 **2025-07-29**
 
-whale-smitten bow-ends of two planks burst
+whale-smitten bow-ends of two planks burst through,
