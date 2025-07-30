@@ -2,4 +2,4 @@
 
 **2025-07-30**
 
-his hand; and the red flag, half-wrapping him
+his hand; and the red flag, half-wrapping him as
