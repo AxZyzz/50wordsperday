@@ -2,4 +2,4 @@
 
 **2025-07-30**
 
-his hand;
+his hand; and
