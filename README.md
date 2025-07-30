@@ -2,4 +2,4 @@
 
 **2025-07-30**
 
-his hand; and the
+his hand; and the red
