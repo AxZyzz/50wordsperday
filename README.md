@@ -2,4 +2,4 @@
 
 **2025-07-31**
 
-up helm! Oh, all
+up helm! Oh, all ye
