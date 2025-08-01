@@ -2,4 +2,4 @@
 
 **2025-08-01**
 
-Ahab, lo, thy work. Steady! helmsman,
+Ahab, lo, thy work. Steady! helmsman, steady.
