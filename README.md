@@ -2,4 +2,4 @@
 
 **2025-08-02**
 
-will now help Stubb; for Stubb, too, sticks here. I grin at thee, thou grinning whale!
+will now help Stubb; for Stubb, too, sticks here. I grin at thee, thou grinning whale! Who
