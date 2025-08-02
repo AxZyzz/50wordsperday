@@ -2,4 +2,4 @@
 
 **2025-08-02**
 
-will now help Stubb; for Stubb, too, sticks here. I grin at
+will now help Stubb; for Stubb, too, sticks here. I grin at thee,
