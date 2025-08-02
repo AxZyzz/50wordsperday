@@ -2,4 +2,4 @@
 
 **2025-08-02**
 
-will now help Stubb;
+will now help Stubb; for
