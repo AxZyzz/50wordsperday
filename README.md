@@ -2,4 +2,4 @@
 
 **2025-08-04**
 
-whale, but there’ll be plenty of
+whale, but there’ll be plenty of gulping
