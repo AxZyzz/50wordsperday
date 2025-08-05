@@ -2,4 +2,4 @@
 
 **2025-08-05**
 
-wish that we were where they grow. Oh, Stubb, I
+wish that we were where they grow. Oh, Stubb, I hope
