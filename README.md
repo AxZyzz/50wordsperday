@@ -2,4 +2,4 @@
 
 **2025-08-05**
 
-wish that we were
+wish that we were where
