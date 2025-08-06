@@ -2,4 +2,4 @@
 
 **2025-08-06**
 
-harpoons, mechanically retained in their hands, just as they had darted from their various employments; all their enchanted eyes intent upon the
+harpoons, mechanically retained in their hands, just as they had darted from their various employments; all their enchanted eyes intent upon the whale,
