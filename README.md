@@ -2,4 +2,4 @@
 
 **2025-08-06**
 
-harpoons, mechanically
+harpoons, mechanically retained
