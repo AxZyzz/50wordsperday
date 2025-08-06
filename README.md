@@ -2,4 +2,4 @@
 
 **2025-08-06**
 
-harpoons, mechanically retained in their
+harpoons, mechanically retained in their hands,
