@@ -2,4 +2,4 @@
 
 **2025-08-07**
 
-malice were in
+malice were in his
