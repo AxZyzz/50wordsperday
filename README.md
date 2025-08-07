@@ -2,4 +2,4 @@
 
 **2025-08-07**
 
-malice were in his whole aspect, and
+malice were in his whole aspect, and spite
