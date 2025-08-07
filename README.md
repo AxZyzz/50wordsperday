@@ -2,4 +2,4 @@
 
 **2025-08-07**
 
-malice were in his whole aspect, and spite of all that mortal man could
+malice were in his whole aspect, and spite of all that mortal man could do,
