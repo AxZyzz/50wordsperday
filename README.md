@@ -2,4 +2,4 @@
 
 **2025-08-08**
 
-bull-like necks. Through the breach, they heard the waters pour,
+bull-like necks. Through the breach, they heard the waters pour, as
