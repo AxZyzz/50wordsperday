@@ -2,4 +2,4 @@
 
 **2025-08-08**
 
-bull-like necks. Through
+bull-like necks. Through the
