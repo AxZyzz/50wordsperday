@@ -2,4 +2,4 @@
 
 **2025-08-09**
 
-shot to the surface again, far off the other bow, but within a few yards of Ahab’s
+shot to the surface again, far off the other bow, but within a few yards of Ahab’s boat,
