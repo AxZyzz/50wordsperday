@@ -2,4 +2,4 @@
 
 **2025-08-09**
 
-shot to
+shot to the
