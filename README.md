@@ -2,4 +2,4 @@
 
 **2025-08-09**
 
-shot to the surface again, far off the
+shot to the surface again, far off the other
