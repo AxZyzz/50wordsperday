@@ -2,4 +2,4 @@
 
 **2025-08-10**
 
-and only god-bullied hull; thou firm deck,
+and only god-bullied hull; thou firm deck, and
