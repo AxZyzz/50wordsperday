@@ -2,4 +2,4 @@
 
 **2025-08-10**
 
-and only god-bullied hull; thou firm deck, and haughty helm, and
+and only god-bullied hull; thou firm deck, and haughty helm, and Pole-pointed
