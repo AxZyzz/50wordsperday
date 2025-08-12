@@ -2,4 +2,4 @@
 
 **2025-08-12**
 
-stab at thee; for
+stab at thee; for hate’s
