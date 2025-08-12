@@ -2,4 +2,4 @@
 
 **2025-08-12**
 
-stab at thee; for hate’s sake I spit
+stab at thee; for hate’s sake I spit my
