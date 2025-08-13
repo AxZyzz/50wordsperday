@@ -2,4 +2,4 @@
 
 **2025-08-13**
 
-the spear!” The harpoon was darted; the stricken whale flew forward; with igniting
+the spear!” The harpoon was darted; the stricken whale flew forward; with igniting velocity
