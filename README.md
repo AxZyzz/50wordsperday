@@ -2,4 +2,4 @@
 
 **2025-08-13**
 
-the spear!”
+the spear!” The
