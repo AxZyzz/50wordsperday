@@ -2,4 +2,4 @@
 
 **2025-08-13**
 
-the spear!” The harpoon
+the spear!” The harpoon was
