@@ -2,4 +2,4 @@
 
 **2025-08-14**
 
-out of the boat, ere the
+out of the boat, ere the crew
