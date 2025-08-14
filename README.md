@@ -2,4 +2,4 @@
 
 **2025-08-14**
 
-out of the boat, ere the crew
+out of the boat, ere the crew knew
