@@ -2,4 +2,4 @@
 
 **2025-08-15**
 
-“The ship? Great God,
+“The ship? Great God, where
