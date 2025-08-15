@@ -2,4 +2,4 @@
 
 **2025-08-15**
 
-“The ship? Great God, where is the ship?” Soon they through dim, bewildering mediums saw
+“The ship? Great God, where is the ship?” Soon they through dim, bewildering mediums saw her
