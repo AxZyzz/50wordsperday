@@ -2,4 +2,4 @@
 
 **2025-08-16**
 
-their sinking lookouts on the sea. And now, concentric circles seized
+their sinking lookouts on the sea. And now, concentric circles seized the
