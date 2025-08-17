@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-08-16**
+**2025-08-17**
 
-their sinking lookouts on the sea. And now, concentric circles seized the lone boat itself, and all its crew, and each floating oar, and every lance-pole, and spinning, animate and inanimate, all round and round in one vortex, carried the smallest chip of the Pequod out of sight. But as
+the
