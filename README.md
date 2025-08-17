@@ -2,4 +2,4 @@
 
 **2025-08-17**
 
-the last whelmings intermixingly poured themselves over the sunken head of the Indian at the mainmast,
+the last whelmings intermixingly poured themselves over the sunken head of the Indian at the mainmast, leaving
