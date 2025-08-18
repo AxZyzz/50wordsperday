@@ -2,4 +2,4 @@
 
 **2025-08-18**
 
-red arm
+red arm and
