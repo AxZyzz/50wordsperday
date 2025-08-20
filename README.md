@@ -2,4 +2,4 @@
 
 **2025-08-20**
 
-and his whole captive form
+and his whole captive form folded
