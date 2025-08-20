@@ -2,4 +2,4 @@
 
 **2025-08-20**
 
-and his whole
+and his whole captive
