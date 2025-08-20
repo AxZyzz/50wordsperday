@@ -2,4 +2,4 @@
 
 **2025-08-20**
 
-and his whole captive form folded in the flag of Ahab, went down
+and his whole captive form folded in the flag of Ahab, went down with
