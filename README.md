@@ -2,4 +2,4 @@
 
 **2025-08-21**
 
-gulf; a sullen white surf beat against its steep sides; then all collapsed, and the great shroud
+gulf; a sullen white surf beat against its steep sides; then all collapsed, and the great shroud of
