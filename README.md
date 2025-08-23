@@ -2,4 +2,4 @@
 
 **2025-08-23**
 
-of the rocking boat, was dropped astern.
+of the rocking boat, was dropped astern. So,
