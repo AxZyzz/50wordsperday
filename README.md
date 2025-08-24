@@ -2,4 +2,4 @@
 
 **2025-08-24**
 
-a creamy pool. Round and round,
+a creamy pool. Round and round, then,
