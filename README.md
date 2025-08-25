@@ -2,4 +2,4 @@
 
 **2025-08-25**
 
-to its great buoyancy, rising with great force, the coffin life-buoy shot
+to its great buoyancy, rising with great force, the coffin life-buoy shot lengthwise
