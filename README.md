@@ -2,4 +2,4 @@
 
 **2025-08-26**
 
-if with padlocks on their mouths; the savage sea-hawks sailed with sheathed beaks. On the second day, a sail drew
+if with padlocks on their mouths; the savage sea-hawks sailed with sheathed beaks. On the second day, a sail drew near,
