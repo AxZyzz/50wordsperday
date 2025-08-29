@@ -2,4 +2,4 @@
 
 **2025-08-29**
 
-and of having nothing to do: once or twice she
+and of having nothing to do: once or twice she had
