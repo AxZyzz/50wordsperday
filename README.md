@@ -2,4 +2,4 @@
 
 **2025-08-29**
 
-and of having nothing to do:
+and of having nothing to do: once
