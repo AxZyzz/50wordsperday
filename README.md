@@ -2,4 +2,4 @@
 
 **2025-08-29**
 
-and of having
+and of having nothing
