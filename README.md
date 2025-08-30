@@ -2,4 +2,4 @@
 
 **2025-08-30**
 
-(as well
+(as well as
