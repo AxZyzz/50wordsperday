@@ -2,4 +2,4 @@
 
 **2025-08-30**
 
-(as well as she could, for the hot
+(as well as she could, for the hot day
