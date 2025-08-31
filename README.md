@@ -2,4 +2,4 @@
 
 **2025-08-31**
 
-so _very_ remarkable in that; nor did Alice think it so _very_ much out of the way to hear the Rabbit
+so _very_ remarkable in that; nor did Alice think it so _very_ much out of the way to hear the Rabbit say
