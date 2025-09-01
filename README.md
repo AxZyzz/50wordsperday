@@ -2,4 +2,4 @@
 
 **2025-09-01**
 
-but at the time it all
+but at the time it all seemed
