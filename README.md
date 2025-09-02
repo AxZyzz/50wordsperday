@@ -2,4 +2,4 @@
 
 **2025-09-02**
 
-a waistcoat-pocket, or a watch to take out
+a waistcoat-pocket, or a watch to take out of
