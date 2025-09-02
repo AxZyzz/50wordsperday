@@ -2,4 +2,4 @@
 
 **2025-09-02**
 
-a waistcoat-pocket, or a watch
+a waistcoat-pocket, or a watch to
