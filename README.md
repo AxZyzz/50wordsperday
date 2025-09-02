@@ -2,4 +2,4 @@
 
 **2025-09-02**
 
-a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it,
+a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and
