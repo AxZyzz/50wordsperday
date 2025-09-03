@@ -2,4 +2,4 @@
 
 **2025-09-03**
 
-in the world she
+in the world she was
