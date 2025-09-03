@@ -2,4 +2,4 @@
 
 **2025-09-03**
 
-in the world she was to get out again. The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly
+in the world she was to get out again. The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down,
