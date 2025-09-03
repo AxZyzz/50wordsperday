@@ -2,4 +2,4 @@
 
 **2025-09-03**
 
-in the
+in the world
