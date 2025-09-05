@@ -2,4 +2,4 @@
 
 **2025-09-05**
 
-dark to see anything; then she looked at the sides of the well,
+dark to see anything; then she looked at the sides of the well, and
