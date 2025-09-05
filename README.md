@@ -2,4 +2,4 @@
 
 **2025-09-05**
 
-dark to see anything; then she looked at the sides of the well, and noticed that they were filled with cupboards
+dark to see anything; then she looked at the sides of the well, and noticed that they were filled with cupboards and
