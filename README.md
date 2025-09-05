@@ -2,4 +2,4 @@
 
 **2025-09-05**
 
-dark to see anything; then she looked
+dark to see anything; then she looked at
