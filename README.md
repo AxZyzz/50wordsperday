@@ -2,4 +2,4 @@
 
 **2025-09-07**
 
-I shall think nothing
+I shall think nothing of
