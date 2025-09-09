@@ -2,4 +2,4 @@
 
 **2025-09-09**
 
-the schoolroom, and though this was not a _very_ good opportunity
+the schoolroom, and though this was not a _very_ good opportunity for
