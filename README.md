@@ -2,4 +2,4 @@
 
 **2025-09-09**
 
-the schoolroom, and though this
+the schoolroom, and though this was
