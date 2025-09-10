@@ -2,4 +2,4 @@
 
 **2025-09-10**
 
-(Alice had no idea what Latitude was, or
+(Alice had no idea what Latitude was, or Longitude
