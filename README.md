@@ -2,4 +2,4 @@
 
 **2025-09-10**
 
-(Alice had no idea what Latitude was, or Longitude either, but thought they were nice grand
+(Alice had no idea what Latitude was, or Longitude either, but thought they were nice grand words
