@@ -2,4 +2,4 @@
 
 **2025-09-11**
 
-Antipathies, I think—” (she was
+Antipathies, I think—” (she was rather
