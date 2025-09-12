@@ -2,4 +2,4 @@
 
 **2025-09-12**
 
-to curtsey as
+to curtsey as she
