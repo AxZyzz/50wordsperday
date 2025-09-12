@@ -2,4 +2,4 @@
 
 **2025-09-12**
 
-to curtsey as she spoke—fancy _curtseying_ as you’re
+to curtsey as she spoke—fancy _curtseying_ as you’re falling
