@@ -2,4 +2,4 @@
 
 **2025-09-13**
 
-else to do, so Alice
+else to do, so Alice soon
