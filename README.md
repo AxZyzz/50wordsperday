@@ -2,4 +2,4 @@
 
 **2025-09-13**
 
-else to do,
+else to do, so
