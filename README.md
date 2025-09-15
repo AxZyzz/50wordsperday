@@ -2,4 +2,4 @@
 
 **2025-09-15**
 
-bats?” and
+bats?” and sometimes,
