@@ -2,4 +2,4 @@
 
 **2025-09-16**
 
-her very earnestly, “Now, Dinah, tell me the
+her very earnestly, “Now, Dinah, tell me the truth:
