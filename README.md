@@ -2,4 +2,4 @@
 
 **2025-09-17**
 
-a moment: she looked up,
+a moment: she looked up, but
