@@ -2,4 +2,4 @@
 
 **2025-09-17**
 
-a moment: she looked up, but it was all dark overhead; before her
+a moment: she looked up, but it was all dark overhead; before her was
