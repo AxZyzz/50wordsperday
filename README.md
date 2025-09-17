@@ -2,4 +2,4 @@
 
 **2025-09-17**
 
-a moment: she looked up, but it was all dark overhead; before her was another long passage, and the White
+a moment: she looked up, but it was all dark overhead; before her was another long passage, and the White Rabbit
