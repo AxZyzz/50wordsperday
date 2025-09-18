@@ -2,4 +2,4 @@
 
 **2025-09-18**
 
-say, as it turned a corner, “Oh my ears
+say, as it turned a corner, “Oh my ears and
