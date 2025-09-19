@@ -2,4 +2,4 @@
 
 **2025-09-19**
 
-lamps hanging from the roof. There were doors all round
+lamps hanging from the roof. There were doors all round the
