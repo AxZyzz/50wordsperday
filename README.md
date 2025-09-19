@@ -2,4 +2,4 @@
 
 **2025-09-19**
 
-lamps hanging from the roof. There were doors all round the hall, but they were all locked; and
+lamps hanging from the roof. There were doors all round the hall, but they were all locked; and when
