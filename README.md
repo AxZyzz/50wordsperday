@@ -2,4 +2,4 @@
 
 **2025-09-19**
 
-lamps hanging
+lamps hanging from
