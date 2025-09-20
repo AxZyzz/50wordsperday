@@ -2,4 +2,4 @@
 
 **2025-09-20**
 
-Suddenly she came upon a little three-legged table, all made of solid glass; there
+Suddenly she came upon a little three-legged table, all made of solid glass; there was
