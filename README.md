@@ -2,4 +2,4 @@
 
 **2025-09-21**
 
-key was too small, but at any rate it would
+key was too small, but at any rate it would not
