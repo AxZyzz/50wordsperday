@@ -2,4 +2,4 @@
 
 **2025-09-22**
 
-the lock, and to her great delight
+the lock, and to her great delight it
