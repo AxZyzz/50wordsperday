@@ -2,4 +2,4 @@
 
 **2025-09-23**
 
-that dark hall, and wander
+that dark hall, and wander about
