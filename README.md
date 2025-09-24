@@ -2,4 +2,4 @@
 
 **2025-09-24**
 
-I wish I could shut
+I wish I could shut up
