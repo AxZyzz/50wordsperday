@@ -2,4 +2,4 @@
 
 **2025-09-24**
 
-I wish I
+I wish I could
