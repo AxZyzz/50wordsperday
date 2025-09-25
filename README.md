@@ -2,4 +2,4 @@
 
 **2025-09-25**
 
-in waiting by
+in waiting by the
