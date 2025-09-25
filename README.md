@@ -2,4 +2,4 @@
 
 **2025-09-25**
 
-in waiting by the little door, so she went back to the
+in waiting by the little door, so she went back to the table,
