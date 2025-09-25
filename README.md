@@ -2,4 +2,4 @@
 
 **2025-09-25**
 
-in waiting by the little door, so she went back to the table, half hoping she might find another key on it,
+in waiting by the little door, so she went back to the table, half hoping she might find another key on it, or
