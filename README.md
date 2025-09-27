@@ -2,4 +2,4 @@
 
 **2025-09-27**
 
-I’ll look first,” she
+I’ll look first,” she said,
