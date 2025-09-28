@@ -2,4 +2,4 @@
 
 **2025-09-28**
 
-them: such as, that a red-hot poker will
+them: such as, that a red-hot poker will burn
