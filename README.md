@@ -2,4 +2,4 @@
 
 **2025-09-28**
 
-them: such as,
+them: such as, that
