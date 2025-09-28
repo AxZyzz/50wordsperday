@@ -2,4 +2,4 @@
 
 **2025-09-28**
 
-them: such as, that a red-hot poker will burn you if you hold
+them: such as, that a red-hot poker will burn you if you hold it
