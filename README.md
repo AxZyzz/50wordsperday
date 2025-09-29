@@ -2,4 +2,4 @@
 
 **2025-09-29**
 
-to disagree with you,
+to disagree with you, sooner
