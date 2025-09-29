@@ -2,4 +2,4 @@
 
 **2025-09-29**
 
-to disagree with you, sooner or later. However, this bottle was _not_ marked “poison,” so Alice ventured to taste it,
+to disagree with you, sooner or later. However, this bottle was _not_ marked “poison,” so Alice ventured to taste it, and
