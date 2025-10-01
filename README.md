@@ -2,4 +2,4 @@
 
 **2025-10-01**
 
-brightened up at the thought
+brightened up at the thought that
