@@ -2,4 +2,4 @@
 
 **2025-10-02**
 
-end, you know,” said Alice to herself, “in my going out
+end, you know,” said Alice to herself, “in my going out altogether,
