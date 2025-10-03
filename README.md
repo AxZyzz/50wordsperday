@@ -2,4 +2,4 @@
 
 **2025-10-03**
 
-such a thing. After a while, finding that nothing more happened, she decided on
+such a thing. After a while, finding that nothing more happened, she decided on going
