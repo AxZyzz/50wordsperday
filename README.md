@@ -2,4 +2,4 @@
 
 **2025-10-03**
 
-such a thing. After a while,
+such a thing. After a while, finding
