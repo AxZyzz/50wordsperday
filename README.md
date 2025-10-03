@@ -2,4 +2,4 @@
 
 **2025-10-03**
 
-such a
+such a thing.
