@@ -2,4 +2,4 @@
 
 **2025-10-04**
 
-she found she could not
+she found she could not possibly
