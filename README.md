@@ -2,4 +2,4 @@
 
 **2025-10-04**
 
-she found she could not possibly reach it: she could see it quite plainly through
+she found she could not possibly reach it: she could see it quite plainly through the
