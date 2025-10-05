@@ -2,4 +2,4 @@
 
 **2025-10-05**
 
-sat down and cried. “Come, there’s no use in crying like that!” said Alice to herself, rather sharply; “I advise you to
+sat down and cried. “Come, there’s no use in crying like that!” said Alice to herself, rather sharply; “I advise you to leave
