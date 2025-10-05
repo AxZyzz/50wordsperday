@@ -2,4 +2,4 @@
 
 **2025-10-05**
 
-sat down and cried.
+sat down and cried. “Come,
