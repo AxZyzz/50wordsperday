@@ -2,4 +2,4 @@
 
 **2025-10-06**
 
-into her eyes; and once she remembered trying to box
+into her eyes; and once she remembered trying to box her
