@@ -2,4 +2,4 @@
 
 **2025-10-06**
 
-into her eyes; and once she remembered trying to box her own ears for having cheated herself in a
+into her eyes; and once she remembered trying to box her own ears for having cheated herself in a game
