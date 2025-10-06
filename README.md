@@ -2,4 +2,4 @@
 
 **2025-10-06**
 
-into her eyes;
+into her eyes; and
