@@ -2,4 +2,4 @@
 
 **2025-10-07**
 
-to be two people! Why, there’s hardly enough of me
+to be two people! Why, there’s hardly enough of me left
