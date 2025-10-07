@@ -2,4 +2,4 @@
 
 **2025-10-07**
 
-to be two people!
+to be two people! Why,
