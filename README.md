@@ -2,4 +2,4 @@
 
 **2025-10-09**
 
-a little bit, and said anxiously
+a little bit, and said anxiously to
