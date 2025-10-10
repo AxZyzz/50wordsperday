@@ -2,4 +2,4 @@
 
 **2025-10-10**
 
-cake, but Alice had got so much into the way of expecting nothing but out-of-the-way things
+cake, but Alice had got so much into the way of expecting nothing but out-of-the-way things to
