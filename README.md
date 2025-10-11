@@ -2,4 +2,4 @@
 
 **2025-10-11**
 
-* * * * * * * * * * * * * * * * CHAPTER II. The Pool of Tears “Curiouser
+* * * * * * * * * * * * * * * * CHAPTER II. The Pool of Tears “Curiouser and
