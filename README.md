@@ -2,4 +2,4 @@
 
 **2025-10-12**
 
-largest telescope that ever was! Good-bye, feet!” (for when she looked down at her feet,
+largest telescope that ever was! Good-bye, feet!” (for when she looked down at her feet, they
