@@ -2,4 +2,4 @@
 
 **2025-10-12**
 
-largest telescope that ever
+largest telescope that ever was!
