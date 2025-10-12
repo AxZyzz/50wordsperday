@@ -2,4 +2,4 @@
 
 **2025-10-12**
 
-largest telescope that ever was! Good-bye,
+largest telescope that ever was! Good-bye, feet!”
