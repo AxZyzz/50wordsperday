@@ -2,4 +2,4 @@
 
 **2025-10-14**
 
-them a new pair
+them a new pair of
