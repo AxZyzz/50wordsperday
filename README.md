@@ -2,4 +2,4 @@
 
 **2025-10-15**
 
-Hearthrug, near
+Hearthrug, near the
