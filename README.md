@@ -2,4 +2,4 @@
 
 **2025-10-15**
 
-Hearthrug, near the Fender,_ (_with
+Hearthrug, near the Fender,_ (_with Alice’s
