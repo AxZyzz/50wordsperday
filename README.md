@@ -2,4 +2,4 @@
 
 **2025-10-15**
 
-Hearthrug, near the Fender,_
+Hearthrug, near the Fender,_ (_with
