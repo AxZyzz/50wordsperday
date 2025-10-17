@@ -2,4 +2,4 @@
 
 **2025-10-17**
 
-Alice, “a great girl
+Alice, “a great girl like
