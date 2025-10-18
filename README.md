@@ -2,4 +2,4 @@
 
 **2025-10-18**
 
-half down the hall. After a
+half down the hall. After a time
