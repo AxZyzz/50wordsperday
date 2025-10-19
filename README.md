@@ -2,4 +2,4 @@
 
 **2025-10-19**
 
-in the other: he
+in the other: he came
