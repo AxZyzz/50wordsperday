@@ -2,4 +2,4 @@
 
 **2025-10-19**
 
-in the other: he came trotting
+in the other: he came trotting along
