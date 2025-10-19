@@ -2,4 +2,4 @@
 
 **2025-10-19**
 
-in the other: he came trotting along in a great hurry, muttering to
+in the other: he came trotting along in a great hurry, muttering to himself
