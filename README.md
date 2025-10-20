@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-10-19**
+**2025-10-20**
 
-in the other: he came trotting along in a great hurry, muttering to himself as he came, “Oh! the Duchess, the Duchess! Oh! won’t she be savage if I’ve kept her waiting!” Alice felt so desperate that she was ready to ask help of any one; so, when the Rabbit
+came
