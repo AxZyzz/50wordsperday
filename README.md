@@ -2,4 +2,4 @@
 
 **2025-10-20**
 
-came near her,
+came near her, she
