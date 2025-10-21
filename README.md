@@ -2,4 +2,4 @@
 
 **2025-10-21**
 
-very hot, she kept fanning herself all the time she went on talking: “Dear,
+very hot, she kept fanning herself all the time she went on talking: “Dear, dear!
