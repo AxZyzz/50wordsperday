@@ -2,4 +2,4 @@
 
 **2025-10-24**
 
-oh! she knows such a very little! Besides,
+oh! she knows such a very little! Besides, _she’s_
