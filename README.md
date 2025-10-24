@@ -2,4 +2,4 @@
 
 **2025-10-24**
 
-oh! she knows such a very little! Besides, _she’s_ she, and _I’m_ I, and—oh dear, how puzzling
+oh! she knows such a very little! Besides, _she’s_ she, and _I’m_ I, and—oh dear, how puzzling it
