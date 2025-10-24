@@ -2,4 +2,4 @@
 
 **2025-10-24**
 
-oh! she knows
+oh! she knows such
