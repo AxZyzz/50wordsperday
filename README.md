@@ -2,4 +2,4 @@
 
 **2025-10-25**
 
-is—oh dear! I shall never get to twenty at that rate! However, the Multiplication
+is—oh dear! I shall never get to twenty at that rate! However, the Multiplication Table
