@@ -2,4 +2,4 @@
 
 **2025-10-26**
 
-say ‘_How doth the little_—’” and she crossed her hands on
+say ‘_How doth the little_—’” and she crossed her hands on her
