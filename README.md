@@ -2,4 +2,4 @@
 
 **2025-10-27**
 
-his shining tail, And pour the waters of the Nile On every golden
+his shining tail, And pour the waters of the Nile On every golden scale!
