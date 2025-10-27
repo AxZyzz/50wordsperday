@@ -2,4 +2,4 @@
 
 **2025-10-27**
 
-his shining tail,
+his shining tail, And
