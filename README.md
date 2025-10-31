@@ -2,4 +2,4 @@
 
 **2025-10-31**
 
-to see that she
+to see that she had
