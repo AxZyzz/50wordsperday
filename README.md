@@ -2,4 +2,4 @@
 
 **2025-10-31**
 
-to see that she had put on one
+to see that she had put on one of
