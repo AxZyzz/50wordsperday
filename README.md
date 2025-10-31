@@ -2,4 +2,4 @@
 
 **2025-10-31**
 
-to see that she had put on one of the
+to see that she had put on one of the Rabbit’s
