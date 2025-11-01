@@ -2,4 +2,4 @@
 
 **2025-11-01**
 
-nearly as
+nearly as she
