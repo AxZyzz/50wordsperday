@@ -2,4 +2,4 @@
 
 **2025-11-01**
 
-nearly as she could guess, she was now
+nearly as she could guess, she was now about
