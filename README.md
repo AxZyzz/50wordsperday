@@ -2,4 +2,4 @@
 
 **2025-11-01**
 
-nearly as she could guess, she was now about two feet high, and
+nearly as she could guess, she was now about two feet high, and was
