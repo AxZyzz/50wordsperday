@@ -2,4 +2,4 @@
 
 **2025-11-02**
 
-escape!” said Alice, a good
+escape!” said Alice, a good deal
