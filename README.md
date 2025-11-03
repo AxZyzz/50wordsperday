@@ -2,4 +2,4 @@
 
 **2025-11-03**
 
-lying on the glass table as before, “and things are worse than ever,” thought the poor child, “for I never was so small as this before, never! And I
+lying on the glass table as before, “and things are worse than ever,” thought the poor child, “for I never was so small as this before, never! And I declare
