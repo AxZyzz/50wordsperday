@@ -2,4 +2,4 @@
 
 **2025-11-04**
 
-was up to
+was up to her
