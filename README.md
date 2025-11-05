@@ -2,4 +2,4 @@
 
 **2025-11-05**
 
-conclusion,
+conclusion, that
