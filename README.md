@@ -2,4 +2,4 @@
 
 **2025-11-05**
 
-conclusion, that wherever you go
+conclusion, that wherever you go to
