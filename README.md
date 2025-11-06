@@ -2,4 +2,4 @@
 
 **2025-11-06**
 
-the pool of tears which she had
+the pool of tears which she had wept
