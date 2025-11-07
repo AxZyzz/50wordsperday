@@ -2,4 +2,4 @@
 
 **2025-11-07**
 
-_will_ be a queer thing, to be sure! However, everything is
+_will_ be a queer thing, to be sure! However, everything is queer
