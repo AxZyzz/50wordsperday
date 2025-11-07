@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-11-06**
+**2025-11-07**
 
-the pool of tears which she had wept when she was nine feet high. “I wish I hadn’t cried so much!” said Alice, as she swam about, trying to find her way out. “I shall be punished for it now, I suppose, by being drowned in my own tears! That
+_will_
