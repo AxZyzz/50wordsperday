@@ -2,4 +2,4 @@
 
 **2025-11-07**
 
-_will_ be a queer thing, to
+_will_ be a queer thing, to be
