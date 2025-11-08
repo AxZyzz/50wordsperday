@@ -2,4 +2,4 @@
 
 **2025-11-08**
 
-she remembered how small she was now, and she soon made out that it was only a mouse that
+she remembered how small she was now, and she soon made out that it was only a mouse that had
