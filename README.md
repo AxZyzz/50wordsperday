@@ -2,4 +2,4 @@
 
 **2025-11-08**
 
-she remembered
+she remembered how
