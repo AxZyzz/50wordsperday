@@ -2,4 +2,4 @@
 
 **2025-11-09**
 
-it can talk:
+it can talk: at
