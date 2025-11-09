@@ -2,4 +2,4 @@
 
 **2025-11-09**
 
-it can talk: at any rate, there’s
+it can talk: at any rate, there’s no
