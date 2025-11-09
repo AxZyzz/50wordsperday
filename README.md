@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-11-08**
+**2025-11-09**
 
-she remembered how small she was now, and she soon made out that it was only a mouse that had slipped in like herself. “Would it be of any use, now,” thought Alice, “to speak to this mouse? Everything is so out-of-the-way down here, that I should think very likely
+it
