@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-11-09**
+**2025-11-10**
 
-it can talk: at any rate, there’s no harm in trying.” So she began: “O Mouse, do you know the way out of this pool? I am very tired of swimming about here, O Mouse!” (Alice thought this must be the right way of speaking to a mouse: she had
+never
