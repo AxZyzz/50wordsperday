@@ -2,4 +2,4 @@
 
 **2025-11-10**
 
-never done such a thing before, but she remembered
+never done such a thing before, but she remembered having
