@@ -2,4 +2,4 @@
 
 **2025-11-11**
 
-understand English,”
+understand English,” thought
