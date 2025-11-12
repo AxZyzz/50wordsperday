@@ -2,4 +2,4 @@
 
 **2025-11-12**
 
-French lesson-book. The Mouse gave a sudden leap out of the
+French lesson-book. The Mouse gave a sudden leap out of the water,
