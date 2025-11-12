@@ -2,4 +2,4 @@
 
 **2025-11-12**
 
-French lesson-book. The Mouse gave
+French lesson-book. The Mouse gave a
