@@ -2,4 +2,4 @@
 
 **2025-11-13**
 
-in a shrill, passionate
+in a shrill, passionate voice.
