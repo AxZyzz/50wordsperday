@@ -2,4 +2,4 @@
 
 **2025-11-15**
 
-a capital
+a capital one
