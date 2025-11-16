@@ -2,4 +2,4 @@
 
 **2025-11-16**
 
-down to the end
+down to the end of
