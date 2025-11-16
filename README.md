@@ -2,4 +2,4 @@
 
 **2025-11-16**
 
-down to the end of his tail. “As if _I_ would talk on such a subject! Our family always _hated_
+down to the end of his tail. “As if _I_ would talk on such a subject! Our family always _hated_ cats:
