@@ -2,4 +2,4 @@
 
 **2025-11-18**
 
-it’ll sit up and beg for its dinner, and all sorts of things—I can’t remember half of them—and
+it’ll sit up and beg for its dinner, and all sorts of things—I can’t remember half of them—and it
