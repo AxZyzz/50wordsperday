@@ -2,4 +2,4 @@
 
 **2025-11-18**
 
-it’ll sit up
+it’ll sit up and
