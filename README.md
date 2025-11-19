@@ -2,4 +2,4 @@
 
 **2025-11-19**
 
-tone, “I’m afraid I’ve offended
+tone, “I’m afraid I’ve offended it
