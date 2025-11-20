@@ -2,4 +2,4 @@
 
 **2025-11-20**
 
-or dogs either, if you don’t like them!” When the Mouse
+or dogs either, if you don’t like them!” When the Mouse heard
