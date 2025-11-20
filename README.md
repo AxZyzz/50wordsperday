@@ -2,4 +2,4 @@
 
 **2025-11-20**
 
-or dogs either, if you don’t
+or dogs either, if you don’t like
