@@ -2,4 +2,4 @@
 
 **2025-11-21**
 
-my history, and you’ll understand why
+my history, and you’ll understand why it
