@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2025-11-20**
+**2025-11-21**
 
-or dogs either, if you don’t like them!” When the Mouse heard this, it turned round and swam slowly back to her: its face was quite pale (with passion, Alice thought), and it said in a low trembling voice, “Let us get to the shore, and then I’ll tell you
+my
