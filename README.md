@@ -2,4 +2,4 @@
 
 **2025-11-21**
 
-my history, and you’ll understand why it is I hate cats and dogs.” It was high
+my history, and you’ll understand why it is I hate cats and dogs.” It was high time
