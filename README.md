@@ -2,4 +2,4 @@
 
 **2025-11-22**
 
-other curious creatures. Alice led the way, and the whole party swam to the shore. CHAPTER III. A Caucus-Race and
+other curious creatures. Alice led the way, and the whole party swam to the shore. CHAPTER III. A Caucus-Race and a
