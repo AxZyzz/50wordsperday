@@ -2,4 +2,4 @@
 
 **2025-11-22**
 
-other curious creatures. Alice led the way, and the whole
+other curious creatures. Alice led the way, and the whole party
