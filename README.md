@@ -2,4 +2,4 @@
 
 **2025-11-23**
 
-wet, cross, and uncomfortable. The first question of course
+wet, cross, and uncomfortable. The first question of course was,
