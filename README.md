@@ -2,4 +2,4 @@
 
 **2025-11-24**
 
-had quite a long argument with the
+had quite a long argument with the Lory,
