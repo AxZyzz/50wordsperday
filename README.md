@@ -2,4 +2,4 @@
 
 **2025-11-24**
 
-had quite a long argument with the Lory, who at last
+had quite a long argument with the Lory, who at last turned
