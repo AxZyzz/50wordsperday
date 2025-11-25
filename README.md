@@ -2,4 +2,4 @@
 
 **2025-11-25**
 
-no more to be said. At last the Mouse, who seemed to be a person of authority among them, called out, “Sit down, all of you,
+no more to be said. At last the Mouse, who seemed to be a person of authority among them, called out, “Sit down, all of you, and
