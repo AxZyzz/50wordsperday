@@ -2,4 +2,4 @@
 
 **2025-11-25**
 
-no more to be said. At last the Mouse, who
+no more to be said. At last the Mouse, who seemed
