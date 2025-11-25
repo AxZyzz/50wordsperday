@@ -2,4 +2,4 @@
 
 **2025-11-25**
 
-no more to be
+no more to be said.
