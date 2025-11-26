@@ -2,4 +2,4 @@
 
 **2025-11-26**
 
-the middle. Alice kept her eyes anxiously fixed
+the middle. Alice kept her eyes anxiously fixed on
