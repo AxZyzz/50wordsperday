@@ -2,4 +2,4 @@
 
 **2025-11-26**
 
-the middle. Alice kept her
+the middle. Alice kept her eyes
