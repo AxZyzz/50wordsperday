@@ -2,4 +2,4 @@
 
 **2025-11-27**
 
-if you please! ‘William the Conqueror, whose cause
+if you please! ‘William the Conqueror, whose cause was
