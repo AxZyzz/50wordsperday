@@ -2,4 +2,4 @@
 
 **2025-11-28**
 
-“I beg your pardon!” said
+“I beg your pardon!” said the
