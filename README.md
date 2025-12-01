@@ -2,4 +2,4 @@
 
 **2025-12-01**
 
-turning to Alice as
+turning to Alice as it
