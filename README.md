@@ -2,4 +2,4 @@
 
 **2025-12-02**
 
-English!”
+English!” said
