@@ -2,4 +2,4 @@
 
 **2025-12-02**
 
-English!” said the Eaglet. “I don’t know the meaning of half those long words,
+English!” said the Eaglet. “I don’t know the meaning of half those long words, and,
