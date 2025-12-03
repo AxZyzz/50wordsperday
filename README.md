@@ -2,4 +2,4 @@
 
 **2025-12-03**
 
-in an offended tone, “was, that the best thing
+in an offended tone, “was, that the best thing to
