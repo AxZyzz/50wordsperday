@@ -2,4 +2,4 @@
 
 **2025-12-03**
 
-in an
+in an offended
