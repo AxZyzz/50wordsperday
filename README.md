@@ -2,4 +2,4 @@
 
 **2025-12-04**
 
-to say anything. “Why,” said the Dodo, “the best way to explain it is to do it.”
+to say anything. “Why,” said the Dodo, “the best way to explain it is to do it.” (And,
