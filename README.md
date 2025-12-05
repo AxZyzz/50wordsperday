@@ -2,4 +2,4 @@
 
 **2025-12-05**
 
-(“the exact shape doesn’t matter,” it said,) and then all the party were placed along the course, here and there. There was no “One, two,
+(“the exact shape doesn’t matter,” it said,) and then all the party were placed along the course, here and there. There was no “One, two, three,
