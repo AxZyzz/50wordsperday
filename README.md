@@ -2,4 +2,4 @@
 
 **2025-12-05**
 
-(“the exact
+(“the exact shape
