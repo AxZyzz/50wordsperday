@@ -2,4 +2,4 @@
 
 **2025-12-05**
 
-(“the exact shape doesn’t matter,” it said,)
+(“the exact shape doesn’t matter,” it said,) and
