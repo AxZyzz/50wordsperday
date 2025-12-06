@@ -2,4 +2,4 @@
 
 **2025-12-06**
 
-the race was over. However, when they had been
+the race was over. However, when they had been running
