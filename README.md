@@ -2,4 +2,4 @@
 
 **2025-12-06**
 
-the race was over.
+the race was over. However,
