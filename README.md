@@ -2,4 +2,4 @@
 
 **2025-12-07**
 
-a great deal of thought, and
+a great deal of thought, and it
