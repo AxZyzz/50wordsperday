@@ -2,4 +2,4 @@
 
 **2025-12-07**
 
-a great deal of thought, and it sat for a long time with one finger pressed upon its forehead (the position in
+a great deal of thought, and it sat for a long time with one finger pressed upon its forehead (the position in which
