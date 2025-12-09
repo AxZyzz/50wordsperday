@@ -2,4 +2,4 @@
 
 **2025-12-09**
 
-do, and in despair she put her hand in her pocket, and pulled out
+do, and in despair she put her hand in her pocket, and pulled out a
