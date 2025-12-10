@@ -2,4 +2,4 @@
 
 **2025-12-10**
 
-the Mouse. “Of course,” the Dodo replied very
+the Mouse. “Of course,” the Dodo replied very gravely.
