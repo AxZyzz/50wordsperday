@@ -2,4 +2,4 @@
 
 **2025-12-11**
 
-thimble, saying “We beg your acceptance of this elegant thimble;”
+thimble, saying “We beg your acceptance of this elegant thimble;” and,
