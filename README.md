@@ -2,4 +2,4 @@
 
 **2025-12-12**
 
-say, she
+say, she simply
