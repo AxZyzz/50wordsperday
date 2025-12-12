@@ -2,4 +2,4 @@
 
 **2025-12-12**
 
-say, she simply bowed, and took the thimble, looking as
+say, she simply bowed, and took the thimble, looking as solemn
