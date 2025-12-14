@@ -2,4 +2,4 @@
 
 **2025-12-14**
 
-afraid that it would be offended again.
+afraid that it would be offended again. “Mine
