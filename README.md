@@ -2,4 +2,4 @@
 
 **2025-12-14**
 
-afraid that it would be offended again. “Mine is a long and a sad tale!” said the Mouse, turning to Alice, and
+afraid that it would be offended again. “Mine is a long and a sad tale!” said the Mouse, turning to Alice, and sighing.
