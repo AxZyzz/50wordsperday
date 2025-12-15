@@ -2,4 +2,4 @@
 
 **2025-12-15**
 
-puzzling
+puzzling about
