@@ -2,4 +2,4 @@
 
 **2025-12-15**
 
-puzzling about it while the Mouse was speaking, so that her idea
+puzzling about it while the Mouse was speaking, so that her idea of
