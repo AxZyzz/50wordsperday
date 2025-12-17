@@ -2,4 +2,4 @@
 
 **2025-12-17**
 
-not
+not attending!”
