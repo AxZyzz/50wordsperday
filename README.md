@@ -2,4 +2,4 @@
 
 **2025-12-18**
 
-and looking anxiously about her. “Oh, do let me
+and looking anxiously about her. “Oh, do let me help
