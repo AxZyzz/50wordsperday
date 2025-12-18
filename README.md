@@ -2,4 +2,4 @@
 
 **2025-12-18**
 
-and looking anxiously about
+and looking anxiously about her.
