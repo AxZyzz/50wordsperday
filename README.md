@@ -2,4 +2,4 @@
 
 **2025-12-18**
 
-and looking anxiously about her. “Oh, do let me help to undo it!” “I shall do nothing of the sort,” said the Mouse, getting up and
+and looking anxiously about her. “Oh, do let me help to undo it!” “I shall do nothing of the sort,” said the Mouse, getting up and walking
