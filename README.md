@@ -2,4 +2,4 @@
 
 **2025-12-19**
 
-Mouse only growled in reply. “Please come back and finish your story!” Alice called after it; and the others all joined in
+Mouse only growled in reply. “Please come back and finish your story!” Alice called after it; and the others all joined in chorus,
