@@ -2,4 +2,4 @@
 
 **2025-12-20**
 
-as it was quite out
+as it was quite out of
