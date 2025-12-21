@@ -2,4 +2,4 @@
 
 **2025-12-21**
 
-patience of an oyster!” “I wish I had our
+patience of an oyster!” “I wish I had our Dinah
