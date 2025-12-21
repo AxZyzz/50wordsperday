@@ -2,4 +2,4 @@
 
 **2025-12-21**
 
-patience of
+patience of an
