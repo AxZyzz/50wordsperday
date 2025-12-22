@@ -2,4 +2,4 @@
 
 **2025-12-22**
 
-to talk about her pet: “Dinah’s our cat.
+to talk about her pet: “Dinah’s our cat. And
