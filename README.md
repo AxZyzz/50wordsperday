@@ -2,4 +2,4 @@
 
 **2025-12-22**
 
-to talk
+to talk about
