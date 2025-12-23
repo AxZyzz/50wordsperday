@@ -2,4 +2,4 @@
 
 **2025-12-23**
 
-the party. Some
+the party. Some of
