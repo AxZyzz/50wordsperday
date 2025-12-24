@@ -2,4 +2,4 @@
 
 **2025-12-24**
 
-time you were
+time you were all
