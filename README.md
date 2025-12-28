@@ -2,4 +2,4 @@
 
 **2025-12-28**
 
-pair of white kid
+pair of white kid gloves,
