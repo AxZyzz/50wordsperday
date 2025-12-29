@@ -2,4 +2,4 @@
 
 **2025-12-29**
 
-noticed Alice, as
+noticed Alice, as she
