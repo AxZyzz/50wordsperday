@@ -2,4 +2,4 @@
 
 **2025-12-30**
 
-off at
+off at once
