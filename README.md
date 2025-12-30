@@ -2,4 +2,4 @@
 
 **2025-12-30**
 
-off at once in the direction it pointed to, without trying to explain the mistake it had made. “He took
+off at once in the direction it pointed to, without trying to explain the mistake it had made. “He took me
