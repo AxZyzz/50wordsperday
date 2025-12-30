@@ -2,4 +2,4 @@
 
 **2025-12-30**
 
-off at once in the direction it
+off at once in the direction it pointed
