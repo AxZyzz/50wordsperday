@@ -2,4 +2,4 @@
 
 **2025-12-31**
 
-gloves—that
+gloves—that is,
