@@ -2,4 +2,4 @@
 
 **2025-12-31**
 
-gloves—that is, if I can find them.” As she said this, she came upon a neat little house, on the
+gloves—that is, if I can find them.” As she said this, she came upon a neat little house, on the door
