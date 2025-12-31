@@ -2,4 +2,4 @@
 
 **2025-12-31**
 
-gloves—that is, if I
+gloves—that is, if I can
