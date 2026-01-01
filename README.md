@@ -2,4 +2,4 @@
 
 **2026-01-01**
 
-meet the real Mary Ann, and be turned out
+meet the real Mary Ann, and be turned out of
