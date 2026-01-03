@@ -2,4 +2,4 @@
 
 **2026-01-03**
 
-ordering people about like that!” By this time she had found her way into a tidy little room with a table in the window, and on
+ordering people about like that!” By this time she had found her way into a tidy little room with a table in the window, and on it
