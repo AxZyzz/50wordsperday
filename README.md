@@ -2,4 +2,4 @@
 
 **2026-01-04**
 
-pair of the gloves, and was just going to
+pair of the gloves, and was just going to leave
