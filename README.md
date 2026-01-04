@@ -2,4 +2,4 @@
 
 **2026-01-04**
 
-pair of the
+pair of the gloves,
