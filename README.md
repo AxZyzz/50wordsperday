@@ -2,4 +2,4 @@
 
 **2026-01-06**
 
-sooner than she had expected: before she had drunk half
+sooner than she had expected: before she had drunk half the
