@@ -2,4 +2,4 @@
 
 **2026-01-07**
 
-is, I can’t get out at the
+is, I can’t get out at the door—I
