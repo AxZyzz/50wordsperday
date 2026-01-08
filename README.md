@@ -2,4 +2,4 @@
 
 **2026-01-08**
 
-and she tried the
+and she tried the effect
