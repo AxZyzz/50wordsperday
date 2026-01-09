@@ -2,4 +2,4 @@
 
 **2026-01-09**
 
-“Now I can
+“Now I can do
