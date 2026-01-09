@@ -2,4 +2,4 @@
 
 **2026-01-09**
 
-“Now I can do no more,
+“Now I can do no more, whatever
