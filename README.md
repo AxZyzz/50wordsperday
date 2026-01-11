@@ -2,4 +2,4 @@
 
 **2026-01-11**
 
-this sort of life! I do wonder what _can_ have happened to me!
+this sort of life! I do wonder what _can_ have happened to me! When
