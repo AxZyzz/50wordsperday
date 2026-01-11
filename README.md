@@ -2,4 +2,4 @@
 
 **2026-01-11**
 
-this sort of life! I do wonder what _can_ have happened to me! When I used to read fairy-tales, I fancied that kind of
+this sort of life! I do wonder what _can_ have happened to me! When I used to read fairy-tales, I fancied that kind of thing
