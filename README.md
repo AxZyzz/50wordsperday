@@ -2,4 +2,4 @@
 
 **2026-01-12**
 
-when I grow up, I’ll write one—but I’m grown
+when I grow up, I’ll write one—but I’m grown up
