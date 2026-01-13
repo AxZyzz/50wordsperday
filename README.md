@@ -2,4 +2,4 @@
 
 **2026-01-13**
 
-an old woman—but then—always to have lessons to learn! Oh, I shouldn’t like _that!_” “Oh, you foolish Alice!” she answered herself. “How can you learn
+an old woman—but then—always to have lessons to learn! Oh, I shouldn’t like _that!_” “Oh, you foolish Alice!” she answered herself. “How can you learn lessons
