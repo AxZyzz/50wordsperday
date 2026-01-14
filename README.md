@@ -2,4 +2,4 @@
 
 **2026-01-14**
 
-side and then the other, and making quite a conversation of it
+side and then the other, and making quite a conversation of it altogether;
