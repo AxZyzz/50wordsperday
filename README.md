@@ -2,4 +2,4 @@
 
 **2026-01-14**
 
-side and then the other,
+side and then the other, and
