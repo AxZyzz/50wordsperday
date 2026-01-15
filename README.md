@@ -2,4 +2,4 @@
 
 **2026-01-15**
 
-Alice knew it was the Rabbit coming to look
+Alice knew it was the Rabbit coming to look for
