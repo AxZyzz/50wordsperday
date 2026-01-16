@@ -2,4 +2,4 @@
 
 **2026-01-16**
 
-door, and tried to open it; but, as the door opened inwards, and Alice’s elbow was pressed hard against it, that attempt
+door, and tried to open it; but, as the door opened inwards, and Alice’s elbow was pressed hard against it, that attempt proved
