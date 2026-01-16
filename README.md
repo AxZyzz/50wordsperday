@@ -2,4 +2,4 @@
 
 **2026-01-16**
 
-door, and tried to
+door, and tried to open
