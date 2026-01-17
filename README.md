@@ -2,4 +2,4 @@
 
 **2026-01-17**
 
-she fancied she heard the Rabbit just under the
+she fancied she heard the Rabbit just under the window,
