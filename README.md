@@ -2,4 +2,4 @@
 
 **2026-01-18**
 
-it was just possible it had fallen into
+it was just possible it had fallen into a
