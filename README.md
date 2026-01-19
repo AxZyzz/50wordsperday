@@ -2,4 +2,4 @@
 
 **2026-01-19**
 
-angrily. “Here! Come and help me out of _this!_” (Sounds of more broken glass.) “Now tell me, Pat, what’s that in the
+angrily. “Here! Come and help me out of _this!_” (Sounds of more broken glass.) “Now tell me, Pat, what’s that in the window?”
