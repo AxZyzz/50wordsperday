@@ -2,4 +2,4 @@
 
 **2026-01-22**
 
-“I wonder what
+“I wonder what they’ll
