@@ -2,4 +2,4 @@
 
 **2026-01-22**
 
-“I wonder what they’ll do next! As for pulling
+“I wonder what they’ll do next! As for pulling me
