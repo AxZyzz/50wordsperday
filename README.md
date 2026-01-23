@@ -2,4 +2,4 @@
 
 **2026-01-23**
 
-of a good many voices all talking together: she made out the words: “Where’s the other
+of a good many voices all talking together: she made out the words: “Where’s the other ladder?—Why,
