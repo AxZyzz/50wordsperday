@@ -2,4 +2,4 @@
 
 **2026-01-23**
 
-of a good many voices
+of a good many voices all
