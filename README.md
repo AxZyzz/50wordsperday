@@ -2,4 +2,4 @@
 
 **2026-01-24**
 
-enough; don’t
+enough; don’t be
