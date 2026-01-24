@@ -2,4 +2,4 @@
 
 **2026-01-24**
 
-enough; don’t be
+enough; don’t be particular—Here,
