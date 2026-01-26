@@ -2,4 +2,4 @@
 
 **2026-01-26**
 
-I can kick a little!” She
+I can kick a little!” She drew
