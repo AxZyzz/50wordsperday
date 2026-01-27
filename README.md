@@ -2,4 +2,4 @@
 
 **2026-01-27**
 
-she gave one sharp kick, and waited to see
+she gave one sharp kick, and waited to see what
