@@ -2,4 +2,4 @@
 
 **2026-01-28**
 
-was it, old fellow? What happened to you? Tell us all
+was it, old fellow? What happened to you? Tell us all about
