@@ -2,4 +2,4 @@
 
 **2026-01-29**
 
-a Jack-in-the-box, and up I
+a Jack-in-the-box, and up I goes
