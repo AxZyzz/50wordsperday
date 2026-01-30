@@ -2,4 +2,4 @@
 
 **2026-01-30**
 
-and Alice thought to herself, “I wonder what they _will_ do
+and Alice thought to herself, “I wonder what they _will_ do next!
