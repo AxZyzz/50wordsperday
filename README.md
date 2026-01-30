@@ -2,4 +2,4 @@
 
 **2026-01-30**
 
-and Alice thought to herself, “I wonder what they _will_ do next! If they had any sense, they’d take the roof off.” After a
+and Alice thought to herself, “I wonder what they _will_ do next! If they had any sense, they’d take the roof off.” After a minute
