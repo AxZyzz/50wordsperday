@@ -2,4 +2,4 @@
 
 **2026-01-30**
 
-and Alice thought
+and Alice thought to
