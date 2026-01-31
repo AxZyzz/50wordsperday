@@ -2,4 +2,4 @@
 
 **2026-01-31**
 
-Alice; but she had not long to doubt, for the next moment a shower of little pebbles came rattling in at the
+Alice; but she had not long to doubt, for the next moment a shower of little pebbles came rattling in at the window,
