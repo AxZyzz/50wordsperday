@@ -2,4 +2,4 @@
 
 **2026-01-31**
 
-Alice; but she had
+Alice; but she had not
