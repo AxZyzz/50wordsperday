@@ -2,4 +2,4 @@
 
 **2026-02-03**
 
-the house, and found quite a crowd of
+the house, and found quite a crowd of little
