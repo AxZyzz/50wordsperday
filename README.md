@@ -2,4 +2,4 @@
 
 **2026-02-03**
 
-the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill,
+the house, and found quite a crowd of little animals and birds waiting outside. The poor little Lizard, Bill, was
