@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-02-02**
+**2026-02-03**
 
-my size; and as it can’t possibly make me larger, it must make me smaller, I suppose.” So she swallowed one of the cakes, and was delighted to find that she began shrinking directly. As soon as she was small enough to get through the door, she ran out of
+the
