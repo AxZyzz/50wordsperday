@@ -2,4 +2,4 @@
 
 **2026-02-03**
 
-the house,
+the house, and
