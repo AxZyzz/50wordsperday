@@ -2,4 +2,4 @@
 
 **2026-02-04**
 
-she ran off as hard as she could, and soon found herself safe in
+she ran off as hard as she could, and soon found herself safe in a
