@@ -2,4 +2,4 @@
 
 **2026-02-04**
 
-she ran off as hard
+she ran off as hard as
