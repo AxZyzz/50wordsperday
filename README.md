@@ -2,4 +2,4 @@
 
 **2026-02-04**
 
-she ran off
+she ran off as
