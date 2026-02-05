@@ -2,4 +2,4 @@
 
 **2026-02-05**
 
-my way
+my way into
