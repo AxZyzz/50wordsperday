@@ -2,4 +2,4 @@
 
 **2026-02-07**
 
-and she tried hard
+and she tried hard to
