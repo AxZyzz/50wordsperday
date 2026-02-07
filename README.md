@@ -2,4 +2,4 @@
 
 **2026-02-07**
 
-and she tried hard to whistle to it; but she was terribly frightened all
+and she tried hard to whistle to it; but she was terribly frightened all the
