@@ -2,4 +2,4 @@
 
 **2026-02-08**
 
-a little bit of stick,
+a little bit of stick, and
