@@ -2,4 +2,4 @@
 
 **2026-02-08**
 
-a little bit of stick, and held it out to the puppy; whereupon the puppy jumped into the air off all its feet at
+a little bit of stick, and held it out to the puppy; whereupon the puppy jumped into the air off all its feet at once,
