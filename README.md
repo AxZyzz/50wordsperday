@@ -2,4 +2,4 @@
 
 **2026-02-08**
 
-a little bit
+a little bit of
