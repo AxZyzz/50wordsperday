@@ -2,4 +2,4 @@
 
 **2026-02-08**
 
-a little bit of stick, and held it out to the puppy;
+a little bit of stick, and held it out to the puppy; whereupon
