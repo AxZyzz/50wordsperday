@@ -2,4 +2,4 @@
 
 **2026-02-09**
 
-herself from being run over; and the moment she appeared on the other side, the puppy made another rush at the stick, and tumbled head over heels in its
+herself from being run over; and the moment she appeared on the other side, the puppy made another rush at the stick, and tumbled head over heels in its hurry
