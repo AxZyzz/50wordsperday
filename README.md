@@ -2,4 +2,4 @@
 
 **2026-02-09**
 
-herself from
+herself from being
