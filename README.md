@@ -2,4 +2,4 @@
 
 **2026-02-10**
 
-and expecting every moment to be trampled under its feet, ran round
+and expecting every moment to be trampled under its feet, ran round the
