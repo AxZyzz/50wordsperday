@@ -2,4 +2,4 @@
 
 **2026-02-11**
 
-sat down a good way off, panting, with its tongue hanging out of
+sat down a good way off, panting, with its tongue hanging out of its
