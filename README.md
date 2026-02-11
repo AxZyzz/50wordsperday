@@ -2,4 +2,4 @@
 
 **2026-02-11**
 
-sat down a good
+sat down a good way
