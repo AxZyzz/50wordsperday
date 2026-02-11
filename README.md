@@ -2,4 +2,4 @@
 
 **2026-02-11**
 
-sat down a good way off, panting, with its tongue hanging out of its mouth, and its great eyes half shut. This seemed to
+sat down a good way off, panting, with its tongue hanging out of its mouth, and its great eyes half shut. This seemed to Alice
