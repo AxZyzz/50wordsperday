@@ -2,4 +2,4 @@
 
 **2026-02-12**
 
-till the puppy’s bark sounded quite faint in
+till the puppy’s bark sounded quite faint in the
