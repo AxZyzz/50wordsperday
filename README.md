@@ -2,4 +2,4 @@
 
 **2026-02-12**
 
-till the puppy’s bark sounded quite faint in the distance. “And yet what a dear
+till the puppy’s bark sounded quite faint in the distance. “And yet what a dear little
