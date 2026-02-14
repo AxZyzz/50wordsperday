@@ -2,4 +2,4 @@
 
 **2026-02-14**
 
-Alice looked all round
+Alice looked all round her
