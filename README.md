@@ -2,4 +2,4 @@
 
 **2026-02-15**
 
-looked under it, and on both sides of it, and behind it, it occurred to her that she might as well look
+looked under it, and on both sides of it, and behind it, it occurred to her that she might as well look and
