@@ -2,4 +2,4 @@
 
 **2026-02-15**
 
-looked under it, and on
+looked under it, and on both
