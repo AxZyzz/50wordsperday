@@ -2,4 +2,4 @@
 
 **2026-02-16**
 
-those of a large
+those of a large blue
