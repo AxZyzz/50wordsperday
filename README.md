@@ -2,4 +2,4 @@
 
 **2026-02-16**
 
-those of a large blue caterpillar, that was sitting on the top with its arms folded, quietly smoking a long hookah, and taking not
+those of a large blue caterpillar, that was sitting on the top with its arms folded, quietly smoking a long hookah, and taking not the
