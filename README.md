@@ -2,4 +2,4 @@
 
 **2026-02-17**
 
-in silence: at last the Caterpillar took the hookah out of its
+in silence: at last the Caterpillar took the hookah out of its mouth,
