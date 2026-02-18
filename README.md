@@ -2,4 +2,4 @@
 
 **2026-02-18**
 
-who I _was_ when I got up this
+who I _was_ when I got up this morning,
