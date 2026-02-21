@@ -2,4 +2,4 @@
 
 **2026-02-21**
 
-know is,
+know is, it
