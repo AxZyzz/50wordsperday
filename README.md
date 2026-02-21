@@ -2,4 +2,4 @@
 
 **2026-02-21**
 
-know is, it would feel very queer to
+know is, it would feel very queer to _me_.”
