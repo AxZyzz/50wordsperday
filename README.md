@@ -2,4 +2,4 @@
 
 **2026-02-22**
 
-“I think, you ought to
+“I think, you ought to tell
