@@ -2,4 +2,4 @@
 
 **2026-02-22**
 
-“I think,
+“I think, you
