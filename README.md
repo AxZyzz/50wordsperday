@@ -2,4 +2,4 @@
 
 **2026-02-24**
 
-as she had nothing else to do, and perhaps after all it might
+as she had nothing else to do, and perhaps after all it might tell
