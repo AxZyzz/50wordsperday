@@ -2,4 +2,4 @@
 
 **2026-02-27**
 
-is right?” “In my youth,” Father William replied to his son, “I feared it might injure the brain;
+is right?” “In my youth,” Father William replied to his son, “I feared it might injure the brain; But,
