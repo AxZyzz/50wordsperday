@@ -2,4 +2,4 @@
 
 **2026-03-02**
 
-each case with my wife; And the muscular strength, which it gave
+each case with my wife; And the muscular strength, which it gave to
