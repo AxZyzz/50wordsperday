@@ -2,4 +2,4 @@
 
 **2026-03-03**
 
-nose— What made you so awfully
+nose— What made you so awfully clever?”
