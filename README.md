@@ -2,4 +2,4 @@
 
 **2026-03-04**
 
-“Not _quite_ right, I’m afraid,” said Alice, timidly; “some of the words have
+“Not _quite_ right, I’m afraid,” said Alice, timidly; “some of the words have got
