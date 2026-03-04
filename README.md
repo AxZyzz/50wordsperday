@@ -2,4 +2,4 @@
 
 **2026-03-04**
 
-“Not _quite_ right, I’m
+“Not _quite_ right, I’m afraid,”
