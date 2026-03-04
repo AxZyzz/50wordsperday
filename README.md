@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-03-03**
+**2026-03-04**
 
-nose— What made you so awfully clever?” “I have answered three questions, and that is enough,” Said his father; “don’t give yourself airs! Do you think I can listen all day to such stuff? Be off, or I’ll kick you down stairs!” “That is not said right,” said the Caterpillar.
+“Not
