@@ -2,4 +2,4 @@
 
 **2026-03-07**
 
-inches
+inches high).
