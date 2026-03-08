@@ -2,4 +2,4 @@
 
 **2026-03-08**
 
-again. This time Alice waited patiently until it chose to
+again. This time Alice waited patiently until it chose to speak
