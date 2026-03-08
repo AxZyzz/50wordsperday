@@ -2,4 +2,4 @@
 
 **2026-03-08**
 
-again. This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of
+again. This time Alice waited patiently until it chose to speak again. In a minute or two the Caterpillar took the hookah out of its
