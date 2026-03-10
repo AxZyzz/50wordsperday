@@ -2,4 +2,4 @@
 
 **2026-03-10**
 
-was out of sight. Alice remained looking thoughtfully
+was out of sight. Alice remained looking thoughtfully at
