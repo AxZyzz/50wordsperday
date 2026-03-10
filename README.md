@@ -2,4 +2,4 @@
 
 **2026-03-10**
 
-was out
+was out of
