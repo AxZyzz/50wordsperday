@@ -2,4 +2,4 @@
 
 **2026-03-12**
 
-foot! She was a good deal frightened by this very sudden change, but she
+foot! She was a good deal frightened by this very sudden change, but she felt
