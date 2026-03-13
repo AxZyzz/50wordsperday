@@ -2,4 +2,4 @@
 
 **2026-03-13**
 
-foot, that there was hardly room to
+foot, that there was hardly room to open
