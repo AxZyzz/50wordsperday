@@ -2,4 +2,4 @@
 
 **2026-03-16**
 
-to follow, except a little shaking among the distant green leaves. As there seemed to be
+to follow, except a little shaking among the distant green leaves. As there seemed to be no
