@@ -2,4 +2,4 @@
 
 **2026-03-17**
 
-like a serpent. She had just succeeded
+like a serpent. She had just succeeded in
