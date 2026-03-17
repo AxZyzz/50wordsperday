@@ -2,4 +2,4 @@
 
 **2026-03-17**
 
-like a serpent. She had just succeeded in curving
+like a serpent. She had just succeeded in curving it
