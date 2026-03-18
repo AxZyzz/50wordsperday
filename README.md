@@ -2,4 +2,4 @@
 
 **2026-03-18**
 
-in a hurry: a large pigeon had flown into her face, and was beating her
+in a hurry: a large pigeon had flown into her face, and was beating her violently
