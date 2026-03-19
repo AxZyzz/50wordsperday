@@ -2,4 +2,4 @@
 
 **2026-03-19**
 
-kind of sob, “I’ve tried
+kind of sob, “I’ve tried every
