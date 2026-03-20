@@ -2,4 +2,4 @@
 
 **2026-03-20**
 
-no pleasing them!” Alice was more and more puzzled, but she
+no pleasing them!” Alice was more and more puzzled, but she thought
