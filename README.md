@@ -2,4 +2,4 @@
 
 **2026-03-22**
 
-thinking I should
+thinking I should be
