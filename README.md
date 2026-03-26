@@ -2,4 +2,4 @@
 
 **2026-03-26**
 
-adding, “You’re looking
+adding, “You’re looking for
