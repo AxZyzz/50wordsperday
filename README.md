@@ -2,4 +2,4 @@
 
 **2026-03-28**
 
-then she had to stop and
+then she had to stop and untwist
