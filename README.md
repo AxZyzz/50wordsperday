@@ -2,4 +2,4 @@
 
 **2026-03-28**
 
-then she had
+then she had to
