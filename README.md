@@ -2,4 +2,4 @@
 
 **2026-03-28**
 
-then she had to stop and untwist it. After a while she remembered that
+then she had to stop and untwist it. After a while she remembered that she
