@@ -2,4 +2,4 @@
 
 **2026-03-31**
 
-this, she came suddenly upon an open place, with a little house
+this, she came suddenly upon an open place, with a little house in
