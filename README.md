@@ -2,4 +2,4 @@
 
 **2026-04-01**
 
-and did not venture to go near the house till
+and did not venture to go near the house till she
