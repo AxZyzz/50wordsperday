@@ -2,4 +2,4 @@
 
 **2026-04-02**
 
-of the wood—(she considered him to be a footman because he was in livery: otherwise, judging by his face
+of the wood—(she considered him to be a footman because he was in livery: otherwise, judging by his face only,
