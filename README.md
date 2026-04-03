@@ -2,4 +2,4 @@
 
 **2026-04-03**
 
-like a frog; and both footmen, Alice noticed, had
+like a frog; and both footmen, Alice noticed, had powdered
