@@ -2,4 +2,4 @@
 
 **2026-04-04**
 
-letter, nearly as large as himself,
+letter, nearly as large as himself, and
