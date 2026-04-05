@@ -2,4 +2,4 @@
 
 **2026-04-05**
 
-An invitation for the Duchess to play croquet.” Then they both bowed low, and their curls got entangled together. Alice
+An invitation for the Duchess to play croquet.” Then they both bowed low, and their curls got entangled together. Alice laughed
