@@ -2,4 +2,4 @@
 
 **2026-04-05**
 
-An invitation for
+An invitation for the
