@@ -2,4 +2,4 @@
 
 **2026-04-06**
 
-and the other was sitting on the ground near the door, staring stupidly up into the sky. Alice went timidly up
+and the other was sitting on the ground near the door, staring stupidly up into the sky. Alice went timidly up to
