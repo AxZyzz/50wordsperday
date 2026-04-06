@@ -2,4 +2,4 @@
 
 **2026-04-06**
 
-and the other was
+and the other was sitting
