@@ -2,4 +2,4 @@
 
 **2026-04-06**
 
-and the other was sitting on the ground near the door,
+and the other was sitting on the ground near the door, staring
