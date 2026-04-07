@@ -2,4 +2,4 @@
 
 **2026-04-07**
 
-door as you are; secondly,
+door as you are; secondly, because
