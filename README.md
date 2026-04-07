@@ -2,4 +2,4 @@
 
 **2026-04-07**
 
-door as you are; secondly, because they’re making such a noise
+door as you are; secondly, because they’re making such a noise inside,
