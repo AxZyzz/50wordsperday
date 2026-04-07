@@ -2,4 +2,4 @@
 
 **2026-04-07**
 
-door as you are; secondly, because
+door as you are; secondly, because they’re
