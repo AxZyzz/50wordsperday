@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-04-07**
+**2026-04-08**
 
-door as you are; secondly, because they’re making such a noise inside, no one could possibly hear you.” And certainly there _was_ a most extraordinary noise going on within—a constant howling and sneezing, and every now and then a great crash, as if a dish or kettle had been broken
+to
