@@ -2,4 +2,4 @@
 
 **2026-04-09**
 
-you know.” He was looking up into the sky all the
+you know.” He was looking up into the sky all the time
