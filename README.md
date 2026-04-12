@@ -2,4 +2,4 @@
 
 **2026-04-12**
 
-know.” It was, no doubt: only Alice did not like to be told
+know.” It was, no doubt: only Alice did not like to be told so.
