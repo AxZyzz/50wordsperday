@@ -2,4 +2,4 @@
 
 **2026-04-12**
 
-know.” It
+know.” It was,
