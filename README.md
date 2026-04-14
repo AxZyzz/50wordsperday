@@ -2,4 +2,4 @@
 
 **2026-04-14**
 
-The door led right into a large kitchen, which
+The door led right into a large kitchen, which was
