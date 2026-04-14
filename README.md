@@ -2,4 +2,4 @@
 
 **2026-04-14**
 
-The door led right
+The door led right into
