@@ -2,4 +2,4 @@
 
 **2026-04-15**
 
-soup. “There’s certainly too much pepper in that soup!” Alice said to herself, as well as she could for
+soup. “There’s certainly too much pepper in that soup!” Alice said to herself, as well as she could for sneezing.
