@@ -2,4 +2,4 @@
 
 **2026-04-15**
 
-soup. “There’s certainly too much
+soup. “There’s certainly too much pepper
