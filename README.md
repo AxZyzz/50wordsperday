@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-04-14**
+**2026-04-15**
 
-The door led right into a large kitchen, which was full of smoke from one end to the other: the Duchess was sitting on a three-legged stool in the middle, nursing a baby; the cook was leaning over the fire, stirring a large cauldron which seemed to be full of
+soup.
