@@ -2,4 +2,4 @@
 
 **2026-04-16**
 
-The only things in the kitchen that did not sneeze, were the cook, and a
+The only things in the kitchen that did not sneeze, were the cook, and a large
