@@ -2,4 +2,4 @@
 
 **2026-04-16**
 
-The only things in the kitchen that did
+The only things in the kitchen that did not
