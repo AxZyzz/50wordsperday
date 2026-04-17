@@ -2,4 +2,4 @@
 
 **2026-04-17**
 
-for her to speak first,
+for her to speak first, “why
