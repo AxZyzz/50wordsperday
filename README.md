@@ -2,4 +2,4 @@
 
 **2026-04-17**
 
-for her to speak
+for her to speak first,
