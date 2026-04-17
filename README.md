@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-04-16**
+**2026-04-17**
 
-The only things in the kitchen that did not sneeze, were the cook, and a large cat which was sitting on the hearth and grinning from ear to ear. “Please would you tell me,” said Alice, a little timidly, for she was not quite sure whether it was good manners
+for
