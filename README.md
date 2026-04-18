@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-04-17**
+**2026-04-18**
 
-for her to speak first, “why your cat grins like that?” “It’s a Cheshire cat,” said the Duchess, “and that’s why. Pig!” She said the last word with such sudden violence that Alice quite jumped; but she saw in another moment that it was addressed to the baby, and not
+to
