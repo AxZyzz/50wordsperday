@@ -2,4 +2,4 @@
 
 **2026-04-18**
 
-to her, so
+to her, so she
