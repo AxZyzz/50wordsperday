@@ -2,4 +2,4 @@
 
 **2026-04-18**
 
-to her, so she took courage, and
+to her, so she took courage, and went
