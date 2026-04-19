@@ -2,4 +2,4 @@
 
 **2026-04-19**
 
-quite pleased to have got into a conversation. “You don’t know much,” said the
+quite pleased to have got into a conversation. “You don’t know much,” said the Duchess;
