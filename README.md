@@ -2,4 +2,4 @@
 
 **2026-04-19**
 
-quite pleased to have got into
+quite pleased to have got into a
