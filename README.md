@@ -2,4 +2,4 @@
 
 **2026-04-19**
 
-quite pleased to
+quite pleased to have
