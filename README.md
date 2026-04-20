@@ -2,4 +2,4 @@
 
 **2026-04-20**
 
-on one, the cook took the cauldron of soup off the fire, and at once
+on one, the cook took the cauldron of soup off the fire, and at once set
