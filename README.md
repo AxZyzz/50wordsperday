@@ -2,4 +2,4 @@
 
 **2026-04-20**
 
-on one, the cook took
+on one, the cook took the
