@@ -2,4 +2,4 @@
 
 **2026-04-21**
 
-they hit her;
+they hit her; and
