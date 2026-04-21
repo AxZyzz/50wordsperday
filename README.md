@@ -2,4 +2,4 @@
 
 **2026-04-21**
 
-they hit her; and the baby was howling
+they hit her; and the baby was howling so
