@@ -2,4 +2,4 @@
 
 **2026-04-23**
 
-get an
+get an opportunity
