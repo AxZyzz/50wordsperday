@@ -2,4 +2,4 @@
 
 **2026-04-23**
 
-get an opportunity of showing off a little of her knowledge. “Just think of what
+get an opportunity of showing off a little of her knowledge. “Just think of what work
