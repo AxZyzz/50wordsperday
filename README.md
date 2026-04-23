@@ -2,4 +2,4 @@
 
 **2026-04-23**
 
-get an opportunity of
+get an opportunity of showing
