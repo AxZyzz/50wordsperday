@@ -2,4 +2,4 @@
 
 **2026-04-24**
 
-anxiously at the cook, to see if she meant
+anxiously at the cook, to see if she meant to
