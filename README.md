@@ -2,4 +2,4 @@
 
 **2026-04-25**
 
-could abide figures!”
+could abide figures!” And
