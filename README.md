@@ -2,4 +2,4 @@
 
 **2026-04-25**
 
-could abide figures!” And with that she began nursing her child again, singing a sort
+could abide figures!” And with that she began nursing her child again, singing a sort of
