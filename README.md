@@ -2,4 +2,4 @@
 
 **2026-04-26**
 
-it to annoy, Because he knows it teases.” CHORUS. (In which the
+it to annoy, Because he knows it teases.” CHORUS. (In which the cook
