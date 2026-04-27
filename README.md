@@ -2,4 +2,4 @@
 
 **2026-04-27**
 
-hear the
+hear the words:—
