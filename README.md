@@ -2,4 +2,4 @@
 
 **2026-04-27**
 
-hear the words:—
+hear the words:— “I
