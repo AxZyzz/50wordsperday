@@ -2,4 +2,4 @@
 
 **2026-04-27**
 
-hear the words:— “I speak severely to my boy,
+hear the words:— “I speak severely to my boy, I
