@@ -2,4 +2,4 @@
 
 **2026-04-27**
 
-hear the words:— “I speak severely to my boy, I beat him when he
+hear the words:— “I speak severely to my boy, I beat him when he sneezes;
