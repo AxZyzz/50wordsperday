@@ -2,4 +2,4 @@
 
 **2026-04-28**
 
-she spoke. “I must go and get ready
+she spoke. “I must go and get ready to
