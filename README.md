@@ -2,4 +2,4 @@
 
 **2026-04-29**
 
-creature, and held out its arms and legs in all directions, “just like a
+creature, and held out its arms and legs in all directions, “just like a star-fish,”
