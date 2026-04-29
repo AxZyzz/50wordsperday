@@ -2,4 +2,4 @@
 
 **2026-04-29**
 
-creature, and held out its arms and legs in
+creature, and held out its arms and legs in all
