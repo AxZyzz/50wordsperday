@@ -2,4 +2,4 @@
 
 **2026-04-30**
 
-was as much as she could do to hold it. As soon as she had made out the proper way of nursing it, (which was to twist it up into a
+was as much as she could do to hold it. As soon as she had made out the proper way of nursing it, (which was to twist it up into a sort
