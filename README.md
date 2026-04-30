@@ -2,4 +2,4 @@
 
 **2026-04-30**
 
-was as much
+was as much as
