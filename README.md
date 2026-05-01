@@ -2,4 +2,4 @@
 
 **2026-05-01**
 
-its undoing itself,) she carried it out into the
+its undoing itself,) she carried it out into the open
