@@ -2,4 +2,4 @@
 
 **2026-05-03**
 
-doubt that it had a _very_ turn-up nose, much more like a snout than a real nose; also its eyes
+doubt that it had a _very_ turn-up nose, much more like a snout than a real nose; also its eyes were
