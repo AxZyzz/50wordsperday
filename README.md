@@ -2,4 +2,4 @@
 
 **2026-05-05**
 
-say which),
+say which), and
