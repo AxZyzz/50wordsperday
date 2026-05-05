@@ -2,4 +2,4 @@
 
 **2026-05-05**
 
-say which), and they went on for some while in
+say which), and they went on for some while in silence.
