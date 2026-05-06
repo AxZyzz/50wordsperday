@@ -2,4 +2,4 @@
 
 **2026-05-06**
 
-time there could be _no_ mistake about it:
+time there could be _no_ mistake about it: it
