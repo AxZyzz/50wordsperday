@@ -2,4 +2,4 @@
 
 **2026-05-06**
 
-time there could be
+time there could be _no_
