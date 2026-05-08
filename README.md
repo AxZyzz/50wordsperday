@@ -2,4 +2,4 @@
 
 **2026-05-08**
 
-“if one only knew the right way
+“if one only knew the right way to
