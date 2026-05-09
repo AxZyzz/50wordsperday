@@ -2,4 +2,4 @@
 
 **2026-05-09**
 
-claws and a great many teeth, so she felt that it ought to be treated with respect. “Cheshire Puss,” she began, rather
+claws and a great many teeth, so she felt that it ought to be treated with respect. “Cheshire Puss,” she began, rather timidly,
