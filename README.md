@@ -2,4 +2,4 @@
 
 **2026-05-11**
 
-“—so long as I get _somewhere_,” Alice added as an
+“—so long as I get _somewhere_,” Alice added as an explanation.
