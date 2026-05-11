@@ -2,4 +2,4 @@
 
 **2026-05-11**
 
-“—so long as I get
+“—so long as I get _somewhere_,”
