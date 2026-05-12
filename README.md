@@ -2,4 +2,4 @@
 
 **2026-05-12**
 
-Cat said, waving its right paw round, “lives a Hatter: and in _that_ direction,” waving the
+Cat said, waving its right paw round, “lives a Hatter: and in _that_ direction,” waving the other
