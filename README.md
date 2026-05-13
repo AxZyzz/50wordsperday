@@ -2,4 +2,4 @@
 
 **2026-05-13**
 
-mad here. I’m mad. You’re mad.” “How do you know
+mad here. I’m mad. You’re mad.” “How do you know I’m
