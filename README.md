@@ -2,4 +2,4 @@
 
 **2026-05-14**
 
-the Cat, “a dog’s not
+the Cat, “a dog’s not mad.
