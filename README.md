@@ -2,4 +2,4 @@
 
 **2026-05-15**
 
-mad.” “_I_ call it purring,
+mad.” “_I_ call it purring, not
