@@ -2,4 +2,4 @@
 
 **2026-05-16**
 
-not much surprised at this, she
+not much surprised at this, she was
