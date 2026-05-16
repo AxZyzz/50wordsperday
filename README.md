@@ -2,4 +2,4 @@
 
 **2026-05-16**
 
-not much surprised at this, she was getting so used to queer things happening.
+not much surprised at this, she was getting so used to queer things happening. While
