@@ -2,4 +2,4 @@
 
 **2026-05-17**
 
-said, just as if it had come back in a natural
+said, just as if it had come back in a natural way.
