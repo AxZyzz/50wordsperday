@@ -2,4 +2,4 @@
 
 **2026-05-17**
 
-said, just
+said, just as
