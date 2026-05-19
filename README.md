@@ -2,4 +2,4 @@
 
 **2026-05-19**
 
-looked up, and there was the Cat again, sitting on a branch of
+looked up, and there was the Cat again, sitting on a branch of a
