@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-05-18**
+**2026-05-19**
 
-which the March Hare was said to live. “I’ve seen hatters before,” she said to herself; “the March Hare will be much the most interesting, and perhaps as this is May it won’t be raving mad—at least not so mad as it was in March.” As she said this, she
+looked
