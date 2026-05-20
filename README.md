@@ -2,4 +2,4 @@
 
 **2026-05-20**
 
-and this time it vanished quite slowly, beginning with the end of the tail, and ending with the grin, which remained some
+and this time it vanished quite slowly, beginning with the end of the tail, and ending with the grin, which remained some time
