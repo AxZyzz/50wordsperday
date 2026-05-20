@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-05-19**
+**2026-05-20**
 
-looked up, and there was the Cat again, sitting on a branch of a tree. “Did you say pig, or fig?” said the Cat. “I said pig,” replied Alice; “and I wish you wouldn’t keep appearing and vanishing so suddenly: you make one quite giddy.” “All right,” said the Cat;
+and
