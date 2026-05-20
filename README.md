@@ -2,4 +2,4 @@
 
 **2026-05-20**
 
-and this time it vanished quite slowly, beginning with the end of the
+and this time it vanished quite slowly, beginning with the end of the tail,
