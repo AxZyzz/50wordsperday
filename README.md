@@ -2,4 +2,4 @@
 
 **2026-05-20**
 
-and this time it vanished quite slowly, beginning
+and this time it vanished quite slowly, beginning with
