@@ -2,4 +2,4 @@
 
 **2026-05-21**
 
-curious thing I ever
+curious thing I ever saw
