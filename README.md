@@ -2,4 +2,4 @@
 
 **2026-05-21**
 
-curious thing I ever saw in my life!” She had not gone much farther before she
+curious thing I ever saw in my life!” She had not gone much farther before she came
