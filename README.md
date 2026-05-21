@@ -2,4 +2,4 @@
 
 **2026-05-21**
 
-curious thing I ever saw in my life!” She had
+curious thing I ever saw in my life!” She had not
