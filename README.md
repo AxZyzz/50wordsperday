@@ -2,4 +2,4 @@
 
 **2026-05-23**
 
-after all! I almost wish I’d gone to see the Hatter instead!” CHAPTER VII. A Mad Tea-Party There was
+after all! I almost wish I’d gone to see the Hatter instead!” CHAPTER VII. A Mad Tea-Party There was a
