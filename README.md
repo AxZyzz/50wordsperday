@@ -2,4 +2,4 @@
 
 **2026-05-24**
 
-asleep, and the other two were using it as a cushion, resting their
+asleep, and the other two were using it as a cushion, resting their elbows
