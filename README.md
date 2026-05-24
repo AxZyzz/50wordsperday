@@ -2,4 +2,4 @@
 
 **2026-05-24**
 
-asleep, and the other two
+asleep, and the other two were
