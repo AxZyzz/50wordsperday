@@ -2,4 +2,4 @@
 
 **2026-05-25**
 
-at one corner
+at one corner of
