@@ -2,4 +2,4 @@
 
 **2026-05-25**
 
-at one corner of it:
+at one corner of it: “No
