@@ -2,4 +2,4 @@
 
 **2026-05-25**
 
-at one corner of it: “No room! No room!” they
+at one corner of it: “No room! No room!” they cried
