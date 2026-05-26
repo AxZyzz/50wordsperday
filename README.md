@@ -2,4 +2,4 @@
 
 **2026-05-26**
 
-looked all round the table, but there was nothing on it but tea.
+looked all round the table, but there was nothing on it but tea. “I
