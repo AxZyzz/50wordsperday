@@ -2,4 +2,4 @@
 
 **2026-05-27**
 
-being invited,” said
+being invited,” said the
