@@ -2,4 +2,4 @@
 
 **2026-05-28**
 
-should learn not
+should learn not to
