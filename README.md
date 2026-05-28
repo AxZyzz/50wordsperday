@@ -2,4 +2,4 @@
 
 **2026-05-28**
 
-should learn not to make personal
+should learn not to make personal remarks,”
