@@ -2,4 +2,4 @@
 
 **2026-05-29**
 
-asking riddles.—I believe I can guess that,” she added
+asking riddles.—I believe I can guess that,” she added aloud.
