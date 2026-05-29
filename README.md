@@ -2,4 +2,4 @@
 
 **2026-05-29**
 
-asking riddles.—I believe I can guess that,” she added aloud. “Do you mean that you think you can find out the
+asking riddles.—I believe I can guess that,” she added aloud. “Do you mean that you think you can find out the answer
