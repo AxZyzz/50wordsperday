@@ -2,4 +2,4 @@
 
 **2026-05-30**
 
-least—at least I mean what I say—that’s the same
+least—at least I mean what I say—that’s the same thing,
