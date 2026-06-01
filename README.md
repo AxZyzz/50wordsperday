@@ -2,4 +2,4 @@
 
 **2026-06-01**
 
-I breathe’!” “It _is_ the same
+I breathe’!” “It _is_ the same thing
