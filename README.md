@@ -2,4 +2,4 @@
 
 **2026-06-02**
 
-day of the month is it?” he said, turning to Alice: he had taken his
+day of the month is it?” he said, turning to Alice: he had taken his watch
