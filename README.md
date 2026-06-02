@@ -2,4 +2,4 @@
 
 **2026-06-02**
 
-day of the
+day of the month
