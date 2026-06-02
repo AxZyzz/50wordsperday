@@ -2,4 +2,4 @@
 
 **2026-06-02**
 
-day of the month is it?” he
+day of the month is it?” he said,
