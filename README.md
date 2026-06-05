@@ -2,4 +2,4 @@
 
 **2026-06-05**
 
-over his shoulder
+over his shoulder with
