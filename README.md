@@ -2,4 +2,4 @@
 
 **2026-06-06**
 
-because it stays the same year for such a long time
+because it stays the same year for such a long time together.”
