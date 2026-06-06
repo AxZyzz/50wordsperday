@@ -2,4 +2,4 @@
 
 **2026-06-06**
 
-because it stays the
+because it stays the same
