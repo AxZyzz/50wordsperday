@@ -2,4 +2,4 @@
 
 **2026-06-07**
 
-said, as politely
+said, as politely as
