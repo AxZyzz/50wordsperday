@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-06-07**
+**2026-06-08**
 
-said, as politely as she could. “The Dormouse is asleep again,” said the Hatter, and he poured a little hot tea upon its nose. The Dormouse shook its head impatiently, and said, without opening its eyes, “Of course, of course; just what I was going to remark myself.” “Have you
+guessed
