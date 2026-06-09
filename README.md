@@ -2,4 +2,4 @@
 
 **2026-06-09**
 
-“than waste it in asking riddles that have
+“than waste it in asking riddles that have no
