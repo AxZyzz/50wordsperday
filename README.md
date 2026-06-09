@@ -2,4 +2,4 @@
 
 **2026-06-09**
 
-“than waste it in asking riddles that have no answers.” “If you knew Time
+“than waste it in asking riddles that have no answers.” “If you knew Time as
