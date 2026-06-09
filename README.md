@@ -2,4 +2,4 @@
 
 **2026-06-09**
 
-“than waste it
+“than waste it in
