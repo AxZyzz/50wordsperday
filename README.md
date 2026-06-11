@@ -2,4 +2,4 @@
 
 **2026-06-11**
 
-anything you liked with the clock. For instance, suppose it were nine o’clock in the morning, just time to begin lessons: you’d only
+anything you liked with the clock. For instance, suppose it were nine o’clock in the morning, just time to begin lessons: you’d only have
