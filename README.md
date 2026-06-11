@@ -2,4 +2,4 @@
 
 **2026-06-11**
 
-anything you liked with the clock. For instance, suppose it were nine
+anything you liked with the clock. For instance, suppose it were nine o’clock
