@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-06-11**
+**2026-06-12**
 
-anything you liked with the clock. For instance, suppose it were nine o’clock in the morning, just time to begin lessons: you’d only have to whisper a hint to Time, and round goes the clock in a twinkling! Half-past one, time for dinner!” (“I only wish it was,” the March
+Hare
