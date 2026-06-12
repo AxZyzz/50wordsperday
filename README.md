@@ -2,4 +2,4 @@
 
 **2026-06-12**
 
-Hare said to itself in
+Hare said to itself in a
