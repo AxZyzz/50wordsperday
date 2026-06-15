@@ -2,4 +2,4 @@
 
 **2026-06-15**
 
-and began singing
+and began singing in
