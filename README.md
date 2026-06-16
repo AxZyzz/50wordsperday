@@ -2,4 +2,4 @@
 
 **2026-06-16**
 
-head!’” “How dreadfully savage!” exclaimed
+head!’” “How dreadfully savage!” exclaimed Alice.
