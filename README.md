@@ -2,4 +2,4 @@
 
 **2026-06-19**
 
-“Wake up, Dormouse!” And they pinched it on both sides at once. The Dormouse slowly opened
+“Wake up, Dormouse!” And they pinched it on both sides at once. The Dormouse slowly opened his
