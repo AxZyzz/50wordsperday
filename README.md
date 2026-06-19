@@ -2,4 +2,4 @@
 
 **2026-06-19**
 
-“Wake up, Dormouse!” And
+“Wake up, Dormouse!” And they
