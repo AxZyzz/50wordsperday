@@ -2,4 +2,4 @@
 
 **2026-06-20**
 
-be quick about
+be quick about it,”
