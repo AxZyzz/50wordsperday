@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-06-20**
+**2026-06-21**
 
-be quick about it,” added the Hatter, “or you’ll be asleep again before it’s done.” “Once upon a time there were three little sisters,” the Dormouse began in a great hurry; “and their names were Elsie, Lacie, and Tillie; and they lived at the bottom of a well—” “What did
+they
