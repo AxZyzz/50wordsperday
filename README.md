@@ -2,4 +2,4 @@
 
 **2026-06-22**
 
-“_very_ ill.” Alice tried to fancy to herself
+“_very_ ill.” Alice tried to fancy to herself what
