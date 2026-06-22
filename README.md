@@ -2,4 +2,4 @@
 
 **2026-06-22**
 
-“_very_ ill.” Alice tried to fancy to herself what such an extraordinary way of living
+“_very_ ill.” Alice tried to fancy to herself what such an extraordinary way of living would
