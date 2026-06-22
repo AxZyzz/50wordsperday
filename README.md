@@ -2,4 +2,4 @@
 
 **2026-06-22**
 
-“_very_ ill.” Alice
+“_very_ ill.” Alice tried
