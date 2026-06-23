@@ -2,4 +2,4 @@
 
 **2026-06-23**
 
-earnestly. “I’ve had nothing
+earnestly. “I’ve had nothing yet,”
