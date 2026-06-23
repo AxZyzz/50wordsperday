@@ -2,4 +2,4 @@
 
 **2026-06-23**
 
-earnestly. “I’ve had nothing yet,” Alice replied in an offended
+earnestly. “I’ve had nothing yet,” Alice replied in an offended tone,
