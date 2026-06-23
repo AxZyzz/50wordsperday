@@ -2,4 +2,4 @@
 
 **2026-06-23**
 
-earnestly.
+earnestly. “I’ve
