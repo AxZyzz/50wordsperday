@@ -2,4 +2,4 @@
 
 **2026-06-24**
 
-not quite know what to say to this:
+not quite know what to say to this: so
