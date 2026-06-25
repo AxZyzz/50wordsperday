@@ -2,4 +2,4 @@
 
 **2026-06-25**
 
-then said, “It was
+then said, “It was a
