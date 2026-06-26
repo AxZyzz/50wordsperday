@@ -2,4 +2,4 @@
 
 **2026-06-26**
 
-“I won’t interrupt again. I dare
+“I won’t interrupt again. I dare say
