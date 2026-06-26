@@ -2,4 +2,4 @@
 
 **2026-06-26**
 
-“I won’t
+“I won’t interrupt
