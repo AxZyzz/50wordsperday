@@ -2,4 +2,4 @@
 
 **2026-06-27**
 
-considering
+considering at
