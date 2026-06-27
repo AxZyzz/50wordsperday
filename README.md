@@ -2,4 +2,4 @@
 
 **2026-06-27**
 
-considering at all this time. “I want a clean cup,” interrupted
+considering at all this time. “I want a clean cup,” interrupted the
