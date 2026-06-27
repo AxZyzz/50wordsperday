@@ -2,4 +2,4 @@
 
 **2026-06-27**
 
-considering at all this time.
+considering at all this time. “I
