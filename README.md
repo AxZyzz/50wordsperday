@@ -2,4 +2,4 @@
 
 **2026-06-28**
 
-Hatter was the
+Hatter was the only
