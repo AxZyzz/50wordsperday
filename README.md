@@ -2,4 +2,4 @@
 
 **2026-06-28**
 
-Hatter was the only one who got any advantage from the change: and Alice was a good
+Hatter was the only one who got any advantage from the change: and Alice was a good deal
