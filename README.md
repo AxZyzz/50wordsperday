@@ -2,4 +2,4 @@
 
 **2026-06-29**
 
-don’t understand. Where did
+don’t understand. Where did they
