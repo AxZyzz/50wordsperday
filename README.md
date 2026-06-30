@@ -2,4 +2,4 @@
 
 **2026-06-30**
 
-remark. “Of
+remark. “Of course
