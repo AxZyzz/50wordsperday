@@ -2,4 +2,4 @@
 
 **2026-06-30**
 
-remark. “Of course they were,” said
+remark. “Of course they were,” said the
