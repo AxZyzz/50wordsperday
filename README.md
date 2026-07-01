@@ -2,4 +2,4 @@
 
 **2026-07-01**
 
-they drew all manner of
+they drew all manner of things—everything
