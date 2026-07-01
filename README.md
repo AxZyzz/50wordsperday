@@ -2,4 +2,4 @@
 
 **2026-07-01**
 
-they drew
+they drew all
