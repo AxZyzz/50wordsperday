@@ -2,4 +2,4 @@
 
 **2026-07-01**
 
-they drew all manner of things—everything that begins with an M—” “Why with an M?” said Alice. “Why
+they drew all manner of things—everything that begins with an M—” “Why with an M?” said Alice. “Why not?”
