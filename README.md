@@ -2,4 +2,4 @@
 
 **2026-07-01**
 
-they drew all manner of things—everything that begins
+they drew all manner of things—everything that begins with
