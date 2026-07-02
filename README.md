@@ -2,4 +2,4 @@
 
 **2026-07-02**
 
-woke up again with a little shriek, and went on: “—that begins with an M, such as
+woke up again with a little shriek, and went on: “—that begins with an M, such as mouse-traps,
