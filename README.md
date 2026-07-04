@@ -2,4 +2,4 @@
 
 **2026-07-04**
 
-her going, though
+her going, though she
