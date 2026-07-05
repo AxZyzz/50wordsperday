@@ -2,4 +2,4 @@
 
 **2026-07-05**
 
-wood. “It’s the stupidest tea-party I ever was at in all my
+wood. “It’s the stupidest tea-party I ever was at in all my life!”
