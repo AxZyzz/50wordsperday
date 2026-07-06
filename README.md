@@ -2,4 +2,4 @@
 
 **2026-07-06**
 
-once.” And in she went. Once more she found herself in the long hall,
+once.” And in she went. Once more she found herself in the long hall, and
