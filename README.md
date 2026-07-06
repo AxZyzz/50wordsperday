@@ -2,4 +2,4 @@
 
 **2026-07-06**
 
-once.” And in she went. Once more she found herself in the long hall, and close to the little glass table. “Now, I’ll manage better this time,”
+once.” And in she went. Once more she found herself in the long hall, and close to the little glass table. “Now, I’ll manage better this time,” she
