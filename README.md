@@ -2,4 +2,4 @@
 
 **2026-07-06**
 
-once.” And in she
+once.” And in she went.
