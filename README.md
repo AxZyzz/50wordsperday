@@ -2,4 +2,4 @@
 
 **2026-07-07**
 
-went to work nibbling at the mushroom (she had kept a piece
+went to work nibbling at the mushroom (she had kept a piece of
