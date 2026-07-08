@@ -2,4 +2,4 @@
 
 **2026-07-08**
 
-VIII. The Queen’s Croquet-Ground A large rose-tree stood
+VIII. The Queen’s Croquet-Ground A large rose-tree stood near
