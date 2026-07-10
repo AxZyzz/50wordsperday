@@ -2,4 +2,4 @@
 
 **2026-07-10**
 
-on others!” “_You’d_ better not
+on others!” “_You’d_ better not talk!”
