@@ -2,4 +2,4 @@
 
 **2026-07-13**
 
-a white one in by mistake; and if the Queen was to find it out,
+a white one in by mistake; and if the Queen was to find it out, we
