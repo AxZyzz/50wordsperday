@@ -2,4 +2,4 @@
 
 **2026-07-13**
 
-a white one in by mistake; and
+a white one in by mistake; and if
