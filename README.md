@@ -2,4 +2,4 @@
 
 **2026-07-14**
 
-out “The Queen! The Queen!” and
+out “The Queen! The Queen!” and the
