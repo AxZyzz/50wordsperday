@@ -2,4 +2,4 @@
 
 **2026-07-14**
 
-out “The
+out “The Queen!
