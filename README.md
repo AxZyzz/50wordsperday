@@ -2,4 +2,4 @@
 
 **2026-07-14**
 
-out “The Queen! The Queen!” and the three gardeners instantly threw themselves flat
+out “The Queen! The Queen!” and the three gardeners instantly threw themselves flat upon
