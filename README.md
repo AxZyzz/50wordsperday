@@ -2,4 +2,4 @@
 
 **2026-07-15**
 
-their hands and feet at the corners: next the ten courtiers; these were ornamented all over
+their hands and feet at the corners: next the ten courtiers; these were ornamented all over with
