@@ -2,4 +2,4 @@
 
 **2026-07-15**
 
-their hands and feet at the corners: next the ten courtiers; these
+their hands and feet at the corners: next the ten courtiers; these were
