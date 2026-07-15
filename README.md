@@ -2,4 +2,4 @@
 
 **2026-07-15**
 
-their hands and feet at the
+their hands and feet at the corners:
