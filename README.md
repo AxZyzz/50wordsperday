@@ -2,4 +2,4 @@
 
 **2026-07-15**
 
-their hands and
+their hands and feet
