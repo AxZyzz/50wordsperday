@@ -2,4 +2,4 @@
 
 **2026-07-16**
 
-couples: they were all ornamented with hearts. Next came the guests, mostly Kings and Queens, and among them Alice recognised the
+couples: they were all ornamented with hearts. Next came the guests, mostly Kings and Queens, and among them Alice recognised the White
