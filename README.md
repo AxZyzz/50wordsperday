@@ -2,4 +2,4 @@
 
 **2026-07-16**
 
-couples: they
+couples: they were
