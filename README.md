@@ -2,4 +2,4 @@
 
 **2026-07-16**
 
-couples: they were all ornamented
+couples: they were all ornamented with
