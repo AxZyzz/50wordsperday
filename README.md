@@ -2,4 +2,4 @@
 
 **2026-07-16**
 
-couples: they were all ornamented with hearts. Next
+couples: they were all ornamented with hearts. Next came
