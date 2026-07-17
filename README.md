@@ -2,4 +2,4 @@
 
 **2026-07-17**
 
-the King’s crown on a crimson velvet cushion; and, last of all this
+the King’s crown on a crimson velvet cushion; and, last of all this grand
