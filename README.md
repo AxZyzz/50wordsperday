@@ -2,4 +2,4 @@
 
 **2026-07-18**
 
-a rule at processions; “and
+a rule at processions; “and besides,
