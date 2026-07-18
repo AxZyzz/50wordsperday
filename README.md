@@ -2,4 +2,4 @@
 
 **2026-07-18**
 
-a rule at
+a rule at processions;
