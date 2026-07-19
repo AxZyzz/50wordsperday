@@ -2,4 +2,4 @@
 
 **2026-07-19**
 
-stopped and looked at her, and the Queen said severely “Who is this?” She said it to the Knave of Hearts, who only bowed and smiled in reply. “Idiot!” said the Queen, tossing
+stopped and looked at her, and the Queen said severely “Who is this?” She said it to the Knave of Hearts, who only bowed and smiled in reply. “Idiot!” said the Queen, tossing her
