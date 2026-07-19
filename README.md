@@ -2,4 +2,4 @@
 
 **2026-07-19**
 
-stopped and looked at her, and the
+stopped and looked at her, and the Queen
