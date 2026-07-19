@@ -2,4 +2,4 @@
 
 **2026-07-19**
 
-stopped and looked at her, and the Queen said
+stopped and looked at her, and the Queen said severely
