@@ -2,4 +2,4 @@
 
 **2026-07-19**
 
-stopped and looked at her, and
+stopped and looked at her, and the
