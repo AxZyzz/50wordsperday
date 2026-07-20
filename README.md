@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-07-19**
+**2026-07-20**
 
-stopped and looked at her, and the Queen said severely “Who is this?” She said it to the Knave of Hearts, who only bowed and smiled in reply. “Idiot!” said the Queen, tossing her head impatiently; and, turning to Alice, she went on, “What’s your name, child?” “My name is
+Alice,
