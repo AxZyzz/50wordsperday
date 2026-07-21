@@ -2,4 +2,4 @@
 
 **2026-07-21**
 
-as they
+as they were
