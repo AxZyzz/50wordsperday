@@ -2,4 +2,4 @@
 
 **2026-07-21**
 
-as they were lying on
+as they were lying on their
