@@ -2,4 +2,4 @@
 
 **2026-07-22**
 
-courage. “It’s no
+courage. “It’s no business
