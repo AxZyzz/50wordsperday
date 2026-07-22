@@ -2,4 +2,4 @@
 
 **2026-07-22**
 
-courage. “It’s no business of _mine_.” The Queen turned
+courage. “It’s no business of _mine_.” The Queen turned crimson
