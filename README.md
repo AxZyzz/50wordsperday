@@ -2,4 +2,4 @@
 
 **2026-07-22**
 
-courage. “It’s
+courage. “It’s no
