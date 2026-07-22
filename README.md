@@ -2,4 +2,4 @@
 
 **2026-07-22**
 
-courage. “It’s no business of
+courage. “It’s no business of _mine_.”
