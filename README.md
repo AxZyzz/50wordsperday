@@ -2,4 +2,4 @@
 
 **2026-07-23**
 
-and timidly said “Consider, my dear: she is only a child!” The Queen turned
+and timidly said “Consider, my dear: she is only a child!” The Queen turned angrily
