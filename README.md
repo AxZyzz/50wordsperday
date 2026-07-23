@@ -2,4 +2,4 @@
 
 **2026-07-23**
 
-and timidly said “Consider, my dear: she is only
+and timidly said “Consider, my dear: she is only a
