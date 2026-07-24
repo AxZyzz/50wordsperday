@@ -2,4 +2,4 @@
 
 **2026-07-24**
 
-jumped up, and began
+jumped up, and began bowing
