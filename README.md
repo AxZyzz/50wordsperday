@@ -2,4 +2,4 @@
 
 **2026-07-24**
 
-jumped up, and began bowing to the King, the Queen, the royal children, and
+jumped up, and began bowing to the King, the Queen, the royal children, and everybody
