@@ -2,4 +2,4 @@
 
 **2026-07-25**
 
-very humble tone, going down on one knee as he spoke,
+very humble tone, going down on one knee as he spoke, “we
