@@ -2,4 +2,4 @@
 
 **2026-07-26**
 
-for protection. “You
+for protection. “You shan’t
