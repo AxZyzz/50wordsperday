@@ -2,4 +2,4 @@
 
 **2026-07-26**
 
-for protection. “You shan’t be
+for protection. “You shan’t be beheaded!”
