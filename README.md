@@ -2,4 +2,4 @@
 
 **2026-07-27**
 
-gone, if it please your Majesty!” the
+gone, if it please your Majesty!” the soldiers
