@@ -2,4 +2,4 @@
 
 **2026-07-27**
 
-gone, if it please your Majesty!” the soldiers shouted in reply. “That’s right!” shouted the Queen. “Can you play croquet?” The soldiers were silent, and
+gone, if it please your Majesty!” the soldiers shouted in reply. “That’s right!” shouted the Queen. “Can you play croquet?” The soldiers were silent, and looked
