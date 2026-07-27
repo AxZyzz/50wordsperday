@@ -2,4 +2,4 @@
 
 **2026-07-27**
 
-gone, if it please your
+gone, if it please your Majesty!”
