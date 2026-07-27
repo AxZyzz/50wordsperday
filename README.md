@@ -2,4 +2,4 @@
 
 **2026-07-27**
 
-gone, if
+gone, if it
