@@ -2,4 +2,4 @@
 
 **2026-07-28**
 
-wondering very much what would happen next. “It’s—it’s
+wondering very much what would happen next. “It’s—it’s a
