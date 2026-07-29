@@ -2,4 +2,4 @@
 
 **2026-07-29**
 
-looked anxiously over his shoulder as he spoke, and then raised himself upon tiptoe, put his mouth
+looked anxiously over his shoulder as he spoke, and then raised himself upon tiptoe, put his mouth close
