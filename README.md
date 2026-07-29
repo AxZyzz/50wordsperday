@@ -2,4 +2,4 @@
 
 **2026-07-29**
 
-looked anxiously over his shoulder as
+looked anxiously over his shoulder as he
