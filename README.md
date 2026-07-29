@@ -2,4 +2,4 @@
 
 **2026-07-29**
 
-looked anxiously
+looked anxiously over
