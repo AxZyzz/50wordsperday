@@ -2,4 +2,4 @@
 
 **2026-07-31**
 
-places!” shouted the Queen in a voice of thunder,
+places!” shouted the Queen in a voice of thunder, and
