@@ -2,4 +2,4 @@
 
 **2026-08-01**
 
-was all ridges and furrows; the balls
+was all ridges and furrows; the balls were
