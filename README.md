@@ -2,4 +2,4 @@
 
 **2026-08-02**
 
-its body tucked away, comfortably enough, under
+its body tucked away, comfortably enough, under her
