@@ -2,4 +2,4 @@
 
 **2026-08-02**
 
-its body tucked
+its body tucked away,
