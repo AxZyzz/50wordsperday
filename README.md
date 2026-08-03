@@ -2,4 +2,4 @@
 
 **2026-08-03**
 
-such a puzzled expression that she
+such a puzzled expression that she could
