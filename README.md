@@ -2,4 +2,4 @@
 
 **2026-08-04**
 
-was generally a ridge or furrow
+was generally a ridge or furrow in
