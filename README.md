@@ -2,4 +2,4 @@
 
 **2026-08-04**
 
-was
+was generally
