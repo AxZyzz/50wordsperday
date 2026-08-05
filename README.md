@@ -2,4 +2,4 @@
 
 **2026-08-05**
 
-players all played at once without
+players all played at once without waiting
