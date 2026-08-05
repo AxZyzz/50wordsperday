@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-08-04**
+**2026-08-05**
 
-was generally a ridge or furrow in the way wherever she wanted to send the hedgehog to, and, as the doubled-up soldiers were always getting up and walking off to other parts of the ground, Alice soon came to the conclusion that it was a very difficult game indeed. The
+players
