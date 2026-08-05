@@ -2,4 +2,4 @@
 
 **2026-08-05**
 
-players all played at
+players all played at once
