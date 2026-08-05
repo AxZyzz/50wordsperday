@@ -2,4 +2,4 @@
 
 **2026-08-05**
 
-players
+players all
