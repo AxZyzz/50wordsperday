@@ -2,4 +2,4 @@
 
 **2026-08-05**
 
-players all played at once without waiting for turns, quarrelling all the while, and fighting for the hedgehogs; and in
+players all played at once without waiting for turns, quarrelling all the while, and fighting for the hedgehogs; and in a
