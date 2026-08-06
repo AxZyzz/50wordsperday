@@ -2,4 +2,4 @@
 
 **2026-08-06**
 
-minute. Alice began to feel very uneasy: to be
+minute. Alice began to feel very uneasy: to be sure,
