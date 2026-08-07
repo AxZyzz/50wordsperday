@@ -2,4 +2,4 @@
 
 **2026-08-07**
 
-that there’s any one
+that there’s any one left
