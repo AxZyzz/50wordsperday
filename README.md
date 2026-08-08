@@ -2,4 +2,4 @@
 
 **2026-08-08**
 
-made it out to be a grin, and she said to herself “It’s the Cheshire
+made it out to be a grin, and she said to herself “It’s the Cheshire Cat:
