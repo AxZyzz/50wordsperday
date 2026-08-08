@@ -2,4 +2,4 @@
 
 **2026-08-08**
 
-made it out to be a grin,
+made it out to be a grin, and
