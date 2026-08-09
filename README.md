@@ -2,4 +2,4 @@
 
 **2026-08-09**
 
-and then nodded.
+and then nodded. “It’s
