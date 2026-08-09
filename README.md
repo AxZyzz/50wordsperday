@@ -2,4 +2,4 @@
 
 **2026-08-09**
 
-and then nodded. “It’s no use
+and then nodded. “It’s no use speaking
