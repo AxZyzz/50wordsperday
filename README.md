@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-08-09**
+**2026-08-10**
 
-and then nodded. “It’s no use speaking to it,” she thought, “till its ears have come, or at least one of them.” In another minute the whole head appeared, and then Alice put down her flamingo, and began an account of the game, feeling very glad she had someone to
+listen
