@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-08-10**
+**2026-08-11**
 
-listen to her. The Cat seemed to think that there was enough of it now in sight, and no more of it appeared. “I don’t think they play at all fairly,” Alice began, in rather a complaining tone, “and they all quarrel so dreadfully one can’t hear oneself speak—and they
+don’t
