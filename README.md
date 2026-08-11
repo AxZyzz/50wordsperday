@@ -2,4 +2,4 @@
 
 **2026-08-11**
 
-don’t seem to have any
+don’t seem to have any rules
