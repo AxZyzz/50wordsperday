@@ -2,4 +2,4 @@
 
 **2026-08-12**
 
-should have croqueted the Queen’s hedgehog just now, only it
+should have croqueted the Queen’s hedgehog just now, only it ran
