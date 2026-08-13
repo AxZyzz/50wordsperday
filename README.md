@@ -2,4 +2,4 @@
 
 **2026-08-13**
 
-so she went on, “—likely to win, that it’s hardly worth while finishing the game.” The
+so she went on, “—likely to win, that it’s hardly worth while finishing the game.” The Queen
