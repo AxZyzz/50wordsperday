@@ -2,4 +2,4 @@
 
 **2026-08-13**
 
-so she went on, “—likely to
+so she went on, “—likely to win,
