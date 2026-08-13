@@ -2,4 +2,4 @@
 
 **2026-08-13**
 
-so she went on, “—likely to win, that it’s hardly worth while finishing the game.” The Queen smiled and passed on. “Who _are_ you talking to?”
+so she went on, “—likely to win, that it’s hardly worth while finishing the game.” The Queen smiled and passed on. “Who _are_ you talking to?” said
