@@ -2,4 +2,4 @@
 
 **2026-08-14**
 
-Alice: “allow me
+Alice: “allow me to
