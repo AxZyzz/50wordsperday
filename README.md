@@ -2,4 +2,4 @@
 
 **2026-08-14**
 
-Alice: “allow me to introduce it.” “I don’t like
+Alice: “allow me to introduce it.” “I don’t like the
