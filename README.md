@@ -2,4 +2,4 @@
 
 **2026-08-15**
 
-as he spoke. “A cat may look at
+as he spoke. “A cat may look at a
