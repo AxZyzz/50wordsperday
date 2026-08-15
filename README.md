@@ -2,4 +2,4 @@
 
 **2026-08-15**
 
-as he spoke.
+as he spoke. “A
