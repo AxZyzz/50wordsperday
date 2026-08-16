@@ -2,4 +2,4 @@
 
 **2026-08-16**
 
-have this cat removed!” The Queen had only one way of settling
+have this cat removed!” The Queen had only one way of settling all
