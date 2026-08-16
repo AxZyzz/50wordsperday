@@ -2,4 +2,4 @@
 
 **2026-08-16**
 
-have this cat removed!” The
+have this cat removed!” The Queen
