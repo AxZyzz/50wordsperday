@@ -2,4 +2,4 @@
 
 **2026-08-16**
 
-have this cat removed!” The Queen had only one way of settling all difficulties, great or small.
+have this cat removed!” The Queen had only one way of settling all difficulties, great or small. “Off
