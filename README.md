@@ -2,4 +2,4 @@
 
 **2026-08-17**
 
-how the game
+how the game was
