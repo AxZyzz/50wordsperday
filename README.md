@@ -2,4 +2,4 @@
 
 **2026-08-17**
 
-how the game was going on,
+how the game was going on, as
