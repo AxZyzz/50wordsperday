@@ -2,4 +2,4 @@
 
 **2026-08-18**
 
-was in such confusion that she never knew
+was in such confusion that she never knew whether
