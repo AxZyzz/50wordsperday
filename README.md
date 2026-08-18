@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-08-17**
+**2026-08-18**
 
-how the game was going on, as she heard the Queen’s voice in the distance, screaming with passion. She had already heard her sentence three of the players to be executed for having missed their turns, and she did not like the look of things at all, as the game
+was
