@@ -2,4 +2,4 @@
 
 **2026-08-19**
 
-difficulty was, that her flamingo was gone across to the
+difficulty was, that her flamingo was gone across to the other
