@@ -2,4 +2,4 @@
 
 **2026-08-19**
 
-difficulty
+difficulty was,
