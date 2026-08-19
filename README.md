@@ -2,4 +2,4 @@
 
 **2026-08-19**
 
-difficulty was, that
+difficulty was, that her
