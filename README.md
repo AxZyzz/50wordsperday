@@ -2,4 +2,4 @@
 
 **2026-08-20**
 
-both the hedgehogs were out
+both the hedgehogs were out of
