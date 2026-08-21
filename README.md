@@ -2,4 +2,4 @@
 
 **2026-08-21**
 
-friend. When she got back to the Cheshire
+friend. When she got back to the Cheshire Cat,
