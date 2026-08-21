@@ -2,4 +2,4 @@
 
 **2026-08-21**
 
-friend. When
+friend. When she
