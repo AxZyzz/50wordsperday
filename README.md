@@ -2,4 +2,4 @@
 
 **2026-08-21**
 
-friend. When she got back to the Cheshire Cat, she was surprised to find quite a large crowd collected round it:
+friend. When she got back to the Cheshire Cat, she was surprised to find quite a large crowd collected round it: there
