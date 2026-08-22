@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-08-21**
+**2026-08-22**
 
-friend. When she got back to the Cheshire Cat, she was surprised to find quite a large crowd collected round it: there was a dispute going on between the executioner, the King, and the Queen, who were all talking at once, while all the rest were quite silent, and looked
+very
