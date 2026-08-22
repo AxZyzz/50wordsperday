@@ -2,4 +2,4 @@
 
 **2026-08-22**
 
-very uncomfortable. The moment Alice appeared, she was appealed to by all
+very uncomfortable. The moment Alice appeared, she was appealed to by all three
