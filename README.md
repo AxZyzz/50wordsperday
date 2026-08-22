@@ -2,4 +2,4 @@
 
 **2026-08-22**
 
-very uncomfortable. The moment Alice appeared, she was appealed to by all three to settle the question, and they repeated their arguments
+very uncomfortable. The moment Alice appeared, she was appealed to by all three to settle the question, and they repeated their arguments to
