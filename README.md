@@ -2,4 +2,4 @@
 
 **2026-08-23**
 
-couldn’t cut
+couldn’t cut off
