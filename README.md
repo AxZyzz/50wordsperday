@@ -2,4 +2,4 @@
 
 **2026-08-23**
 
-couldn’t cut off a head unless there was
+couldn’t cut off a head unless there was a
