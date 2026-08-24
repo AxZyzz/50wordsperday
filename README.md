@@ -2,4 +2,4 @@
 
 **2026-08-24**
 
-and that you weren’t to talk nonsense. The Queen’s argument was, that if something
+and that you weren’t to talk nonsense. The Queen’s argument was, that if something wasn’t
