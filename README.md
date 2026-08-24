@@ -2,4 +2,4 @@
 
 **2026-08-24**
 
-and that you weren’t to talk
+and that you weren’t to talk nonsense.
