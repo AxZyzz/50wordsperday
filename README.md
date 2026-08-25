@@ -2,4 +2,4 @@
 
 **2026-08-25**
 
-else to say
+else to say but
