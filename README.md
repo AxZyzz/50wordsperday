@@ -2,4 +2,4 @@
 
 **2026-08-26**
 
-he had come back with the Duchess, it had entirely disappeared; so the King and the executioner ran
+he had come back with the Duchess, it had entirely disappeared; so the King and the executioner ran wildly
