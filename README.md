@@ -2,4 +2,4 @@
 
 **2026-08-26**
 
-he had come back with the
+he had come back with the Duchess,
