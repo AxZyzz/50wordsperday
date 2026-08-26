@@ -2,4 +2,4 @@
 
 **2026-08-26**
 
-he had
+he had come
