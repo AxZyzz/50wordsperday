@@ -2,4 +2,4 @@
 
 **2026-08-27**
 
-see you again,
+see you again, you
