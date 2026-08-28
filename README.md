@@ -2,4 +2,4 @@
 
 **2026-08-28**
 
-so savage when they
+so savage when they met
