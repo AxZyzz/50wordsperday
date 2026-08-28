@@ -2,4 +2,4 @@
 
 **2026-08-28**
 
-so savage when they met in the kitchen. “When _I’m_
+so savage when they met in the kitchen. “When _I’m_ a
