@@ -2,4 +2,4 @@
 
 **2026-08-28**
 
-so savage when they met in the
+so savage when they met in the kitchen.
