@@ -2,4 +2,4 @@
 
 **2026-08-29**
 
-pleased at having found
+pleased at having found out
