@@ -2,4 +2,4 @@
 
 **2026-08-29**
 
-pleased at having found out a new kind of rule, “and vinegar that makes them sour—and camomile that makes them
+pleased at having found out a new kind of rule, “and vinegar that makes them sour—and camomile that makes them bitter—and—and
