@@ -2,4 +2,4 @@
 
 **2026-08-29**
 
-pleased at having found out a new kind of rule, “and vinegar that makes
+pleased at having found out a new kind of rule, “and vinegar that makes them
