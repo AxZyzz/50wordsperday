@@ -2,4 +2,4 @@
 
 **2026-08-30**
 
-Duchess by this time, and was a little startled when she heard her voice close to her
+Duchess by this time, and was a little startled when she heard her voice close to her ear.
