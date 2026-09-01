@@ -2,4 +2,4 @@
 
 **2026-09-01**
 
-Duchess was _very_
+Duchess was _very_ ugly;
