@@ -2,4 +2,4 @@
 
 **2026-09-01**
 
-Duchess was _very_ ugly; and secondly,
+Duchess was _very_ ugly; and secondly, because
