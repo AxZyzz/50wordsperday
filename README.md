@@ -2,4 +2,4 @@
 
 **2026-09-02**
 
-now,” she
+now,” she said,
