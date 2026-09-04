@@ -2,4 +2,4 @@
 
 **2026-09-04**
 
-dare say you’re wondering why I
+dare say you’re wondering why I don’t
