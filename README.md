@@ -2,4 +2,4 @@
 
 **2026-09-05**
 
-experiment tried. “Very true,” said the Duchess: “flamingoes and mustard both bite. And the moral of that is—‘Birds of a
+experiment tried. “Very true,” said the Duchess: “flamingoes and mustard both bite. And the moral of that is—‘Birds of a feather
