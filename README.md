@@ -2,4 +2,4 @@
 
 **2026-09-06**
 
-said Alice. “Of course it
+said Alice. “Of course it is,”
