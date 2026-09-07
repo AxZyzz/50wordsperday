@@ -2,4 +2,4 @@
 
 **2026-09-07**
 
-attended to this last remark,
+attended to this last remark, “it’s
