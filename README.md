@@ -2,4 +2,4 @@
 
 **2026-09-07**
 
-attended to this last remark, “it’s a vegetable. It doesn’t look like one, but it is.” “I quite agree with you,” said the
+attended to this last remark, “it’s a vegetable. It doesn’t look like one, but it is.” “I quite agree with you,” said the Duchess;
