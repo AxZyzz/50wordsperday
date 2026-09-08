@@ -2,4 +2,4 @@
 
 **2026-09-08**
 
-what it might appear to others that what you were or might have been was not otherwise than what you had been would have appeared
+what it might appear to others that what you were or might have been was not otherwise than what you had been would have appeared to
