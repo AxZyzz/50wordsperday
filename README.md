@@ -2,4 +2,4 @@
 
 **2026-09-08**
 
-what it might appear to others
+what it might appear to others that
