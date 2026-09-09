@@ -2,4 +2,4 @@
 
 **2026-09-09**
 
-quite follow it as you
+quite follow it as you say
