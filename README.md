@@ -2,4 +2,4 @@
 
 **2026-09-09**
 
-quite follow it as you say it.” “That’s nothing to what I could
+quite follow it as you say it.” “That’s nothing to what I could say
