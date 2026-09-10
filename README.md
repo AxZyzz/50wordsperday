@@ -2,4 +2,4 @@
 
 **2026-09-10**
 
-of everything
+of everything I’ve
