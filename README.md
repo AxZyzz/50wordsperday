@@ -2,4 +2,4 @@
 
 **2026-09-12**
 
-arm that was
+arm that was linked
