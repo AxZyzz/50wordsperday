@@ -2,4 +2,4 @@
 
 **2026-09-12**
 
-arm that was linked into hers began to tremble. Alice looked up, and
+arm that was linked into hers began to tremble. Alice looked up, and there
