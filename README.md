@@ -2,4 +2,4 @@
 
 **2026-09-13**
 
-Queen, stamping on the ground as she spoke; “either you or your head must be off, and
+Queen, stamping on the ground as she spoke; “either you or your head must be off, and that
