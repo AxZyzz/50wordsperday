@@ -2,4 +2,4 @@
 
 **2026-09-13**
 
-Queen, stamping on the
+Queen, stamping on the ground
