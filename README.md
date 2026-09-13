@@ -2,4 +2,4 @@
 
 **2026-09-13**
 
-Queen, stamping
+Queen, stamping on
