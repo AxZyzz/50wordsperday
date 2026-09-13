@@ -2,4 +2,4 @@
 
 **2026-09-13**
 
-Queen, stamping on the ground as she
+Queen, stamping on the ground as she spoke;
