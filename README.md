@@ -2,4 +2,4 @@
 
 **2026-09-14**
 
-was too much frightened to say a
+was too much frightened to say a word,
