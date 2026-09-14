@@ -2,4 +2,4 @@
 
 **2026-09-14**
 
-was too much frightened to say a word, but slowly followed her back
+was too much frightened to say a word, but slowly followed her back to
