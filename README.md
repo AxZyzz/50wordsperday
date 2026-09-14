@@ -2,4 +2,4 @@
 
 **2026-09-14**
 
-was too much
+was too much frightened
