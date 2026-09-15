@@ -2,4 +2,4 @@
 
 **2026-09-15**
 
-moment’s delay would cost them their lives. All the
+moment’s delay would cost them their lives. All the time
