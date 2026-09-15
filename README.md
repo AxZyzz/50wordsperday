@@ -2,4 +2,4 @@
 
 **2026-09-15**
 
-moment’s delay would cost them
+moment’s delay would cost them their
