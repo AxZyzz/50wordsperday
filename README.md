@@ -2,4 +2,4 @@
 
 **2026-09-15**
 
-moment’s delay would cost them their lives. All the time they were playing the Queen never left off quarrelling with the other players, and
+moment’s delay would cost them their lives. All the time they were playing the Queen never left off quarrelling with the other players, and shouting
