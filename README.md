@@ -2,4 +2,4 @@
 
 **2026-09-15**
 
-moment’s delay would cost them their lives. All the time they were playing the Queen
+moment’s delay would cost them their lives. All the time they were playing the Queen never
