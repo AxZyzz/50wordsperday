@@ -2,4 +2,4 @@
 
 **2026-09-15**
 
-moment’s
+moment’s delay
