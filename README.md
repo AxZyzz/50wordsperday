@@ -2,4 +2,4 @@
 
 **2026-09-16**
 
-leave off being arches to do this, so that by the end of half an hour
+leave off being arches to do this, so that by the end of half an hour or
