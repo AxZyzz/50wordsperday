@@ -2,4 +2,4 @@
 
 **2026-09-18**
 
-the Queen, “and
+the Queen, “and he
