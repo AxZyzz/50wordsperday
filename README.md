@@ -2,4 +2,4 @@
 
 **2026-09-18**
 
-the Queen, “and he shall tell you his history.” As
+the Queen, “and he shall tell you his history.” As they
