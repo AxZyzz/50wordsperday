@@ -2,4 +2,4 @@
 
 **2026-09-19**
 
-executions the Queen had ordered. They very soon came upon a
+executions the Queen had ordered. They very soon came upon a Gryphon,
