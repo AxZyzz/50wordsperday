@@ -2,4 +2,4 @@
 
 **2026-09-19**
 
-executions the Queen had
+executions the Queen had ordered.
