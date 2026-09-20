@@ -2,4 +2,4 @@
 
 **2026-09-20**
 
-history. I must go back and see after some executions I have ordered;” and she walked
+history. I must go back and see after some executions I have ordered;” and she walked off,
