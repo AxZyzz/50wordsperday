@@ -2,4 +2,4 @@
 
 **2026-09-20**
 
-history. I must go back
+history. I must go back and
