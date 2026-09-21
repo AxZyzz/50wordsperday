@@ -2,4 +2,4 @@
 
 **2026-09-21**
 
-to go after that savage Queen:
+to go after that savage Queen: so
