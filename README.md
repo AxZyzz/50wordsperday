@@ -2,4 +2,4 @@
 
 **2026-09-21**
 
-to go after that savage Queen: so she waited. The Gryphon sat up and rubbed its eyes:
+to go after that savage Queen: so she waited. The Gryphon sat up and rubbed its eyes: then
