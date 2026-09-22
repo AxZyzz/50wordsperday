@@ -2,4 +2,4 @@
 
 **2026-09-22**
 
-said the Gryphon.
+said the Gryphon. “It’s
