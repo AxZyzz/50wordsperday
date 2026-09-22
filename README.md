@@ -2,4 +2,4 @@
 
 **2026-09-22**
 
-said the Gryphon. “It’s all her
+said the Gryphon. “It’s all her fancy,
