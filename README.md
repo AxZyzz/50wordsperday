@@ -2,4 +2,4 @@
 
 **2026-09-23**
 
-Turtle in the distance, sitting sad and lonely on a little ledge of rock, and, as they came
+Turtle in the distance, sitting sad and lonely on a little ledge of rock, and, as they came nearer,
