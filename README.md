@@ -2,4 +2,4 @@
 
 **2026-09-24**
 
-same words as before, “It’s all his fancy, that: he hasn’t got no sorrow, you
+same words as before, “It’s all his fancy, that: he hasn’t got no sorrow, you know.
