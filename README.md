@@ -2,4 +2,4 @@
 
 **2026-09-24**
 
-same words as before, “It’s all
+same words as before, “It’s all his
