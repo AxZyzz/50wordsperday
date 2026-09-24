@@ -2,4 +2,4 @@
 
 **2026-09-24**
 
-same words as before, “It’s all his fancy, that:
+same words as before, “It’s all his fancy, that: he
