@@ -2,4 +2,4 @@
 
 **2026-09-25**
 
-know your history, she do.” “I’ll
+know your history, she do.” “I’ll tell
