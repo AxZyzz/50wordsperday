@@ -2,4 +2,4 @@
 
 **2026-09-25**
 
-know your history, she
+know your history, she do.”
