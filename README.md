@@ -2,4 +2,4 @@
 
 **2026-09-26**
 
-can _ever_ finish, if he
+can _ever_ finish, if he doesn’t
