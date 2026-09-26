@@ -2,4 +2,4 @@
 
 **2026-09-26**
 
-can _ever_ finish, if he doesn’t begin.” But she waited
+can _ever_ finish, if he doesn’t begin.” But she waited patiently.
