@@ -2,4 +2,4 @@
 
 **2026-09-28**
 
-last, more calmly, though still sobbing a little
+last, more calmly, though still sobbing a little now
