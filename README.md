@@ -2,4 +2,4 @@
 
 **2026-10-01**
 
-the Gryphon, before Alice could speak again. The Mock Turtle went on. “We had the best of educations—in fact, we
+the Gryphon, before Alice could speak again. The Mock Turtle went on. “We had the best of educations—in fact, we went
