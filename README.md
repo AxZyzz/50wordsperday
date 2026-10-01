@@ -2,4 +2,4 @@
 
 **2026-10-01**
 
-the Gryphon, before Alice could speak again.
+the Gryphon, before Alice could speak again. The
