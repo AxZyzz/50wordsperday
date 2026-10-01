@@ -2,4 +2,4 @@
 
 **2026-10-01**
 
-the Gryphon,
+the Gryphon, before
