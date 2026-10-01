@@ -2,4 +2,4 @@
 
 **2026-10-01**
 
-the Gryphon, before Alice could speak again. The Mock
+the Gryphon, before Alice could speak again. The Mock Turtle
