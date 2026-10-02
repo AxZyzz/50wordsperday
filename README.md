@@ -2,4 +2,4 @@
 
 **2026-10-02**
 
-“Yes,” said Alice, “we learned French and music.” “And
+“Yes,” said Alice, “we learned French and music.” “And washing?”
