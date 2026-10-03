@@ -2,4 +2,4 @@
 
 **2026-10-03**
 
-_and washing_—extra.’” “You couldn’t have wanted it
+_and washing_—extra.’” “You couldn’t have wanted it much,”
