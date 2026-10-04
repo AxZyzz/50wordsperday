@@ -2,4 +2,4 @@
 
 **2026-10-04**
 
-Mock Turtle replied; “and
+Mock Turtle replied; “and then
