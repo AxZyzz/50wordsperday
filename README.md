@@ -2,4 +2,4 @@
 
 **2026-10-04**
 
-Mock Turtle replied; “and then the different branches of Arithmetic—Ambition, Distraction,
+Mock Turtle replied; “and then the different branches of Arithmetic—Ambition, Distraction, Uglification,
