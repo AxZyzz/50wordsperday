@@ -2,4 +2,4 @@
 
 **2026-10-05**
 
-“Yes,” said Alice doubtfully: “it
+“Yes,” said Alice doubtfully: “it means—to—make—anything—prettier.”
