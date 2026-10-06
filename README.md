@@ -2,4 +2,4 @@
 
 **2026-10-06**
 
-learn?” “Well, there was Mystery,” the Mock Turtle replied, counting off the subjects on his
+learn?” “Well, there was Mystery,” the Mock Turtle replied, counting off the subjects on his flappers,
