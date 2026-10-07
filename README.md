@@ -2,4 +2,4 @@
 
 **2026-10-07**
 
-Alice. “Well, I can’t
+Alice. “Well, I can’t show
