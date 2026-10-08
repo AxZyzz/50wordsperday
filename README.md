@@ -2,4 +2,4 @@
 
 **2026-10-08**
 
-a sigh: “he taught Laughing and Grief, they used to say.” “So he did,
+a sigh: “he taught Laughing and Grief, they used to say.” “So he did, so
