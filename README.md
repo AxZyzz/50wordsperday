@@ -2,4 +2,4 @@
 
 **2026-10-08**
 
-a sigh: “he taught Laughing and Grief,
+a sigh: “he taught Laughing and Grief, they
