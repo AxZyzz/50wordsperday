@@ -2,4 +2,4 @@
 
 **2026-10-09**
 
-the subject. “Ten hours the first day,” said
+the subject. “Ten hours the first day,” said the
