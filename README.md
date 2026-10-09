@@ -2,4 +2,4 @@
 
 **2026-10-09**
 
-the subject.
+the subject. “Ten
