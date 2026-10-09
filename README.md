@@ -2,4 +2,4 @@
 
 **2026-10-09**
 
-the subject. “Ten hours the
+the subject. “Ten hours the first
