@@ -2,4 +2,4 @@
 
 **2026-10-11**
 
-tone: “tell her something about the
+tone: “tell her something about the games
