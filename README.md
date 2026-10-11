@@ -2,4 +2,4 @@
 
 **2026-10-11**
 
-tone: “tell her something about the games now.” CHAPTER X.
+tone: “tell her something about the games now.” CHAPTER X. The
