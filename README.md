@@ -2,4 +2,4 @@
 
 **2026-10-12**
 
-had a bone in his throat,” said the Gryphon: and it set
+had a bone in his throat,” said the Gryphon: and it set to
