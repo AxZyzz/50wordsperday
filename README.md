@@ -2,4 +2,4 @@
 
 **2026-10-12**
 
-had a bone in his throat,” said
+had a bone in his throat,” said the
