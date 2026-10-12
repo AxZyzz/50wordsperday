@@ -2,4 +2,4 @@
 
 **2026-10-12**
 
-had a bone
+had a bone in
