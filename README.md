@@ -2,4 +2,4 @@
 
 **2026-10-13**
 
-(“I haven’t,” said Alice)—“and perhaps you were never even
+(“I haven’t,” said Alice)—“and perhaps you were never even introduced
