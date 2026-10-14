@@ -2,4 +2,4 @@
 
 **2026-10-14**
 
-dance is it?”
+dance is it?” “Why,”
