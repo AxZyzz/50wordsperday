@@ -2,4 +2,4 @@
 
 **2026-10-14**
 
-dance is it?” “Why,” said the
+dance is it?” “Why,” said the Gryphon,
