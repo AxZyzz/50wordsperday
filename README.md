@@ -2,4 +2,4 @@
 
 **2026-10-15**
 
-“Each with a lobster as
+“Each with a lobster as a
