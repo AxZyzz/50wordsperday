@@ -2,4 +2,4 @@
 
 **2026-10-15**
 
-“Each with a lobster as a partner!” cried the Gryphon.
+“Each with a lobster as a partner!” cried the Gryphon. “Of
