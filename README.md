@@ -2,4 +2,4 @@
 
 **2026-10-16**
 
-into the air. “—as far out to sea as you can—” “Swim after them!” screamed the Gryphon. “Turn a somersault
+into the air. “—as far out to sea as you can—” “Swim after them!” screamed the Gryphon. “Turn a somersault in
