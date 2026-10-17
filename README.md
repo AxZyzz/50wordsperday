@@ -2,4 +2,4 @@
 
 **2026-10-17**
 
-first figure,” said
+first figure,” said the
