@@ -2,4 +2,4 @@
 
 **2026-10-17**
 
-first
+first figure,”
