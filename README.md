@@ -2,4 +2,4 @@
 
 **2026-10-18**
 
-see a little
+see a little of
