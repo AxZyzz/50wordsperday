@@ -2,4 +2,4 @@
 
 **2026-10-19**
 
-solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close,
+solemnly dancing round and round Alice, every now and then treading on her toes when they passed too close, and
