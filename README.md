@@ -2,4 +2,4 @@
 
 **2026-10-20**
 
-a porpoise close behind us, and he’s treading on my
+a porpoise close behind us, and he’s treading on my tail.
