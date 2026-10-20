@@ -2,4 +2,4 @@
 
 **2026-10-20**
 
-a porpoise close behind us,
+a porpoise close behind us, and
