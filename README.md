@@ -2,4 +2,4 @@
 
 **2026-10-21**
 
-will you, won’t you, won’t you
+will you, won’t you, won’t you join
