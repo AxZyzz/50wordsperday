@@ -2,4 +2,4 @@
 
 **2026-10-21**
 
-will you, won’t you, won’t you join the dance? “You
+will you, won’t you, won’t you join the dance? “You can
