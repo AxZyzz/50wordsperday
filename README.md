@@ -2,4 +2,4 @@
 
 **2026-10-22**
 
-the whiting kindly,
+the whiting kindly, but
