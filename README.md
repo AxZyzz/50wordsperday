@@ -2,4 +2,4 @@
 
 **2026-10-22**
 
-the whiting kindly, but he would not
+the whiting kindly, but he would not join
