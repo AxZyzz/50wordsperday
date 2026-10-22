@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-10-21**
+**2026-10-22**
 
-will you, won’t you, won’t you join the dance? “You can really have no notion how delightful it will be When they take us up and throw us, with the lobsters, out to sea!” But the snail replied “Too far, too far!” and gave a look askance— Said he thanked
+the
