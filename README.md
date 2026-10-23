@@ -2,4 +2,4 @@
 
 **2026-10-23**
 
-shore, you
+shore, you know,
