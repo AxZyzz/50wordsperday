@@ -2,4 +2,4 @@
 
 **2026-10-23**
 
-shore, you know, upon
+shore, you know, upon the
