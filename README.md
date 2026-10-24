@@ -2,4 +2,4 @@
 
 **2026-10-24**
 
-won’t you join
+won’t you join the
