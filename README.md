@@ -2,4 +2,4 @@
 
 **2026-10-26**
 
-mouths—and they’re
+mouths—and they’re all
