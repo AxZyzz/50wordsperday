@@ -2,4 +2,4 @@
 
 **2026-10-26**
 
-mouths—and they’re all over crumbs.” “You’re wrong about
+mouths—and they’re all over crumbs.” “You’re wrong about the
