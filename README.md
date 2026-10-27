@@ -2,4 +2,4 @@
 
 **2026-10-27**
 
-he said
+he said to
