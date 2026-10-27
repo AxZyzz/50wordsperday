@@ -2,4 +2,4 @@
 
 **2026-10-27**
 
-he said to the
+he said to the Gryphon.
