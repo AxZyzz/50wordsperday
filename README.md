@@ -2,4 +2,4 @@
 
 **2026-10-27**
 
-he said to the Gryphon. “The reason is,” said the Gryphon, “that they _would_ go with the lobsters to the
+he said to the Gryphon. “The reason is,” said the Gryphon, “that they _would_ go with the lobsters to the dance.
