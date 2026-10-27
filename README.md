@@ -2,4 +2,4 @@
 
 **2026-10-27**
 
-he said to the Gryphon. “The reason is,” said the Gryphon, “that
+he said to the Gryphon. “The reason is,” said the Gryphon, “that they
