@@ -2,4 +2,4 @@
 
 **2026-10-28**
 
-out again. That’s
+out again. That’s all.”
