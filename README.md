@@ -2,4 +2,4 @@
 
 **2026-10-29**
 
-does the boots and shoes_,” the Gryphon replied very solemnly. Alice was thoroughly puzzled. “Does the boots and shoes!” she repeated in a wondering tone.
+does the boots and shoes_,” the Gryphon replied very solemnly. Alice was thoroughly puzzled. “Does the boots and shoes!” she repeated in a wondering tone. “Why,
