@@ -2,4 +2,4 @@
 
 **2026-10-29**
 
-does the boots and shoes_,”
+does the boots and shoes_,” the
