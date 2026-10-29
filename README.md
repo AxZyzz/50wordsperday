@@ -2,4 +2,4 @@
 
 **2026-10-29**
 
-does the boots and shoes_,” the
+does the boots and shoes_,” the Gryphon
