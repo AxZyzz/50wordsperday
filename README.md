@@ -2,4 +2,4 @@
 
 **2026-10-30**
 
-little before
+little before she
