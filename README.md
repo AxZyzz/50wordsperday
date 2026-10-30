@@ -2,4 +2,4 @@
 
 **2026-10-30**
 
-little before she gave
+little before she gave her
