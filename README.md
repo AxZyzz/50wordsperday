@@ -2,4 +2,4 @@
 
 **2026-10-30**
 
-little before she gave her answer. “They’re done with blacking, I
+little before she gave her answer. “They’re done with blacking, I believe.”
