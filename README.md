@@ -2,4 +2,4 @@
 
 **2026-10-31**
 
-eels, of course,” the Gryphon replied
+eels, of course,” the Gryphon replied rather
