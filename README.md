@@ -2,4 +2,4 @@
 
 **2026-11-03**
 
-it’s no use
+it’s no use going
