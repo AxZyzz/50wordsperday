@@ -2,4 +2,4 @@
 
 **2026-11-03**
 
-it’s no use going back to yesterday, because I was a different
+it’s no use going back to yesterday, because I was a different person
