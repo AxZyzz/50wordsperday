@@ -2,4 +2,4 @@
 
 **2026-11-04**
 
-she first saw
+she first saw the
