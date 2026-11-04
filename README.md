@@ -2,4 +2,4 @@
 
 **2026-11-04**
 
-she first saw the White Rabbit. She was a little nervous about it just at first, the two creatures got
+she first saw the White Rabbit. She was a little nervous about it just at first, the two creatures got so
