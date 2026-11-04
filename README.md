@@ -2,4 +2,4 @@
 
 **2026-11-04**
 
-she first saw the White Rabbit.
+she first saw the White Rabbit. She
