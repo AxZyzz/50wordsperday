@@ -2,4 +2,4 @@
 
 **2026-11-05**
 
-till she got
+till she got to
