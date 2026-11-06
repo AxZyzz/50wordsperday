@@ -2,4 +2,4 @@
 
 **2026-11-06**
 
-all came different!”
+all came different!” the
