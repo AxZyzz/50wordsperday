@@ -2,4 +2,4 @@
 
 **2026-11-07**
 
-said the Gryphon. “How the creatures
+said the Gryphon. “How the creatures order
