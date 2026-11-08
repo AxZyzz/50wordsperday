@@ -2,4 +2,4 @@
 
 **2026-11-08**
 
-was saying, and the words came very queer
+was saying, and the words came very queer indeed:—
