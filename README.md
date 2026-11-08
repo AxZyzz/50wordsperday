@@ -2,4 +2,4 @@
 
 **2026-11-08**
 
-was saying, and
+was saying, and the
