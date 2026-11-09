@@ -2,4 +2,4 @@
 
 **2026-11-09**
 
-his toes.” [later editions continued as
+his toes.” [later editions continued as follows
