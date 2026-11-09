@@ -2,4 +2,4 @@
 
 **2026-11-09**
 
-his toes.” [later editions continued as follows When the
+his toes.” [later editions continued as follows When the sands
