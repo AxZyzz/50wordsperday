@@ -2,4 +2,4 @@
 
 **2026-11-09**
 
-his toes.” [later editions continued as follows When the sands are all dry, he is gay as a lark,
+his toes.” [later editions continued as follows When the sands are all dry, he is gay as a lark, And
