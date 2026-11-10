@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-11-09**
+**2026-11-10**
 
-his toes.” [later editions continued as follows When the sands are all dry, he is gay as a lark, And will talk in contemptuous tones of the Shark, But, when the tide rises and sharks are around, His voice has a timid and tremulous sound.] “That’s different from what _I_
+used
