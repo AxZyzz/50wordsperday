@@ -2,4 +2,4 @@
 
 **2026-11-12**
 
-Alice said;
+Alice said; but
