@@ -2,4 +2,4 @@
 
 **2026-11-12**
 
-Alice said; but was dreadfully puzzled by the whole thing, and longed
+Alice said; but was dreadfully puzzled by the whole thing, and longed to
