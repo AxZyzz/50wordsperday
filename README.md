@@ -2,4 +2,4 @@
 
 **2026-11-13**
 
-went on in a trembling voice:— “I passed by his garden, and marked, with one
+went on in a trembling voice:— “I passed by his garden, and marked, with one eye,
