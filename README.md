@@ -2,4 +2,4 @@
 
 **2026-11-15**
 
-it as you go on? It’s by far the most confusing thing _I_ ever heard!” “Yes, I think you’d better leave
+it as you go on? It’s by far the most confusing thing _I_ ever heard!” “Yes, I think you’d better leave off,”
