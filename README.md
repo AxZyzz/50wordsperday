@@ -2,4 +2,4 @@
 
 **2026-11-15**
 
-it as you
+it as you go
