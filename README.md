@@ -2,4 +2,4 @@
 
 **2026-11-17**
 
-sighed deeply, and began, in a voice sometimes choked with sobs, to
+sighed deeply, and began, in a voice sometimes choked with sobs, to sing
