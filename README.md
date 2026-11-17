@@ -2,4 +2,4 @@
 
 **2026-11-17**
 
-sighed deeply, and began, in a voice
+sighed deeply, and began, in a voice sometimes
