@@ -2,4 +2,4 @@
 
 **2026-11-19**
 
-Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s
+Gryphon, and the Mock Turtle had just begun to repeat it, when a cry of “The trial’s beginning!”
