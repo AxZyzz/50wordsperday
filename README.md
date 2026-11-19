@@ -2,4 +2,4 @@
 
 **2026-11-19**
 
-Gryphon,
+Gryphon, and
