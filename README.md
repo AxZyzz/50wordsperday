@@ -2,4 +2,4 @@
 
 **2026-11-19**
 
-Gryphon, and the Mock
+Gryphon, and the Mock Turtle
