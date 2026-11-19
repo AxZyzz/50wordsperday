@@ -2,4 +2,4 @@
 
 **2026-11-19**
 
-Gryphon, and the Mock Turtle had
+Gryphon, and the Mock Turtle had just
