@@ -2,4 +2,4 @@
 
 **2026-11-20**
 
-panted as she
+panted as she ran;
