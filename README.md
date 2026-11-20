@@ -2,4 +2,4 @@
 
 **2026-11-20**
 
-panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and
+panted as she ran; but the Gryphon only answered “Come on!” and ran the faster, while more and more
