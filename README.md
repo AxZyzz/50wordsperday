@@ -2,4 +2,4 @@
 
 **2026-11-21**
 
-were
+were seated
