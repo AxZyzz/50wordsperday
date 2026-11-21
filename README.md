@@ -2,4 +2,4 @@
 
 **2026-11-21**
 
-were seated on their throne when they arrived, with
+were seated on their throne when they arrived, with a
