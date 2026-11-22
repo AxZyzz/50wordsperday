@@ -2,4 +2,4 @@
 
 **2026-11-22**
 
-was the White Rabbit, with a trumpet in one
+was the White Rabbit, with a trumpet in one hand,
