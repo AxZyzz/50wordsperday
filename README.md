@@ -2,4 +2,4 @@
 
 **2026-11-22**
 
-was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in
+was the White Rabbit, with a trumpet in one hand, and a scroll of parchment in the
