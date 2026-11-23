@@ -2,4 +2,4 @@
 
 **2026-11-23**
 
-wish
+wish they’d
