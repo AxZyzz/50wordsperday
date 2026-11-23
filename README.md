@@ -2,4 +2,4 @@
 
 **2026-11-23**
 
-wish they’d get the trial
+wish they’d get the trial done,”
