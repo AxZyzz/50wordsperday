@@ -2,4 +2,4 @@
 
 **2026-11-23**
 
-wish they’d get the trial done,” she thought, “and
+wish they’d get the trial done,” she thought, “and hand
