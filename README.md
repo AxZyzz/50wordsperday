@@ -2,4 +2,4 @@
 
 **2026-11-24**
 
-them in books, and she was quite pleased to find that she knew the name of nearly everything
+them in books, and she was quite pleased to find that she knew the name of nearly everything there.
