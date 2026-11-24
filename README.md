@@ -2,4 +2,4 @@
 
 **2026-11-24**
 
-them in books,
+them in books, and
