@@ -2,4 +2,4 @@
 
 **2026-11-25**
 
-the frontispiece if you want to see how he did it,) he did not look at all comfortable, and it was certainly not becoming. “And that’s the jury-box,” thought Alice, “and those twelve creatures,” (she was obliged to say
+the frontispiece if you want to see how he did it,) he did not look at all comfortable, and it was certainly not becoming. “And that’s the jury-box,” thought Alice, “and those twelve creatures,” (she was obliged to say “creatures,”
