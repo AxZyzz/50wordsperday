@@ -2,4 +2,4 @@
 
 **2026-11-25**
 
-the frontispiece if you want to see
+the frontispiece if you want to see how
