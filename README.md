@@ -1,5 +1,5 @@
 # 50 Words a Day
 
-**2026-11-24**
+**2026-11-25**
 
-them in books, and she was quite pleased to find that she knew the name of nearly everything there. “That’s the judge,” she said to herself, “because of his great wig.” The judge, by the way, was the King; and as he wore his crown over the wig, (look at
+the
