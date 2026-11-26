@@ -2,4 +2,4 @@
 
 **2026-11-26**
 
-were birds,) “I suppose they are the jurors.” She said this last word two or three times over to herself,
+were birds,) “I suppose they are the jurors.” She said this last word two or three times over to herself, being
