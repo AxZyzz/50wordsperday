@@ -2,4 +2,4 @@
 
 **2026-11-26**
 
-were birds,) “I suppose they
+were birds,) “I suppose they are
