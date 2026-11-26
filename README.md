@@ -2,4 +2,4 @@
 
 **2026-11-26**
 
-were birds,) “I suppose they are the
+were birds,) “I suppose they are the jurors.”
