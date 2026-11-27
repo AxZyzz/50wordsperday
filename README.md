@@ -2,4 +2,4 @@
 
 **2026-11-27**
 
-done just as well. The twelve
+done just as well. The twelve jurors
