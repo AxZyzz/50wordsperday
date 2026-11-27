@@ -2,4 +2,4 @@
 
 **2026-11-27**
 
-done just as well. The twelve jurors were all writing very busily on slates. “What are they doing?” Alice whispered to the
+done just as well. The twelve jurors were all writing very busily on slates. “What are they doing?” Alice whispered to the Gryphon.
