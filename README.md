@@ -2,4 +2,4 @@
 
 **2026-11-28**
 
-them before the end of the trial.” “Stupid things!” Alice began in a loud, indignant
+them before the end of the trial.” “Stupid things!” Alice began in a loud, indignant voice,
