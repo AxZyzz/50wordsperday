@@ -2,4 +2,4 @@
 
 **2026-11-28**
 
-them before the end of the trial.” “Stupid things!”
+them before the end of the trial.” “Stupid things!” Alice
