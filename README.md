@@ -2,4 +2,4 @@
 
 **2026-11-29**
 
-as well
+as well as
