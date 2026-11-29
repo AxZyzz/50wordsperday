@@ -2,4 +2,4 @@
 
 **2026-11-29**
 
-as well as if she were looking over their shoulders, that all the jurors were writing down “stupid things!” on their
+as well as if she were looking over their shoulders, that all the jurors were writing down “stupid things!” on their slates,
