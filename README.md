@@ -2,4 +2,4 @@
 
 **2026-11-30**
 
-nice muddle their slates’ll
+nice muddle their slates’ll be
