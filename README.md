@@ -2,4 +2,4 @@
 
 **2026-11-30**
 
-nice muddle their slates’ll be in before the trial’s over!” thought
+nice muddle their slates’ll be in before the trial’s over!” thought Alice.
