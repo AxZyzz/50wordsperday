@@ -2,4 +2,4 @@
 
 **2026-12-01**
 
-it so
+it so quickly
