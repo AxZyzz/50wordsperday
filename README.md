@@ -2,4 +2,4 @@
 
 **2026-12-01**
 
-it so quickly that the poor little
+it so quickly that the poor little juror
