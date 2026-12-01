@@ -2,4 +2,4 @@
 
 **2026-12-01**
 
-it so quickly that the poor little juror (it was Bill, the Lizard) could
+it so quickly that the poor little juror (it was Bill, the Lizard) could not
