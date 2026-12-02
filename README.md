@@ -2,4 +2,4 @@
 
 **2026-12-02**
 
-little use, as it left no mark on the slate. “Herald, read the accusation!” said the King. On this
+little use, as it left no mark on the slate. “Herald, read the accusation!” said the King. On this the
