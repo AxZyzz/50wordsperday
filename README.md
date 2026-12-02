@@ -2,4 +2,4 @@
 
 **2026-12-02**
 
-little use, as it left no mark on the slate. “Herald,
+little use, as it left no mark on the slate. “Herald, read
