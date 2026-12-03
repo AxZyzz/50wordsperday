@@ -2,4 +2,4 @@
 
 **2026-12-03**
 
-day: The Knave of Hearts, he stole those tarts, And took them quite away!”
+day: The Knave of Hearts, he stole those tarts, And took them quite away!” “Consider
