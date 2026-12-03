@@ -2,4 +2,4 @@
 
 **2026-12-03**
 
-day: The
+day: The Knave
