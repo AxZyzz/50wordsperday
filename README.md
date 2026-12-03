@@ -2,4 +2,4 @@
 
 **2026-12-03**
 
-day: The Knave of Hearts,
+day: The Knave of Hearts, he
