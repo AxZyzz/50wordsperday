@@ -2,4 +2,4 @@
 
 **2026-12-04**
 
-blew three blasts on the
+blew three blasts on the trumpet,
