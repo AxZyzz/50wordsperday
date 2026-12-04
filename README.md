@@ -2,4 +2,4 @@
 
 **2026-12-04**
 
-blew three
+blew three blasts
