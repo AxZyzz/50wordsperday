@@ -2,4 +2,4 @@
 
 **2026-12-04**
 
-blew three blasts on the trumpet, and called out,
+blew three blasts on the trumpet, and called out, “First
