@@ -2,4 +2,4 @@
 
 **2026-12-06**
 
-Hare.
+Hare. “Sixteenth,”
