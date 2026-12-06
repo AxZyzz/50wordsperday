@@ -2,4 +2,4 @@
 
 **2026-12-06**
 
-Hare. “Sixteenth,” added the Dormouse. “Write that
+Hare. “Sixteenth,” added the Dormouse. “Write that down,”
